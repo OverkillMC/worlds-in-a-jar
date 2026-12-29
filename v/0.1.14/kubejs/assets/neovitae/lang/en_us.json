@@ -1,0 +1,7 @@
+{
+ "biome.neovitae.dungeon_void": "Dungeon Void",
+ "jei.neovitae.upgrade_tome.aquatic_agility.info": "You swim 20%% faster with every level, five levels in all.\n\nTrained by swimming in a full Sentient set.",
+ "jei.neovitae.upgrade_tome.gills.info": "You never run out of breath under water.\n\nTrained by half a minute under water in a full Sentient set.",
+ "jei.neovitae.upgrade_tome.lava_strider.info": "You walk on lava as long as Fire Resistance lasts. Sneak to sink in.\n\nTrained by half a minute in lava with Fire Resistance, in a full Sentient set.",
+ "jei.neovitae.upgrade_tome.unbounded_flight.info": "You fly and hover as in creative mode. Every tick in the air costs Essentia Vitae from your network. When it is empty, you fall.\n\nOnly for a set with both Sentient Evolutions. The Tabula Vitae makes the tome."
+}

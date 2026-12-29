@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "BBB",
+  "BBB",
+  "BBB"
+ ],
+ "key": {
+  "B": "exdeorum:crushed_deepslate"
+ },
+ "result": {
+  "id": "exdeorum:compressed_crushed_deepslate",
+  "count": 1
+ }
+}

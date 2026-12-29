@@ -1,0 +1,15 @@
+{
+ "name": "Pollen Sieve Upgrade",
+ "icon": "productivelib:upgrade_pollen_sieve",
+ "category": "productivetrees:stuff",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Put it into an advanced beehive. The bees then bring home pollen of the trees around them, and a range upgrade lets them fly further. One of these is enough."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "productivetrees:pollen_sieve"
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:cork_oak_logs",
+ "result": {
+  "id": "productivetrees:cork_oak_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

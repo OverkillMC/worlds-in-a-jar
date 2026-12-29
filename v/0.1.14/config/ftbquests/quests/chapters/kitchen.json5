@@ -1,0 +1,514 @@
+{
+ "id": "128D446534256A5F",
+ "group": "79BE8D1CC3C00440",
+ "order_index": 10,
+ "icon": {
+  "id": "pantryforblockheads:cheese_pizza",
+  "count": 1
+ },
+ "filename": "kitchen",
+ "default_quest_shape": "",
+ "default_hide_dependency_lines": false,
+ "quests": [
+  {
+   "id": "7542BB63AEE6F91D",
+   "x": 0.0,
+   "y": 0.0,
+   "shape": "gear",
+   "size": 2.0,
+   "tasks": [
+    {
+     "id": "75BA654D6FF7CA71",
+     "type": "item",
+     "item": {
+      "id": "farmingforblockheads:market",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "3881560EB98DC96C",
+     "type": "item",
+     "item": {
+      "id": "minecraft:emerald",
+      "count": 1
+     },
+     "count": 2
+    },
+    {
+     "id": "0A5EECF593348614",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "31FA4849D1E8D014",
+   "x": 2.0,
+   "y": -1.5,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "7542BB63AEE6F91D"
+   ],
+   "tags": [
+    "after_7542bb63aee6f91d"
+   ],
+   "tasks": [
+    {
+     "id": "32ED0B0EC4AB8091",
+     "type": "item",
+     "item": {
+      "id": "solcarrot:food_book",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "1AA14C2DB71D477F",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "34D55574F770BB67",
+   "x": 4.0,
+   "y": -1.5,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "31FA4849D1E8D014"
+   ],
+   "icon": {
+    "id": "minecraft:golden_carrot",
+    "count": 1
+   },
+   "tags": [
+    "after_31fa4849d1e8d014"
+   ],
+   "tasks": [
+    {
+     "id": "35385B4419686112",
+     "type": "advancement",
+     "advancement": "jarworlds:food/first",
+     "criterion": ""
+    }
+   ],
+   "rewards": [
+    {
+     "id": "501D4A58AE872CB2",
+     "type": "item",
+     "item": {
+      "id": "minecraft:golden_carrot",
+      "count": 1
+     },
+     "count": 8
+    },
+    {
+     "id": "0112593296ED0857",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "535658663F0E77AB",
+   "x": 2.0,
+   "y": 1.5,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "7542BB63AEE6F91D"
+   ],
+   "tags": [
+    "after_7542bb63aee6f91d"
+   ],
+   "tasks": [
+    {
+     "id": "4E7CFAB3DE01A9FA",
+     "type": "item",
+     "item": {
+      "id": "cookingforblockheads:recipe_book",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7E5172C8D96B1B18",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "677EB0838C610EB7",
+   "x": 4.0,
+   "y": 1.5,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "535658663F0E77AB",
+    "0BAFE738BF427708"
+   ],
+   "tasks": [
+    {
+     "id": "43102BA9B40E65EB",
+     "type": "item",
+     "item": {
+      "id": "ftbfiltersystem:smart_filter",
+      "count": 1,
+      "components": {
+       "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(cookingforblockheads:cooking_tables)"
+      }
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "5A40FB43DC3AFB07",
+     "type": "item",
+     "item": {
+      "id": "cookingforblockheads:counter",
+      "count": 1
+     },
+     "count": 2
+    },
+    {
+     "id": "6D9879C6ADEEFD4F",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "71997A9DF385D516",
+   "x": 6.0,
+   "y": 1.5,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "677EB0838C610EB7"
+   ],
+   "tags": [
+    "after_677eb0838c610eb7"
+   ],
+   "tasks": [
+    {
+     "id": "6078E937437B8A5B",
+     "type": "item",
+     "item": {
+      "id": "ftbfiltersystem:smart_filter",
+      "count": 1,
+      "components": {
+       "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(cookingforblockheads:fridges)"
+      }
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "281E51DFCFA5854D",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "2C78E7591158303D",
+   "x": 6.0,
+   "y": 3.25,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "677EB0838C610EB7"
+   ],
+   "tags": [
+    "after_677eb0838c610eb7"
+   ],
+   "tasks": [
+    {
+     "id": "33EA1CBC6E389F06",
+     "type": "item",
+     "item": {
+      "id": "ftbfiltersystem:smart_filter",
+      "count": 1,
+      "components": {
+       "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(cookingforblockheads:ovens)"
+      }
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "07D5826D190C3B39",
+     "type": "item",
+     "item": {
+      "id": "minecraft:charcoal",
+      "count": 1
+     },
+     "count": 16
+    },
+    {
+     "id": "40518109429245E5",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "7A3CCCD46F0BFDB2",
+   "x": 4.0,
+   "y": 3.25,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "677EB0838C610EB7",
+    "4B2D54851AE47B48"
+   ],
+   "tags": [
+    "after_677eb0838c610eb7"
+   ],
+   "tasks": [
+    {
+     "id": "0666D273A6315192",
+     "type": "item",
+     "item": {
+      "id": "ftbfiltersystem:smart_filter",
+      "count": 1,
+      "components": {
+       "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(cookingforblockheads:sinks)"
+      }
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "6521A0EEC3A05E58",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "27A426695C947448",
+   "x": 8.0,
+   "y": 1.5,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "71997A9DF385D516",
+    "3D86C832B3C3DF7C"
+   ],
+   "tags": [
+    "after_71997a9df385d516"
+   ],
+   "tasks": [
+    {
+     "id": "197E71E89D14B7F6",
+     "type": "item",
+     "item": {
+      "id": "cookingforblockheads:cow_jar",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "0B361A8639959A8A",
+     "type": "item",
+     "item": {
+      "id": "minecraft:cake",
+      "count": 1
+     }
+    },
+    {
+     "id": "2431EF16C5329F5D",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "575A5A630AC8C676",
+   "x": 6.0,
+   "y": -1.5,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "34D55574F770BB67"
+   ],
+   "tags": [
+    "after_34d55574f770bb67"
+   ],
+   "tasks": [
+    {
+     "id": "13461433D5CA281A",
+     "type": "item",
+     "item": {
+      "id": "pantryforblockheads:artisan_press",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "118DC531908708C5",
+     "type": "item",
+     "item": {
+      "id": "pantryforblockheads:tomato_seeds",
+      "count": 1
+     },
+     "count": 2
+    },
+    {
+     "id": "6976A10FAEE178F4",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "74544677086932AE",
+   "x": 8.0,
+   "y": -1.5,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "575A5A630AC8C676"
+   ],
+   "tasks": [
+    {
+     "id": "00551EA1EAFC5202",
+     "type": "item",
+     "item": {
+      "id": "pantryforblockheads:cheese_pizza",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7E5DA6D28F3E0BF7",
+     "type": "item",
+     "item": {
+      "id": "minecraft:emerald",
+      "count": 1
+     },
+     "count": 2
+    },
+    {
+     "id": "28D8E090E88D1AC2",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "66767DC6D812B078",
+   "x": 10.0,
+   "y": -1.5,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "74544677086932AE"
+   ],
+   "icon": {
+    "id": "minecraft:enchanted_golden_apple",
+    "count": 1
+   },
+   "tags": [
+    "after_74544677086932ae"
+   ],
+   "tasks": [
+    {
+     "id": "60D9BAAD8C01CBE6",
+     "type": "advancement",
+     "advancement": "jarworlds:food/all",
+     "criterion": ""
+    }
+   ],
+   "rewards": [
+    {
+     "id": "2D7095F098E2B861",
+     "type": "item",
+     "item": {
+      "id": "minecraft:enchanted_golden_apple",
+      "count": 1
+     }
+    },
+    {
+     "id": "04F59FD7C15C9C95",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "42100CB31F899643",
+   "x": 10.0,
+   "y": 1.5,
+   "shape": "diamond",
+   "size": 1.0,
+   "dependencies": [
+    "27A426695C947448"
+   ],
+   "optional": true,
+   "tags": [
+    "after_27a426695c947448"
+   ],
+   "tasks": [
+    {
+     "id": "3617C49CAA4817CA",
+     "type": "item",
+     "item": {
+      "id": "appliedcooking:kitchen_station",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "25F95DA8039E22C6",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "484ED21A3AB52FCB",
+   "x": 10.0,
+   "y": 3.25,
+   "shape": "diamond",
+   "size": 1.0,
+   "dependencies": [
+    "27A426695C947448"
+   ],
+   "optional": true,
+   "tags": [
+    "after_27a426695c947448"
+   ],
+   "tasks": [
+    {
+     "id": "4343D3AECCD1B8F9",
+     "type": "item",
+     "item": {
+      "id": "refinedcooking:kitchen_access_point",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "0A0EED9C4A7F4F94",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  }
+ ],
+ "quest_links": []
+}

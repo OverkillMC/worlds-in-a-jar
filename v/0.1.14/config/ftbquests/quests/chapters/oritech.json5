@@ -1,0 +1,456 @@
+{
+ "id": "345370A3659F0715",
+ "group": "77721DC3CF235EF6",
+ "order_index": 25,
+ "icon": {
+  "id": "oritech:pulverizer",
+  "count": 1
+ },
+ "filename": "oritech",
+ "default_quest_shape": "",
+ "default_hide_dependency_lines": false,
+ "quests": [
+  {
+   "id": "14998B620C229403",
+   "x": 0.0,
+   "y": 0.0,
+   "shape": "gear",
+   "size": 2.0,
+   "dependencies": [
+    "26F5650F7E224272"
+   ],
+   "tasks": [
+    {
+     "id": "4E684D75AC11CA9D",
+     "type": "item",
+     "item": {
+      "id": "overkill_materials:steel_ingot",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "3F0030FBD94C4B0C",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "07E8D6502AEAC701",
+   "x": 0.0,
+   "y": 2.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "tasks": [
+    {
+     "id": "107378A84CFFD421",
+     "type": "item",
+     "item": {
+      "id": "ftbfiltersystem:smart_filter",
+      "count": 1,
+      "components": {
+       "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:ingots/nickel)"
+      }
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "3658495E3E81307F",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "323F3BD7126DCFA5",
+   "x": 2.25,
+   "y": 1.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "14998B620C229403",
+    "07E8D6502AEAC701"
+   ],
+   "tasks": [
+    {
+     "id": "660A13166EFF8005",
+     "type": "item",
+     "item": {
+      "id": "oritech:magnetic_coil",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "63D07A99A65EF278",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "6CBBE9C475D54DA1",
+   "x": 4.5,
+   "y": 1.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "323F3BD7126DCFA5"
+   ],
+   "tasks": [
+    {
+     "id": "4DD900AC752BB422",
+     "type": "item",
+     "item": {
+      "id": "oritech:motor",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "17C138051FDF0E9C",
+     "type": "item",
+     "item": {
+      "id": "overkill_materials:steel_ingot",
+      "count": 1
+     },
+     "count": 2
+    },
+    {
+     "id": "264847DF4A527F90",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "2D85E8FE0587E22C",
+   "x": 6.75,
+   "y": 1.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "6CBBE9C475D54DA1"
+   ],
+   "tasks": [
+    {
+     "id": "56B5C745977F2C22",
+     "type": "item",
+     "item": {
+      "id": "oritech:pulverizer",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "1E8881F6EF95CF5A",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "7A238F6D0190EE45",
+   "x": 6.75,
+   "y": 3.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "6CBBE9C475D54DA1"
+   ],
+   "hide_dependency_lines": true,
+   "tags": [
+    "after_6cbbe9c475d54da1"
+   ],
+   "tasks": [
+    {
+     "id": "2605950BCE0C278F",
+     "type": "item",
+     "item": {
+      "id": "oritech:machine_core_1",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "60962E69F895FD07",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "25596CC61ED1037A",
+   "x": 9.0,
+   "y": 1.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "2D85E8FE0587E22C",
+    "7A238F6D0190EE45"
+   ],
+   "tags": [
+    "after_2d85e8fe0587e22c",
+    "after_7a238f6d0190ee45"
+   ],
+   "tasks": [
+    {
+     "id": "61B8D3196CF24F4E",
+     "type": "item",
+     "item": {
+      "id": "oritech:foundry",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "567D449998BA7D5B",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "482EC628D62EEFC9",
+   "x": 9.0,
+   "y": 3.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "25596CC61ED1037A",
+    "0BAFE738BF427708"
+   ],
+   "tags": [
+    "after_25596cc61ed1037a"
+   ],
+   "tasks": [
+    {
+     "id": "006A5B6FC72F292B",
+     "type": "item",
+     "item": {
+      "id": "oritech:adamant_ingot",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "1BBB9BC3038AE794",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "65AD203C974C045C",
+   "x": 11.25,
+   "y": 1.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "482EC628D62EEFC9"
+   ],
+   "tasks": [
+    {
+     "id": "018F0E57CA01A2FC",
+     "type": "item",
+     "item": {
+      "id": "oritech:assembler",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "64A7FD2F1D8C9ACE",
+     "type": "item",
+     "item": {
+      "id": "oritech:magnetic_coil",
+      "count": 1
+     },
+     "count": 2
+    },
+    {
+     "id": "601ABB3C98A94B60",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "03C9F6F8DB77BDBE",
+   "x": 13.5,
+   "y": 1.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "65AD203C974C045C"
+   ],
+   "tags": [
+    "after_65ad203c974c045c"
+   ],
+   "tasks": [
+    {
+     "id": "04E02639A450105A",
+     "type": "item",
+     "item": {
+      "id": "oritech:centrifuge",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "6E43FF2733280262",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "26A6F4836B712C03",
+   "x": 13.5,
+   "y": 3.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "03C9F6F8DB77BDBE"
+   ],
+   "tags": [
+    "after_03c9f6f8db77bdbe"
+   ],
+   "tasks": [
+    {
+     "id": "763FF9D0E8B2997D",
+     "type": "item",
+     "item": {
+      "id": "oritech:plastic_sheet",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "42B897BDAD02418F",
+     "type": "item",
+     "item": {
+      "id": "minecraft:wheat",
+      "count": 1
+     },
+     "count": 16
+    },
+    {
+     "id": "4E503172A700BBD0",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "504549A6DF53CEB1",
+   "x": 11.25,
+   "y": 3.0,
+   "shape": "diamond",
+   "size": 1.0,
+   "dependencies": [
+    "26A6F4836B712C03"
+   ],
+   "optional": true,
+   "tags": [
+    "after_26a6f4836b712c03"
+   ],
+   "tasks": [
+    {
+     "id": "7005B83D6AFFA35D",
+     "type": "item",
+     "item": {
+      "id": "oritech:machine_speed_addon",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "3C6D6D677EE752D8",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "027414BB660FFAB1",
+   "x": 15.75,
+   "y": 3.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "26A6F4836B712C03"
+   ],
+   "tags": [
+    "after_26a6f4836b712c03"
+   ],
+   "tasks": [
+    {
+     "id": "17E07543D37E8CEC",
+     "type": "item",
+     "item": {
+      "id": "oritech:enderic_laser",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "426424D0C087B7C7",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "37E5899568DC9609",
+   "x": 15.75,
+   "y": 1.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "027414BB660FFAB1"
+   ],
+   "tags": [
+    "after_027414bb660ffab1"
+   ],
+   "tasks": [
+    {
+     "id": "14A3390ED51607E7",
+     "type": "item",
+     "item": {
+      "id": "oritech:fragment_forge",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "417E502B4DBAB677",
+     "type": "choice",
+     "exclude_from_claim_all": true,
+     "table_id": 115361009050126549
+    },
+    {
+     "id": "2244D3266FBE0964",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  }
+ ],
+ "quest_links": []
+}

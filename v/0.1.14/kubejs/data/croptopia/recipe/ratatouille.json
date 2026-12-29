@@ -1,0 +1,24 @@
+{
+ "category": "misc",
+ "key": {
+  "1": "#c:frying_pans",
+  "2": "#c:eggplants",
+  "3": "#c:tomatoes",
+  "4": "#c:squashes",
+  "5": "#c:zucchini",
+  "6": "#c:olive_oils",
+  "7": "#c:onions",
+  "8": "#c:bellpeppers",
+  "9": "#c:basil"
+ },
+ "pattern": [
+  "364",
+  "512",
+  "789"
+ ],
+ "result": {
+  "id": "croptopia:ratatouille",
+  "count": 2
+ },
+ "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,22 @@
+{
+ "exdeorum/recipe/barrel_compost/tall_flowers.json": {
+  "was": "737707d5dc7e017e",
+  "/ingredient": [
+   "minecraft:sunflower",
+   "minecraft:lilac",
+   "minecraft:rose_bush",
+   "minecraft:peony",
+   "minecraft:pitcher_plant"
+  ]
+ },
+ "exdeorum/recipe/water_crucible/tall_flowers.json": {
+  "was": "604e6266a731a4d9",
+  "/ingredient": [
+   "minecraft:sunflower",
+   "minecraft:lilac",
+   "minecraft:rose_bush",
+   "minecraft:peony",
+   "minecraft:pitcher_plant"
+  ]
+ }
+}

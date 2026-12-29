@@ -1,0 +1,9 @@
+{
+ "values": [],
+ "remove": [
+  "starcatcher:livid_bamboo",
+  "starcatcher:obsidian_crab",
+  "starcatcher:sculkfish",
+  "starcatcher:sunflower_carp"
+ ]
+}

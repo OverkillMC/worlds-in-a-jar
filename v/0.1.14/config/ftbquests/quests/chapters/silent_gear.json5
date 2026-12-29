@@ -1,0 +1,313 @@
+{
+ "id": "03930AC2E63B4685",
+ "group": "79BE8D1CC3C00440",
+ "order_index": 7,
+ "icon": {
+  "id": "silentgear:hammer",
+  "count": 1
+ },
+ "filename": "silent_gear",
+ "default_quest_shape": "",
+ "default_hide_dependency_lines": false,
+ "quests": [
+  {
+   "id": "7684EEA312C95083",
+   "x": 0.0,
+   "y": 0.0,
+   "shape": "gear",
+   "size": 2.0,
+   "tasks": [
+    {
+     "id": "2CDE1AA9F23AB90F",
+     "type": "item",
+     "item": {
+      "id": "silentgear:hammer",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "59E0D958C6FDBD30",
+     "type": "item",
+     "item": {
+      "id": "silentgear:blueprint_paper",
+      "count": 1
+     },
+     "count": 4
+    },
+    {
+     "id": "21FF163696BD0224",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "51786D412F251BA9",
+   "x": 2.25,
+   "y": -1.5,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "7684EEA312C95083"
+   ],
+   "tags": [
+    "after_7684eea312c95083"
+   ],
+   "tasks": [
+    {
+     "id": "015A29F0C2740228",
+     "type": "item",
+     "item": {
+      "id": "silentgear:tip",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "66FB128948728338",
+     "type": "item",
+     "item": {
+      "id": "minecraft:redstone",
+      "count": 1
+     },
+     "count": 8
+    },
+    {
+     "id": "5D7157A12E4E66E0",
+     "type": "item",
+     "item": {
+      "id": "minecraft:lapis_lazuli",
+      "count": 1
+     },
+     "count": 8
+    },
+    {
+     "id": "719AE16ED2FF8DF6",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "4946D406B672E408",
+   "x": 4.5,
+   "y": -1.5,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "51786D412F251BA9"
+   ],
+   "tags": [
+    "after_51786d412f251ba9"
+   ],
+   "tasks": [
+    {
+     "id": "77B37B83F5A18A47",
+     "type": "item",
+     "item": {
+      "id": "silentgear:sturdy_repair_kit",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "3C29025F5E0232C6",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "1EFDFE6B497CE49F",
+   "x": 6.75,
+   "y": -1.5,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "4946D406B672E408"
+   ],
+   "tags": [
+    "after_4946d406b672e408"
+   ],
+   "tasks": [
+    {
+     "id": "647CE3100C6601A6",
+     "type": "item",
+     "item": {
+      "id": "silentgear:chestplate",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "177FCB7A81563561",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "777456D619E6E2E9",
+   "x": 2.25,
+   "y": 1.5,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "7684EEA312C95083"
+   ],
+   "tags": [
+    "after_7684eea312c95083"
+   ],
+   "tasks": [
+    {
+     "id": "22A387C75E848215",
+     "type": "item",
+     "item": {
+      "id": "silentgear:crimson_iron_ingot",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "5EDBCE5E5C0982C2",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "01806A416EFD01DF",
+   "x": 4.5,
+   "y": 3.25,
+   "shape": "diamond",
+   "size": 1.0,
+   "dependencies": [
+    "777456D619E6E2E9"
+   ],
+   "optional": true,
+   "tasks": [
+    {
+     "id": "312C1695FF089D70",
+     "type": "item",
+     "item": {
+      "id": "silentgear:salvager",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "73DBE0034FDB5EFF",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "659EF6EA05635FB4",
+   "x": 6.75,
+   "y": 1.5,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "673E53C5319934A9"
+   ],
+   "tags": [
+    "after_673e53c5319934a9"
+   ],
+   "tasks": [
+    {
+     "id": "3208A195792A07B1",
+     "type": "item",
+     "item": {
+      "id": "silentgear:material_grader",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "1E5BA0BAE6A5274F",
+     "type": "item",
+     "item": {
+      "id": "silentgear:glowing_dust",
+      "count": 1
+     },
+     "count": 16
+    },
+    {
+     "id": "2C01A3CBAC2E9199",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "673E53C5319934A9",
+   "x": 4.5,
+   "y": 1.5,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "777456D619E6E2E9",
+    "13266ACE1AD68B6E"
+   ],
+   "tasks": [
+    {
+     "id": "6D688E4216C7E769",
+     "type": "item",
+     "item": {
+      "id": "silentgear:crimson_steel_ingot",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "0CBD2C839B556790",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "0C9A7931D3725485",
+   "x": 9.0,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.75,
+   "dependencies": [
+    "659EF6EA05635FB4",
+    "1EFDFE6B497CE49F"
+   ],
+   "tags": [
+    "after_659ef6ea05635fb4",
+    "after_1efdfe6b497ce49f"
+   ],
+   "tasks": [
+    {
+     "id": "34D70A8E240F4C76",
+     "type": "item",
+     "item": {
+      "id": "silentgear:alloy_forge",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "53395AEC2DB82D95",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  }
+ ],
+ "quest_links": []
+}

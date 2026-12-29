@@ -1,0 +1,536 @@
+# Licences and sources
+
+Written by `tools/pack/lock.py` from the files themselves. Every mod is downloaded from its author's own page;
+this repository holds no copy. Our own mods, configs, scripts and quests are listed at the end.
+
+| Mod | Version | Licence (from the jar) | Page | Source |
+|---|---|---|---|---|
+| Accelerated Decay | 26.1.2.5 | GPL3 | https://www.curseforge.com/minecraft/mc-mods/accelerated-decay | https://github.com/Nanite/AcceleratedDecay |
+| Advanced Core Info (ACI) | 1.7.0 | MIT | https://www.curseforge.com/minecraft/mc-mods/advanced-core-info | https://github.com/yanny7/AdvancedLootInfo |
+| Advanced Loot Info (ALI) | 3.0.0 | MIT | https://www.curseforge.com/minecraft/mc-mods/advanced-loot-info | https://github.com/yanny7/AdvancedLootInfo |
+| AdvancedAE | 26.1.7 | LGPL-3.0 | https://modrinth.com/mod/advancedae | https://github.com/pedroksl/AdvancedAE/tree/master |
+| AE2 Import Export Card | 26.1.2-2.3.1 | MIT | https://www.curseforge.com/minecraft/mc-mods/ae2-import-export-card | https://github.com/starforcraft/AE2-Import-Export-Card |
+| AE2 Network Analyser | 26.1-1.0.1-neoforge | LGPL-3.0 | https://www.curseforge.com/minecraft/mc-mods/ae2-network-analyser | https://github.com/GlodBlock/ExtendedAE |
+| AE2 Pattern Restocker | 1.1.0 | MIT | https://www.curseforge.com/minecraft/mc-mods/ae2-pattern-restocker | https://github.com/sawces/ae2-pattern-restocker |
+| AEInfinityBooster | 2.1.2 | GNU Lesser General Public License | https://www.curseforge.com/minecraft/mc-mods/aeinfinitybooster | https://github.com/Hexeption/AEInfinityBooster |
+| Agritech: Evolved (ATE) | 2.2.0.9+neoforge-mc26.1.2 | MIT | https://www.curseforge.com/minecraft/mc-mods/agritech-evolved | https://github.com/deonjonker123/AgritechEvolved |
+| AllTheCompressed | 5.0.1 | MIT | https://www.curseforge.com/minecraft/mc-mods/allthecompressed | https://github.com/Pdiddy973/AllTheCompressed |
+| Alternate Current | 1.9.0 | MIT | https://modrinth.com/mod/alternate-current | https://github.com/SpaceWalkerRS/alternate-current |
+| Animal Pens | 2.6.1 | GNU GPL 3.0 | https://www.curseforge.com/minecraft/mc-mods/animal-pens | https://github.com/BONNePlayground/AnimalPen |
+| Animus | 5.2.23 | MIT | https://www.curseforge.com/minecraft/mc-mods/animus | https://github.com/TeamDman/Animus |
+| Another Config Manager | 1.1.0.0.1 | MIT | https://www.curseforge.com/minecraft/mc-mods/another-config-manager | https://github.com/Another-Mod-Dev-Team/AnotherConfigManager |
+| Apotheosis | 9.1.0 | MIT License (code) / All Rights Reserved (assets) | https://modrinth.com/mod/apotheosis | https://github.com/Shadows-of-Fire/Apotheosis |
+| Apothic Attributes | 3.1.0 | MIT License | https://modrinth.com/mod/apothic-attributes | https://github.com/Shadows-of-Fire/Apothic-Attributes |
+| Apothic Compats | 0.3.1.1 | MIT | https://www.curseforge.com/minecraft/mc-mods/apothic-compats | https://github.com/ianm1647/apothic-compats |
+| Apothic-Enchanting | 2.1.0 | MIT License | https://modrinth.com/mod/apothic-enchanting | https://github.com/Shadows-of-Fire/Apothic-Enchanting |
+| Apothic-Spawners | 2.0.1 | MIT License | https://modrinth.com/mod/apothic-spawners | https://github.com/Shadows-of-Fire/Apothic-Spawners |
+| AppleSkin | 3.0.9+mc26.1 | The Unlicense | https://www.curseforge.com/minecraft/mc-mods/appleskin | https://github.com/squeek502/AppleSkin |
+| Applied Construction Sticks | 2.0.4 | MIT | https://www.curseforge.com/minecraft/mc-mods/applied-construction-sticks | https://github.com/benbenlaw/Applied-Construction-Sticks |
+| Applied Cooking | 7.2.0 | MIT | https://www.curseforge.com/minecraft/mc-mods/applied-cooking | https://github.com/Sebastrn/AppliedCooking |
+| Applied Energistics 2 | 26.1.16-beta | See GitHub repository for details | https://modrinth.com/mod/ae2 | https://github.com/AppliedEnergistics/Applied-Energistics-2 |
+| Applied Energistics 2 Wireless Terminals | 26.1.4-beta | MIT | https://www.curseforge.com/minecraft/mc-mods/applied-energistics-2-wireless-terminals | https://github.com/Mari023/AE2WirelessTerminalLibrary |
+| Applied Flow Analytics | 26.1.2-2.0.1 | GPL-3.0 | https://www.curseforge.com/minecraft/mc-mods/applied-flow-analytics | https://github.com/starforcraft/Applied-Flow-Analytics |
+| Applied Flux | 26.1-1.1.1-neoforge | LGPL-3.0 | https://www.curseforge.com/minecraft/mc-mods/applied-flux | https://github.com/GlodBlock/ExtendedAE |
+| Applied Oritech | 1.0.9+26.1.2 | MIT | https://www.curseforge.com/minecraft/mc-mods/applied-oritech | - |
+| Applied Thaumaturge | 1.2.1-BETA | MIT | https://www.curseforge.com/minecraft/mc-mods/applied-thaumaturge | https://github.com/Traverse-Joe/AppliedThaumics |
+| Architectural Building Wand | 1.3.2 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/architectural-building-wand | https://github.com/in2bubble/Architectural-Building-Wand |
+| Architectury API | 20.2.19 | GNU LGPLv3 | https://www.curseforge.com/minecraft/mc-mods/architectury-api | https://github.com/architectury/architectury-api |
+| Armor Cosmetic | 1.1.9 | MMPL-1.0.1 | https://www.curseforge.com/minecraft/mc-mods/armor-cosmetic | https://github.com/codex-skd/armor-cosmetic |
+| Armor Poser | 14.1.0 | MIT | https://www.curseforge.com/minecraft/mc-mods/armor-poser | https://github.com/Mrbysco/Armor-Poser |
+| Ars Magica: Legacy | 1.7.1 | MIT | https://www.curseforge.com/minecraft/mc-mods/ars-magica-legacy | https://github.com/MinecraftschurliMods/Ars-Magica-Legacy |
+| Artifacts | 15.1.3 | MIT | https://www.curseforge.com/minecraft/mc-mods/artifacts | https://github.com/ochotonida/artifacts |
+| Athena | 4.7.3 | MIT | https://modrinth.com/mod/athena-ctm | https://github.com/terrarium-earth/Athena |
+| AttributeFix | 26.1.2.3 | LGPL 2.1 | https://www.curseforge.com/minecraft/mc-mods/attributefix | https://github.com/Darkhax-Minecraft/AttributeFix |
+| Auth Me | 9.2.1+26.1 | MIT | https://www.curseforge.com/minecraft/mc-mods/auth-me | https://github.com/axieum/authme |
+| Balm | 26.1.2.16 | All Rights Reserved | https://modrinth.com/mod/balm | https://github.com/TwelveIterations/Balm |
+| Baubley Heart Canisters | 26.1.2-1.9.0 | MIT | https://www.curseforge.com/minecraft/mc-mods/baubley-heart-canisters | https://github.com/Radient-Sora/Baubley-Heart-Canisters |
+| BBL Core | 12.6.12 | MIT | https://modrinth.com/mod/bbl-core | https://github.com/benbenlaw/BBL-Core |
+| BBL Flight Blocks | 4.1.3 | MIT | https://modrinth.com/mod/bbl-flight-blocks | https://github.com/benbenlaw/BBL-Flight-Blocks |
+| BBL Routers | 2.14.4 | MIT | https://www.curseforge.com/minecraft/mc-mods/bbl-routers | https://github.com/benbenlaw/BBL-Routers |
+| BBL Strainers | 6.14.0 | MIT | https://modrinth.com/mod/bbl-strainers | - |
+| BBL Utility | 2.9.3 | MIT | https://modrinth.com/mod/bbl-utility | https://github.com/benbenlaw/BBL-Utility |
+| Better Advanced Tooltips | 2601.1.0-build.11 | MIT | https://modrinth.com/mod/better-advanced-tooltips | https://github.com/latvian-dev/better-advanced-tooltips |
+| Better Advancements | 0.6.0.76 | "Don't Be a Jerk" non-commercial care-free license | https://www.curseforge.com/minecraft/mc-mods/better-advancements | https://github.com/way2muchnoise/BetterAdvancements |
+| BetterBlockZ | 0.3.3-26.1.2-neoforge | All Rights Reserved | https://modrinth.com/mod/betterblockz | - |
+| BetterBlockZ: DecorZ | 0.1.1-26.1.2-neoforge | All Rights Reserved | https://modrinth.com/mod/betterblockz-decorz | - |
+| BetterF3 | 18.0.2 | MIT | https://www.curseforge.com/minecraft/mc-mods/betterf3 | https://github.com/TreyRuffy/BetterF3 |
+| Bridging Mod | 2.6.6+26.1 | MIT | https://www.curseforge.com/minecraft/mc-mods/bridging-mod | https://github.com/squeeglii/BridgingMod |
+| Build Guide | 0.4.9 | Creative Commons Attribution-NonCommercial 3.0 Unported | https://www.curseforge.com/minecraft/mc-mods/build-guide | https://github.com/brentmaas/BuildGuide |
+| Building Gadgets | 26.1.2.4 | MIT (https://github.com/Direwolf20-MC/BuildingGadgets2/blob/main/LICENSE) | https://www.curseforge.com/minecraft/mc-mods/building-gadgets | https://github.com/Direwolf20-MC/BuildingGadgets2 |
+| Cable Facades | 2.1.4 | ARR | https://www.curseforge.com/minecraft/mc-mods/cable-facades | https://github.com/Porting-Dead-Mods/Cable-Facades |
+| Cable Tiers | 26.1.2-1.0.3 | MIT | https://modrinth.com/mod/cable-tiers | https://github.com/starforcraft/Cable-Tiers |
+| CakeStickLib | 1.21.1 | Ora Et Labora License | https://www.curseforge.com/minecraft/mc-mods/cakesticklib | https://github.com/DevDyna/CakeStickLib |
+| Carry On | 2.10.0 | GNU LGPLv3 | https://www.curseforge.com/minecraft/mc-mods/carry-on | https://github.com/Tschipp/CarryOn |
+| CC: Tweaked | 1.120.0 | ComputerCraft Public License (https://raw.githubusercontent.com/dan200/ComputerCraft/master/LICENSE) | https://modrinth.com/mod/cc-tweaked | https://github.com/cc-tweaked/CC-Tweaked/ |
+| Charging Gadgets | 1.16.1 | MIT (https://github.com/Direwolf20-MC/ChargingGadgets/blob/master/LICENSE.md) | https://www.curseforge.com/minecraft/mc-mods/charging-gadgets | - |
+| Chat Heads | 1.3.3 | MPL-2.0 | https://www.curseforge.com/minecraft/mc-mods/chat-heads | https://github.com/dzwdz/chat_heads |
+| Cherished Worlds | 16.0.1+26.1.2 | LGPL-3.0-or-later | https://www.curseforge.com/minecraft/mc-mods/cherished-worlds | https://github.com/TheIllusiveC4/CherishedWorlds |
+| Chisel 3 | 26.1.2.22 | GPL-3.0-only | https://www.curseforge.com/minecraft/mc-mods/chisel-3 | https://github.com/ChiselTeam/Chisel-3 |
+| Classic Pipes | 1.1.7 | CC BY-NC-SA 4.0 | https://www.curseforge.com/minecraft/mc-mods/classic-pipes | https://github.com/J4gm/classicpipes |
+| Clean Swing Through Grass | 1.9.1 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/clean-swing-through-grass | - |
+| Clean View [NeoForge] | 2 | GNU General Public License version 2 (GPLv2) | https://www.curseforge.com/minecraft/mc-mods/clean-view | https://github.com/Quantum-mutnauQ/CleanView |
+| Clickable advancements | 3.9 | ARR | https://www.curseforge.com/minecraft/mc-mods/clickable-advancements | https://github.com/someaddons/ClickableAdvancements |
+| Cloth Config API | 26.1.170 | GNU LGPLv3 | https://modrinth.com/mod/cloth-config | https://github.com/shedaniel/ClothConfig/ |
+| Clumps | 26.1.2.1 | MIT | https://www.curseforge.com/minecraft/mc-mods/clumps | https://github.com/jaredlll08/Clumps |
+| Cobblegen Galore | 26.1.2-0.2.9 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/cobblegen-galore | https://github.com/JDKDigital/cobblegengalore |
+| Collapsible Groups (JEI/EMI) | 2.1.0 | MIT | https://www.curseforge.com/minecraft/mc-mods/collapsible-groups | https://github.com/StarskyXIII/Collapsible_Groups |
+| Collective | 9.7 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/collective | https://github.com/Serilum/Collective |
+| ColorBlindness | 26.1-5.0.0.2 | The MIT License (MIT) | https://www.curseforge.com/minecraft/mc-mods/colorblindness | https://github.com/cech12/ColorBlindness |
+| Colossal Reactors | 2.6.1.0.0 | MIT | https://www.curseforge.com/minecraft/mc-mods/colossal-reactors | https://github.com/Another-Mod-Dev-Team/Colossal-Reactors |
+| Comforts | 15.0.0+26.1.2 | LGPL-3.0-or-later | https://www.curseforge.com/minecraft/mc-mods/comforts | https://github.com/illusivesoulworks/comforts |
+| Common Capabilities | 2.12.1 | MIT | https://www.curseforge.com/minecraft/mc-mods/common-capabilities | https://github.com/CyclopsMC/CommonCapabilities |
+| Compact Machines Remake | 9.0.0-neoforge.26.1.2 | MIT | https://www.curseforge.com/minecraft/mc-mods/compact-machines-remake | - |
+| Configured | 2.7.5 | GNU Lesser General Public License v3.0 | https://www.curseforge.com/minecraft/mc-mods/configured | https://github.com/MrCrayfish/Configured |
+| Configured Defaults | 26.1.1 | MPL-2.0 | https://www.curseforge.com/minecraft/mc-mods/configured-defaults | https://github.com/Fuzss/configuredefaults |
+| Connected Glass | 1.1.14 | All rights reserved | https://www.curseforge.com/minecraft/mc-mods/connected-glass | https://github.com/SuperMartijn642/ConnectedGlass |
+| Connectivity | 7.7 | ARR | https://www.curseforge.com/minecraft/mc-mods/connectivity | https://github.com/someaddons/connectivity |
+| Construction Sticks | 3.2.2 | MIT License | https://www.curseforge.com/minecraft/mc-mods/construction-sticks | https://github.com/Mrbysco/ConstructionSticks |
+| Context Matters | 0.9.1 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/context-matters | - |
+| Controlling | 26.1.2.7 | MIT | https://www.curseforge.com/minecraft/mc-mods/controlling | https://github.com/jaredlll08/Controlling |
+| Cooking for Blockheads | 26.1.2.8 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/cooking-for-blockheads | https://github.com/TwelveIterations/CookingForBlockheads |
+| Crafting on a stick | 26.1-1.1 | GNU GENERAL PUBLIC LICENSE | https://www.curseforge.com/minecraft/mc-mods/crafting-on-a-stick | https://github.com/OfekN-mods/crafting-on-a-stick |
+| Crafting Tweaks | 26.1.2.4 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/crafting-tweaks | https://github.com/TwelveIterations/CraftingTweaks |
+| Crash Assistant | 1.11.12 | KostromDan's Modded Minecraft License (Version 1.1.3) | https://www.curseforge.com/minecraft/mc-mods/crash-assistant | https://github.com/KostromDan/Crash-Assistant |
+| Crash Utilities | 10.0.1 | MIT LICENSE | https://www.curseforge.com/minecraft/mc-mods/crash-utilities | https://github.com/Darkere/CrashUtilities |
+| Crawl (Fabric/NeoForge) | 0.15.0 | WTFPL | https://www.curseforge.com/minecraft/mc-mods/crawl | https://github.com/fewizz/crawl |
+| Croptopia | 4.4.0 | MIT | https://www.curseforge.com/minecraft/mc-mods/croptopia | https://github.com/ExcessiveAmountsOfZombies/Croptopia |
+| Crystalix | 4.1.1 | LGPLv3 | https://www.curseforge.com/minecraft/mc-mods/crystalix | https://github.com/SathLabs/Crystalix |
+| CTM Lib | 26.1.2.14 | GPL-3.0 | https://www.curseforge.com/minecraft/mc-mods/ctm-lib | https://github.com/ChiselTeam/CTM |
+| Cucumber Library | 9.0.8 | MIT | https://modrinth.com/mod/cucumber | https://github.com/BlakeBr0/Cucumber |
+| Cupboard | 4.1 | ARR | https://www.curseforge.com/minecraft/mc-mods/cupboard | https://github.com/someaddons/cupboard |
+| Curios API | 15.0.1+26.1.2 | LGPL-3.0-or-later | https://modrinth.com/mod/curios | https://github.com/TheIllusiveC4/Curios |
+| Cyclops Core | 1.31.9 | MIT | https://www.curseforge.com/minecraft/mc-mods/cyclops-core | https://github.com/CyclopsMC/CyclopsCore |
+| Dank Storage | 2 | CC0-1.0 | https://www.curseforge.com/minecraft/mc-mods/dank-storage | https://github.com/Tfarcenim/Dank-Storage |
+| Dark Mode Everywhere | 26.1.2-2.0.0 | MIT | https://www.curseforge.com/minecraft/mc-mods/dark-mode-everywhere | https://github.com/Buuz135/DarkModeEverywhere |
+| Decorative Wooden Lattices | 1.0-26.1.2 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/decorative-wooden-lattices | - |
+| Deep Resonance | 26.1.2-7.0.1 | MIT | https://www.curseforge.com/minecraft/mc-mods/deep-resonance | - |
+| Deimos Lib | 2.9 | MIT | https://www.curseforge.com/minecraft/mc-mods/deimos-lib | https://github.com/Mars-The-Planet/Deimos |
+| DimEnergy | 1.1.0 | MIT | https://www.curseforge.com/minecraft/mc-mods/dimenergy | https://github.com/benbenlaw/DimEnergy |
+| DimStorage | 10.0.2 | GNU AGPLv3 | https://www.curseforge.com/minecraft/mc-mods/dimstorage | https://github.com/Edivad99/DimStorage |
+| Double Doors | 7.6 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/double-doors | https://github.com/Serilum/Double-Doors |
+| Durability Tooltip | 1.3.0 | All rights reserved | https://modrinth.com/mod/durability-tooltip | https://github.com/SuperMartijn642/DurabilityTooltip |
+| Dyenamics | 26.1.2-3.5.0 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/dyenamics | https://github.com/JDKDigital/dyenamics |
+| Dyenamics and Friends | 26.1.2-3.0.0 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/dyenamicsandfriends | https://github.com/JDKDigital/dyenamicsandfriends |
+| Dynamic FPS | 3.11.7 | MIT | https://modrinth.com/mod/dynamic-fps | https://go.lostluma.net/dynamic-fps-source |
+| Easy Anvils | 26.1.5 | MPL-2.0 | https://modrinth.com/mod/easy-anvils | https://github.com/Fuzss/easyanvils |
+| Easy Magic | 26.1.0 | MPL-2.0 | https://modrinth.com/mod/easy-magic | https://github.com/Fuzss/easymagic |
+| Easy Piglins | 1.1.9+26.1.2 | All rights reserved | https://www.curseforge.com/minecraft/mc-mods/easy-piglins | https://github.com/henkelmax/easy-piglins |
+| Easy Villagers | 1.1.49+26.1.2 | All rights reserved | https://www.curseforge.com/minecraft/mc-mods/easy-villagers | https://github.com/henkelmax/easy-villagers |
+| Eccentric Tome | 26.1-1.2.1 | LGPL-3.0 | https://www.curseforge.com/minecraft/mc-mods/eccentric-tome | https://github.com/Porting-Dead-Mods/EccentricTome-Updated |
+| EdivadLib | 4.0.1 | GNU AGPLv3 | https://modrinth.com/mod/edivadlib | https://github.com/Edivad99/EdivadLib |
+| Enchantment Descriptions | 26.1.2.6 | LGPL 2.1 | https://www.curseforge.com/minecraft/mc-mods/enchantment-descriptions | https://github.com/Darkhax-Minecraft/Enchantment-Descriptions |
+| Ender IO | 9.0.8-alpha | CC0 | https://modrinth.com/mod/enderio | https://github.com/Team-EnderIO/EnderIO |
+| Ender IO Endergy | 9.0.1-alpha | CC0 | https://www.curseforge.com/minecraft/mc-mods/ender-io-endergy | https://github.com/Team-EnderIO/Endergy |
+| Ender IO: Conduit Optimizer | 1.0.2-26.1.2 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/ender-io-conduit-optimizer | - |
+| Enderthing | 1.10.3 | BSD (3 clause) | https://www.curseforge.com/minecraft/mc-mods/enderthing | https://github.com/gigaherz/Enderthing |
+| Energized Power | 3.0.13+26.1.x-neoforge | MIT | https://www.curseforge.com/minecraft/mc-mods/energized-power | https://github.com/JDDev0/EnergizedPower |
+| Energy Meter | 26.1.2-0.6.0 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/energymeter | https://github.com/AlmostReliable/energymeter |
+| Entangled | 1.3.22 | All rights reserved | https://www.curseforge.com/minecraft/mc-mods/entangled | https://github.com/SuperMartijn642/Entangled |
+| Entity Culling | 1.12.3 | tr7zw Protective License | https://modrinth.com/mod/entityculling | https://github.com/tr7zw/EntityCulling |
+| EpheroLib | 1.3.0 | LGPL-3.0 | https://www.curseforge.com/minecraft/mc-mods/epherolib | https://github.com/ExcessiveAmountsOfZombies/EpheroLib |
+| EvilCraft | 1.2.114 | MIT | https://www.curseforge.com/minecraft/mc-mods/evilcraft | https://github.com/CyclopsMC/EvilCraft |
+| Ex Compressum | 26.1.2.2 | All Rights Reserved | https://modrinth.com/mod/ex-compressum | https://github.com/TwelveIterations/ExCompressum |
+| Ex Deorum | 4.0 | GNU GPLv3 | https://modrinth.com/mod/ex-deorum | https://github.com/thedarkcolour/ExDeorum |
+| Extended Crafting | 8.0.3 | MIT | https://www.curseforge.com/minecraft/mc-mods/extended-crafting | https://github.com/BlakeBr0/ExtendedCrafting |
+| ExtendedAE | 26.1-1.1.3-neoforge | LGPL-3.0 | https://www.curseforge.com/minecraft/mc-mods/ex-pattern-provider | https://github.com/GlodBlock/ExPatternProvider |
+| Extra Disks | 26.1.1 | The Apache License, Version 2.0 | https://modrinth.com/mod/extra-disks | https://github.com/ChaoticTrials/ExtraDisks |
+| ExtraStorage | 6.1.0 | GNU AGPLv3 | https://modrinth.com/mod/extrastorage | https://github.com/Edivad99/ExtraStorage |
+| Extreme sound muffler - (Neo)Forge | 4.04 | GNU LESSER GENERAL PUBLIC LICENSE | https://www.curseforge.com/minecraft/mc-mods/extreme-sound-muffler | https://github.com/LeoBeliik/ExtremeSoundMuffler |
+| Farming for Blockheads | 26.1.2.6 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/farming-for-blockheads | https://github.com/TwelveIterations/FarmingForBlockheads |
+| FastFurnace | 10.0.0 | MIT License | https://www.curseforge.com/minecraft/mc-mods/fastfurnace | https://github.com/Shadows-of-Fire/FastFurnace |
+| FastSuite | 7.0.0 | MIT License | https://www.curseforge.com/minecraft/mc-mods/fastsuite | https://github.com/Shadows-of-Fire/FastSuite |
+| FastWorkbench | 10.0.0 | MIT License | https://www.curseforge.com/minecraft/mc-mods/fastworkbench | https://github.com/Shadows-of-Fire/FastWorkbench |
+| FerriteCore ((Neo)Forge) | 9.0.0 | MIT | https://www.curseforge.com/minecraft/mc-mods/ferritecore | https://github.com/malte0811/FerriteCore |
+| Fertilization | 26.1.2.3 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/fertilization | https://github.com/TwelveIterations/Fertilization |
+| FindMe | 4.0.0 | MIT | https://www.curseforge.com/minecraft/mc-mods/findme | https://github.com/Buuz135/FindMe |
+| FlickerFix | 7.0.0 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/flickerfix | https://github.com/jeremiahwinsley/flickerfix |
+| Flopper | 1.1.10 | MIT | https://www.curseforge.com/minecraft/mc-mods/flopper | https://github.com/CyclopsMC/Flopper |
+| Forbidden and Arcanus | 2.8.0 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/forbidden-arcanus | https://github.com/stal111/Forbidden-Arcanus |
+| ForceCraft | 7.0.9 | GNU GPL v3 | https://www.curseforge.com/minecraft/mc-mods/forcecraft | https://github.com/Mrbysco/ForceCraft |
+| Forgiving Void | 26.1.2.2 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/forgiving-void | https://github.com/TwelveIterations/ForgivingVoid |
+| Fragmentum 🧩 NeoForge | 4.1.0 | Obscuria Ecosystem (OEL) | https://www.curseforge.com/minecraft/mc-mods/fragmentum-neoforge | https://github.com/ObscuriaLithium/Fragmentum |
+| FramedBlocks | 11.4.1 | LGPL v3 | https://www.curseforge.com/minecraft/mc-mods/framedblocks | https://github.com/XFactHD/FramedBlocks |
+| Framework | 0.13.23 | LGPLv2.1 | https://www.curseforge.com/minecraft/mc-mods/framework | https://github.com/MrCrayfish/Framework |
+| FTB Chunks (NeoForge) | 26.1.2.11 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/ftb-chunks-forge | https://github.com/FTBTeam/FTB-Chunks |
+| FTB Essentials (Forge & Fabric) | 26.1.2.5 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/ftb-essentials | https://github.com/FTBTeam/FTB-Essentials |
+| FTB Ez Crystals | 26.1.2.1 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/ftb-ez-crystals | https://github.com/FTBTeam/FTB-EZCrystals |
+| FTB Filter System | 26.1.2.3 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/ftb-filter-system | https://github.com/FTBTeam/FTB-Filter-System |
+| FTB Library (NeoForge) | 26.1.2.13 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/ftb-library-forge | https://github.com/FTBTeam/FTB-GUI-Library |
+| FTB Quests (NeoForge) | 26.1.2.10 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge | https://github.com/FTBTeam/FTB-Quests |
+| FTB Teams (NeoForge) | 26.1.2.5 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/ftb-teams-forge | https://github.com/FTBTeam/FTB-Teams |
+| FTB Ultimine (NeoForge) | 26.1.2.8 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/ftb-ultimine-forge | https://github.com/FTBTeam/FTB-Ultimine |
+| FTB XMod Compat | 26.1.2.6 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/ftb-xmod-compat | https://github.com/FTBTeam/FTB-XMod-Compat |
+| Functional Storage | 26.1.2-1.6.6 | MIT | https://modrinth.com/mod/functional-storage | https://github.com/Buuz135/FunctionalStorage |
+| Fusion (Connected Textures) | 1.3.18 | All rights reserved | https://www.curseforge.com/minecraft/mc-mods/fusion-connected-textures | https://github.com/SuperMartijn642/Fusion |
+| Gateways to Eternity | 6.0.2 | MIT License | https://modrinth.com/mod/gateways-to-eternity | https://github.com/Shadows-of-Fire/GatewaysToEternity |
+| Geckolib | 5.5.3 | MIT | https://modrinth.com/mod/geckolib | https://github.com/bernie-g/geckolib |
+| Generator Galore | 26.1.2-1.8.0 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/generatorgalore | https://github.com/JDKDigital/generatorgalore |
+| GeOre | 8.1.1 | MIT | https://modrinth.com/mod/geore | https://github.com/Mrbysco/GeOre |
+| Get It Together, Drops! | 1.5 | MIT | https://www.curseforge.com/minecraft/mc-mods/get-it-together-drops | https://github.com/bl4ckscor3/GetItTogetherDrops |
+| Glassential Renewed | 5.0.4 | MIT | https://www.curseforge.com/minecraft/mc-mods/glassential-renewed | https://github.com/bigenergy/glassential-renewed |
+| Glodium | 26.1-1.2-neoforge | MIT | https://modrinth.com/mod/glodium | https://github.com/GlodBlock/Glodium |
+| GuideME | 26.1.17-beta | See GitHub repository for details | https://modrinth.com/mod/guideme | https://github.com/AppliedEnergistics/GuideME/ |
+| Hephaestus Forge | 1.1.0 | All rights reserved | https://www.curseforge.com/minecraft/mc-mods/hephaestus-forge | https://github.com/titammodswa/hephaestusforge |
+| Hephaestus Metalworks | 26.1.2-1.1.0 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/hephaestus-metalworks | - |
+| Hephaestus Tools | 1.0.14 | All rights reserved | https://www.curseforge.com/minecraft/mc-mods/hephaestus-tools | https://github.com/titammodswa/hephaestustools |
+| Hide Experimental Warning | 1.3 | All Rights Reserved | https://modrinth.com/mod/hide-experimental-warning | https://github.com/Serilum/Hide-Experimental-Warning |
+| HoloSigns | 4.0.0 | MIT | https://www.curseforge.com/minecraft/mc-mods/holosigns | https://github.com/Mrbysco/HoloSigns |
+| Hostile Neural Networks | 7.1.0 | MIT License | https://modrinth.com/mod/hostile-neural-networks | https://github.com/Shadows-of-Fire/Hostile-Neural-Networks |
+| I'm Fast | 1.0.3 | GNU LGPL 3.0 | https://modrinth.com/mod/im-fast | https://github.com/Gabriel-Hiss/Im-Fast |
+| Iceberg [Neo/Forge] | 1.4.1.2 | CC BY-NC-ND 4.0 | https://www.curseforge.com/minecraft/mc-mods/iceberg | https://github.com/AHilyard/Iceberg |
+| ImmediatelyFast | 1.15.4+26.1 | LGPL-3.0-or-later | https://www.curseforge.com/minecraft/mc-mods/immediatelyfast | https://github.com/RaphiMC/ImmediatelyFast |
+| Industrial Contraptions (by FTB) | 26.1.2.21 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/ftb-industrial-contraptions-forge | https://github.com/FTBTeam/FTB-Industrial-Contraptions |
+| Industrial Foregoing | 26.1.2-3.7.5 | MIT | https://modrinth.com/mod/industrial-foregoing | https://github.com/Buuz135/Industrial-Foregoing |
+| Industrial Foregoing Souls | 1.10.7 | MIT | https://www.curseforge.com/minecraft/mc-mods/industrial-foregoing-souls | https://github.com/InnovativeOnlineIndustries/Industrial-Foregoing-Souls |
+| Integrated Crafting | 1.8.4 | MIT | https://www.curseforge.com/minecraft/mc-mods/integrated-crafting | https://github.com/CyclopsMC/IntegratedCrafting |
+| Integrated Dynamics | 1.38.0 | MIT | https://www.curseforge.com/minecraft/mc-mods/integrated-dynamics | https://github.com/CyclopsMC/IntegratedDynamics |
+| Integrated Scripting | 1.1.2-745 | MIT | https://www.curseforge.com/minecraft/mc-mods/integrated-scripting | https://github.com/CyclopsMC/IntegratedScripting |
+| Integrated Terminals | 1.11.4 | MIT | https://www.curseforge.com/minecraft/mc-mods/integrated-terminals | https://github.com/CyclopsMC/IntegratedTerminals |
+| Integrated Tunnels | 1.13.4 | MIT | https://www.curseforge.com/minecraft/mc-mods/integrated-tunnels | https://github.com/CyclopsMC/IntegratedTunnels |
+| Interdimensional Wireless Transmitter | 26.1.2-1.0.1 | MIT | https://modrinth.com/mod/interdimensional-wireless-transmitter | https://github.com/starforcraft/Interdimensional-Wireless-Transmitter |
+| Inventory Essentials | 26.1.2.8 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/inventory-essentials | https://github.com/TwelveIterations/InventoryEssentials |
+| Iris & Oculus Search | 1.9.0-neoforge | LGPL-3.0 | https://www.curseforge.com/minecraft/mc-mods/iris-search | https://github.com/SpacEagle17/IrisSearch |
+| Iris Shaders | 1.11.4+mc26.1.2 | LGPL-3.0-only | https://www.curseforge.com/minecraft/mc-mods/irisshaders | https://github.com/IrisShaders/Iris |
+| Iron Furnaces | 4.4.2 | Apache License Version 2.0 | https://modrinth.com/mod/iron-furnaces | https://github.com/Qelifern/IronFurnaces |
+| Iron Jetpacks | 9.0.4 | MIT | https://modrinth.com/mod/iron-jetpacks | https://github.com/BlakeBr0/IronJetpacks |
+| Iron's Arms 'n Artifice | 26.1.2-1.2.0 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/irons-artifice | https://github.com/iron431/irons-artifice |
+| Iron's Gems 'n Jewelry | 26.1.2-2.0.2.1 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/irons-jewelry | https://github.com/iron431/irons-jewelry |
+| Iron's Lib | 26.1.2-2.5.0 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/irons-lib | - |
+| Iskandert's Library | 1.15.0.0.0 | MIT | https://www.curseforge.com/minecraft/mc-mods/iskanderts-library | https://github.com/Another-Mod-Dev-Team/Iskandert-Library |
+| Item Borders [Neo/Forge] | 1.3.1 | CC BY-NC-ND 4.0 | https://www.curseforge.com/minecraft/mc-mods/item-borders | https://github.com/AHilyard/ItemBorders |
+| Item Collectors | 1.1.13 | All rights reserved | https://www.curseforge.com/minecraft/mc-mods/item-collectors | https://github.com/SuperMartijn642/ItemCollectors |
+| Item Highlighter [Neo/Forge] | 1.2.1 | CC BY-NC-ND 4.0 | https://www.curseforge.com/minecraft/mc-mods/item-highlighter | https://github.com/AHilyard/Highlighter |
+| Jade Addons (Neo/Forge) | 26.0.2+neoforge | ARR | https://modrinth.com/mod/jade-addons-forge | https://github.com/Snownee/JadeAddons |
+| Jade 🔍 | 26.1.12+neoforge | CC-BY-NC-SA-4.0 | https://modrinth.com/mod/jade | https://github.com/Snownee/Jade |
+| JamLib | 2.3.3+26.1.x | MIT | https://modrinth.com/mod/jamlib | https://github.com/JamCoreModding/jam-lib |
+| JAWR: Forbidden Magic | 0.6.2+mc26.1.2 | ARR | https://www.curseforge.com/minecraft/mc-mods/jawr-forbidden-magic | - |
+| Just Another Witchery Remake | 0.6.5+mc26.1.2 | ARR | https://www.curseforge.com/minecraft/mc-mods/just-another-witchery-remake | https://github.com/mrsterner/witchery |
+| Just Dire Fuels | 1.1.0-26.1 | MIT | https://www.curseforge.com/minecraft/mc-mods/just-dire-fuels | https://github.com/breakinblocks/JustDireFuels |
+| Just Dire Things | 1.6.11 | MIT | https://www.curseforge.com/minecraft/mc-mods/just-dire-things | https://github.com/Direwolf20-MC/JustDireThings |
+| Just Dyna Things (Just Dire Things addon) | 2.0-b1.1 | Ora Et Labora License | https://www.curseforge.com/minecraft/mc-mods/just-dyna-things | https://github.com/DevDyna/JustDynaThings |
+| Just Enough Breeding (JEBr) | 3.4.1 | The MIT License (MIT) | https://www.curseforge.com/minecraft/mc-mods/justenoughbreeding | https://github.com/Christofmeg/JustEnoughBreeding |
+| Just Enough Crafting Tables | 26.1.2-1.0.4 | PolyForm-Shield-1.0.0 AND PolyForm-Perimeter-1.0.0 | https://www.curseforge.com/minecraft/mc-mods/just-enough-crafting-tables | https://github.com/breakinblocks/JustEnoughCraftingTables |
+| Just Enough Effect Descriptions (JEED) | 26.1.2-2.5.3 | GLP3 | https://modrinth.com/mod/just-enough-effect-descriptions-jeed | https://github.com/MehVahdJukaar/JustEnoughEffectDescriptions |
+| Just Enough Items (JEI) | 29.54.0.123 | The MIT License (MIT) | https://modrinth.com/mod/jei | https://github.com/mezz/JustEnoughItems |
+| Just Enough Oritech | 1.1.1 | MIT | https://www.curseforge.com/minecraft/mc-mods/just-enough-oritech | https://github.com/NiceClown/JustEnoughOritech |
+| Just Enough Professions (JEP) | 11.0.2 | MIT | https://www.curseforge.com/minecraft/mc-mods/just-enough-professions-jep | https://github.com/Mrbysco/JustEnoughProfessions |
+| Just Enough Recipe Sharing (JERS) | 26.1.2-1.1.3 | MIT | https://www.curseforge.com/minecraft/mc-mods/just-enough-recipe-sharing | https://github.com/starforcraft/Just-Enough-Recipe-Sharing |
+| Just Zoom | 3.1.0 | DSMSLv3.1 (DON'T SNATCH MA STUFF LICENSE v3.1) | https://www.curseforge.com/minecraft/mc-mods/just-zoom | https://github.com/Keksuccino/JustZoom |
+| JustHammers | 26.1.2.1 | GPL3 | https://www.curseforge.com/minecraft/mc-mods/justhammers | https://github.com/Nanite/JustHammers |
+| KeyBind Bundles | 2.1.1 | MIT | https://www.curseforge.com/minecraft/mc-mods/keybind-bundles | https://github.com/MatyrobbrtMods/KeyBindBundles |
+| KeybindsPurger | 1.4.0 | MIT | https://www.curseforge.com/minecraft/mc-mods/keybindspurger | https://github.com/ZedDevStuff/KeybindsPurger |
+| KleeSlabs | 26.1.0.1 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/kleeslabs | https://github.com/TwelveIterations/KleeSlabs |
+| Konkrete | 1.10.1 | Apache-2.0 | https://www.curseforge.com/minecraft/mc-mods/konkrete | https://github.com/Keksuccino/Konkrete |
+| Kotlin for Forge | 6.6.0 | ? | https://www.curseforge.com/minecraft/mc-mods/kotlin-for-forge | https://github.com/thedarkcolour/KotlinForForge |
+| KubeJS | 26.1.2-8.0.9 | GNU LGPLv3 | https://modrinth.com/mod/kubejs | https://github.com/KubeJS-Mods/KubeJS |
+| Laser Bridges & Doors  | 6.3 | MIT | https://www.curseforge.com/minecraft/mc-mods/laser-bridges-doors | https://github.com/Mars-The-Planet/Laser-Bridges-And-Doors |
+| LaserIO | 1.10.2 | MIT (https://github.com/Direwolf20-MC/LaserIO/blob/main/LICENSE.txt) | https://www.curseforge.com/minecraft/mc-mods/laserio | https://github.com/Direwolf20-MC/LaserIO |
+| LibX | 26.1.2-7.0.8 | APACHE-2.0 | https://modrinth.com/mod/libx | https://github.com/ModdingX/LibX |
+| LimaCore | 2.13.0 | LGPL-3.0-or-later | https://www.curseforge.com/minecraft/mc-mods/limacore | https://github.com/liedge/LimaCore |
+| Lithium | 0.24.7 | LGPL-3.0-only | https://modrinth.com/mod/lithium | https://github.com/caffeinemc/lithium-fabric |
+| Lithostitched | 1.8.1 | MIT | https://www.curseforge.com/minecraft/mc-mods/lithostitched | https://github.com/Apollounknowndev/lithostitched |
+| Little Big Redstone | 1.9.13-26.1.2 | MIT | https://www.curseforge.com/minecraft/mc-mods/little-big-redstone | https://github.com/Swedz/Little-Big-Redstone |
+| Logistics Network | 1.14.0 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/logistics-network | https://github.com/Almana-mc/LogisticsNetworks |
+| Loot Journal: Pickup Notifier 🧩 NeoForge | 6.2.1 | Obscuria Ecosystem (OEL) | https://www.curseforge.com/minecraft/mc-mods/loot-journal-neoforge | https://github.com/ObscuriaLithium/loot-journal |
+| LootJS: KubeJS Addon | 26.1.2-4.0.0 | GNU Lesser General Public License v3.0 | https://modrinth.com/mod/lootjs | https://github.com/AlmostReliable/lootjs |
+| LTX Industries | 2.7.1 | Source Code: LGPLv3 / Assets: All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/ltx-industries | https://github.com/liedge/LTX-Industries |
+| Luminax | 2.0.1 | LGPLv3 | https://www.curseforge.com/minecraft/mc-mods/luminax | https://github.com/SathLabs/Luminax |
+| Macaw's Bridges | 3.1.2 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/macaws-bridges | https://github.com/sketchmacaw/Bridges |
+| Macaw's Doors | 1.1.5 | MIT | https://www.curseforge.com/minecraft/mc-mods/macaws-doors | https://github.com/sketchmacaw/MacawsDoors |
+| Macaw's Fences and Walls | 1.2.1 | MIT | https://www.curseforge.com/minecraft/mc-mods/macaws-fences-and-walls | https://github.com/sketchmacaw/Fences |
+| Macaw's Furniture | 3.4.2 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/macaws-furniture | - |
+| Macaw's Lights and Lamps | 1.1.5 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/macaws-lights-and-lamps | - |
+| Macaw's Paths and Pavings | 1.1.1 | MIT | https://www.curseforge.com/minecraft/mc-mods/macaws-paths-and-pavings | https://github.com/sketchmacaw/Paths-Pavings |
+| Macaw's Roofs | 2.3.2 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/macaws-roofs | - |
+| Macaw's Stairs | 1.0.2 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/macaws-stairs | https://github.com/sketchmacaw/Macaws-Stairs |
+| Macaw's Trapdoors | 1.1.5 | MIT | https://www.curseforge.com/minecraft/mc-mods/macaws-trapdoors | https://github.com/sketchmacaw/Trapdoors |
+| Macaw's Windows | 2.4.2 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/macaws-windows | - |
+| Magnum Torch | 26.1.0 | MPL-2.0 | https://www.curseforge.com/minecraft/mc-mods/magnum-torch | https://github.com/Fuzss/magnumtorch |
+| Mahou Tsukai | 26.1.2-v1.36.38 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/mahou-tsukai | - |
+| MalisisDoors Reborn | 1.0.21 | ARR | https://www.curseforge.com/minecraft/mc-mods/malisisdoorsreborn | https://github.com/pcolb1/MalisisDoorsReborn |
+| MalisisSwitches Reborn | 1.0.13 | ARR | https://www.curseforge.com/minecraft/mc-mods/malisisswitchesreborn | - |
+| Max Health Fix | 26.1.2.3 | LGPL 2.1 | https://www.curseforge.com/minecraft/mc-mods/max-health-fix | https://github.com/Darkhax-Minecraft/Max-Health-Fix |
+| McJtyLib | 26.1.2-10.0.4 | MIT | https://modrinth.com/mod/mcjtylib | https://github.com/McJty/McJtyLib |
+| ME Requester | 26.1.2-1.5.2 | GNU Lesser General Public License v3.0 | https://modrinth.com/mod/merequester | https://github.com/AlmostReliable/merequester |
+| Measurements | 4.0.0 | MIT | https://www.curseforge.com/minecraft/mc-mods/measurements | https://github.com/Mrbysco/Measurements |
+| Mega Cells Reforged | 1.0.0 | LGPL-3.0-only | https://www.curseforge.com/minecraft/mc-mods/mega-cells-reforged | https://github.com/Velron-Devs/MegaCells-Reforged |
+| MezzConfig | 0.7.6 | ? | https://modrinth.com/mod/mezzconfig | https://github.com/mezz/MezzConfig |
+| MezzConfigGUI | 0.8.1 | The MIT License (MIT) | https://www.curseforge.com/minecraft/mc-mods/mezzconfiggui | https://github.com/mezz/MezzConfigGui |
+| Mining Gadgets | 1.19.3 | MIT (https://github.com/Direwolf20-MC/MiningGadgets/blob/master/LICENSE.txt) | https://www.curseforge.com/minecraft/mc-mods/mining-gadgets | https://github.com/Direwolf20-MC/MiningGadgets |
+| Mob Flow Utilities | 3.2.1.13-mc-26.1.2 | MIT | https://modrinth.com/mod/mob-flow-utilities | https://github.com/deonjonker123/MobFlowUtilities |
+| Mob Lassos | 26.1.1 | MPL-2.0 | https://modrinth.com/mod/mob-lassos | https://github.com/Fuzss/moblassos |
+| Modern Dynamics | 26.1.2.1 | LGPLv3 | https://www.curseforge.com/minecraft/mc-mods/modern-dynamics | https://github.com/Technici4n/Modern-Dynamics |
+| ModernFix | 5.27.27+mc26.1.2 | GNU LGPL 3.0 | https://www.curseforge.com/minecraft/mc-mods/modernfix | https://github.com/embeddedt/ModernFix |
+| Modonomicon | 2.27.0 | MIT AND CC-BY-4.0 | https://modrinth.com/mod/modonomicon | https://github.com/klikli-dev/modonomicon |
+| Modular Bees | 26.1.2-1.0-neoforge | LGPL-3.0 | https://www.curseforge.com/minecraft/mc-mods/modular-bees | https://github.com/GlodBlock/ModularBees |
+| Modular Drones | 1.3.2 | CC-BY-4.0 | https://www.curseforge.com/minecraft/mc-mods/modular-drones | https://github.com/KesslerCascade/modular-drones |
+| Modular Force Field Systems (MFFS) | 5.8.39 | Code: MIT, Assets: All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/mffs | https://github.com/BuiltBrokenModding/MFFS_Classic |
+| Modular Routers | 26.1.2.2 | MIT | https://modrinth.com/mod/modular-routers | https://github.com/desht/ModularRouters |
+| More Culling | 1.7.4 | GPL-3.0-only | https://modrinth.com/mod/moreculling | https://github.com/fxmorin/moreculling |
+| More Red | 26.1.2.3 | MIT License | https://www.curseforge.com/minecraft/mc-mods/more-red | https://github.com/Commoble/morered |
+| Mouse Tweaks | 2.31 | BSD-3-Clause | https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks | https://github.com/YaLTeR/MouseTweaks |
+| MrCrayfish's Furniture Mod: Refurbished | 1.0.23 | MIT | https://www.curseforge.com/minecraft/mc-mods/refurbished-furniture | https://github.com/MrCrayfish/MrCrayfishFurnitureMod-Refurbished |
+| Mystical Agradditions | 9.0.5 | MIT | https://modrinth.com/mod/mystical-agradditions | https://github.com/BlakeBr0/MysticalAgradditions |
+| Mystical Agriculture | 9.0.12 | MIT | https://modrinth.com/mod/mystical-agriculture | https://github.com/BlakeBr0/MysticalAgriculture |
+| Mystical Agriculture Tiered Crystals | 1.8.0 | MIT | https://modrinth.com/mod/mystical-agriculture-tiered-crystals | https://github.com/Electrolyte220/MysticalAgricultureTieredCrystals |
+| Mystical Automation | 2.0.8 | MIT | https://modrinth.com/mod/mystical-automation | https://github.com/BlakeBr0/MysticalAutomation |
+| Mystical Customization | 7.0.0 | MIT | https://modrinth.com/mod/mystical-customization | https://github.com/BlakeBr0/MysticalCustomization |
+| Nanite Library | 26.1.2.7 | MPL-2 | https://www.curseforge.com/minecraft/mc-mods/nanite-library | - |
+| Neo Vitae | 1.1.60 | MIT | https://www.curseforge.com/minecraft/mc-mods/neovitae | https://github.com/BreakinBlocks/NeoVitae |
+| NetherPortalFix | 26.1.0.1 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/netherportalfix | https://github.com/TwelveIterations/NetherPortalFix |
+| Not Enough Animations | 1.12.8 | tr7zw Protective License | https://modrinth.com/mod/not-enough-animations | https://github.com/tr7zw/NotEnoughAnimations |
+| Not Enough Recipe Book [NERB] | 0.6.2+26.1.2 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/notenoughrecipebook | https://github.com/SSKirillSS/nerb |
+| Occult Cooking | 2.0.0 | MIT | https://www.curseforge.com/minecraft/mc-mods/occult-cooking | https://github.com/Sebastrn/OccultCooking |
+| Occulted Jars | 1.1.0 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/occulted-jars | - |
+| Occultism | 1.268.1 | MIT | https://modrinth.com/mod/occultism | https://github.com/klikli-dev/occultism |
+| OMNI Cells | 1.1.7 | LGPL-3.0-or-later | https://www.curseforge.com/minecraft/mc-mods/omni-cells | https://github.com/Frostbite-time/AE2OmniCells |
+| OpenBlocks Elevator | 26.1.2-1.16.4 | MIT | https://www.curseforge.com/minecraft/mc-mods/openblocks-elevator | https://github.com/VsnGamer/ElevatorMod |
+| Oritech | 2.0.0-exp17 | All Rights Reserved | https://modrinth.com/mod/oritech | https://github.com/Rearth/Oritech |
+| Oritech Things | 0.1.10 | CC4.0 | https://www.curseforge.com/minecraft/mc-mods/oritech-things | https://github.com/Lumengrid/OritechThings |
+| Overflowing Bars | 26.1.0 | MPL-2.0 | https://www.curseforge.com/minecraft/mc-mods/overflowing-bars | https://github.com/Fuzss/overflowingbars |
+| Packing Tape | 0.22.2 | BSD (3 clause) | https://www.curseforge.com/minecraft/mc-mods/packing-tape | https://github.com/gigaherz/PackingTape |
+| Pantry for Blockheads | 26.1.2.8 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/pantry-for-blockheads | https://github.com/TwelveIterations/PantryForBlockheads |
+| Patchouli | 26.1-94 | CC BY-NC-SA 3.0 | https://modrinth.com/mod/patchouli | https://github.com/VazkiiMods/Patchouli/ |
+| Pipe Connector | 0.6.12 | MIT License | https://www.curseforge.com/minecraft/mc-mods/pipe-connector | https://github.com/Heaser/pipe-connector |
+| Pipe Graph | 0.9.1 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/pipe-graph | - |
+| Pipez | 1.2.31+26.1.2 | All rights reserved | https://modrinth.com/mod/pipez | https://github.com/henkelmax/pipez |
+| Placebo | 10.0.3 | MIT License | https://modrinth.com/mod/placebo | https://github.com/Shadows-of-Fire/Placebo |
+| Player Animation Library | 1.3.1+mc.26.x | MIT License | https://modrinth.com/mod/player-animation-library | https://github.com/ZigyTheBird/PlayerAnimationLibrary |
+| Plonk | 10.0.10 | MIT | https://www.curseforge.com/minecraft/mc-mods/plonk | https://github.com/breakinblocks/Plonk |
+| PolyLib | 2.0.11 | BSD 4-Clause | https://www.curseforge.com/minecraft/mc-mods/polylib | https://github.com/CreeperHost/PolyLib |
+| Powah! | 7.0.4-alpha | LGPLv3 | https://modrinth.com/mod/powah | https://github.com/Technici4n/Powah |
+| Prickle | 26.1.2.6 | LGPL 2.1 | https://www.curseforge.com/minecraft/mc-mods/prickle | https://github.com/Darkhax-Minecraft/PrickleMC |
+| Prism [Neo/Forge] | 1.1.1 | CC BY-NC-ND 4.0 | https://www.curseforge.com/minecraft/mc-mods/prism-lib | https://github.com/AHilyard/Prism |
+| Productive Bees | 26.1.2-15.6.0 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/productivebees | https://github.com/JDKDigital/productive-bees |
+| Productive Farming | 26.1.2-0.14.1 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/productivefarming | https://github.com/JDKDigital/productivefarming |
+| Productive Metalworks | 26.1.2-1.18.1 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/productive-metalworks | https://github.com/JDKDigital/productivemetalworks |
+| Productive Trees | 26.1.2-1.3.1 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/productivetrees | https://github.com/JDKDigital/productivetrees |
+| Puzzles Lib | 26.1.16 | MPL-2.0 | https://www.curseforge.com/minecraft/mc-mods/puzzles-lib | https://github.com/Fuzss/puzzleslib |
+| Pylons | 6.0.1 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/pylons | https://github.com/jeremiahwinsley/pylons |
+| Railcraft Reborn | 1.4.15 | https://github.com/railcraft-reborn/railcraft/blob/26.1.x/LICENSE.md | https://www.curseforge.com/minecraft/mc-mods/railcraft-reborn | https://github.com/railcraft-reborn/railcraft |
+| Ranged Pumps | 2.0.0 | MIT | https://www.curseforge.com/minecraft/mc-mods/ranged-pumps | https://github.com/refinedmods/rangedpumps |
+| Recursive AE2 Pattern Provider | 1.1.3 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/recursive-ae2-pattern-provider | https://github.com/Lumengrid/RecursiveAE2PatternProvider.git |
+| Refined Construction Sticks | 2.0.7 | MIT | https://www.curseforge.com/minecraft/mc-mods/refined-construction-sticks | https://github.com/benbenlaw/Refined-Construction-Sticks |
+| Refined Cooking | 7.3.1 | MIT | https://www.curseforge.com/minecraft/mc-mods/refined-cooking | https://github.com/Sebastrn/RefinedCooking |
+| Refined Flow Analytics | 26.1.2-2.0.1 | GPL | https://modrinth.com/mod/refined-flow-analytics | https://github.com/starforcraft/Refined-Flow-Analytics |
+| Refined Fluid Substitution | 26.1.2-1.0.2 | MIT | https://modrinth.com/mod/refined-fluid-substitution | https://github.com/starforcraft/Refined-Fluid-Substitution |
+| Refined Storage | 3.2.1 | MIT | https://modrinth.com/mod/refined-storage | https://github.com/refinedmods/refinedstorage2 |
+| Refined Storage - Curios Integration | 2.0.1 | MIT | https://modrinth.com/mod/refined-storage-curios-integration | https://github.com/refinedmods/refinedstorage-curios-integration |
+| Refined Storage - JEI Integration | 2.0.1 | MIT | https://modrinth.com/mod/refined-storage-jei-integration | https://github.com/refinedmods/refinedstorage-jei-integration |
+| Refined Storage - Quartz Arsenal | 2.0.6 | MIT | https://modrinth.com/mod/refined-storage-quartz-arsenal | https://github.com/refinedmods/refinedstorage-quartz-arsenal |
+| Refined Wireless Upgrades | 26.1.2-3.0.2 | MIT | https://modrinth.com/mod/refined-wireless-upgrades | https://github.com/starforcraft/Refined-Wireless-Upgrades |
+| Reliquary Reincarnations | 2.0.103 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/reliquary-reincarnations | https://github.com/P3pp3rF1y/Reliquary |
+| Replication | 26.1.2-1.2.9 | MIT | https://www.curseforge.com/minecraft/mc-mods/replication | https://github.com/Buuz135/Replication |
+| Resourceful Lib | 4.0.2 | MIT | https://modrinth.com/mod/resourceful-lib | https://github.com/Team-Resourceful/ResourcefulLib |
+| RFTools Base | 26.1.2-7.0.4 | MIT License https://github.com/McJtyMods/RFToolsBase/blob/1.16/LICENCE | https://modrinth.com/mod/rftools-base | https://github.com/McJtyMods/RFToolsBase |
+| RFTools Builder | 26.1.2-8.0.4 | MIT | https://www.curseforge.com/minecraft/mc-mods/rftools-builder | - |
+| RFTools Control | 26.1.2-9.0.2 | MIT | https://www.curseforge.com/minecraft/mc-mods/rftools-control | - |
+| RFTools Power | 26.1.2-8.0.6 | MIT License https://github.com/McJtyMods/RFToolsPower/blob/1.21_neo/LICENCE | https://www.curseforge.com/minecraft/mc-mods/rftools-power | https://github.com/McJty/RFToolsPower |
+| RFTools Storage | 26.1.2-7.0.0 | MIT | https://www.curseforge.com/minecraft/mc-mods/rftools-storage | - |
+| RFTools Utility | 26.1.2-8.0.4 | MIT License https://github.com/McJtyMods/RFToolsUtility/blob/1.21_neo/LICENCE | https://www.curseforge.com/minecraft/mc-mods/rftools-utility | - |
+| Rhino | 2101.2.8-build.91 | MPL-2.0 | https://modrinth.com/mod/rhino | https://github.com/KubeJS-Mods/Rhino |
+| RightClickHarvest | 4.7.2+26.1.x | MIT | https://modrinth.com/mod/rightclickharvest | https://github.com/JamCoreModding/RightClickHarvest |
+| Roots Classic | 26.1.2-1.6.7 | MIT | https://www.curseforge.com/minecraft/mc-mods/roots-classic | https://github.com/PrinceOfAmber/RootsClassic |
+| RSRequestify: Reforged | 1.0.3 | MIT | https://www.curseforge.com/minecraft/mc-mods/rsrreforged | https://github.com/Gotlicked/RSRReforged |
+| Searchables | 1.0.2 | MIT | https://www.curseforge.com/minecraft/mc-mods/searchables | https://github.com/jaredlll08/searchables |
+| ShatterLib / OctoLib | 0.7.0.2+26.1.2 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/shatterbyte-lib | https://github.com/Octo-Studios/octo-lib |
+| Shogi | 26.1.2.12 | MIT | https://www.curseforge.com/minecraft/mc-mods/shogi | https://github.com/TwelveIterations/Shogi |
+| Shrink. | 2.1.1 | LGPL-3.0 | https://www.curseforge.com/minecraft/mc-mods/shrink_ | https://github.com/gigabit101/Shrink |
+| Shulker Box Tooltip | 5.4.3+26.1.1 | MIT | https://modrinth.com/mod/shulkerboxtooltip | https://github.com/MisterPeModder/ShulkerBoxTooltip |
+| Silent Gear | 4.2.3 | MIT | https://www.curseforge.com/minecraft/mc-mods/silent-gear | https://github.com/SilentChaos512/Silent-Gear |
+| Silent Gear Metalworks | 26.1.2-1.6.1 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/silent-gear-metalworks | https://github.com/JDKDigital/sgearmetalworks |
+| Silent Lib (silentlib) | 11.2.0 | MIT | https://www.curseforge.com/minecraft/mc-mods/silent-lib | https://github.com/SilentChaos512/SilentLib |
+| Silent's Gems | 5.1.4 | MIT | https://www.curseforge.com/minecraft/mc-mods/silents-gems | https://github.com/SilentChaos512/SilentGems |
+| Simple Backups | 26.1.7 | The Apache License, Version 2.0 | https://www.curseforge.com/minecraft/mc-mods/simple-backups | https://github.com/ChaoticTrials/SimpleBackups |
+| Simple Conveyor Belts | 2.0.0-exp1 | Insert License Here | https://www.curseforge.com/minecraft/mc-mods/simple-conveyor-belts | https://github.com/Rearth/SimpleBelts |
+| Simple Magnets | 1.1.13 | All rights reserved | https://www.curseforge.com/minecraft/mc-mods/simple-magnets | https://github.com/SuperMartijn642/SimpleMagnets |
+| Smithing Template Viewer for JEI/EMI | 1.1.0 | MIT | https://www.curseforge.com/minecraft/mc-mods/smithing-template-viewer | https://github.com/Buuz135/SmithingTemplateViewer |
+| Sodium | 0.9.2+mc26.1.2 | Polyform-Shield-1.0.0 | https://www.curseforge.com/minecraft/mc-mods/sodium | https://github.com/CaffeineMC/sodium |
+| Sodium Extra | 0.9.5+mc26.1.2 | LGPLv3 | https://www.curseforge.com/minecraft/mc-mods/sodium-extra | https://github.com/FlashyReese/sodium-extra-fabric |
+| Sophisticated Advanced Crafting | 1.0.7+mc26.1.2 | MIT | https://www.curseforge.com/minecraft/mc-mods/sophisticated-advanced-crafting | - |
+| Sophisticated Backpacks | 3.26.29 | All Rights Reserved | https://modrinth.com/mod/sophisticated-backpacks | https://github.com/P3pp3rF1y/SophisticatedBackpacks |
+| Sophisticated Core | 1.5.53 | All Rights Reserved | https://modrinth.com/mod/sophisticated-core | https://github.com/P3pp3rF1y/SophisticatedCore |
+| Sophisticated Inventory Interactions | 0.1.21 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/sophisticated-inventory-interactions | https://github.com/P3pp3rF1y/SophisticatedInventoryInteractions |
+| Sophisticated Item Actions | 0.4.20 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/sophisticated-item-actions | https://github.com/P3pp3rF1y/SophisticatedItemActions |
+| Sophisticated Storage | 1.5.146 | All Rights Reserved | https://modrinth.com/mod/sophisticated-storage | https://github.com/P3pp3rF1y/SophisticatedStorage |
+| Sophisticated Storage in Motion | 0.10.42 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage-in-motion | https://github.com/P3pp3rF1y/SophisticatedStorageInMotion |
+| spark | 1.10.199 | GPLv3 | https://www.curseforge.com/minecraft/mc-mods/spark | https://github.com/lucko/spark |
+| Spice of Life: Carrot Edition | 1.19.0 | LGPL-2.1 | https://www.curseforge.com/minecraft/mc-mods/spice-of-life-carrot-edition | https://github.com/Cazsius/Spice-of-Life-Carrot-Edition |
+| Squat Grow (Shift / Twerk to grow plants) | 26.1.2.2 | All rights reserved | https://www.curseforge.com/minecraft/mc-mods/squat-grow | - |
+| Starcatcher | 5.4-NEOFORGE-26.1.2 | wd's License of Doom and Despair | https://www.curseforge.com/minecraft/mc-mods/starcatcher | https://github.com/wdiscute/starcatcher |
+| Step Crafter | 26.1.2-1.0.6 | MIT | https://www.curseforge.com/minecraft/mc-mods/step-crafter | https://github.com/starforcraft/Step-Crafter |
+| Stowage | 1.20.0 | MIT | https://www.curseforge.com/minecraft/mc-mods/stowage | - |
+| Super Factory Manager | 4.34.0 | Mozilla Public License Version 2.0 | https://modrinth.com/mod/super-factory-manager | https://github.com/TeamDman/SuperFactoryManager |
+| SuperMartijn642's Config Lib | 1.1.8 | All rights reserved | https://www.curseforge.com/minecraft/mc-mods/supermartijn642s-config-lib | https://github.com/SuperMartijn642/SuperMartijn642sConfigLib |
+| SuperMartijn642's Core Lib | 1.1.29 | All rights reserved | https://www.curseforge.com/minecraft/mc-mods/supermartijn642s-core-lib | https://github.com/SuperMartijn642/SuperMartijn642sCoreLib |
+| Tesseract | 1.0.40 | All rights reserved | https://www.curseforge.com/minecraft/mc-mods/tesseract | https://github.com/SuperMartijn642/Tesseract |
+| Tesseract API (NeoForge) | 1.13.7-26.1.2 | MIT | https://www.curseforge.com/minecraft/mc-mods/tesseract-api-neoforge | https://github.com/Swedz/tesseract-neoforge |
+| Thaumaturge | 1.1.0 | All Rights Reserved (see LICENSE) | https://www.curseforge.com/minecraft/mc-mods/thaumaturge | https://github.com/Leclowndu93150/Thaumaturge |
+| The Bumblezone - NeoForge/Forge | 7.19.9+26.1.2-neoforge | MIT | https://modrinth.com/mod/the-bumblezone | https://github.com/TelepathicGrunt/Bumblezone |
+| Theurgy | 1.119.0 | MIT AND CC-BY-4.0 | https://modrinth.com/mod/theurgy | https://github.com/klikli-dev/theurgy |
+| Time in a Bottle | 8.0.1 | MIT | https://www.curseforge.com/minecraft/mc-mods/time-in-a-bottle | https://github.com/RealMangorage/time-in-a-bottle |
+| Titam Library | 1.0.3 | All rights reserved | https://www.curseforge.com/minecraft/mc-mods/titam-library | https://github.com/titammods/titam-library |
+| Titanium | 4.0.19 | GNU LESSER GENERAL PUBLIC LICENSE | https://modrinth.com/mod/titanium | https://github.com/InnovativeOnlineIndustries/Titanium |
+| Toast Control | 10.0.0 | MIT License | https://www.curseforge.com/minecraft/mc-mods/toast-control | https://github.com/Shadows-of-Fire/Toast-Control |
+| Tool Belt | 2.9.5 | BSD (3 clause) | https://www.curseforge.com/minecraft/mc-mods/tool-belt | https://github.com/gigaherz/ToolBelt |
+| ToroHealth Damage Indicators Continued | 1.5.1-beta | GPL3 | https://www.curseforge.com/minecraft/mc-mods/torohealth-continued | https://github.com/wbc3467-spec/ToroHealth-Continued |
+| Trade Cycling | 1.0.23+26.1.2 | All rights reserved | https://modrinth.com/mod/trade-cycling | https://github.com/henkelmax/trade-cycling |
+| Training Dummy | 1.12.0+mc26.1.2 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/training-dummy | https://github.com/VitorPinhoAlcantara/training-dummy |
+| Trample Stopper | 26.1.1.0 | All Rights Reserved unless stated otherwise. Distribution permission is given to FeedTheBeast and CurseForge for use in modpacks | https://www.curseforge.com/minecraft/mc-mods/trample-stopper | https://github.com/UnRealDinnerbone/TrampleStopper |
+| Transparent AE2 | 26.1.2-1.2.0 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/transparent-ae2 | https://github.com/Rearth/transparentae2 |
+| Trash Cans | 1.1.3 | All rights reserved | https://www.curseforge.com/minecraft/mc-mods/trash-cans | https://github.com/SuperMartijn642/TrashCans |
+| TrashSlot | 26.1.2.5 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/trashslot | https://github.com/TwelveIterations/TrashSlot |
+| Trenzalore | 26.1.2.1 | All Rights Reserved unless stated otherwise. Distribution permission is given to FeedTheBeast and CurseForge for use in modpacks | https://www.curseforge.com/minecraft/mc-mods/trenzalore | https://github.com/nanite/Trenzalore |
+| Universal Grid | 26.1.2-1.0.3 | MIT | https://www.curseforge.com/minecraft/mc-mods/universal-grid | https://github.com/starforcraft/Universal-Grid |
+| Utilitarian | 26.1.2-0.24.1 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/utilitarian | https://github.com/JDKDigital/utilitarian |
+| Valhelsia Core | 1.1.7 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/valhelsia-core | - |
+| Visual Workbench | 26.1.0 | MPL-2.0 | https://www.curseforge.com/minecraft/mc-mods/visual-workbench | https://github.com/Fuzss/visualworkbench |
+| Volumetrics | 1.0.17 | CC BY-ND 4.0 | https://www.curseforge.com/minecraft/mc-mods/volumetrics | - |
+| Waystones | 26.1.2.19 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/waystones | https://github.com/TwelveIterations/Waystones |
+| What The Bucket | 26.1.2.2 | LGPL 2.1 | https://www.curseforge.com/minecraft/mc-mods/what-the-bucket | https://github.com/Darkhax-Minecraft/What-The-Bucket |
+| Wireless Chargers | 1.1.0 | All rights reserved | https://modrinth.com/mod/wireless-chargers | https://github.com/SuperMartijn642/WirelessChargers |
+| Wither Skeleton Tweaks | 11.0.1 | MIT License | https://www.curseforge.com/minecraft/mc-mods/wither-skeleton-tweaks | https://github.com/Shadows-of-Fire/Wither-Skeleton-Fixer |
+| XNet | 26.1.2-8.0.4 | MIT License https://github.com/McJtyMods/XNet/blob/1.21_neo/LICENCE | https://modrinth.com/mod/xnet | https://github.com/McJtyMods/XNet |
+| XyCraft | 0.9.2 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/xycraft | - |
+| XyCraft: Machines | 0.9.2 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/xycraft-machines | - |
+| XyCraft: World | 0.9.2 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/xycraft-world | - |
+| Z-Core | 0.1.3-26.1.2-neoforge | All Rights Reserved | https://modrinth.com/mod/z-core | - |
+
+## Recipes and data of other mods that this pack changes
+
+Owner's rule: nothing from others without permission. `pack/kubejs/data` holds our own recipes (`jarworlds:pack/...`), entries of ours in tags and lists of other mods, and changed copies of single recipes, drops and trades only of mods whose licence clearly allows that (MIT, LGPL, Apache, CC0, MPL; their authors and licences are in the table above).
+
+For every other mod (All Rights Reserved, unclear, GPL to be safe) nothing of its files is in this repository or in the pack. `pack/kubejs/changes` holds only the values that are ours, by file and place, for example "in this recipe the letter R now means copper". Our module `pack` reads the mod's own file from the copy of the mod that the player has and puts them in while the game loads. `tools/pack/changes.py --check` fails when a file of such a mod is repeated anyway.
+
+Room sizes, colours and the eight machine recipes of Compact Machines (MIT) are the values its author ships in an optional data pack.
+
+## Our own mods, one file each
+
+All of them: Copyright (c) 2026 OverkillMC, All Rights Reserved. Each file holds its own `META-INF/LICENSE.txt` with what it carries of others, and the licence text where that licence asks for it.
+
+| File | Art of others in it |
+|---|---|
+| `overkill_lib` | Modern Industrialization (CC0): gear, rod, wire. Unused Textures (CC BY 4.0): plate |
+| `overkill_machines` | Modern Industrialization (CC0): casings and moving parts. Unused Textures (CC BY 4.0): ore stages, charm, cards. Functional Storage (MIT): arrows of the speed cards |
+| `overkill_addons` | Functional Storage (MIT): storage cards, router mark. Unused Textures (CC BY 4.0): tooltip ornaments, hourglass |
+| `overkill_materials`, `overkill_metals`, `overkill_fixes`, `overkill_quests` | only the picture in the list of mods, made from the parts above |
+| `jarworlds_jars` | Unused Textures (CC BY 4.0): jar, sparks, shelf. Modern Industrialization (CC0): shaker, lamps |
+| `jarworlds_world` | Modern Industrialization (CC0): steel parts of the grinders |
+| `jarworlds`, `jarworlds_wonders`, `jarworlds_pack` | none |
+
+The sections below say what was changed and where each part comes from.
+
+## Worlds in a Jar art
+
+The Worlds in a Jar title lettering, glass and oak emblem are original pixel art. The six panorama faces are in-game screenshots of this pack’s opening room in Minecraft Java Edition 26.1.2, captured without interface elements or shaders. The same exposure adjustment lifts the shadows on all six faces. Minecraft belongs to Mojang Studios and Microsoft. No Minecraft logo, font file or menu controls are included. See the [Minecraft Usage Guidelines](https://www.minecraft.net/usage-guidelines).
+
+The geometry in `tools/art/parts/build.py`, `tools/art/parts/wheel.py` and `tools/art/parts/storm.py` is original. The shared machine textures use [Modern Industrialization assets](https://github.com/AztechMC/Modern-Industrialization/tree/a37b54ee5ee4af0dddd76c3ac8b175bc23c060eb/src/main/resources/assets/modern_industrialization/textures) by the Modern Industrialization team. [The authors dedicate their assets to CC0](https://github.com/AztechMC/Modern-Industrialization/blob/a37b54ee5ee4af0dddd76c3ac8b175bc23c060eb/README.md#license) and credit GregoriusT, Falkory, Spool and VirtualLilith. The source revision is `a37b54ee5ee4af0dddd76c3ac8b175bc23c060eb`. The table gives paths relative to that texture directory.
+
+| Source PNG | Changes |
+|---|---|
+| `block/basic_machine_hull.png` | Reduced to three steel tones and layered with corners. Sampled edges for the feed rim, recoloured the sheet for the stacks, wall casing, paddle edges, bearings and both states of the charging contact. |
+| `materialsets/common/machine_casing.png` | Mirrored the casing edges into a single inset side panel in the three casing tones. |
+| `block/advanced_machine_hull.png` | Cut out a bracket, reflected it into the corners and sampled its highlights for the status lamp. |
+| `fluid/template/lava_like.png`, `fluid/template/water_like.png` | Recoloured and sampled alternate frames for the open crucible, wash drum, water gauge and basin. The controller item uses a brighter mirrored still from frame 26 of the same water. |
+| `block/machines/macerator/overlay_front.png` | Extracted and centred the roller recess. |
+| `block/machines/furnace/overlay_front.png` | Extracted the grate and reused it as a side vent. |
+| `block/machines/boiler/overlay_front.png`, `block/machines/boiler/overlay_front_active.png` | Extracted the idle firebox and four burning frames, recoloured and centred them. |
+
+### References resolved by the game
+
+The game reads the player's own Minecraft 26.1.2 and installed mod sprites through the atlas system. Only colour swatches and resource identifiers are included. The exact resources are listed in `tools/art/bases.txt`. Optional integration versions are pinned by the pack files above. Ender IO's 9.0.8-alpha jar declares CC0 while [its repository](https://github.com/Team-EnderIO/EnderIO/blob/abb510f279b4a5077662587ecf68b8f396615fc4/LICENSE.txt) uses the Unlicense and has separate artwork notices. No Ender IO, AE2, Productive Bees or vanilla art is redistributed.
+
+Loose and compressed grit use Minecraft 26.1.2 `block/sand` and `block/sandstone_bottom` by reference, with warm grey palette strips. The mill uses Minecraft 26.1.2 `block/oak_planks` and `block/stripped_spruce_log` by reference. Its original hopper and crank in `tools/art/parts/grinders.py` use the same CC0 plate and bracket above, recoloured for the sill, posts, rollers and working light.
+
+### Process items
+
+[Malcolm Riley’s Unused Textures](https://github.com/malcolmriley/unused-textures/tree/8b85ad732023174d9a9da74e6bf2272d6c0bef17/items), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), revision `8b85ad732023174d9a9da74e6bf2272d6c0bef17`. All paths below are relative to `items/`.
+
+- `material_crystal_black_shards.png`, `material_rock_smokelessfuel.png`, `material_dust_salt_3.png` and `blob_blue_resin_spheres.png` provide the four refining stages. Converted to greyscale and adjusted the light levels for in-game tinting.
+- `magic_essence_soul_gem_tiny.png`, `plant_glasstree_leaf.png`, `material_crystal_ender_big.png` and `plant_petals_lotus.png` provide the faceted clasp, wing feathers, shield and corner leaves for the two tooltip ornaments. Cropped, stacked, mirrored and recoloured in `tools/art/parts/trim.py`.
+- `artifact_runestone_overlay_5.png` provides the crown and strokes of the hourglass. Cropped, mirrored and recoloured for the two emissive marks. The stone and reinforced rim use the installed Neo Vitae sprites by reference. The tool heads use the installed Just Dire Things Eclipse Alloy sprites the same way. Neither mod's artwork is included.
+- `artifact_amulet.png` provides the wind charm. Centred and reflected its cord and jewel, then recoloured them in amethyst and turquoise.
+
+### Inventory spacing
+
+For the grid in Q46 we removed two inner strips from the plate and gear, shortened the spark rays and rebuilt the datacard housing and symbols from the same credited parts. All installs use the same CC0 gear template. Host sprites keep their native size and position.
+
+### Material templates
+
+- Gear from the CC0 Modern Industrialization revision credited above, `materialsets/common/gear.png`. Mirrored the left half, reduced to eight greys, then tinted in the game.
+- Rod and wire from the same CC0 Modern Industrialization revision, `materialsets/common/rod.png` and `materialsets/common/wire.png`. Reduced to six and eight greys respectively, then tinted in the game.
+- Plate adapted from [Malcolm Riley’s annealed copper plate](https://github.com/malcolmriley/unused-textures/blob/8b85ad732023174d9a9da74e6bf2272d6c0bef17/items/annealed_copper_plate.png), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Reduced to eight greys, then tinted in the game.
+- Jar glass and lid adapted from [Malcolm Riley’s large alchemy bottle](https://github.com/malcolmriley/unused-textures/blob/8b85ad732023174d9a9da74e6bf2272d6c0bef17/items/alchemy_bottle_large.png), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Tinted the glass, reflected the lip and glints, thickened the base and extended the cork to fit the model. The two pack listing logos in `features/art/` combine the original title oak with the glass colours and glints from this adaptation. The angled version also samples the cork grain. Both use a grey floor.
+
+
+### Jar fittings and sparks
+
+The jar fittings in `tools/art/parts/jars.py` reuse the CC0 hull and bracket credited above for the shaker, its posts and the status lights. The following parts are from [Malcolm Riley’s Unused Textures at 8b85ad732023174d9a9da74e6bf2272d6c0bef17](https://github.com/malcolmriley/unused-textures/tree/8b85ad732023174d9a9da74e6bf2272d6c0bef17), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+- `blocks/device_table_oak_top.png` and `blocks/device_table_spruce_top.png` supply the wooden panels. Turned the ends, cut the rails and reflected the grain to fit the rack and controller.
+- `blocks/device_computer_front_off.png` supplies the display. Reduced to six steel tones and framed it in oak with four status lights.
+- `items/artifact_star.png` supplies both sparks. Reflected the facets, darkened the outline and split the lit version into a fixed glint and a greyscale layer tinted in the game.
+
+### Machine cards
+
+The settings card reuses the datacard housing and contacts in a shorter silver frame with two opposing sliders made from the datacard track. The six sets of three machine cards use [Malcolm Riley’s Unused Textures at 8b85ad732023174d9a9da74e6bf2272d6c0bef17](https://github.com/malcolmriley/unused-textures/tree/8b85ad732023174d9a9da74e6bf2272d6c0bef17/items), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Mirrored and recoloured the housing and contacts of `items/part_electronic_datacard_0.png`. Cut, turned and stacked the indicator bars from `items/part_electronic_datacard_9.png`. The speed symbol uses the two mirrored chevrons from the Functional Storage asset credited below with its MIT notice.
+
+Ender IO conduits use installed sprites `enderio:block/conduit/item`, `enderio:block/conduit/ender_fluid`, `enderio:gui/sprites/conduit_icon/ender_item` and `enderio:gui/sprites/conduit_icon/ender_fluid`. Only colour keys and replacements ship. The loader maps the stripe, corners and button accents, keeping the host animation timing.
+
+The optional grinding balls and data model upgrades read `enderio:item/dark_steel_grinding_ball` and `hostilenetworks:item/blank_data_model` from the installed mods. Only colour tables and model references ship. The data model plug stays at its original position.
+
+Applied Energistics 2 supplies `ae2:block/crafting/256k_storage`, `ae2:block/crafting/accelerator`, their `_light` variants and `ae2:block/drive/drive_cells` at runtime. The optional pack contains references and palette strips. The frame, light pattern and drive status indicator remain in AE2.
+
+Apotheosis 9.1.0 (Modrinth EXaIH7Xm, assets All Rights Reserved) supplies `assets/apotheosis/textures/items/gems/splendor.png` at runtime. Only the reference and six-colour tables are included.
+
+Iron Furnaces 4.4.2 (Modrinth kUNp0q7z, Apache-2.0) supplies the installed sprites `assets/ironfurnaces/textures/block/allthemodium_furnace_{side,top_smoke,front,front_on,front_blast,front_on_blast,front_smoke,front_on_smoke}.png` and `assets/ironfurnaces/textures/item/upgrade_{allthemodium,vibranium,unobtainium}.png`. Only colour tables and model references ship here. The client preserves the fire and host animation data.
+
+Productive Metalworks supplies `productivemetalworks:block/high_powered_heating_coil_side_off`, `_side_on`, `_top_off` and `_top_on` from the installed mod. The client maps metal colours onto the loaded frames, keeping the original dimensions and timing. No host texture or animation data is included.
+
+Iron’s Gems ’n Jewelry supplies its own ring models and textures. The two seven-colour strips are derived from our metal ramps. The check reads `irons_jewelry:item/base/gold_ring` and the installed mod’s metal tag and palettes for comparison only.
+
+Forbidden Arcanus supplies the installed `forbidden_arcanus:gui/sprites/tooltip/magnetized/magnetized_{background,frame}` and `demolishing/demolishing_{background,frame}` sprites and their nine-slice metadata at runtime. Worlds in a Jar remaps frame colours and supplies the original ornaments made from the credited CC BY parts.
+
+Generator Galore supplies its installed `generatorgalore:block/netherite_generator_{bottom,front,side,top_off,top_on}` sprites, glow, base models and upgrade model at runtime. Worlds in a Jar supplies only new model references and a shared palette for the five surfaces.
+
+Starcatcher supplies `starcatcher:item/hook` and Iron’s Arms ’n Artifice supplies `irons_artifice:item/steel_core_modifier` at runtime. Only the palette strips and model references ship here. Each pack loads with its own mod.
+
+EvilCraft supplies `evilcraft:item/template_promise` and both sprite layers at runtime. We set the centre and ring tints using our own metal colours.
+
+LaserIO `laserio:item/overclocker_card` and FTB Industrial Contraptions `ftbic:item/parallel_processing_upgrade` come from the player's installed mods. Only palette strips and references ship. The game recolours the grey plate and gold trim on the first item and the four teal blades on the second.
+
+Logistics Networks supplies `logisticsnetworks:item/netherite_upgrade` through the installed mod at runtime. Worlds in a Jar supplies only the palette for the arrow and four lights.
+
+Industrial Foregoing supplies `industrialforegoing:item/laser_lens0` and `industrialforegoing:item/processing_addon_2` at runtime. Modular Routers supplies `modularrouters:item/upgrade/upgrade_layer0` and `upgrade_layer1` at runtime. The mod files stay in the installed packs. The router mark uses the mirrored crest from the MIT Functional Storage card credited below, stacked twice and recoloured for the lighter face.
+
+The game reads `sophisticatedstorage:item/stack_upgrade_tier_4` or, when only Backpacks is installed, `sophisticatedbackpacks:item/stack_upgrade_tier_4`. Both are All Rights Reserved. We ship resource identifiers, corner colour tables and an original overlay of four points generated by reflecting one highlight across both axes. The original sprite stays in its host mod.
+
+### Drawer upgrade
+
+The utility cards use the [Functional Storage item textures at ed353f271174c501c17d446a7b0e2e031a0d6635](https://github.com/Buuz135/FunctionalStorage/tree/ed353f271174c501c17d446a7b0e2e031a0d6635/src/main/resources/assets/functionalstorage/textures/item) by Buuz135 and Rid, under the MIT licence below. Mirrored the left halves of `pusher_upgrade.png`, `puller_upgrade.png` and `collector_upgrade.png`, closed the corners, and recoloured their rims and arrows. The generator verifies each original by SHA-256.
+
+Extended the grey side rails around all four inner corners to keep the coloured face enclosed.
+
+The card comes from [Functional Storage](https://github.com/Buuz135/FunctionalStorage/blob/ed353f271174c501c17d446a7b0e2e031a0d6635/src/main/resources/assets/functionalstorage/textures/item/max_storage_upgrade.png) by Buuz135 and Rid. The installed PNG matches the repository file at this revision exactly. Its left half was mirrored across the centre before applying metal colours at load time. [Repository licence](https://github.com/Buuz135/FunctionalStorage/blob/ed353f271174c501c17d446a7b0e2e031a0d6635/LICENSE)
+
+The MIT License (MIT)
+
+Copyright (c) 2021 Buuz135, Rid
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.

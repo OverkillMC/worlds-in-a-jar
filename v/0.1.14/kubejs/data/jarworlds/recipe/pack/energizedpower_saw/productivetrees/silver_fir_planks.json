@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:silver_fir_logs",
+ "result": {
+  "id": "productivetrees:silver_fir_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

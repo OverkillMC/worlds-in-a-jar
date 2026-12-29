@@ -1,0 +1,49 @@
+{
+ "task.6249A68664F547C1.title": "Show me",
+ "quest.1D7C4A4B3866DDA0.title": "Stop Carrying Things",
+ "quest.1D7C4A4B3866DDA0.quest_desc": [
+  "Everything can move by itself: items, water, lava and power. The question is only how far, how fast and how clever.",
+  "",
+  "Start with the simplest one that does the job. You can always lay something better on top later."
+ ],
+ "quest.094A286B8B149E82.title": "Wooden Pipes",
+ "quest.094A286B8B149E82.quest_desc": [
+  "&6Classic Pipes&r need only planks and glass, and you can watch the items travel. Best for the first hours, and for sorting without any power."
+ ],
+ "quest.61DC0DE17FBB28B0.title": "Universal Pipe",
+ "quest.61DC0DE17FBB28B0.quest_desc": [
+  "Items, fluids and power in one line. &6Pipez&r is best on short ways: cheap, quick to lay, and fast once you put upgrades into the end that pulls."
+ ],
+ "quest.0976F5ABE1146713.title": "Laser Node",
+ "quest.0976F5ABE1146713.quest_desc": [
+  "&6LaserIO&r is best where machines stand close together. One small node takes nine cards on every side, and each card moves something else.",
+  "",
+  "Connect nodes with the &6Laser Wrench&r. No cables, only light."
+ ],
+ "quest.0F5EF37E03DC4314.title": "Modular Router",
+ "quest.0F5EF37E03DC4314.quest_desc": [
+  "Best at small tricks. With the right module a &6Router&r throws items, places and breaks blocks, feeds you or fills your pockets.",
+  "",
+  "Look through its modules in JEI. One of them solves the problem you have been walking around for days."
+ ],
+ "quest.7DEA1BDFC553AD61.title": "Logistics Node",
+ "quest.7DEA1BDFC553AD61.quest_desc": [
+  "Best over distance. Put a node on a machine, choose a channel, and it talks to every other node on that channel without anything in between."
+ ],
+ "quest.65B5A49DF767B7CC.title": "Item Collector",
+ "quest.65B5A49DF767B7CC.quest_desc": [
+  "It pulls in everything that lies around it and puts it into the block it sits on. Farms, mob rooms and messy workshops all like one of these."
+ ],
+ "quest.06FBB0F00E104E63.title": "Tesseract",
+ "quest.06FBB0F00E104E63.quest_desc": [
+  "Two of them on the same channel are one block in two places. Items, fluids and power go in here and come out there, at any distance.",
+  "",
+  "It costs a block of diamond each. For the far end of the world that is a fair price."
+ ],
+ "quest.7CC02B359B740A54.title": "Watch It Go By",
+ "quest.7CC02B359B740A54.quest_desc": [
+  "Pipes are quicker, but nobody can see your things travel. &6Item Conveyor Belts&r need no power and run the way you look when you lay them down.",
+  "",
+  "Stand where the belt will be, look at the chest and set the &6Loader&r against it. It takes things out of the chest and drops them in front. Now turn round and lay the belt from there, away from the chest. At the far end the belt drops them into any chest or machine by itself. Three leather, two iron plates and one redstone make six."
+ ]
+}

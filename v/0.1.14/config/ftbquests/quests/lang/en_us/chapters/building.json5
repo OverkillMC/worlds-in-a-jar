@@ -1,0 +1,76 @@
+{
+ "task.491B6B53AE7579C1.title": "Let's build",
+ "quest.206EB49E9E6414F0.title": "A Hole Is Not a Home",
+ "quest.206EB49E9E6414F0.quest_desc": [
+  "You will spend a lot of time in this place, so make it a nice one. Nothing here is needed for any machine, it only looks good and saves your clicking finger."
+ ],
+ "quest.2F0EBAAB088C3570.title": "Construction Stick",
+ "quest.2F0EBAAB088C3570.quest_desc": [
+  "Point it at a wall and right-click: the whole row gets one more layer of the same block, taken from your pockets. Floors and tunnels are done in seconds.",
+  "",
+  "It needs no power, and better sticks place more at once."
+ ],
+ "quest.33CE79F0B24FF17B.title": "Building Gadget",
+ "quest.33CE79F0B24FF17B.quest_desc": [
+  "The big brother of the stick. Sneak and right-click a block to choose it, pick a shape, and fill a whole wall with one click.",
+  "",
+  "It runs on power, so charge it. Its relatives copy, cut, swap and delete."
+ ],
+ "quest.1ADD482BFD7C0D8E.title": "The Builder",
+ "quest.1ADD482BFD7C0D8E.quest_desc": [
+  "This block builds by itself. Put blocks into a chest on top of it, slide in a &6Shape Card&r and choose: dome, ball, arch, gable roof, even a heart. Then give it power. It waits for a lever, or set its redstone button to &6ignored&r.",
+  "",
+  "It also digs. A &6Clearing Quarry Card&r takes a whole room out of the rock and leaves nothing behind, and that is how a hole turns into a hall."
+ ],
+ "quest.333B2D760EED5854.title": "Chisel",
+ "quest.333B2D760EED5854.quest_desc": [
+  "One block, dozens of faces. Put stone, planks or a metal block into the &6Chisel&r and choose a new pattern.",
+  "",
+  "It costs nothing and you can always change it back, so try the strange ones too."
+ ],
+ "quest.348DC42FC3AA8829.title": "Framed Blocks",
+ "quest.348DC42FC3AA8829.quest_desc": [
+  "Slopes, thin panels, corners and curves in any material. Place the wooden frame, then right-click it with the block it should look like.",
+  "",
+  "The &6Framing Saw&r cuts all the other shapes."
+ ],
+ "task.2B793E276B96F16C.title": "I had a look",
+ "quest.68E89D34964BB15A.title": "Macaw's Everything",
+ "quest.68E89D34964BB15A.quest_desc": [
+  "Real roofs, windows that open, paths, bridges, fences, lamps and furniture, all in the wood and stone you already use.",
+  "",
+  "Type &bmacaw&r with an &b@&r in front into the search box and take a walk through the catalogue."
+ ],
+ "quest.24CC2BB7EE09CB7A.title": "Tape Measure",
+ "quest.24CC2BB7EE09CB7A.quest_desc": [
+  "Click one corner, click the other, and the size is written on the line. No more counting blocks and losing count at thirty-seven."
+ ],
+ "quest.7A57559F5D7CAC8C.title": "Flight Block",
+ "quest.7A57559F5D7CAC8C.quest_desc": [
+  "Put it down and you can fly around it as if you were in creative mode, 32 blocks in every direction. Only at home, but that is where the high ceilings are."
+ ],
+ "quest.7AE9517AB09F41BB.title": "Make Yourself Small",
+ "quest.7AE9517AB09F41BB.quest_desc": [
+  "You keep worlds in jars. This device keeps &6you&r in a block.",
+  "",
+  "It takes three eyes of ender, some copper and iron, two gold pressure plates and a &6Sticky Piston&r. Make five eyes at once, the first room wants two more. With it you can step into a &6Compact Machine&r, and use it again inside to come back out."
+ ],
+ "quest.2B0EF93D6E10CDE0.title": "A Room in a Block",
+ "quest.2B0EF93D6E10CDE0.quest_desc": [
+  "From outside one block, from inside a whole room. The metal in the middle of the recipe says how big: copper is 3 by 3 by 3, iron 5, gold 7, a diamond 9.",
+  "",
+  "Put a whole factory in there, and an &6Ender Chest&r on both sides to carry things in and out. Break the block, and the room comes along in your pocket."
+ ],
+ "quest.6BCAFD8DD1101EA9.title": "A Chair at Last",
+ "quest.6BCAFD8DD1101EA9.quest_desc": [
+  "Tables, sofas, a kitchen, lamps, a television. The &6Workbench&r of the furniture mod makes them all, from what is in your pockets or in a chest beside it.",
+  "",
+  "It has a power of its own. Put coal into the &6Electricity Generator&r and switch it on in its screen. Then right-click the generator with the &6Wrench&r, and right-click the Workbench. Lamps, stove and television are joined the same way."
+ ],
+ "quest.03291B55DF677F03.title": "You Have Mail",
+ "quest.03291B55DF677F03.quest_desc": [
+  "The Workbench makes both, from planks, ten iron and a blue dye. Put a &6Mailbox&r at your door and give it a name. In the &6Post Box&r you choose a mailbox, lay in up to six things, write a line and send it off. No power, and it works across dimensions.",
+  "",
+  "It is for friends on the same server. But nobody stops you from writing to yourself."
+ ]
+}

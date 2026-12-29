@@ -1,0 +1,70 @@
+{
+ "quest.74B14EDA95F49468.title": "Level Thirty",
+ "quest.74B14EDA95F49468.quest_desc": [
+  "Put fifteen bookshelves around your table, with one block of air between, and take the bottom offer, the one that costs three lapis: level 30. Elsewhere that is the end of it.",
+  "",
+  "With &6Apothic Enchanting&r it is where things begin. The table now shows three bars, and other shelves fill them differently."
+ ],
+ "quest.31A334768F3B4B3D.title": "Hellshelf",
+ "quest.31A334768F3B4B3D.quest_desc": [
+  "The three bars: &6Eterna&r is how high the level goes, &6Quanta&r is how wild the result can be, &6Arcana&r brings rarer enchantments and more of them.",
+  "",
+  "A &6Hellshelf&r gives Eterna and Quanta. It takes a bookshelf, six blocks of nether bricks, a blaze rod and a potion of regeneration."
+ ],
+ "quest.3DB6DD2EA242DD9D.title": "Seashelf",
+ "quest.3DB6DD2EA242DD9D.quest_desc": [
+  "The quiet brother of the Hellshelf: Eterna and Arcana, and no surprises. Most good tables are a mix of both.",
+  "",
+  "It needs a &6pufferfish&r, and a &6Driftfin&r or most other fish can become one: four bamboo around it make it puff up. A normal fishing rod does nothing in this pack. Build &6Starcatcher's Rod&r from sticks, string, a hook and a bobber, and cast it into any pool of water."
+ ],
+ "quest.6A38566277747983.title": "Save the Magic",
+ "quest.6A38566277747983.quest_desc": [
+  "You found a rusty helmet with a wonderful enchantment? Put it into an anvil together with a &6Tome of Scrapping&r. The helmet is gone, but half of its enchantments are now in a book, and luck picks which.",
+  "",
+  "Eight books and one anvil make eight tomes."
+ ],
+ "quest.32242CC1A664EC08.title": "Enchant the Shelf",
+ "quest.32242CC1A664EC08.quest_desc": [
+  "Now put a &6shelf&r into the table. With enough of the three bars the last line says &6Infusion&r, and the shelf becomes a better one. Fifteen Hellshelves around the table are enough, and the sixteenth goes in.",
+  "",
+  "[\"\", \"The table stops at 30 on your quiet world tier. Press \", {\"keybind\": \"key.apotheosis.open_world_tier_select\", \"color\": \"aqua\"}, \" and switch to Frontier, there it goes up to 45.\"]"
+ ],
+ "quest.162F5B493E224FFB.title": "All Books in One Block",
+ "quest.162F5B493E224FFB.quest_desc": [
+  "The &6Enchantment Library&r takes all your enchanted books and adds up what is in them. You take out exactly the enchantment you want, up to the highest level you ever put in.",
+  "",
+  "No more chest with forty books in it."
+ ],
+ "quest.20C5170C84F368DA.title": "No More Guessing",
+ "quest.20C5170C84F368DA.quest_desc": [
+  "The table normally tells you &6one&r of the enchantments you will get. Every &6Hellshelf of Sight&r near it tells you one more.",
+  "",
+  "It costs four blocks of gold, so build it when you are after something special. Some strong shelves hide a hint, and this one makes up for it."
+ ],
+ "quest.48CE6AB811B1A289.title": "Blazing Hellshelf",
+ "quest.48CE6AB811B1A289.quest_desc": [
+  "Three fire charges and some blaze powder turn an infused Hellshelf into this one. It gives twice the Eterna, so six of them bring you to sixty.",
+  "",
+  "The price: each one hides a hint about what you will get. With six of them you enchant blind."
+ ],
+ "quest.357B430A6C9775E9.title": "Level Sixty",
+ "quest.357B430A6C9775E9.quest_desc": [
+  "The world tier &6Ascent&r lets the table go up to sixty. Save your levels for it and spend them on your best pickaxe.",
+  "",
+  "Enchantments go far past the numbers you know now, and some only show up at this height."
+ ],
+ "quest.1C0ADBA716CC1D6A.title": "From the Deep",
+ "quest.1C0ADBA716CC1D6A.quest_desc": [
+  "Books and cracked deepslate tiles make a &6Dormant Deepshelf&r. It wakes up in the table at 60 Eterna, 40 Quanta and 40 Arcana.",
+  "",
+  "Eight Glowing Hellshelves and four infused Seashelves are one way to get there. This shelf goes up to seventy, and it has a little of everything."
+ ],
+ "quest.217BA8C887B86DBF.title": "Take It, Keep It",
+ "quest.217BA8C887B86DBF.quest_desc": [
+  "Put your scrap tomes into the table. First they become better ones that save &6every&r enchantment, then &6Tomes of Extraction&r.",
+  "",
+  "With those you even keep the item.",
+  "",
+  "Too much Quanta spoils both steps. Seven Glowing Hellshelves and five infused Seashelves are just right."
+ ]
+}

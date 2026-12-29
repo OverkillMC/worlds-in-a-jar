@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:sweetgum_logs",
+ "result": {
+  "id": "productivetrees:sweetgum_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

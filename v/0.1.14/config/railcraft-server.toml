@@ -1,0 +1,2 @@
+#Ours. The Tunnel Bore would dig any block and lose what is in it, also a living jar with its world. Now it digs only soil, stone and the like.
+boreMinesAllBlocks = false

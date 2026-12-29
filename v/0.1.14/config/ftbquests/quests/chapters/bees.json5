@@ -1,0 +1,377 @@
+{
+ "id": "59AE8DFFF458FE76",
+ "group": "20B8A79726F1A05D",
+ "order_index": 32,
+ "icon": {
+  "id": "productivebees:advanced_oak_beehive",
+  "count": 1
+ },
+ "filename": "bees",
+ "default_quest_shape": "",
+ "default_hide_dependency_lines": false,
+ "quests": [
+  {
+   "id": "7D30D273CD2E9CFE",
+   "x": 0.0,
+   "y": 0.0,
+   "shape": "gear",
+   "size": 2.0,
+   "dependencies": [
+    "26F5650F7E224272"
+   ],
+   "tasks": [
+    {
+     "id": "0BFDD5D911C096BE",
+     "type": "item",
+     "item": {
+      "id": "minecraft:honeycomb",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7BF5BED2A8139AE4",
+     "type": "item",
+     "item": {
+      "id": "minecraft:glass_bottle",
+      "count": 1
+     },
+     "count": 4
+    },
+    {
+     "id": "35055AF280335419",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "17EF1FF40603C486",
+   "x": 2.25,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "7D30D273CD2E9CFE"
+   ],
+   "tags": [
+    "after_7d30d273cd2e9cfe"
+   ],
+   "tasks": [
+    {
+     "id": "65D07F4B9FDDCF3A",
+     "type": "item",
+     "item": {
+      "id": "productivebees:bee_cage",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7FA1E4CCE2C25357",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "0E7BF99AF089E6F2",
+   "x": 4.5,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "17EF1FF40603C486"
+   ],
+   "tags": [
+    "after_17ef1ff40603c486"
+   ],
+   "tasks": [
+    {
+     "id": "3FD128CA9AF21D4C",
+     "type": "item",
+     "item": {
+      "id": "productivebees:coarse_dirt_nest",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "4FCB0DD5034FBAE2",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "3CEC67E8FA989550",
+   "x": 6.75,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "0E7BF99AF089E6F2"
+   ],
+   "icon": {
+    "id": "productivebees:advanced_oak_beehive",
+    "count": 1
+   },
+   "tags": [
+    "after_0e7bf99af089e6f2"
+   ],
+   "tasks": [
+    {
+     "id": "63A89C6208C73A65",
+     "type": "item",
+     "item": {
+      "id": "ftbfiltersystem:smart_filter",
+      "count": 1,
+      "components": {
+       "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(productivebees:advanced_beehives)"
+      }
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "68302D1DC031B8C6",
+     "type": "item",
+     "item": {
+      "id": "productivebees:bee_cage",
+      "count": 1
+     },
+     "count": 4
+    },
+    {
+     "id": "38F881F343997443",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "7DDCA65EB1CB3E80",
+   "x": 6.75,
+   "y": -2.25,
+   "shape": "diamond",
+   "size": 1.0,
+   "dependencies": [
+    "3CEC67E8FA989550"
+   ],
+   "icon": {
+    "id": "productivebees:expansion_box_oak",
+    "count": 1
+   },
+   "optional": true,
+   "tags": [
+    "after_3cec67e8fa989550"
+   ],
+   "tasks": [
+    {
+     "id": "1A76D4542B2A3202",
+     "type": "item",
+     "item": {
+      "id": "ftbfiltersystem:smart_filter",
+      "count": 1,
+      "components": {
+       "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(productivebees:expansion_boxes)"
+      }
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "4F5B5967E9F79318",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "20C025343E74214A",
+   "x": 6.75,
+   "y": 2.25,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "3CEC67E8FA989550"
+   ],
+   "tags": [
+    "after_3cec67e8fa989550"
+   ],
+   "tasks": [
+    {
+     "id": "42ED2CEDF2FD0740",
+     "type": "item",
+     "item": {
+      "id": "productivebees:centrifuge",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "1539FF1B53D121F7",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "0EE308B4E184D0B2",
+   "x": 9.0,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "3CEC67E8FA989550"
+   ],
+   "tags": [
+    "after_3cec67e8fa989550"
+   ],
+   "tasks": [
+    {
+     "id": "4DB202C3DF22B779",
+     "type": "item",
+     "item": {
+      "id": "productivebees:nether_quartz_nest",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7A4ED060E1B31DB6",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "24A914A4DBAF32E8",
+   "x": 11.25,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.75,
+   "dependencies": [
+    "0EE308B4E184D0B2"
+   ],
+   "icon": {
+    "id": "minecraft:raw_iron",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "id": "24B0D9B2F1ECA82E",
+     "type": "item",
+     "item": {
+      "id": "productivebees:configurable_honeycomb",
+      "count": 1,
+      "components": {
+       "productivebees:bee_type": "productivebees:raw_materials/iron"
+      }
+     },
+     "match_components": "fuzzy"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "1FFC57E530C7DE7E",
+     "type": "item",
+     "item": {
+      "id": "minecraft:poppy",
+      "count": 1
+     },
+     "count": 8
+    },
+    {
+     "id": "2947A1699B4F72A7",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "10C2C4CEA45D51FA",
+   "x": 11.25,
+   "y": -2.25,
+   "shape": "diamond",
+   "size": 1.0,
+   "dependencies": [
+    "24A914A4DBAF32E8"
+   ],
+   "optional": true,
+   "tags": [
+    "after_24a914a4dbaf32e8"
+   ],
+   "tasks": [
+    {
+     "id": "56D5773840F10B15",
+     "type": "item",
+     "item": {
+      "id": "productivebees:breeding_chamber",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "6FA80B7118080A90",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "4D57C0141DD7D560",
+   "x": 14.0,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.75,
+   "dependencies": [
+    "24A914A4DBAF32E8"
+   ],
+   "icon": {
+    "id": "minecraft:diamond",
+    "count": 1
+   },
+   "tags": [
+    "after_24a914a4dbaf32e8"
+   ],
+   "tasks": [
+    {
+     "id": "0A4ED5413ABB6D3A",
+     "type": "item",
+     "item": {
+      "id": "productivebees:configurable_honeycomb",
+      "count": 1,
+      "components": {
+       "productivebees:bee_type": "productivebees:gems/diamond"
+      }
+     },
+     "match_components": "fuzzy"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "11AA23133D9827A5",
+     "type": "item",
+     "item": {
+      "id": "minecraft:poppy",
+      "count": 1
+     },
+     "count": 16
+    },
+    {
+     "id": "5B3A3EE7E5ACEB69",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  }
+ ],
+ "quest_links": []
+}

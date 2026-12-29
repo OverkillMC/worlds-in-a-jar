@@ -1,0 +1,14 @@
+{
+ "category": "misc",
+ "result": {
+  "id": "croptopia:cheese_pizza"
+ },
+ "ingredients": [
+  "#c:doughs",
+  "#c:cheeses",
+  "#c:cheeses",
+  "#c:tomatoes",
+  "#c:frying_pans"
+ ],
+ "type": "minecraft:crafting_shapeless"
+}

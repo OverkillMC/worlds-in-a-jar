@@ -1,0 +1,28 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "BSB",
+  "SWS",
+  "BSB"
+ ],
+ "key": {
+  "B": "minecraft:iron_bars",
+  "S": "#c:ingots/soularium",
+  "W": "mysticalagriculture:soulium_ingot"
+ },
+ "result": {
+  "id": "minecraft:spawner",
+  "count": 1,
+  "components": {
+   "minecraft:block_entity_data": {
+    "id": "minecraft:mob_spawner",
+    "SpawnData": {
+     "entity": {
+      "id": "minecraft:pig"
+     }
+    }
+   }
+  }
+ }
+}

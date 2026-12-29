@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:elderberry_logs",
+ "result": {
+  "id": "productivetrees:elderberry_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

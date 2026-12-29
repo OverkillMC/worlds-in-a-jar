@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "GPG",
+  "PUP",
+  "GPG"
+ ],
+ "key": {
+  "G": "minecraft:glowstone_dust",
+  "P": "minecraft:popped_chorus_fruit",
+  "U": "#c:ingots/uranium"
+ },
+ "result": {
+  "id": "colossal_reactors:californium_crystals",
+  "count": 1
+ }
+}

@@ -1,0 +1,268 @@
+{
+ "id": "104B262A01FE238C",
+ "group": "7CDECC5561526912",
+ "order_index": 17,
+ "icon": {
+  "id": "pipez:item_pipe",
+  "count": 1
+ },
+ "filename": "transport_basics",
+ "default_quest_shape": "",
+ "default_hide_dependency_lines": false,
+ "quests": [
+  {
+   "id": "1D7C4A4B3866DDA0",
+   "x": 0.0,
+   "y": 0.0,
+   "shape": "gear",
+   "size": 2.0,
+   "icon": {
+    "id": "minecraft:minecart",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "id": "6249A68664F547C1",
+     "type": "checkmark"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "6FFD7934CFEE076C",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "094A286B8B149E82",
+   "x": -1.5,
+   "y": -2.5,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "1D7C4A4B3866DDA0"
+   ],
+   "icon": {
+    "id": "classicpipes:oak_pipe",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "id": "411E6C71F29F880D",
+     "type": "item",
+     "item": {
+      "id": "classicpipes:oak_pipe",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "60772787BF6ECB19",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "61DC0DE17FBB28B0",
+   "x": 1.5,
+   "y": -2.5,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "1D7C4A4B3866DDA0"
+   ],
+   "tasks": [
+    {
+     "id": "43F738798C8C094B",
+     "type": "item",
+     "item": {
+      "id": "pipez:universal_pipe",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "1199AAB5BA6D1FF2",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "0976F5ABE1146713",
+   "x": 3.0,
+   "y": -1.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "1D7C4A4B3866DDA0"
+   ],
+   "tasks": [
+    {
+     "id": "7C5021DD1E826620",
+     "type": "item",
+     "item": {
+      "id": "laserio:laser_node",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "4E57FF9C7ED879A9",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "0F5EF37E03DC4314",
+   "x": -1.5,
+   "y": 2.5,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "1D7C4A4B3866DDA0"
+   ],
+   "tasks": [
+    {
+     "id": "0C6346F37098ED66",
+     "type": "item",
+     "item": {
+      "id": "modularrouters:modular_router",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "6D7843F3D7941603",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "7DEA1BDFC553AD61",
+   "x": 3.0,
+   "y": 1.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "1D7C4A4B3866DDA0"
+   ],
+   "tasks": [
+    {
+     "id": "1554D172B9CE8D2E",
+     "type": "item",
+     "item": {
+      "id": "logisticsnetworks:logistics_node",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "008174ED1F75354D",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "65B5A49DF767B7CC",
+   "x": -3.0,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "1D7C4A4B3866DDA0"
+   ],
+   "tasks": [
+    {
+     "id": "3D214DC37192FD0B",
+     "type": "item",
+     "item": {
+      "id": "itemcollectors:basic_collector",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "25875902398C2FD3",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "06FBB0F00E104E63",
+   "x": 1.5,
+   "y": 2.6,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "1D7C4A4B3866DDA0"
+   ],
+   "tasks": [
+    {
+     "id": "184EFB4867246A33",
+     "type": "item",
+     "item": {
+      "id": "tesseract:tesseract",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7E5443532287F70C",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "7CC02B359B740A54",
+   "x": 0.0,
+   "y": -3.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "1D7C4A4B3866DDA0"
+   ],
+   "tasks": [
+    {
+     "id": "6772CFF1E675650A",
+     "type": "item",
+     "item": {
+      "id": "energizedpower:item_conveyor_belt",
+      "count": 1
+     },
+     "count": 6
+    },
+    {
+     "id": "6EA5E4D98BCA2EA1",
+     "type": "item",
+     "item": {
+      "id": "energizedpower:item_conveyor_belt_loader",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "740035E01B3FF96E",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  }
+ ],
+ "quest_links": []
+}

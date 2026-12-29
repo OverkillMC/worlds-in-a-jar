@@ -1,0 +1,3 @@
+[vanillaModifications]
+	#Ours. This looked up every drop table a second time, and with it every bonus of every mod came twice as often. It only puts seeds into the chests of structures, and our worlds have none.
+	chestLootHoldsBlockheadSeeds = false

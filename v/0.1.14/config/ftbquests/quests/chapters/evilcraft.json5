@@ -1,0 +1,415 @@
+{
+ "id": "5E1A25A3EA68D8FC",
+ "group": "080182E36F030B1C",
+ "order_index": 35,
+ "icon": {
+  "id": "evilcraft:dark_power_gem",
+  "count": 1
+ },
+ "filename": "evilcraft",
+ "default_quest_shape": "",
+ "default_hide_dependency_lines": false,
+ "quests": [
+  {
+   "id": "49B47BBB6823C3EE",
+   "x": 0.0,
+   "y": 0.0,
+   "shape": "gear",
+   "size": 2.0,
+   "tasks": [
+    {
+     "id": "4DE7E1AD891B2D4B",
+     "type": "item",
+     "item": {
+      "id": "evilcraft:dark_gem",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "562A371B8B25E52D",
+     "type": "item",
+     "item": {
+      "id": "evilcraft:dark_gem",
+      "count": 1
+     },
+     "count": 4
+    },
+    {
+     "id": "514C432A7DCD134C",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "5B8DCE53FBA6CD81",
+   "x": 2.0,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "49B47BBB6823C3EE",
+    "26F5650F7E224272"
+   ],
+   "tasks": [
+    {
+     "id": "4015510564539711",
+     "type": "item",
+     "item": {
+      "id": "evilcraft:blood_extractor",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "78C53ED8328237E5",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "6830DF61C7AB7CE5",
+   "x": 2.0,
+   "y": 1.75,
+   "shape": "diamond",
+   "size": 1.0,
+   "dependencies": [
+    "49B47BBB6823C3EE",
+    "26F5650F7E224272"
+   ],
+   "optional": true,
+   "tasks": [
+    {
+     "id": "3E927C8A958AA9E5",
+     "type": "item",
+     "item": {
+      "id": "evilcraft:dark_tank",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7B7231EDA2D8472C",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "066452B8CEF6E2C0",
+   "x": 4.0,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "5B8DCE53FBA6CD81"
+   ],
+   "tasks": [
+    {
+     "id": "2DAB3E61915445AE",
+     "type": "item",
+     "item": {
+      "id": "evilcraft:dark_power_gem",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "53E3F2DF45C17915",
+     "type": "item",
+     "item": {
+      "id": "evilcraft:dark_gem",
+      "count": 1
+     },
+     "count": 4
+    },
+    {
+     "id": "47C7AF630000F6D0",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "1F4162DC7198984B",
+   "x": 6.0,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "066452B8CEF6E2C0"
+   ],
+   "tags": [
+    "after_066452b8cef6e2c0"
+   ],
+   "tasks": [
+    {
+     "id": "1F7C80EC432C3626",
+     "type": "item",
+     "item": {
+      "id": "evilcraft:hardened_blood_shard",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "4EEC52072075F080",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "7B456D88B1A6D683",
+   "x": 8.0,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "1F4162DC7198984B"
+   ],
+   "tasks": [
+    {
+     "id": "6405E60EC61A650F",
+     "type": "item",
+     "item": {
+      "id": "evilcraft:blood_infuser",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "3F70D0197E53664B",
+     "type": "item",
+     "item": {
+      "id": "evilcraft:dark_gem",
+      "count": 1
+     },
+     "count": 8
+    },
+    {
+     "id": "2DC6B40BBA706B8C",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "5B5B2CCAB0DF1906",
+   "x": 10.0,
+   "y": -1.75,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "7B456D88B1A6D683"
+   ],
+   "tags": [
+    "after_7b456d88b1a6d683"
+   ],
+   "tasks": [
+    {
+     "id": "3901C25BEADA7E13",
+     "type": "item",
+     "item": {
+      "id": "evilcraft:blood_chest",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "033FCE6B55D54512",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "2221540724813413",
+   "x": 12.0,
+   "y": -1.75,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "5B5B2CCAB0DF1906",
+    "03AF891D52AB6373"
+   ],
+   "tags": [
+    "after_5b5b2ccab0df1906",
+    "after_03af891d52ab6373"
+   ],
+   "tasks": [
+    {
+     "id": "4909131F40862879",
+     "type": "item",
+     "item": {
+      "id": "evilcraft:purifier",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "5102A208A84B2C67",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "6610F706211613DB",
+   "x": 10.0,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "7B456D88B1A6D683"
+   ],
+   "tasks": [
+    {
+     "id": "055098C228D667FF",
+     "type": "item",
+     "item": {
+      "id": "evilcraft:dark_stick",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "53327DF91D99EE6A",
+     "type": "item",
+     "item": {
+      "id": "evilcraft:dark_gem",
+      "count": 1
+     },
+     "count": 8
+    },
+    {
+     "id": "2024BDBC19F29A5F",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "2DAC7447045798B5",
+   "x": 12.0,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.75,
+   "dependencies": [
+    "6610F706211613DB"
+   ],
+   "tasks": [
+    {
+     "id": "54A8788E0B21F1E0",
+     "type": "item",
+     "item": {
+      "id": "evilcraft:broom",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "5B916FE8ABDFFFCD",
+     "type": "item",
+     "item": {
+      "id": "minecraft:feather",
+      "count": 1
+     },
+     "count": 16
+    },
+    {
+     "id": "4D837D7BE14E98B0",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "37C9740C34028D68",
+   "x": 10.0,
+   "y": 1.75,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "7B456D88B1A6D683"
+   ],
+   "tags": [
+    "after_7b456d88b1a6d683"
+   ],
+   "tasks": [
+    {
+     "id": "14DCF31E0AA9D937",
+     "type": "item",
+     "item": {
+      "id": "evilcraft:sanguinary_pedestal_0",
+      "count": 1
+     }
+    },
+    {
+     "id": "25C05541DD307CEC",
+     "type": "item",
+     "item": {
+      "id": "evilcraft:spiked_plate",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "31C8A9B3E92E5BE0",
+     "type": "item",
+     "item": {
+      "id": "minecraft:iron_ingot",
+      "count": 1
+     },
+     "count": 4
+    },
+    {
+     "id": "320B730DA6114B4E",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "03AF891D52AB6373",
+   "x": 10.0,
+   "y": -3.5,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "7B456D88B1A6D683"
+   ],
+   "tasks": [
+    {
+     "id": "50E9E9A50D84F161",
+     "type": "item",
+     "item": {
+      "id": "evilcraft:promise_tier_1",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "092FAE1B8687BB8E",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  }
+ ],
+ "quest_links": []
+}

@@ -1,0 +1,525 @@
+{
+ "id": "69F0682F95A5A5A8",
+ "group": "080182E36F030B1C",
+ "order_index": 39,
+ "icon": {
+  "id": "theurgy:the_hermetica",
+  "count": 1
+ },
+ "filename": "theurgy",
+ "default_quest_shape": "",
+ "default_hide_dependency_lines": false,
+ "quests": [
+  {
+   "id": "42054E2ACC4AD61B",
+   "x": 0.0,
+   "y": 0.0,
+   "shape": "gear",
+   "size": 2.0,
+   "tasks": [
+    {
+     "id": "4D0BA89DAB237DB1",
+     "type": "item",
+     "item": {
+      "id": "theurgy:the_hermetica",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "5273BACD38A222CB",
+     "type": "item",
+     "item": {
+      "id": "minecraft:coal",
+      "count": 1
+     },
+     "count": 16
+    },
+    {
+     "id": "3A476EB4A7B60CCD",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "3A372B81D8F54112",
+   "x": 2.25,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "42054E2ACC4AD61B"
+   ],
+   "tags": [
+    "after_42054e2acc4ad61b"
+   ],
+   "tasks": [
+    {
+     "id": "156ABEB63F33F7FF",
+     "type": "item",
+     "item": {
+      "id": "theurgy:pyromantic_brazier",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "07D0762DCA49C280",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "11297DE13564D3BB",
+   "x": 4.25,
+   "y": -1.5,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "3A372B81D8F54112"
+   ],
+   "icon": {
+    "id": "theurgy:mercury_shard",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "id": "24742D57C79B9799",
+     "type": "item",
+     "item": {
+      "id": "theurgy:mercury_shard",
+      "count": 1
+     },
+     "count": 4
+    }
+   ],
+   "rewards": [
+    {
+     "id": "264C1686E555FA60",
+     "type": "item",
+     "item": {
+      "id": "theurgy:sal_ammoniac_crystal",
+      "count": 1
+     },
+     "count": 2
+    },
+    {
+     "id": "4D9CACD8AC8309F6",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "77159C589DECF493",
+   "x": 4.25,
+   "y": 1.5,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "3A372B81D8F54112"
+   ],
+   "tasks": [
+    {
+     "id": "4EF520455F41A633",
+     "type": "item",
+     "item": {
+      "id": "theurgy:alchemical_salt_mineral",
+      "count": 1
+     },
+     "count": 4
+    }
+   ],
+   "rewards": [
+    {
+     "id": "6838139BCDD61393",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "783AC8E5F1BBDC51",
+   "x": 4.25,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "3A372B81D8F54112"
+   ],
+   "tags": [
+    "after_3a372b81d8f54112"
+   ],
+   "tasks": [
+    {
+     "id": "32E5B99B9DD33FE2",
+     "type": "item",
+     "item": {
+      "id": "theurgy:sal_ammoniac_tank",
+      "count": 1
+     }
+    },
+    {
+     "id": "35A3D6D373F2487E",
+     "type": "item",
+     "item": {
+      "id": "theurgy:sal_ammoniac_accumulator",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "42D328517331F098",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "3C65BD64D0B314AB",
+   "x": 6.25,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "783AC8E5F1BBDC51"
+   ],
+   "tasks": [
+    {
+     "id": "720E4A9B14D7CEE3",
+     "type": "item",
+     "item": {
+      "id": "theurgy:alchemical_sulfur_iron",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "76A8F06421CFCF8C",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "715BFDBF3061A2A2",
+   "x": 8.5,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "3C65BD64D0B314AB",
+    "11297DE13564D3BB",
+    "77159C589DECF493"
+   ],
+   "tags": [
+    "after_3c65bd64d0b314ab",
+    "after_11297de13564d3bb",
+    "after_77159c589decf493"
+   ],
+   "tasks": [
+    {
+     "id": "7841BAF03788FAD9",
+     "type": "item",
+     "item": {
+      "id": "theurgy:incubator",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "23A2119E2AF90DBF",
+     "type": "choice",
+     "exclude_from_claim_all": true,
+     "table_id": 8457790972834640479
+    },
+    {
+     "id": "231A4B92F1B92D9C",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "378BE120FF760619",
+   "x": 10.75,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "715BFDBF3061A2A2"
+   ],
+   "tags": [
+    "after_715bfdbf3061a2a2"
+   ],
+   "tasks": [
+    {
+     "id": "0F956B45742FF43B",
+     "type": "item",
+     "item": {
+      "id": "theurgy:mercury_catalyst",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "13D67416B3710AF4",
+     "type": "item",
+     "item": {
+      "id": "theurgy:mercury_shard",
+      "count": 1
+     },
+     "count": 8
+    },
+    {
+     "id": "16BA2D581AC15150",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "41B5C282D38FA08D",
+   "x": 10.75,
+   "y": -1.75,
+   "shape": "diamond",
+   "size": 1.0,
+   "dependencies": [
+    "378BE120FF760619"
+   ],
+   "optional": true,
+   "tags": [
+    "after_378be120ff760619"
+   ],
+   "tasks": [
+    {
+     "id": "4D661837C120CED0",
+     "type": "item",
+     "item": {
+      "id": "theurgy:caloric_flux_emitter",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "4794D77280702C9A",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "2547B86BB6DD1909",
+   "x": 12.75,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "378BE120FF760619"
+   ],
+   "tags": [
+    "after_378be120ff760619"
+   ],
+   "tasks": [
+    {
+     "id": "7D95C272B1CC054E",
+     "type": "item",
+     "item": {
+      "id": "theurgy:reformation_source_pedestal",
+      "count": 1
+     }
+    },
+    {
+     "id": "4CC9C65C113AF84D",
+     "type": "item",
+     "item": {
+      "id": "theurgy:reformation_target_pedestal",
+      "count": 1
+     }
+    },
+    {
+     "id": "74E4FB2613094E96",
+     "type": "item",
+     "item": {
+      "id": "theurgy:reformation_result_pedestal",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "633CF0E0732AE7CE",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "34FC6195F3A90B17",
+   "x": 14.75,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "2547B86BB6DD1909"
+   ],
+   "tags": [
+    "after_2547b86bb6dd1909"
+   ],
+   "tasks": [
+    {
+     "id": "0246329A22547FB3",
+     "type": "item",
+     "item": {
+      "id": "theurgy:sulfuric_flux_emitter",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "491830F0AE5F7401",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "43E6E90256C9ED79",
+   "x": 16.75,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "34FC6195F3A90B17"
+   ],
+   "tags": [
+    "after_34fc6195f3a90b17"
+   ],
+   "tasks": [
+    {
+     "id": "0874D7A2C753A961",
+     "type": "item",
+     "item": {
+      "id": "theurgy:fermentation_vat",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "3976B7F9520402E1",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "03714872CC0BE31B",
+   "x": 16.75,
+   "y": 1.75,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "34FC6195F3A90B17"
+   ],
+   "tags": [
+    "after_34fc6195f3a90b17"
+   ],
+   "tasks": [
+    {
+     "id": "4FA116D8EB4CAACD",
+     "type": "item",
+     "item": {
+      "id": "theurgy:purified_gold",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "3C40B6CA87CD92D7",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "07DADD06FBB9952E",
+   "x": 19.0,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "43E6E90256C9ED79",
+    "03714872CC0BE31B"
+   ],
+   "tags": [
+    "after_03714872cc0be31b"
+   ],
+   "tasks": [
+    {
+     "id": "5B63EC3E3749CE36",
+     "type": "item",
+     "item": {
+      "id": "theurgy:alchemical_niter_metals_rare",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "249A2881ACA75922",
+     "type": "choice",
+     "exclude_from_claim_all": true,
+     "table_id": 115361009050126549
+    },
+    {
+     "id": "0DA3F9A713EC7D88",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "69334DD33307968F",
+   "x": 21.5,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "07DADD06FBB9952E"
+   ],
+   "tags": [
+    "after_07dadd06fbb9952e"
+   ],
+   "tasks": [
+    {
+     "id": "7A19F2F5FFE14C7B",
+     "type": "item",
+     "item": {
+      "id": "theurgy:alchemical_niter_metals_precious",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "3F26A0302D546A4A",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  }
+ ],
+ "quest_links": []
+}

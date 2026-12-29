@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "VWB"
+ ],
+ "key": {
+  "V": "arsmagicalegacy:vinteum_block",
+  "W": "minecraft:water_bucket",
+  "B": "minecraft:bucket"
+ },
+ "result": {
+  "id": "arsmagicalegacy:liquid_etherium_bucket",
+  "count": 1
+ }
+}

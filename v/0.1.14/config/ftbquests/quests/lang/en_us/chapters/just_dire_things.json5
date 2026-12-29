@@ -1,0 +1,60 @@
+{
+ "quest.42BB8B72377BB9A0.title": "Primogel Goo",
+ "quest.42BB8B72377BB9A0.quest_desc": [
+  "&6Just Dire Things&r is best at doing by machine what you do by hand: clicking, breaking, placing, picking up.",
+  "",
+  "It all grows from this wobbly green block. Clay, sugar, rotten flesh and a piece of dirt."
+ ],
+ "quest.218ED82A1A93C96B.title": "Ferricore",
+ "quest.218ED82A1A93C96B.quest_desc": [
+  "Set a &6block&r of iron against the goo and wait two minutes. It turns into a strange ore, dig that up and smelt it.",
+  "",
+  "Every side of the goo works at the same time. When it looks tired and grey, feed it sugar or rotten flesh."
+ ],
+ "quest.258635D18C20E858.title": "Simple Clicker",
+ "quest.258635D18C20E858.quest_desc": [
+  "Your mouse finger may retire. It clicks the block or the mob in front of it with whatever you put inside, left or right, as you like.",
+  "",
+  "Milk a cow, shake a jar, open a door every second. What a player can click, it can click, too. Only sieves want a real hand, or an &6Auto Sieve&r."
+ ],
+ "quest.2E867AEA4AE44E95.title": "Simple Block Breaker",
+ "quest.2E867AEA4AE44E95.quest_desc": [
+  "Put a tool inside and it digs the block in front, again and again. Fortune and silk touch on the tool count."
+ ],
+ "quest.276432B85827FACF.title": "Simple Block Placer",
+ "quest.276432B85827FACF.quest_desc": [
+  "The other half. Let the placer put iron blocks on a free spot beside the goo, and point the breaker at the same spot.",
+  "",
+  "The breaker must wait until the block has changed. In its screen set redstone to &6Pulse&r and give it one short signal every three minutes. Keep the goo fed, and your ferricore makes itself."
+ ],
+ "quest.4F7E4C7421B0FBBD.title": "Simple Coal Generator",
+ "quest.4F7E4C7421B0FBBD.quest_desc": [
+  "Burns coal for power. Goo also turns blocks of coal into a better coal that burns longer, and this generator loves it."
+ ],
+ "quest.62603ADC64182091.title": "Blank Upgrade",
+ "quest.62603ADC64182091.quest_desc": [
+  "Tools and armour of ferricore take upgrades. Two diamond axes on this one fell whole trees, two iron pickaxes take whole veins, and sugar with potatoes makes you run faster.",
+  "",
+  "Search for &b@justdirethings upgrade&r and choose."
+ ],
+ "quest.09B7A7969EB87CB6.title": "Ferricore Pickaxe",
+ "quest.09B7A7969EB87CB6.quest_desc": [
+  "Good on its own, but really made for upgrades. You put them on at a smithing table."
+ ],
+ "quest.308E9DF1F5BE3934.title": "Blazebloom Goo",
+ "quest.308E9DF1F5BE3934.quest_desc": [
+  "Blaze powder hides in sieved dust, and nether wart in sieved soul sand. For that sand, right-click a barrel of &6Witch Water&r with normal sand. Water turns into it when the barrel stands on mycelium.",
+  "",
+  "This goo does everything the green one does, and gold."
+ ],
+ "quest.3A364AC9C1D9E021.title": "Blazegold",
+ "quest.3A364AC9C1D9E021.quest_desc": [
+  "A block of gold against the orange goo, and the same two minutes.",
+  "",
+  "It feeds on nether wart or blaze powder. Do not give it sugar, it is above that now."
+ ],
+ "quest.516F162EB8334075.title": "Experience Holder",
+ "quest.516F162EB8334075.quest_desc": [
+  "A bank for your levels. High levels cost more and more experience, so save them here and take out just what the next enchantment wants."
+ ]
+}

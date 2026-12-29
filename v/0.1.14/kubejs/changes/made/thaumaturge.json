@@ -1,0 +1,16 @@
+{
+ "thaumaturge/recipe/arcane_workbench/seal_blank.json": {
+  "was": "54bf27dc9f6eb838",
+  "/ingredients/1": "#c:tallow"
+ },
+ "thaumaturge/recipe/candle_white.json": {
+  "was": "75c5269bfec11032",
+  "/key/T": "#c:tallow"
+ },
+ "thaumaturge/thaumaturge/blueprint/golem_press.json": {
+  "was": "0e9b8b6dd3788227",
+  "/keys/A/source/type": "tag",
+  "/keys/A/source/block": null,
+  "/keys/A/source/tag": "minecraft:anvil"
+ }
+}

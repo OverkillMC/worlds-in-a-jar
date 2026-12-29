@@ -1,0 +1,4 @@
+[entityBackpackAdditions]
+	#Ours. One monster in a hundred wears a backpack and may drop it. It keeps that, but no longer has up to strength IV and up to five times the health.
+	buffWithPotionEffects = false
+	buffHealth = false

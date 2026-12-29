@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#integrateddynamics:menril_logs",
+ "result": {
+  "id": "integrateddynamics:menril_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

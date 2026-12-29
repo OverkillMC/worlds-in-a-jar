@@ -1,0 +1,55 @@
+{
+ "railcraft/recipe/bushing_gear_bronze.json": {
+  "was": "dc9398ac4066227d",
+  "/pattern/0": "a a",
+  "/pattern/1": "a a"
+ },
+ "railcraft/recipe/golden_ticket.json": {
+  "was": "01f86802a6a96d11",
+  "/ingredients/2": "#c:nuggets/gold"
+ },
+ "railcraft/villager_trade/armorer/2/nickel_emerald.json": {
+  "was": "14c7a06b0ba37e14",
+  "/wants/id": "overkill_materials:nickel_ingot"
+ },
+ "railcraft/villager_trade/armorer/2/tin_emerald.json": {
+  "was": "4690dbad92153796",
+  "/wants/id": "overkill_materials:tin_ingot"
+ },
+ "railcraft/villager_trade/armorer/3/emerald_brass_gear.json": {
+  "was": "d780e0573c104f70",
+  "/gives/id": "overkill_materials:brass_gear"
+ },
+ "railcraft/villager_trade/armorer/3/emerald_brass_ingot.json": {
+  "was": "79e79f4d951be6f1",
+  "/gives/id": "overkill_materials:brass_ingot"
+ },
+ "railcraft/villager_trade/armorer/3/emerald_bronze_gear.json": {
+  "was": "6a4ae6020ad085c2",
+  "/gives/id": "overkill_materials:bronze_gear"
+ },
+ "railcraft/villager_trade/armorer/3/emerald_bronze_ingot.json": {
+  "was": "92d88aafaa030e1d",
+  "/gives/id": "overkill_materials:bronze_ingot"
+ },
+ "railcraft/villager_trade/armorer/3/emerald_invar_gear.json": {
+  "was": "b9e60757df97c8bf",
+  "/gives/id": "overkill_materials:invar_gear"
+ },
+ "railcraft/villager_trade/armorer/3/emerald_invar_ingot.json": {
+  "was": "1034cf3609e7e137",
+  "/gives/id": "overkill_materials:invar_ingot"
+ },
+ "railcraft/villager_trade/toolsmith/2/emerald_iron_steel_ingot.json": {
+  "was": "49031b344c733647",
+  "/gives/id": "overkill_materials:steel_ingot"
+ },
+ "railcraft/villager_trade/toolsmith/2/emerald_steel_ingot.json": {
+  "was": "7a00c4ad4814446f",
+  "/gives/id": "overkill_materials:steel_ingot"
+ },
+ "railcraft/villager_trade/toolsmith/3/emerald_steel_gear.json": {
+  "was": "569f9d1a90dbd5f2",
+  "/gives/id": "overkill_materials:steel_gear"
+ }
+}

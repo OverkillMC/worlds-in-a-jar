@@ -1,0 +1,83 @@
+{
+ "task.6FC8C217F8D80BE2.title": "Bring it on",
+ "quest.1F12D3940DE0D991.title": "How to Pick a Fight",
+ "quest.1F12D3940DE0D991.quest_desc": [
+  "Big monsters do not come to a quiet home, so you invite them. Craft a &6Gate Pearl&r, right-click the floor with it and they come in waves. Beat the last one before the time runs out and the loot is yours.",
+  "",
+  "Give them room: a hall of twenty by twenty, six high, away from everything you love, and stay close, because only who stands near the gate at the end has won. You lose nothing when you die, only the pearl."
+ ],
+ "quest.4A58196084F03B35.title": "Emerald Grove",
+ "quest.4A58196084F03B35.quest_desc": [
+  "The easy one: zombies and spiders, and it only costs flowers and an &6Eye of Ender&r.",
+  "",
+  "You win a farm. Six cows, six chickens, six sheep and six pigs walk out of the gate, so do not swing at the last thing that moves."
+ ],
+ "quest.60858BC79C508ACB.title": "Overworldian Nights",
+ "quest.60858BC79C508ACB.quest_desc": [
+  "Everything that ever went bump in the dark, four waves of it, with creepers and witches in between.",
+  "",
+  "Bones, gunpowder, string and glowstone come out by the stack, and ten chests worth of dungeon loot at the end."
+ ],
+ "quest.18EF02F04930A4E4.title": "Iron Automaton",
+ "quest.18EF02F04930A4E4.quest_desc": [
+  "Iron golems, and they are not on your side. They hit hard but walk slowly: keep moving, use a bow, or stand on something three blocks high.",
+  "",
+  "The prize is 48 blocks of iron."
+ ],
+ "quest.3AE4791215F4C4D8.title": "Hellish Fortress",
+ "quest.3AE4791215F4C4D8.quest_desc": [
+  "Blazes above you, &6Wither Skeletons&r in front of you, and the first wave has only thirty seconds. Drink fire resistance and bring a good sword.",
+  "",
+  "It gives rolls and rolls of their loot, so this is where the skulls come from. The last prize is a wither skeleton spawner."
+ ],
+ "quest.13660FA12E251358.title": "Something in the Air",
+ "quest.13660FA12E251358.quest_desc": [
+  "Eight pieces of chiseled tuff around an Eye of Ender. A &6Breeze&r jumps around you and throws your arrows back, so go close.",
+  "",
+  "Their rods make &6Wind Charges&r, and those throw you up to any ledge you like."
+ ],
+ "quest.0F749DF636892A5A.title": "The Wither",
+ "quest.0F749DF636892A5A.quest_desc": [
+  "Three skulls on a T of soul sand. It wakes up with an explosion, and then it flies and shoots at everything alive.",
+  "",
+  "Fight it in a tunnel deep in the rock, far from home, where it cannot fly away. Below half its health arrows stop working, so keep the sword ready. It leaves a &6Nether Star&r."
+ ],
+ "quest.70EA9530B1D702D8.title": "Boxes With Teeth",
+ "quest.70EA9530B1D702D8.quest_desc": [
+  "Purpur, an Eye of Ender and a bottle of dragon breath call the &6Shulkers&r. Their shots make you float, so fight under a low ceiling.",
+  "",
+  "Two shells and a chest are a &6Shulker Box&r, and you can carry it full."
+ ],
+ "quest.54B5596934A83AD3.title": "The First Frontier",
+ "quest.54B5596934A83AD3.quest_desc": [
+  "From here on it is &6Apotheosis&r: armoured monsters with powers of their own, and two &6Invaders&r in the last wave. You have three lives.",
+  "",
+  "[\"\", \"The pearl opens only while your \", {\"text\": \"world tier\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"5B2244D188D7C226\", \"page\": 0}}}, \" is Frontier. Iron armour is not enough. Come with enchanted diamond and rare gear, or watch and learn for a round.\"]"
+ ],
+ "quest.27D47334C8673212.title": "Gateway of Ascent",
+ "quest.27D47334C8673212.quest_desc": [
+  "Three invaders at the same time, wolves, a bear in armour and phantoms that drink your health. It opens in the tier &6Ascent&r.",
+  "",
+  "The gear in the prize is rare or better, and the crystal shards roll the next set for you."
+ ],
+ "quest.3DFE63B27E8DE54C.title": "Gateway of the Summit",
+ "quest.3DFE63B27E8DE54C.quest_desc": [
+  "Ghasts first, then somebody riding on them. The hall for this one wants to be bigger, forty blocks each way, and open upwards.",
+  "",
+  "Unlocking the tier takes a rare set and a dead Wither, so that one was not for nothing."
+ ],
+ "quest.4CA48A35E9A3CE26.title": "Pinnacle",
+ "quest.4CA48A35E9A3CE26.quest_desc": [
+  "The hardest gate there is. The best gear Apotheosis has waits behind it. Do not laugh at the rabbit.",
+  "",
+  "[\"\", \"Its pearl wants a \", {\"text\": \"Godforged Pearl\", \"color\": \"gold\"}, \", \", {\"text\": \"Gem Dust\", \"color\": \"gold\"}, \", two \", {\"text\": \"Sigils of Malice\", \"color\": \"gold\"}, \" from invaders, a \", {\"text\": \"Warden Tendril\", \"color\": \"gold\"}, \" and two \", {\"text\": \"Infused Breath\", \"color\": \"gold\"}, \". A possessed Warden always leaves a tendril; the dictionary of \", {\"text\": \"Occultism\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"5A53B5883F461BA8\", \"page\": 0}}}, \" can call him.\"]",
+  "",
+  "For the breath, set five &6Heart-Forged Seashelves&r, two &6Echoing Sculkshelves&r and a &6Melonshelf&r around the table. At level 80, on the tier &6Pinnacle&r, the bottom offer turns one dragon's breath into three. The tier opens once the dragon is dead and you wear five epic pieces."
+ ],
+ "quest.7F7311F695CF4AA3.title": "Wings at Night",
+ "quest.7F7311F695CF4AA3.quest_desc": [
+  "No phantom comes to a home without a sky. Eight feathers around an Eye of Ender call some, and the last wave always leaves four &6Phantom Membranes&r.",
+  "",
+  "Open the &6Phantom Gateway&r in a high hall and take a bow. A membrane mends an elytra, brews Slow Falling, and spirits like it too."
+ ]
+}

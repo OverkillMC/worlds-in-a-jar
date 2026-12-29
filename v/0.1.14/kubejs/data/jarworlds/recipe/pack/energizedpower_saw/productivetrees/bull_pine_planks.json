@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:bull_pine_logs",
+ "result": {
+  "id": "productivetrees:bull_pine_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

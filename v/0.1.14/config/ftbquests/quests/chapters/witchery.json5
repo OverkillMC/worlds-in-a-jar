@@ -1,0 +1,688 @@
+{
+ "id": "54995FFF090C3BE6",
+ "group": "080182E36F030B1C",
+ "order_index": 38,
+ "icon": {
+  "id": "witchery:witches_hat",
+  "count": 1
+ },
+ "filename": "witchery",
+ "default_quest_shape": "",
+ "default_hide_dependency_lines": false,
+ "quests": [
+  {
+   "id": "7556088C1FB30D9A",
+   "x": 0.0,
+   "y": 0.0,
+   "shape": "gear",
+   "size": 2.0,
+   "tasks": [
+    {
+     "id": "30FE5160EADF030B",
+     "type": "item",
+     "item": {
+      "id": "witchery:belladonna_seeds",
+      "count": 1
+     }
+    },
+    {
+     "id": "24977BB9983C7AF5",
+     "type": "item",
+     "item": {
+      "id": "witchery:mandrake_seeds",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "2128EB130F33C5B4",
+     "type": "item",
+     "item": {
+      "id": "minecraft:bone_meal",
+      "count": 1
+     },
+     "count": 16
+    },
+    {
+     "id": "4FEF307B7B5CFCE1",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "1ADDEEA1EECBEC71",
+   "x": 2.25,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "7556088C1FB30D9A"
+   ],
+   "tasks": [
+    {
+     "id": "3CC439F883BC46A1",
+     "type": "item",
+     "item": {
+      "id": "witchery:belladonna_flower",
+      "count": 1
+     }
+    },
+    {
+     "id": "6DB756A21B5F5EC6",
+     "type": "item",
+     "item": {
+      "id": "witchery:mandrake_root",
+      "count": 1
+     },
+     "count": 4
+    }
+   ],
+   "rewards": [
+    {
+     "id": "3656694CA9CC52FF",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "41A8D923349C43B3",
+   "x": 2.25,
+   "y": 2.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "7556088C1FB30D9A"
+   ],
+   "tags": [
+    "after_7556088c1fb30d9a"
+   ],
+   "tasks": [
+    {
+     "id": "2284CCB20BEEF5C7",
+     "type": "item",
+     "item": {
+      "id": "witchery:guidebook",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "68A35AE34B944AA7",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "13953714066D4713",
+   "x": 4.5,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "1ADDEEA1EECBEC71"
+   ],
+   "tags": [
+    "after_1addeea1eecbec71"
+   ],
+   "tasks": [
+    {
+     "id": "27B1881E5EE2D2E9",
+     "type": "item",
+     "item": {
+      "id": "witchery:copper_witches_oven",
+      "count": 1
+     }
+    },
+    {
+     "id": "56278C09D2C3B64E",
+     "type": "item",
+     "item": {
+      "id": "witchery:jar",
+      "count": 1
+     },
+     "count": 8
+    }
+   ],
+   "rewards": [
+    {
+     "id": "72A59E4725F45B36",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "766ED95EA0291EDE",
+   "x": 6.75,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "13953714066D4713"
+   ],
+   "tags": [
+    "after_13953714066d4713"
+   ],
+   "tasks": [
+    {
+     "id": "5995A5E3991BF644",
+     "type": "item",
+     "item": {
+      "id": "witchery:exhale_of_the_horned_one",
+      "count": 1
+     },
+     "count": 3
+    },
+    {
+     "id": "1A783489E9FE939A",
+     "type": "item",
+     "item": {
+      "id": "witchery:breath_of_the_goddess",
+      "count": 1
+     },
+     "count": 4
+    },
+    {
+     "id": "05FF16BC41DE4C28",
+     "type": "item",
+     "item": {
+      "id": "witchery:whiff_of_magic",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "55261D842FB90D71",
+     "type": "item",
+     "item": {
+      "id": "witchery:jar",
+      "count": 1
+     },
+     "count": 4
+    },
+    {
+     "id": "0A796F0252E79154",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "39740EE7F248605C",
+   "x": 6.75,
+   "y": 2.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "766ED95EA0291EDE"
+   ],
+   "tags": [
+    "after_766ed95ea0291ede"
+   ],
+   "tasks": [
+    {
+     "id": "062E40280962C0C7",
+     "type": "item",
+     "item": {
+      "id": "witchery:cauldron",
+      "count": 1
+     }
+    },
+    {
+     "id": "5A50C8DA9E8F4802",
+     "type": "item",
+     "item": {
+      "id": "witchery:mutandis",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "62C845AC261F0AEF",
+     "type": "item",
+     "item": {
+      "id": "minecraft:egg",
+      "count": 1
+     },
+     "count": 2
+    },
+    {
+     "id": "3376298F12CA5E1D",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "742F6D948DD9FEC4",
+   "x": 9.0,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "766ED95EA0291EDE"
+   ],
+   "tags": [
+    "after_766ed95ea0291ede"
+   ],
+   "tasks": [
+    {
+     "id": "5C7745C6B55339F4",
+     "type": "item",
+     "item": {
+      "id": "witchery:deepslate_altar_block",
+      "count": 1
+     },
+     "count": 6
+    }
+   ],
+   "rewards": [
+    {
+     "id": "2695ACF6497C25BE",
+     "type": "item",
+     "item": {
+      "id": "minecraft:oak_sapling",
+      "count": 1
+     },
+     "count": 8
+    },
+    {
+     "id": "17A9214B6BD09CB7",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "136A6A1BBF0D0016",
+   "x": 11.25,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "742F6D948DD9FEC4"
+   ],
+   "tags": [
+    "after_742f6d948dd9fec4"
+   ],
+   "tasks": [
+    {
+     "id": "0AB0BD30C7CF1DA8",
+     "type": "item",
+     "item": {
+      "id": "witchery:distillery",
+      "count": 1
+     }
+    },
+    {
+     "id": "467BC10BE6A8C5E8",
+     "type": "item",
+     "item": {
+      "id": "witchery:tear_of_the_goddess",
+      "count": 1
+     },
+     "count": 2
+    },
+    {
+     "id": "1E47299A520664EA",
+     "type": "item",
+     "item": {
+      "id": "witchery:gypsum",
+      "count": 1
+     },
+     "count": 2
+    }
+   ],
+   "rewards": [
+    {
+     "id": "6D5FBD40C23D5E67",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "24191E78497EFC60",
+   "x": 13.5,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "136A6A1BBF0D0016"
+   ],
+   "tags": [
+    "after_136a6a1bbf0d0016"
+   ],
+   "tasks": [
+    {
+     "id": "3241B8BE86C887B5",
+     "type": "item",
+     "item": {
+      "id": "witchery:ritual_chalk",
+      "count": 1
+     }
+    },
+    {
+     "id": "2E92F19FCDD91E9E",
+     "type": "item",
+     "item": {
+      "id": "witchery:golden_ritual_chalk",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7BF133B690BC164A",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "6C908EAD8BBACC09",
+   "x": 13.5,
+   "y": -2.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "136A6A1BBF0D0016"
+   ],
+   "tags": [
+    "after_136a6a1bbf0d0016"
+   ],
+   "tasks": [
+    {
+     "id": "1759043A15385CEF",
+     "type": "item",
+     "item": {
+      "id": "witchery:chalice",
+      "count": 1
+     }
+    },
+    {
+     "id": "5CE66A925299C4E0",
+     "type": "item",
+     "item": {
+      "id": "minecraft:skeleton_skull",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7C75A22864120EE5",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "2C3476DC5CC539F1",
+   "x": 15.75,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "24191E78497EFC60",
+    "6C908EAD8BBACC09"
+   ],
+   "tags": [
+    "after_6c908ead8bbacc09"
+   ],
+   "tasks": [
+    {
+     "id": "643AC8B30DF43642",
+     "type": "item",
+     "item": {
+      "id": "witchery:attuned_stone",
+      "count": 1,
+      "components": {
+       "witchery:attuned": true
+      }
+     },
+     "match_components": "fuzzy"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "5A0496AEB9C2AE15",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "15AC0DA1C98B52DB",
+   "x": 13.5,
+   "y": 2.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "136A6A1BBF0D0016"
+   ],
+   "tags": [
+    "after_136a6a1bbf0d0016"
+   ],
+   "tasks": [
+    {
+     "id": "183C4B40F846AA88",
+     "type": "item",
+     "item": {
+      "id": "witchery:refined_evil",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "66D1923865AAB913",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "055CFBCAD38EF911",
+   "x": 15.75,
+   "y": 2.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "24191E78497EFC60",
+    "15AC0DA1C98B52DB"
+   ],
+   "tags": [
+    "after_24191e78497efc60"
+   ],
+   "tasks": [
+    {
+     "id": "27BD9489374341B0",
+     "type": "item",
+     "item": {
+      "id": "witchery:drop_of_luck",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "2F5E27B1F4205D89",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "0ECDE1877CD31698",
+   "x": 15.75,
+   "y": 3.75,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "055CFBCAD38EF911"
+   ],
+   "tasks": [
+    {
+     "id": "4478F4AA610E1108",
+     "type": "item",
+     "item": {
+      "id": "witchery:death_protection_poppet",
+      "count": 1
+     }
+    },
+    {
+     "id": "54C21A8D366C0EF8",
+     "type": "item",
+     "item": {
+      "id": "witchery:taglock",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "4A80F658A824831C",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "178F23154F4A75F7",
+   "x": 18.0,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "2C3476DC5CC539F1",
+    "055CFBCAD38EF911",
+    "161ED6EFF3BA697A"
+   ],
+   "tags": [
+    "after_2c3476dc5cc539f1"
+   ],
+   "tasks": [
+    {
+     "id": "2906F28B7093902E",
+     "type": "item",
+     "item": {
+      "id": "witchery:redstone_soup",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "35BA63D6CE9E8201",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "7FBEE09968D54B61",
+   "x": 18.0,
+   "y": 2.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "178F23154F4A75F7"
+   ],
+   "icon": {
+    "id": "minecraft:enchanted_book",
+    "count": 1
+   },
+   "tags": [
+    "after_178f23154f4a75f7"
+   ],
+   "tasks": [
+    {
+     "id": "7109A38D2629467C",
+     "type": "checkmark"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "055B098082A9981C",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "30C7E5A2583117D3",
+   "x": 20.25,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "178F23154F4A75F7"
+   ],
+   "tasks": [
+    {
+     "id": "15C6A98823AB3091",
+     "type": "item",
+     "item": {
+      "id": "witchery:flying_ointment",
+      "count": 1
+     }
+    },
+    {
+     "id": "27DB1DAC4BF39904",
+     "type": "item",
+     "item": {
+      "id": "witchery:broom",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "31336200719CFD3F",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "61007B2960C25389",
+   "x": 22.5,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.75,
+   "dependencies": [
+    "30C7E5A2583117D3"
+   ],
+   "tasks": [
+    {
+     "id": "59D030DC97756E10",
+     "type": "item",
+     "item": {
+      "id": "witchery:broom",
+      "count": 1,
+      "components": {
+       "witchery:has_ointment": true
+      }
+     },
+     "match_components": "fuzzy"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "40B59685121C8C3C",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  }
+ ],
+ "quest_links": []
+}

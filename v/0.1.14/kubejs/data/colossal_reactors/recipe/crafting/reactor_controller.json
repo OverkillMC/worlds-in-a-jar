@@ -1,0 +1,18 @@
+{
+ "category": "misc",
+ "key": {
+  "A": "#c:ingots/tough_alloy",
+  "B": "#c:glass_blocks/colorless",
+  "C": "#c:dusts/redstone",
+  "V": "#c:ingots/vitrium"
+ },
+ "pattern": [
+  "AVA",
+  "BCB",
+  "AVA"
+ ],
+ "result": {
+  "id": "colossal_reactors:reactor_controller"
+ },
+ "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,372 @@
+{
+ "id": "0C3B6E94F6FB1EEB",
+ "group": "77721DC3CF235EF6",
+ "order_index": 28,
+ "icon": {
+  "id": "ftbic:macerator",
+  "count": 1
+ },
+ "filename": "ftbic",
+ "default_quest_shape": "",
+ "default_hide_dependency_lines": false,
+ "quests": [
+  {
+   "id": "5634C58DC59308B9",
+   "x": 0.0,
+   "y": 0.0,
+   "shape": "gear",
+   "size": 2.0,
+   "tasks": [
+    {
+     "id": "464A499531DB0100",
+     "type": "item",
+     "item": {
+      "id": "ftbic:lv_cable",
+      "count": 1
+     },
+     "count": 6
+    }
+   ],
+   "rewards": [
+    {
+     "id": "0A10ADC1C9639BBE",
+     "type": "item",
+     "item": {
+      "id": "ftbic:guide",
+      "count": 1
+     }
+    },
+    {
+     "id": "52F05233E265D8AB",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "7818101CBDD01319",
+   "x": 2.25,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "5634C58DC59308B9"
+   ],
+   "tags": [
+    "after_5634c58dc59308b9"
+   ],
+   "tasks": [
+    {
+     "id": "47CE8841BD9489BD",
+     "type": "item",
+     "item": {
+      "id": "ftbic:basic_generator",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7A5B870F11FD6B2A",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "1824911756126862",
+   "x": 2.25,
+   "y": 1.75,
+   "shape": "diamond",
+   "size": 1.0,
+   "dependencies": [
+    "7818101CBDD01319"
+   ],
+   "optional": true,
+   "tags": [
+    "after_7818101cbdd01319"
+   ],
+   "tasks": [
+    {
+     "id": "1F077CC03C96ABDC",
+     "type": "item",
+     "item": {
+      "id": "ftbic:lv_rectifier",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "23E5C877EAB3D5B6",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "5F5074CF4A87E1B9",
+   "x": 4.5,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "7818101CBDD01319"
+   ],
+   "tags": [
+    "after_7818101cbdd01319"
+   ],
+   "tasks": [
+    {
+     "id": "696F6440DF3ED6BB",
+     "type": "item",
+     "item": {
+      "id": "ftbic:macerator",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "0A9EF3AF1D9D264A",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "2ED6411F03F6B607",
+   "x": 6.75,
+   "y": -1.25,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "5F5074CF4A87E1B9"
+   ],
+   "tags": [
+    "after_5f5074cf4a87e1b9"
+   ],
+   "tasks": [
+    {
+     "id": "7B14D41250283DFC",
+     "type": "item",
+     "item": {
+      "id": "ftbic:extruder",
+      "count": 1
+     }
+    },
+    {
+     "id": "2368ACCB5BDC8EFB",
+     "type": "item",
+     "item": {
+      "id": "ftbic:copper_coil",
+      "count": 1
+     },
+     "count": 4
+    }
+   ],
+   "rewards": [
+    {
+     "id": "71827FD1C24F59C8",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "7A256D5AEE6BF773",
+   "x": 6.75,
+   "y": 1.25,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "5F5074CF4A87E1B9"
+   ],
+   "tags": [
+    "after_5f5074cf4a87e1b9"
+   ],
+   "tasks": [
+    {
+     "id": "5BF06AFA9E550C27",
+     "type": "item",
+     "item": {
+      "id": "ftbic:compressor",
+      "count": 1
+     }
+    },
+    {
+     "id": "0B414B0C54524C64",
+     "type": "item",
+     "item": {
+      "id": "ftbic:carbon_plate",
+      "count": 1
+     },
+     "count": 4
+    }
+   ],
+   "rewards": [
+    {
+     "id": "35505CC8316589F9",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "5A39AA90840C7A23",
+   "x": 9.0,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "2ED6411F03F6B607",
+    "7A256D5AEE6BF773"
+   ],
+   "tags": [
+    "after_2ed6411f03f6b607",
+    "after_7a256d5aee6bf773"
+   ],
+   "tasks": [
+    {
+     "id": "28AE35CACC2570A8",
+     "type": "item",
+     "item": {
+      "id": "ftbic:alloy_smelter",
+      "count": 1
+     }
+    },
+    {
+     "id": "11A71312E89D12AC",
+     "type": "item",
+     "item": {
+      "id": "ftbic:advanced_alloy",
+      "count": 1
+     },
+     "count": 4
+    }
+   ],
+   "rewards": [
+    {
+     "id": "72FBE5A4871036C4",
+     "type": "item",
+     "item": {
+      "id": "overkill_materials:aluminum_ingot",
+      "count": 1
+     },
+     "count": 2
+    },
+    {
+     "id": "4D2BEA321061E10D",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "23BD184AEBCF4937",
+   "x": 11.25,
+   "y": -1.25,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "5A39AA90840C7A23"
+   ],
+   "tags": [
+    "after_5a39aa90840c7a23"
+   ],
+   "tasks": [
+    {
+     "id": "6FFDD2AE25C66096",
+     "type": "item",
+     "item": {
+      "id": "ftbic:quarry",
+      "count": 1
+     }
+    },
+    {
+     "id": "6D7B1BACF6DDF6AF",
+     "type": "item",
+     "item": {
+      "id": "ftbic:landmark",
+      "count": 1
+     },
+     "count": 4
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7E0F68F3DB7D1FBE",
+     "type": "choice",
+     "exclude_from_claim_all": true,
+     "table_id": 4691830789885429266
+    },
+    {
+     "id": "0C30FA78B94C80F1",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "4D40F4843F99C435",
+   "x": 11.25,
+   "y": 1.25,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "5A39AA90840C7A23"
+   ],
+   "tags": [
+    "after_5a39aa90840c7a23"
+   ],
+   "tasks": [
+    {
+     "id": "4E0461AA456A018B",
+     "type": "item",
+     "item": {
+      "id": "ftbic:charge_pad",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "22442E541EFD88AA",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "766350483C719786",
+   "x": 13.5,
+   "y": 1.25,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "4D40F4843F99C435"
+   ],
+   "tags": [
+    "after_4d40f4843f99c435"
+   ],
+   "tasks": [
+    {
+     "id": "2AF2EE7B1F21FCB5",
+     "type": "item",
+     "item": {
+      "id": "ftbic:mechanical_elytra",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "3D9C51349BEAAD83",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  }
+ ],
+ "quest_links": []
+}

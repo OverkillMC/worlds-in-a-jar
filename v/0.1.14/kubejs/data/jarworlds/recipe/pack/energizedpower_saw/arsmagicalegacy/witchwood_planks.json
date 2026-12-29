@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#arsmagicalegacy:witchwood_logs",
+ "result": {
+  "id": "arsmagicalegacy:witchwood_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

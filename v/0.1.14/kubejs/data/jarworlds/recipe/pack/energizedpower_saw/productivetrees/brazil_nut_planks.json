@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:brazil_nut_logs",
+ "result": {
+  "id": "productivetrees:brazil_nut_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

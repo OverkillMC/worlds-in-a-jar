@@ -1,0 +1,14 @@
+{
+ "category": "misc",
+ "result": {
+  "id": "patchouli:guide_book",
+  "components": {
+   "patchouli:book": "occultcooking:guide"
+  }
+ },
+ "ingredients": [
+  "minecraft:book",
+  "minecraft:purple_wool"
+ ],
+ "type": "minecraft:crafting_shapeless"
+}

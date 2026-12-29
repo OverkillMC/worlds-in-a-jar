@@ -1,0 +1,26 @@
+{
+ "forcecraft/recipe/freezing/sandstone_from_red_sand.json": {
+  "was": "cf58e38e4304af36",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "forcecraft/recipe/freezing/sandstone_from_sand.json": {
+  "was": "5d296763c21fd473",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "forcecraft/recipe/grinding/blaze_powder_from_blaze_rod.json": {
+  "was": "cbed263b3979c55a",
+  "/result/count": 4
+ },
+ "forcecraft/recipe/super_bomb.json": {
+  "was": "d43487bcb99828c2",
+  "/key/O": "forcecraft:force_gem"
+ }
+}

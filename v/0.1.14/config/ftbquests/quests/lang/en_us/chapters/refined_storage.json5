@@ -1,0 +1,116 @@
+{
+ "quest.4028DCBE53ED1CC5.title": "Quartz Enriched Iron",
+ "quest.4028DCBE53ED1CC5.quest_desc": [
+  "One controller, a few disks, and your chests turn into a single window with a search box. &6Refined Storage&r is the easy one of the two big networks: no channels, nothing to plan.",
+  "",
+  "It all starts with quartz and three iron ingots. You need a lot of this, about 40 for the first network."
+ ],
+ "quest.57A14DCFE29C414C.title": "Silicon",
+ "quest.57A14DCFE29C414C.quest_desc": [
+  "Smelt quartz and you get &6Silicon&r, one for one. Around 15 pieces are enough to begin with.",
+  "",
+  "Leave the crystal jar in its shaker. Both networks of this pack live on quartz."
+ ],
+ "quest.5B680895E911053C.title": "Processor Binding",
+ "quest.5B680895E911053C.quest_desc": [
+  "Two string and a slimeball make eight &6Processor Bindings&r, the glue that holds every processor together.",
+  "",
+  "The slime jar and the monster jar give you both without a fight."
+ ],
+ "quest.4B8CCABEFFE7A511.title": "Basic Processor",
+ "quest.4B8CCABEFFE7A511.quest_desc": [
+  "Binding, silicon, redstone and an iron ingot make a raw processor. Smelt it and it works.",
+  "",
+  "The other two are built the same way, only with a dearer metal inside."
+ ],
+ "quest.7A26B4FBB4ACC113.title": "Improved Processor",
+ "quest.7A26B4FBB4ACC113.quest_desc": [
+  "The same thing with a gold ingot. The grid needs two of them, and so do most things that move items in or out."
+ ],
+ "quest.566DEA62B1527FB7.title": "Advanced Processor",
+ "quest.566DEA62B1527FB7.quest_desc": [
+  "The same thing once more, now with a diamond. The controller and the disk drive take one each, the crafting grid one more.",
+  "",
+  "So three diamonds stand between you and a tidy base."
+ ],
+ "quest.087D26417A8930CF.title": "Controller",
+ "quest.087D26417A8930CF.quest_desc": [
+  "The heart of the network. Give it power, and every block that touches it, or hangs on its cables, belongs to the network.",
+  "",
+  "One &6Controller&r is all you need. A second one is only a spare, it takes over when the first goes dark."
+ ],
+ "quest.0BFD4EAB17AA93F5.title": "Disk Drive",
+ "quest.0BFD4EAB17AA93F5.quest_desc": [
+  "A shelf for storage disks, eight of them. Put it right against the controller.",
+  "",
+  "It has a priority too: a network fills the drive with the highest number first."
+ ],
+ "quest.5DAA0919D50D0070.title": "Grid",
+ "quest.5DAA0919D50D0070.quest_desc": [
+  "The &6Grid&r is the window into your network. Everything you own in one list, with a search box.",
+  "",
+  "Shift-click puts items in, a click takes them out."
+ ],
+ "quest.53953887353D918C.title": "1k Storage Disk",
+ "quest.53953887353D918C.quest_desc": [
+  "This one holds 1,024 items and does not care which: all of one kind, or a thousand different things.",
+  "",
+  "Do not put single pickaxes and swords in there by the hundreds, and it lasts for quite a while."
+ ],
+ "quest.6B45A455C70275E9.title": "The New Workbench",
+ "quest.6B45A455C70275E9.quest_desc": [
+  "Turn the grid into a &6Crafting Grid&r and the whole network lies on your workbench. Press the plus in JEI and the recipe fills itself.",
+  "",
+  "Controller, drive with a disk, crafting grid: put them side by side, add power, and you are done. Now carry your chests over here and enjoy the emptiness."
+ ],
+ "quest.29C9F2C52E8D572B.title": "Cable",
+ "quest.29C9F2C52E8D572B.quest_desc": [
+  "Blocks do not have to touch. &6Cables&r join them over any distance, and it does not matter how you lay them.",
+  "",
+  "This one wants quartz enriched copper, the same recipe with copper."
+ ],
+ "quest.003CF67885A4D686.title": "External Storage",
+ "quest.003CF67885A4D686.quest_desc": [
+  "Point an &6External Storage&r at a chest, a drawer or the shelf with all your jars, and the network sees what is inside without moving it.",
+  "",
+  "Drawers for the masses, disks for everything else. That stays a good plan for the rest of the game."
+ ],
+ "quest.093DFC2E19E74CB2.title": "Importer",
+ "quest.093DFC2E19E74CB2.quest_desc": [
+  "An &6Importer&r pulls everything out of the block it looks at and puts it into the network. Set it on the output of a machine and you never empty that machine again."
+ ],
+ "quest.40A7FB29C1A95CB7.title": "Exporter",
+ "quest.40A7FB29C1A95CB7.quest_desc": [
+  "The other way round: an &6Exporter&r keeps pushing the items you choose into a block. Raw iron into the crusher, coal into the generator.",
+  "",
+  "With an importer behind the machine, the whole circle runs by itself."
+ ],
+ "quest.5741607AB1359945.title": "4k Storage Disk",
+ "quest.5741607AB1359945.quest_desc": [
+  "Three small storage parts make the next bigger one. You can put a new part right onto an old disk in the crafting grid, and nothing on the disk is lost."
+ ],
+ "quest.445CC855B0E27C62.title": "64k Storage Disk",
+ "quest.445CC855B0E27C62.quest_desc": [
+  "Twenty-seven of the smallest parts are hiding in this one, and it holds 64 times as much.",
+  "",
+  "Refined Storage has the cheapest big storage in the pack. Few things can fill this disk, but a full jar shelf certainly tries."
+ ],
+ "quest.58EDE788BC60ED67.title": "Pattern",
+ "quest.58EDE788BC60ED67.quest_desc": [
+  "A &6Pattern&r is a recipe on a card. Lay the recipe out in a &6Pattern Grid&r, press the button, and the card remembers it.",
+  "",
+  "Machine recipes work as well: you only write down what goes in and what comes out."
+ ],
+ "quest.1B592F84A46F36CC.title": "Autocrafter",
+ "quest.1B592F84A46F36CC.quest_desc": [
+  "Put patterns into an &6Autocrafter&r and the network crafts for you. Ask the grid for ten pistons, and it makes the parts first if it knows how.",
+  "",
+  "It crafts on its own. To use a machine, let the autocrafter face it and bring the result back with an importer."
+ ],
+ "quest.3CFBCA1F423CB24B.title": "Wireless Grid",
+ "quest.3CFBCA1F423CB24B.quest_desc": [
+  "Your storage in your pocket. Place a &6Wireless Transmitter&r on the network, then right-click the network with this grid to link the two.",
+  "",
+  "Charge it now and then. Range upgrades in the transmitter let you walk further away."
+ ]
+}

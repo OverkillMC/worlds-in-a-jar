@@ -1,0 +1,290 @@
+{
+ "id": "57D247C4864DD80D",
+ "group": "5DA37CD6A952EAD3",
+ "order_index": 4,
+ "icon": {
+  "id": "minecraft:compass",
+  "count": 1
+ },
+ "filename": "what_now",
+ "default_quest_shape": "",
+ "default_hide_dependency_lines": false,
+ "quests": [
+  {
+   "id": "190D3DEAC0A1F86E",
+   "x": 0.0,
+   "y": 0.0,
+   "shape": "gear",
+   "size": 2.25,
+   "icon": {
+    "id": "jarworlds:jar_shelf_controller",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "id": "4DF5D08987D6192D",
+     "type": "checkmark"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "634B00C5D7D2CE0E",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "4527C3CAE58A24A1",
+   "x": 0.0,
+   "y": -3.8,
+   "shape": "hexagon",
+   "size": 1.75,
+   "dependencies": [
+    "190D3DEAC0A1F86E"
+   ],
+   "tasks": [
+    {
+     "id": "18A5E6438C5D9968",
+     "type": "item",
+     "item": {
+      "id": "ftbfiltersystem:smart_filter",
+      "count": 1,
+      "components": {
+       "ftbfiltersystem:filter": "or(item(ae2:item_storage_cell_256k)item(refinedstorage:64k_storage_block))"
+      }
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7B7FC83C6BC3D9FA",
+     "type": "choice",
+     "exclude_from_claim_all": true,
+     "table_id": 4063312245551893210
+    },
+    {
+     "id": "7B7EB802DD446570",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "1ECCBA631BB1BE36",
+   "x": 2.97,
+   "y": -2.37,
+   "shape": "hexagon",
+   "size": 1.75,
+   "dependencies": [
+    "190D3DEAC0A1F86E"
+   ],
+   "tasks": [
+    {
+     "id": "20CB632D80E621E9",
+     "type": "item",
+     "item": {
+      "id": "colossal_reactors:reactor_controller",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "49DA1D426E2E6800",
+     "type": "choice",
+     "exclude_from_claim_all": true,
+     "table_id": 4691830789885429266
+    },
+    {
+     "id": "189D5755AF137511",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "07FFF15F7A7A0910",
+   "x": 3.7,
+   "y": 0.85,
+   "shape": "hexagon",
+   "size": 1.75,
+   "dependencies": [
+    "190D3DEAC0A1F86E"
+   ],
+   "tasks": [
+    {
+     "id": "2A175D0CD5D2DF85",
+     "type": "item",
+     "item": {
+      "id": "oritech:exo_chestplate",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "2B1BA40564FA52D5",
+     "type": "choice",
+     "exclude_from_claim_all": true,
+     "table_id": 115361009050126549
+    },
+    {
+     "id": "51FB4FC04333BA63",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "38348C18A959210D",
+   "x": -1.65,
+   "y": 3.42,
+   "shape": "hexagon",
+   "size": 1.75,
+   "dependencies": [
+    "190D3DEAC0A1F86E"
+   ],
+   "tasks": [
+    {
+     "id": "613315BBD260C5EB",
+     "type": "item",
+     "item": {
+      "id": "mysticalagriculture:supremium_chestplate",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "572792F3FE7ED524",
+     "type": "choice",
+     "exclude_from_claim_all": true,
+     "table_id": 1319187499834695748
+    },
+    {
+     "id": "6ABC2873972FE638",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "48DF51EBA0CDE50F",
+   "x": -3.7,
+   "y": 0.85,
+   "shape": "hexagon",
+   "size": 1.75,
+   "dependencies": [
+    "190D3DEAC0A1F86E"
+   ],
+   "icon": {
+    "id": "minecraft:dragon_head",
+    "count": 1
+   },
+   "tags": [
+    "after_190d3deac0a1f86e"
+   ],
+   "tasks": [
+    {
+     "id": "7543FE73FA32189E",
+     "type": "kill",
+     "entity": "minecraft:ender_dragon",
+     "value": 1
+    }
+   ],
+   "rewards": [
+    {
+     "id": "414AD42D4E520F0E",
+     "type": "choice",
+     "exclude_from_claim_all": true,
+     "table_id": 1319187499834695748
+    },
+    {
+     "id": "1AB6C8C9C0DF91FF",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "1613975E5FEE41E9",
+   "x": -2.97,
+   "y": -2.37,
+   "shape": "hexagon",
+   "size": 1.75,
+   "dependencies": [
+    "190D3DEAC0A1F86E"
+   ],
+   "tasks": [
+    {
+     "id": "3C5D371E79846FFE",
+     "type": "item",
+     "item": {
+      "id": "buildinggadgets2:gadget_copy_paste",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "28F7B816BB6CDF93",
+     "type": "item",
+     "item": {
+      "id": "minecraft:glowstone",
+      "count": 1
+     },
+     "count": 4
+    },
+    {
+     "id": "6A71E1151F3666CB",
+     "type": "item",
+     "item": {
+      "id": "minecraft:quartz_block",
+      "count": 1
+     },
+     "count": 4
+    },
+    {
+     "id": "20BD786A0A011B0D",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "2B8E116405AC62AE",
+   "x": 1.65,
+   "y": 3.42,
+   "shape": "hexagon",
+   "size": 1.75,
+   "dependencies": [
+    "190D3DEAC0A1F86E"
+   ],
+   "tasks": [
+    {
+     "id": "30000C05B1D1B234",
+     "type": "item",
+     "item": {
+      "id": "theurgy:alchemical_niter_metals_precious",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "320A86FE1BC49C0E",
+     "type": "choice",
+     "exclude_from_claim_all": true,
+     "table_id": 115361009050126549
+    },
+    {
+     "id": "79AE6EAD391EBA05",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  }
+ ],
+ "quest_links": []
+}

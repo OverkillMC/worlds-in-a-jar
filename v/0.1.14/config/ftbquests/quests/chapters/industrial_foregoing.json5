@@ -1,0 +1,536 @@
+{
+ "id": "13B7B577AB2FE4D2",
+ "group": "20B8A79726F1A05D",
+ "order_index": 33,
+ "icon": {
+  "id": "industrialforegoing:plant_gatherer",
+  "count": 1
+ },
+ "filename": "industrial_foregoing",
+ "default_quest_shape": "",
+ "default_hide_dependency_lines": false,
+ "quests": [
+  {
+   "id": "20CBE046F23BFC03",
+   "x": 0.0,
+   "y": 0.0,
+   "shape": "gear",
+   "size": 2.0,
+   "dependencies": [
+    "5B4537BD2D2265D0"
+   ],
+   "tasks": [
+    {
+     "id": "7BE0D43A134EEFBF",
+     "type": "item",
+     "item": {
+      "id": "industrialforegoing:machine_frame_pity",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "3FB20EBA42D43130",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "7C49A5A9F93AD0B6",
+   "x": 2.25,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "20CBE046F23BFC03"
+   ],
+   "tasks": [
+    {
+     "id": "41112A6C13115C05",
+     "type": "item",
+     "item": {
+      "id": "industrialforegoing:fluid_extractor",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "0214C8F69591E211",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "52181456724986A0",
+   "x": 4.5,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "7C49A5A9F93AD0B6"
+   ],
+   "tags": [
+    "after_7c49a5a9f93ad0b6"
+   ],
+   "tasks": [
+    {
+     "id": "696493110E190879",
+     "type": "item",
+     "item": {
+      "id": "industrialforegoing:latex_processing_unit",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "6475DF685B98CA5C",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "61C79551F3451D3D",
+   "x": 6.75,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "52181456724986A0"
+   ],
+   "tags": [
+    "after_52181456724986a0"
+   ],
+   "tasks": [
+    {
+     "id": "44FFF683CEEC0945",
+     "type": "item",
+     "item": {
+      "id": "ftbfiltersystem:smart_filter",
+      "count": 1,
+      "components": {
+       "ftbfiltersystem:filter": "or(item(industrialforegoing:plastic)item(oritech:plastic_sheet))"
+      }
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "2B9E3AC937A39E29",
+     "type": "item",
+     "item": {
+      "id": "industrialforegoing:machine_frame_pity",
+      "count": 1
+     }
+    },
+    {
+     "id": "27A65A64FDCBDBF8",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "648C543AEAF680FC",
+   "x": 9.0,
+   "y": -2.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "61C79551F3451D3D"
+   ],
+   "tasks": [
+    {
+     "id": "347CD3FC137875B6",
+     "type": "item",
+     "item": {
+      "id": "industrialforegoing:plant_sower",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "5F29F553CE34E429",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "533E104C83730F54",
+   "x": 11.25,
+   "y": -2.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "648C543AEAF680FC"
+   ],
+   "tags": [
+    "after_648c543aeaf680fc"
+   ],
+   "tasks": [
+    {
+     "id": "0851F8B087A1280D",
+     "type": "item",
+     "item": {
+      "id": "industrialforegoing:plant_gatherer",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "3127B8683EE173DF",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "58E8AFF7F2C39C56",
+   "x": 13.5,
+   "y": -2.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "533E104C83730F54",
+    "0BAFE738BF427708"
+   ],
+   "tags": [
+    "after_533e104c83730f54"
+   ],
+   "tasks": [
+    {
+     "id": "4DB6E3D01439855C",
+     "type": "item",
+     "item": {
+      "id": "industrialforegoing:bioreactor",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "327D34FE6D405324",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "34A9A81FD115C7B4",
+   "x": 15.75,
+   "y": -2.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "58E8AFF7F2C39C56"
+   ],
+   "tags": [
+    "after_58e8aff7f2c39c56"
+   ],
+   "tasks": [
+    {
+     "id": "40F7D582339DF81F",
+     "type": "item",
+     "item": {
+      "id": "industrialforegoing:biofuel_generator",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "0F74DFA80904182E",
+     "type": "item",
+     "item": {
+      "id": "minecraft:pumpkin_seeds",
+      "count": 1
+     },
+     "count": 4
+    },
+    {
+     "id": "48A27E13F81234DE",
+     "type": "item",
+     "item": {
+      "id": "minecraft:melon_seeds",
+      "count": 1
+     },
+     "count": 4
+    },
+    {
+     "id": "7E220942D881154D",
+     "type": "item",
+     "item": {
+      "id": "minecraft:beetroot_seeds",
+      "count": 1
+     },
+     "count": 4
+    },
+    {
+     "id": "7D9E4EF0823B615D",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "7D52A4C464386A10",
+   "x": 9.0,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "61C79551F3451D3D",
+    "0BAFE738BF427708"
+   ],
+   "tasks": [
+    {
+     "id": "2474C7B7EC2A794E",
+     "type": "item",
+     "item": {
+      "id": "industrialforegoing:dissolution_chamber",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "3F355EA3E8B7470D",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "5D9BFFB6F37E8FB6",
+   "x": 11.25,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "7D52A4C464386A10"
+   ],
+   "tasks": [
+    {
+     "id": "0B87073A6C2E058A",
+     "type": "item",
+     "item": {
+      "id": "industrialforegoing:machine_frame_simple",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "32E0464AC3701B23",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "0625F5B31CB8AF79",
+   "x": 13.5,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "5D9BFFB6F37E8FB6"
+   ],
+   "tags": [
+    "after_5d9bffb6f37e8fb6"
+   ],
+   "tasks": [
+    {
+     "id": "2FB8A0A94FB82FE7",
+     "type": "item",
+     "item": {
+      "id": "industrialforegoing:mob_slaughter_factory",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "1B6E428417899FC5",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "514F4F728C626662",
+   "x": 15.75,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "0625F5B31CB8AF79"
+   ],
+   "tasks": [
+    {
+     "id": "337A079FEC2EF0AE",
+     "type": "item",
+     "item": {
+      "id": "industrialforegoing:machine_frame_advanced",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "5EBFBD36EB87871A",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "7960DD76ED31A4AE",
+   "x": 18.0,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "514F4F728C626662"
+   ],
+   "tasks": [
+    {
+     "id": "41DF475609EFD5B9",
+     "type": "item",
+     "item": {
+      "id": "industrialforegoing:mob_crusher",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "25806205BD845D25",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "4D3EB2C07755010C",
+   "x": 9.0,
+   "y": 2.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "61C79551F3451D3D"
+   ],
+   "tasks": [
+    {
+     "id": "2FE5DD3590F40AEB",
+     "type": "item",
+     "item": {
+      "id": "industrialforegoing:animal_rancher",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7CF570EA9AB1145C",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "30BC3689F248C126",
+   "x": 11.25,
+   "y": 2.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "4D3EB2C07755010C"
+   ],
+   "tags": [
+    "after_4d3eb2c07755010c"
+   ],
+   "tasks": [
+    {
+     "id": "56E7E8C5CE432B54",
+     "type": "item",
+     "item": {
+      "id": "industrialforegoing:sewer",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "0D1858B1C9C43724",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "607BBB5070F3F556",
+   "x": 13.5,
+   "y": 2.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "30BC3689F248C126"
+   ],
+   "tasks": [
+    {
+     "id": "572ED256DF6B9C32",
+     "type": "item",
+     "item": {
+      "id": "industrialforegoing:fertilizer",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "129D07EA8257A931",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "7DEB4DD4EFCC9114",
+   "x": 15.75,
+   "y": 2.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "607BBB5070F3F556",
+    "5D9BFFB6F37E8FB6"
+   ],
+   "tasks": [
+    {
+     "id": "47ECC82362C2CFDC",
+     "type": "item",
+     "item": {
+      "id": "industrialforegoing:hydroponic_bed",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7F782F052189E891",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  }
+ ],
+ "quest_links": []
+}

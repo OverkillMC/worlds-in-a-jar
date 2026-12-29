@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "RBR",
+  "BCB",
+  "RBR"
+ ],
+ "key": {
+  "R": "minecraft:breeze_rod",
+  "B": "minecraft:blaze_rod",
+  "C": "forbidden_arcanus:arcane_crystal_block"
+ },
+ "result": {
+  "id": "forbidden_arcanus:elementarium",
+  "count": 1
+ }
+}

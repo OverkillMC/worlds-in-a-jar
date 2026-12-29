@@ -1,0 +1,98 @@
+{
+ "irons_jewelry/villager_trade/jeweler/apprentice/buy/garnet_emerald.json": {
+  "was": "e4b8c549c206d448",
+  "/wants/id": "silentgems:garnet"
+ },
+ "irons_jewelry/villager_trade/jeweler/apprentice/buy/moonstone_emerald.json": {
+  "was": "30eaba407f76547e",
+  "/wants/id": "arsmagicalegacy:moonstone"
+ },
+ "irons_jewelry/villager_trade/jeweler/apprentice/buy/peridot_emerald.json": {
+  "was": "646bbba2d3bbdcbe",
+  "/wants/id": "silentgems:peridot"
+ },
+ "irons_jewelry/villager_trade/jeweler/apprentice/buy/ruby_emerald.json": {
+  "was": "9b1e3842db6dec58",
+  "/wants/id": "silentgems:ruby"
+ },
+ "irons_jewelry/villager_trade/jeweler/apprentice/buy/sapphire_emerald.json": {
+  "was": "1b44b4063110436c",
+  "/wants/id": "silentgems:sapphire"
+ },
+ "irons_jewelry/villager_trade/jeweler/apprentice/buy/topaz_emerald.json": {
+  "was": "03035b50a7fc6497",
+  "/wants/id": "silentgems:topaz"
+ },
+ "irons_jewelry/villager_trade/jeweler/apprentice/sell/emerald_garnet.json": {
+  "was": "4b3d346841002439",
+  "/gives/id": "silentgems:garnet"
+ },
+ "irons_jewelry/villager_trade/jeweler/apprentice/sell/emerald_moonstone.json": {
+  "was": "1f935b64796d0520",
+  "/gives/id": "arsmagicalegacy:moonstone"
+ },
+ "irons_jewelry/villager_trade/jeweler/apprentice/sell/emerald_peridot.json": {
+  "was": "2775d5e231fffd5c",
+  "/gives/id": "silentgems:peridot"
+ },
+ "irons_jewelry/villager_trade/jeweler/apprentice/sell/emerald_ruby.json": {
+  "was": "7d3bbf606e5dd71c",
+  "/gives/id": "silentgems:ruby"
+ },
+ "irons_jewelry/villager_trade/jeweler/apprentice/sell/emerald_sapphire.json": {
+  "was": "1293a3f19e02fdf6",
+  "/gives/id": "silentgems:sapphire"
+ },
+ "irons_jewelry/villager_trade/jeweler/apprentice/sell/emerald_topaz.json": {
+  "was": "25abfe43ee51b150",
+  "/gives/id": "silentgems:topaz"
+ },
+ "irons_jewelry/villager_trade/jeweler/expert/sell/emerald_garnet.json": {
+  "was": "858d6b5eda180cfb",
+  "/gives/id": "silentgems:garnet"
+ },
+ "irons_jewelry/villager_trade/jeweler/expert/sell/emerald_moonstone.json": {
+  "was": "393000b952bfbc37",
+  "/gives/id": "arsmagicalegacy:moonstone"
+ },
+ "irons_jewelry/villager_trade/jeweler/expert/sell/emerald_peridot.json": {
+  "was": "5038328c3bfb70ed",
+  "/gives/id": "silentgems:peridot"
+ },
+ "irons_jewelry/villager_trade/jeweler/expert/sell/emerald_ruby.json": {
+  "was": "506126aef43510f1",
+  "/gives/id": "silentgems:ruby"
+ },
+ "irons_jewelry/villager_trade/jeweler/expert/sell/emerald_sapphire.json": {
+  "was": "c1200fbe696128d0",
+  "/gives/id": "silentgems:sapphire"
+ },
+ "irons_jewelry/villager_trade/jeweler/expert/sell/emerald_topaz.json": {
+  "was": "f6d39926fcd07342",
+  "/gives/id": "silentgems:topaz"
+ },
+ "irons_jewelry/villager_trade/jeweler/wandering/sell/emerald_garnet.json": {
+  "was": "a13510671a6dfa0f",
+  "/gives/id": "silentgems:garnet"
+ },
+ "irons_jewelry/villager_trade/jeweler/wandering/sell/emerald_moonstone.json": {
+  "was": "15bb17e914869621",
+  "/gives/id": "arsmagicalegacy:moonstone"
+ },
+ "irons_jewelry/villager_trade/jeweler/wandering/sell/emerald_peridot.json": {
+  "was": "b8f3824ec2f9f983",
+  "/gives/id": "silentgems:peridot"
+ },
+ "irons_jewelry/villager_trade/jeweler/wandering/sell/emerald_ruby.json": {
+  "was": "8a3b9341cb7e97f9",
+  "/gives/id": "silentgems:ruby"
+ },
+ "irons_jewelry/villager_trade/jeweler/wandering/sell/emerald_sapphire.json": {
+  "was": "9198b8ebe57f17f3",
+  "/gives/id": "silentgems:sapphire"
+ },
+ "irons_jewelry/villager_trade/jeweler/wandering/sell/emerald_topaz.json": {
+  "was": "2c8a70a49f657ec8",
+  "/gives/id": "silentgems:topaz"
+ }
+}

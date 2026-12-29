@@ -1,0 +1,97 @@
+{
+ "quest.07A48527A243C615.title": "Block of Vitrium",
+ "quest.07A48527A243C615.quest_desc": [
+  "The shelf wants four of these, so 36 ingots, and every rack takes four more ingots. Look at the recipe before you start.",
+  "",
+  "One jar shaker with power makes about five raw vitrium a minute. Two shakers and a crusher are a lot quicker."
+ ],
+ "quest.026B383C3142F9BF.title": "Jar Rack",
+ "quest.026B383C3142F9BF.quest_desc": [
+  "A &6Jar Rack&r holds four jars. Right-click a place with a jar to put it in, and with an empty hand to take it out.",
+  "",
+  "Racks only need to touch each other, so build them as a wall, a tower or a ring around your door. One controller runs eight of them."
+ ],
+ "quest.4F107F3771DB2A6B.title": "All of Them at Once",
+ "quest.4F107F3771DB2A6B.quest_desc": [
+  "Two Gale Charms are in there, and their wind shakes every jar on the racks at once. Up to 32 worlds run together, and each one is twice as fast as in a powered shaker.",
+  "",
+  "The heart of it is one piece of &6Vitrium Ore Concentrate&r. Send a raw vitrium through the crusher, the washer and the Gale Separator.",
+  "",
+  "A jar costs 20 to 80 FE per tick here, so a full wall is a serious bill. Start with the worlds you miss the most."
+ ],
+ "task.46A574C123522C15.title": "Good to know",
+ "quest.7EE51142ED96517C.title": "Keep in Stock",
+ "quest.7EE51142ED96517C.quest_desc": [
+  "The controller stores what it makes. Every item has its own number to keep in stock, and at that number the shelf stops making it and stops paying power for it.",
+  "",
+  "Click a number to type your own, or shift-click plus or minus to change all of them."
+ ],
+ "task.264EDC842253A336.title": "Good to know",
+ "quest.678A5C372CB1C364.title": "Out of the Shelf",
+ "quest.678A5C372CB1C364.quest_desc": [
+  "Turn on &6Auto-eject&r and the shelf pushes everything into chests, drawers and pipes next to the controller.",
+  "",
+  "Even better, let a storage network look into it. A Storage Bus from AE2 or an External Storage from Refined Storage sees the whole stock."
+ ],
+ "task.287084F874B3D2EB.title": "Show me",
+ "quest.37A84BC0FFA22E0F.title": "What Now?",
+ "quest.37A84BC0FFA22E0F.quest_desc": [
+  "This was the last thing somebody had to tell you. From here you choose.",
+  "",
+  "[\"\", {\"text\": \"What Now?\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"190D3DEAC0A1F86E\", \"page\": 0}}}, \" shows seven directions with one big goal each: storage, power, machines, magic, farming, fights and building. You can walk several at once, and nothing runs away.\"]"
+ ],
+ "quest.797BAB82E780E891.title": "A Faster Shelf",
+ "quest.797BAB82E780E891.quest_desc": [
+  "The controller has room for one speed and one efficiency upgrade. A vitrium speed upgrade makes all 32 worlds twice as fast with a single card.",
+  "",
+  "No other place in your base gives you this much for four plates."
+ ],
+ "quest.07587895DD67E3B7.title": "Stratite Jar",
+ "quest.07587895DD67E3B7.quest_desc": [
+  "Six vitrium ingots and two diamonds around a dim spark. This world only wakes up on a shelf, it is far too heavy for a shaker.",
+  "",
+  "Every fourth harvest gives a piece of &6Raw Stratite&r, with deepslate and sometimes obsidian. Send the ore through your machines, it deserves it."
+ ],
+ "quest.2811D3681B1656C1.title": "Stratite Ingot",
+ "quest.2811D3681B1656C1.quest_desc": [
+  "Dark, heavy and worth the wait. &6Stratite&r is what the big versions of many machines are made of.",
+  "",
+  "[\"\", \"Point at the ingot and press \", {\"keybind\": \"key.jei.showUses\", \"color\": \"aqua\"}, \". That list is your shopping list for the next days.\"]"
+ ],
+ "quest.313288FB4CCD49A1.title": "Six From One",
+ "quest.313288FB4CCD49A1.quest_desc": [
+  "The last machine of the ore line, with the weight of a whole world in it. The &6Pressure Press&r squeezes four pieces of concentrate into six &6Ore Pellets&r.",
+  "",
+  "It also presses one ingot into one plate, while a crafting table wastes a third of it. It eats 400 FE per tick, so bring a proper generator."
+ ],
+ "quest.45ABBD996FA0E9BA.title": "Stratite Speed Upgrade",
+ "quest.45ABBD996FA0E9BA.quest_desc": [
+  "Four times as fast instead of twice, in the same slot. Put the first one into the shelf controller and watch the numbers.",
+  "",
+  "Then watch your power. The next upgrade you want is probably a generator."
+ ],
+ "quest.24D518DA7FCB5A63.title": "Stratite Maw Grinder",
+ "quest.24D518DA7FCB5A63.quest_desc": [
+  "About a thousand &6Grit&r a second. It swallows a chest of soil faster than you can fill the next one.",
+  "",
+  "At that speed it wants about 4,000 FE a tick. Turn it on when your power can take it."
+ ],
+ "quest.3436D06A6E2990AD.title": "Nether Jar",
+ "quest.3436D06A6E2990AD.quest_desc": [
+  "[\"\", \"Two blaze rods and six netherrack around a dim spark. The first blazes you have to beat yourself, out of a \", {\"text\": \"Blaze Gateway\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"13266ACE1AD68B6E\", \"page\": 0}}}, \".\"]",
+  "",
+  "After that, Kettle Nether brings you netherrack, quartz, soul sand and nether wart without a single fireball."
+ ],
+ "quest.3D460F3C807F1800.title": "End Jar",
+ "quest.3D460F3C807F1800.quest_desc": [
+  "Four end stone and four vitrium around a dim spark. For the first stone, fill a &6Stone Barrel&r with lava and right-click it with glowstone dust.",
+  "",
+  "Thumbnail End gives two end stone every harvest, and &6Chorus Fruit&r now and then. The dragon is not included."
+ ],
+ "quest.4C965083A6FE93F4.title": "The Other Portal",
+ "quest.4C965083A6FE93F4.quest_desc": [
+  "Twelve &6End Portal Frames&r in a ring around three by three empty blocks, each with an &6Eye of Ender&r on top. Place them while you stand inside the ring.",
+  "",
+  "[\"\", \"All together that is 36 eyes, 72 end stone and 12 obsidian. The \", {\"text\": \"End Jar\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"3D460F3C807F1800\", \"page\": 0}}}, \" brings the stone, a good \", {\"text\": \"dark room\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"306FE07A7A254E3A\", \"page\": 0}}}, \" brings the pearls. Wear the best armour you have and pack arrows and slow falling, somebody big lives there.\"]"
+ ]
+}

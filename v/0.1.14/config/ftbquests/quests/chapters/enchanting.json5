@@ -1,0 +1,364 @@
+{
+ "id": "55E6B30C423FC554",
+ "group": "080182E36F030B1C",
+ "order_index": 42,
+ "icon": {
+  "id": "apothic_enchanting:infused_hellshelf",
+  "count": 1
+ },
+ "filename": "enchanting",
+ "default_quest_shape": "",
+ "default_hide_dependency_lines": false,
+ "quests": [
+  {
+   "id": "74B14EDA95F49468",
+   "x": 0.0,
+   "y": 0.0,
+   "shape": "gear",
+   "size": 2.0,
+   "icon": {
+    "id": "minecraft:enchanted_book",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "id": "4EEFC9D6F5C0FEBE",
+     "type": "advancement",
+     "advancement": "apothic_enchanting:30ench",
+     "criterion": ""
+    }
+   ],
+   "rewards": [
+    {
+     "id": "22527722CF41BA5B",
+     "type": "item",
+     "item": {
+      "id": "minecraft:lapis_lazuli",
+      "count": 1
+     },
+     "count": 16
+    },
+    {
+     "id": "338D98B51F94F843",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "31A334768F3B4B3D",
+   "x": 2.25,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "74B14EDA95F49468",
+    "13266ACE1AD68B6E"
+   ],
+   "tags": [
+    "after_74b14eda95f49468"
+   ],
+   "tasks": [
+    {
+     "id": "10B10206DBF8B8A4",
+     "type": "item",
+     "item": {
+      "id": "apothic_enchanting:hellshelf",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "138FF166648D8558",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "3DB6DD2EA242DD9D",
+   "x": 2.25,
+   "y": -1.75,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "74B14EDA95F49468"
+   ],
+   "tags": [
+    "after_74b14eda95f49468"
+   ],
+   "tasks": [
+    {
+     "id": "2A2449D4BA69430F",
+     "type": "item",
+     "item": {
+      "id": "apothic_enchanting:seashelf",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "6EF62E3D2578EECD",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "6A38566277747983",
+   "x": 2.25,
+   "y": 1.75,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "74B14EDA95F49468"
+   ],
+   "tags": [
+    "after_74b14eda95f49468"
+   ],
+   "tasks": [
+    {
+     "id": "7DB0AE78F653F6F6",
+     "type": "item",
+     "item": {
+      "id": "apothic_enchanting:scrap_tome",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "1FFB614F1A204B35",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "32242CC1A664EC08",
+   "x": 4.5,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "31A334768F3B4B3D"
+   ],
+   "tasks": [
+    {
+     "id": "2FB04A41EC0DA479",
+     "type": "item",
+     "item": {
+      "id": "apothic_enchanting:infused_hellshelf",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "527B0F09FDA78847",
+     "type": "item",
+     "item": {
+      "id": "minecraft:experience_bottle",
+      "count": 1
+     },
+     "count": 8
+    },
+    {
+     "id": "791DA34BB038F249",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "162F5B493E224FFB",
+   "x": 6.75,
+   "y": -1.75,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "32242CC1A664EC08"
+   ],
+   "tags": [
+    "after_32242cc1a664ec08"
+   ],
+   "tasks": [
+    {
+     "id": "5B38917FC37CD6D9",
+     "type": "item",
+     "item": {
+      "id": "apothic_enchanting:library",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "0C75BEE00E000FBB",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "20C5170C84F368DA",
+   "x": 6.75,
+   "y": -3.25,
+   "shape": "diamond",
+   "size": 1.0,
+   "dependencies": [
+    "32242CC1A664EC08"
+   ],
+   "optional": true,
+   "tasks": [
+    {
+     "id": "63CD6BBA692EF42F",
+     "type": "item",
+     "item": {
+      "id": "apothic_enchanting:sightshelf",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7FC2BFCC8746962F",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "48CE6AB811B1A289",
+   "x": 6.75,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "32242CC1A664EC08"
+   ],
+   "tasks": [
+    {
+     "id": "0855C1066CD297E3",
+     "type": "item",
+     "item": {
+      "id": "apothic_enchanting:blazing_hellshelf",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7DE83D8ED6047A02",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "357B430A6C9775E9",
+   "x": 9.0,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.75,
+   "dependencies": [
+    "48CE6AB811B1A289"
+   ],
+   "icon": {
+    "id": "minecraft:enchanting_table",
+    "count": 1
+   },
+   "tags": [
+    "after_48ce6ab811b1a289"
+   ],
+   "tasks": [
+    {
+     "id": "56A05BA9817B6E8A",
+     "type": "advancement",
+     "advancement": "apothic_enchanting:60ench",
+     "criterion": ""
+    }
+   ],
+   "rewards": [
+    {
+     "id": "3D7C040C313E9FAC",
+     "type": "item",
+     "item": {
+      "id": "minecraft:experience_bottle",
+      "count": 1
+     },
+     "count": 16
+    },
+    {
+     "id": "666F9A8AB892375A",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "1C0ADBA716CC1D6A",
+   "x": 11.25,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "357B430A6C9775E9"
+   ],
+   "tags": [
+    "after_357b430a6c9775e9"
+   ],
+   "tasks": [
+    {
+     "id": "266A1A6478C1D573",
+     "type": "item",
+     "item": {
+      "id": "apothic_enchanting:deepshelf",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "51A0FA816012A3FD",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "217BA8C887B86DBF",
+   "x": 11.25,
+   "y": 1.75,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "357B430A6C9775E9",
+    "6A38566277747983"
+   ],
+   "tags": [
+    "after_357b430a6c9775e9"
+   ],
+   "tasks": [
+    {
+     "id": "3A87173BCD13579F",
+     "type": "item",
+     "item": {
+      "id": "apothic_enchanting:extraction_tome",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "76A428D9DA9BD4E8",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  }
+ ],
+ "quest_links": []
+}

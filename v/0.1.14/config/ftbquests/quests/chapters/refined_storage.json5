@@ -1,0 +1,618 @@
+{
+ "id": "73FCAFFC510CF76F",
+ "group": "11E37E3A12345A8C",
+ "order_index": 14,
+ "icon": {
+  "id": "refinedstorage:controller",
+  "count": 1
+ },
+ "filename": "refined_storage",
+ "default_quest_shape": "",
+ "default_hide_dependency_lines": false,
+ "quests": [
+  {
+   "id": "4028DCBE53ED1CC5",
+   "x": 0.0,
+   "y": 0.0,
+   "shape": "gear",
+   "size": 2.0,
+   "tasks": [
+    {
+     "id": "6B3FAF05DD06146F",
+     "type": "item",
+     "item": {
+      "id": "refinedstorage:quartz_enriched_iron",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "12ED1D6B7F9F63D8",
+     "type": "item",
+     "item": {
+      "id": "minecraft:quartz",
+      "count": 1
+     },
+     "count": 4
+    },
+    {
+     "id": "7517933DEAEE60D0",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "57A14DCFE29C414C",
+   "x": 2.25,
+   "y": -1.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "4028DCBE53ED1CC5"
+   ],
+   "tags": [
+    "after_4028dcbe53ed1cc5"
+   ],
+   "tasks": [
+    {
+     "id": "77685810643AE5E1",
+     "type": "item",
+     "item": {
+      "id": "ae2:silicon",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "74027695B821B542",
+     "type": "item",
+     "item": {
+      "id": "ae2:silicon",
+      "count": 1
+     },
+     "count": 4
+    },
+    {
+     "id": "56567721FF5560E2",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "5B680895E911053C",
+   "x": 2.25,
+   "y": 1.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "4028DCBE53ED1CC5"
+   ],
+   "tags": [
+    "after_4028dcbe53ed1cc5"
+   ],
+   "tasks": [
+    {
+     "id": "5BA2A179628BD6F4",
+     "type": "item",
+     "item": {
+      "id": "refinedstorage:processor_binding",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "2DD131E504B6B8ED",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "4B8CCABEFFE7A511",
+   "x": 4.5,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "57A14DCFE29C414C",
+    "5B680895E911053C"
+   ],
+   "tasks": [
+    {
+     "id": "5F5E545F4498F6E4",
+     "type": "item",
+     "item": {
+      "id": "refinedstorage:basic_processor",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "2A3EFAD63CD7B5E6",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "7A26B4FBB4ACC113",
+   "x": 6.75,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "4B8CCABEFFE7A511"
+   ],
+   "tags": [
+    "after_4b8ccabeffe7a511"
+   ],
+   "tasks": [
+    {
+     "id": "32191149B42C0050",
+     "type": "item",
+     "item": {
+      "id": "refinedstorage:improved_processor",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "03F03EDA546DEC29",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "566DEA62B1527FB7",
+   "x": 9.0,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "7A26B4FBB4ACC113"
+   ],
+   "tags": [
+    "after_7a26b4fbb4acc113"
+   ],
+   "tasks": [
+    {
+     "id": "4D65495018FF3BC4",
+     "type": "item",
+     "item": {
+      "id": "refinedstorage:advanced_processor",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "5C3C0A486AB06CC7",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "087D26417A8930CF",
+   "x": 9.0,
+   "y": -1.6,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "566DEA62B1527FB7"
+   ],
+   "tasks": [
+    {
+     "id": "7DEDE901783E1238",
+     "type": "item",
+     "item": {
+      "id": "refinedstorage:controller",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "5E78EE6C9E6631F4",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "0BFD4EAB17AA93F5",
+   "x": 10.75,
+   "y": -2.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "566DEA62B1527FB7"
+   ],
+   "tasks": [
+    {
+     "id": "62D2528CFD88BC43",
+     "type": "item",
+     "item": {
+      "id": "refinedstorage:disk_drive",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "4FF5135AE5C8493E",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "5DAA0919D50D0070",
+   "x": 6.75,
+   "y": 2.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "7A26B4FBB4ACC113"
+   ],
+   "tasks": [
+    {
+     "id": "49439EB4F61C6542",
+     "type": "item",
+     "item": {
+      "id": "refinedstorage:grid",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "61A61282002BA1B3",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "53953887353D918C",
+   "x": 4.5,
+   "y": -3.25,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "57A14DCFE29C414C"
+   ],
+   "tasks": [
+    {
+     "id": "139598954BFE3A66",
+     "type": "item",
+     "item": {
+      "id": "refinedstorage:1k_storage_disk",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7E73ACDC2905C591",
+     "type": "item",
+     "item": {
+      "id": "minecraft:glass",
+      "count": 1
+     },
+     "count": 8
+    },
+    {
+     "id": "3AD1D6102225DF50",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "6B45A455C70275E9",
+   "x": 10.75,
+   "y": 2.0,
+   "shape": "hexagon",
+   "size": 2.0,
+   "dependencies": [
+    "5DAA0919D50D0070",
+    "566DEA62B1527FB7"
+   ],
+   "tasks": [
+    {
+     "id": "010C8BE3730A1B3C",
+     "type": "item",
+     "item": {
+      "id": "refinedstorage:crafting_grid",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "672C97D3FBA3B953",
+     "type": "choice",
+     "exclude_from_claim_all": true,
+     "table_id": 4063312245551893210
+    },
+    {
+     "id": "3F999DC5C1426813",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "29C9F2C52E8D572B",
+   "x": 2.25,
+   "y": 3.25,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "4028DCBE53ED1CC5"
+   ],
+   "tags": [
+    "after_4028dcbe53ed1cc5"
+   ],
+   "tasks": [
+    {
+     "id": "776D5D0617948107",
+     "type": "item",
+     "item": {
+      "id": "refinedstorage:cable",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "60B4FB1F30BC79C5",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "003CF67885A4D686",
+   "x": 4.5,
+   "y": 3.25,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "29C9F2C52E8D572B"
+   ],
+   "tasks": [
+    {
+     "id": "0B7EDE20D175113D",
+     "type": "item",
+     "item": {
+      "id": "refinedstorage:external_storage",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "3661208A566EA7BF",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "093DFC2E19E74CB2",
+   "x": 3.25,
+   "y": 5.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "29C9F2C52E8D572B"
+   ],
+   "tasks": [
+    {
+     "id": "3449058A53E7EA89",
+     "type": "item",
+     "item": {
+      "id": "refinedstorage:importer",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "3293D4AE3CF27004",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "40A7FB29C1A95CB7",
+   "x": 1.25,
+   "y": 5.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "29C9F2C52E8D572B"
+   ],
+   "tasks": [
+    {
+     "id": "28A6481D18AA6397",
+     "type": "item",
+     "item": {
+      "id": "refinedstorage:exporter",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "1F23D74B99E704F2",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "5741607AB1359945",
+   "x": 6.75,
+   "y": -3.25,
+   "shape": "diamond",
+   "size": 1.0,
+   "dependencies": [
+    "53953887353D918C"
+   ],
+   "optional": true,
+   "tags": [
+    "after_53953887353d918c"
+   ],
+   "tasks": [
+    {
+     "id": "597DA0A622E595FF",
+     "type": "item",
+     "item": {
+      "id": "refinedstorage:4k_storage_disk",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "50BDFCAB58106404",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "445CC855B0E27C62",
+   "x": 9.0,
+   "y": -3.25,
+   "shape": "hexagon",
+   "size": 1.25,
+   "dependencies": [
+    "5741607AB1359945"
+   ],
+   "tags": [
+    "after_5741607ab1359945"
+   ],
+   "tasks": [
+    {
+     "id": "1D28746D720C33F8",
+     "type": "item",
+     "item": {
+      "id": "refinedstorage:64k_storage_disk",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "5BDF7123DEBEF664",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "58EDE788BC60ED67",
+   "x": 14.0,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "1B592F84A46F36CC"
+   ],
+   "tags": [
+    "after_1b592f84a46f36cc"
+   ],
+   "tasks": [
+    {
+     "id": "6F663A214041E288",
+     "type": "item",
+     "item": {
+      "id": "refinedstorage:pattern",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "76297BC1AD49D28B",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "1B592F84A46F36CC",
+   "x": 11.75,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.75,
+   "dependencies": [
+    "566DEA62B1527FB7"
+   ],
+   "tasks": [
+    {
+     "id": "45BD0762C1BFD681",
+     "type": "item",
+     "item": {
+      "id": "refinedstorage:autocrafter",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "51CE6864DD7B948F",
+     "type": "choice",
+     "exclude_from_claim_all": true,
+     "table_id": 4063312245551893210
+    },
+    {
+     "id": "377CA97E3FBB9838",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "3CFBCA1F423CB24B",
+   "x": 8.75,
+   "y": 3.75,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "5DAA0919D50D0070"
+   ],
+   "tasks": [
+    {
+     "id": "4347766E98F8E1D9",
+     "type": "item",
+     "item": {
+      "id": "refinedstorage:wireless_grid",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "0F23A5D40E9ED3AF",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  }
+ ],
+ "quest_links": []
+}

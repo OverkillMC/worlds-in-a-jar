@@ -1,0 +1,212 @@
+{
+ "id": "64489922D4C741C1",
+ "group": "77721DC3CF235EF6",
+ "order_index": 30,
+ "icon": {
+  "id": "replication:replicator",
+  "count": 1
+ },
+ "filename": "replication",
+ "default_quest_shape": "",
+ "default_hide_dependency_lines": false,
+ "quests": [
+  {
+   "id": "15688FEC254FD579",
+   "x": 0.0,
+   "y": 0.0,
+   "shape": "gear",
+   "size": 2.0,
+   "tasks": [
+    {
+     "id": "4A3ABBCA88C5B6EC",
+     "type": "item",
+     "item": {
+      "id": "replication:replica_ingot",
+      "count": 1
+     },
+     "count": 16
+    }
+   ],
+   "rewards": [
+    {
+     "id": "397C48F9F7828E19",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "7643E231056A5835",
+   "x": 2.25,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "15688FEC254FD579"
+   ],
+   "tags": [
+    "after_15688fec254fd579"
+   ],
+   "tasks": [
+    {
+     "id": "56B416E809EC5221",
+     "type": "item",
+     "item": {
+      "id": "replication:disintegrator",
+      "count": 1
+     }
+    },
+    {
+     "id": "63441334961AE1C4",
+     "type": "item",
+     "item": {
+      "id": "replication:matter_tank",
+      "count": 1
+     },
+     "count": 2
+    },
+    {
+     "id": "1AB313A3EB7BAFB5",
+     "type": "item",
+     "item": {
+      "id": "replication:matter_network_pipe",
+      "count": 1
+     },
+     "count": 8
+    }
+   ],
+   "rewards": [
+    {
+     "id": "3E942BAF0B21E8B5",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "47189B52DB569F57",
+   "x": 4.5,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "7643E231056A5835"
+   ],
+   "tags": [
+    "after_7643e231056a5835"
+   ],
+   "tasks": [
+    {
+     "id": "18A3FECBBF8EC525",
+     "type": "item",
+     "item": {
+      "id": "replication:identification_chamber",
+      "count": 1
+     }
+    },
+    {
+     "id": "641C17DE4A39633F",
+     "type": "item",
+     "item": {
+      "id": "replication:chip_storage",
+      "count": 1
+     }
+    },
+    {
+     "id": "4BBC3B111E665BAE",
+     "type": "item",
+     "item": {
+      "id": "replication:memory_chip",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "71B90BFB0B748654",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "305002E2278D8885",
+   "x": 6.75,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.75,
+   "dependencies": [
+    "47189B52DB569F57"
+   ],
+   "tags": [
+    "after_47189b52db569f57"
+   ],
+   "tasks": [
+    {
+     "id": "2DF05ABB900166D2",
+     "type": "item",
+     "item": {
+      "id": "replication:replication_terminal",
+      "count": 1
+     }
+    },
+    {
+     "id": "679938EB96CCAEE2",
+     "type": "item",
+     "item": {
+      "id": "replication:replicator",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "0FB153D2B2EEBD60",
+     "type": "item",
+     "item": {
+      "id": "replication:replica_ingot",
+      "count": 1
+     },
+     "count": 8
+    },
+    {
+     "id": "7AAF78645F489135",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "65BD8BAC475D5E6C",
+   "x": 9.0,
+   "y": 0.0,
+   "shape": "diamond",
+   "size": 1.0,
+   "dependencies": [
+    "305002E2278D8885"
+   ],
+   "optional": true,
+   "tags": [
+    "after_305002e2278d8885"
+   ],
+   "tasks": [
+    {
+     "id": "0C8023A3AE9BB30B",
+     "type": "item",
+     "item": {
+      "id": "replication:replicator_enclosure",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7F8A9D2B2A2971EC",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  }
+ ],
+ "quest_links": []
+}

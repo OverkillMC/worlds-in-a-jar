@@ -1,0 +1,12 @@
+{
+ "category": "misc",
+ "result": {
+  "id": "croptopia:cooking_oil"
+ },
+ "ingredients": [
+  "#jarworlds:seeds_for_oil",
+  "#jarworlds:seeds_for_oil",
+  "croptopia:food_press"
+ ],
+ "type": "minecraft:crafting_shapeless"
+}

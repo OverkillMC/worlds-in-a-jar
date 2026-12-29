@@ -1,0 +1,10 @@
+{
+ "utilitarian/recipe/utility/nether_wart.json": {
+  "was": "24afb90feaf1b51c",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ }
+}

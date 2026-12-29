@@ -1,0 +1,115 @@
+{
+ "quest.7556088C1FB30D9A.title": "What the Grass Hides",
+ "quest.7556088C1FB30D9A.quest_desc": [
+  "Every witch starts on her knees in a meadow. Use bone meal on a grass block and break the short grass that shoots up. Now and then &6Belladonna Seeds&r or &6Mandrake Seeds&r lie beside the wheat seeds.",
+  "",
+  "[\"\", \"They are rare. If your back hurts, the \", {\"text\": \"Market\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"7542BB63AEE6F91D\", \"page\": 0}}}, \" sells both for two emeralds each. Then plant them on a field, with water and light, like wheat.\"]"
+ ],
+ "quest.1ADDEEA1EECBEC71.title": "Dig It Up Asleep",
+ "quest.1ADDEEA1EECBEC71.quest_desc": [
+  "A ripe &6Mandrake&r has a face. By day it is awake: pull it out then, and it jumps up screaming, and with bad luck you get no root at all.",
+  "",
+  "So come at night, a &6Clock&r tells you when, and take only those that sleep. At night they wake and doze off again, so wait a moment for the others."
+ ],
+ "quest.41A8D923349C43B3.title": "The Red Book of Witches",
+ "quest.41A8D923349C43B3.quest_desc": [
+  "A book, a feather, coal, an &6Ink Sac&r and one belladonna flower. It draws every circle and lists every brew, in the right order.",
+  "",
+  "For ink, invite a squid: two raw fish, &6Driftfin&r for example, make &6Squid Bait&r. Set it at the edge of a pond of ten water blocks, at water level, and step seven blocks away. Fish bite on &6Starcatcher's Rod&r. The book also knows darker things. Those you can find out alone."
+ ],
+ "quest.13953714066D4713.title": "The Oven With a Nose",
+ "quest.13953714066D4713.quest_desc": [
+  "A &6Witches Oven&r burns saplings to &6Wood Ash&r, and it can catch what rises from them. For that it wants empty &6Jars&r: four clay balls make four, and you fire them in a furnace.",
+  "",
+  "Put in saplings, coal and jars. About every fourth sapling fills one. A &6Fume Extension&r on each side brings that to two in three. Take the full jars out before you change to another tree."
+ ],
+ "quest.766ED95EA0291EDE.title": "Three Kinds of Smoke",
+ "quest.766ED95EA0291EDE.quest_desc": [
+  "Every tree smells different. Oak gives the &6Exhale of the Horned One&r, birch the &6Breath of the Goddess&r, and rowan a &6Whiff of Magic&r.",
+  "",
+  "Birch saplings hide in sieved moss. Rowan costs two emeralds at the Market. Do not burn the first one: plant it, you need its wood too, and burn what falls from its leaves."
+ ],
+ "quest.39740EE7F248605C.title": "Stir Nothing, Throw Everything",
+ "quest.39740EE7F248605C.quest_desc": [
+  "Pour a bucket of water into the &6Cauldron&r, click the cauldron itself with flint and steel and wait until it bubbles. Now drop in, one after the other: a mandrake root, an Exhale of the Horned One, an egg.",
+  "",
+  "The order is everything. If it went wrong, Wood Ash empties the pot. After every brew it wants new water. &6Mutandis&r turns a sapling into another kind, and with patience into rowan, alder or hawthorn."
+ ],
+ "quest.742F6D948DD9FEC4.title": "The Green Battery",
+ "quest.742F6D948DD9FEC4.quest_desc": [
+  "Six blocks flat on the ground, two by three, become an &6Altar&r. It draws its power from the green within sixteen blocks, and everything here lives on it.",
+  "",
+  "Of each kind only so many count. Eighty grass blocks, twenty saplings and twenty wheat give more than 600, enough for a start. Right-click the altar to see how much it holds. What you use comes back by itself."
+ ],
+ "quest.136A6A1BBF0D0016.title": "Drop by Drop",
+ "quest.136A6A1BBF0D0016.quest_desc": [
+  "Whiff of Magic, amethyst shard and lava bucket, one above the other, make the &6Attuned Stone&r for it. The &6Distillery&r has to stand near the altar.",
+  "",
+  "Breath of the Goddess, lapis and three empty jars give a &6Tear of the Goddess&r. The Whiff that comes along becomes your next stone. Wood Ash, &6Foul Fume&r and one jar give &6Gypsum&r. Foul Fume is the smoke of any log."
+ ],
+ "quest.24191E78497EFC60.title": "Chalk",
+ "quest.24191E78497EFC60.quest_desc": [
+  "Six Wood Ash, two gypsum and a tear make two &6Ritual Chalk&r. You want both, because one goes into the cauldron: mandrake root, gold nugget, ritual chalk, in this order. Out comes &6Golden Chalk&r.",
+  "",
+  "That costs five hundred of the altar's power, so the cauldron has to stand near it."
+ ],
+ "quest.6C908EAD8BBACC09.title": "A Skull on the Table",
+ "quest.6C908EAD8BBACC09.quest_desc": [
+  "Your garden can give much more. Put a &6Skeleton Skull&r and a &6Chalice&r on top of the altar, and the same green counts two and a half times. The chalice takes another Attuned Stone. For the skull, hunt skeletons with an &6Arthana&r, the witches' knife, one in twenty leaves it.",
+  "",
+  "Then plant two or three big trees beside it. A hundred leaves more and you reach 3,000, enough for everything on this page."
+ ],
+ "quest.2C3476DC5CC539F1.title": "Round, and Exactly Round",
+ "quest.2C3476DC5CC539F1.quest_desc": [
+  "One golden mark in the middle, sixteen white ones around it. The recipe view shows where each belongs, and one wrong mark is enough to spoil it.",
+  "",
+  "Drop an Attuned Stone, redstone, glowstone dust and Wood Ash on the floor beside the middle and right-click the gold. For 2,500 power you get the stone back &6charged&r. Dropped beside a bigger circle, it pays 2,000 power once.",
+  "",
+  "{image:jarworlds:textures/plan/witchery_circle.png width:56 height:56}",
+  "[\"\", {\"text\": \"■ \", \"color\": \"#e0a92c\"}, \"golden chalk\"]",
+  "[\"\", {\"text\": \"■ \", \"color\": \"#e8e6df\"}, \"white chalk\"]"
+ ],
+ "quest.15AC0DA1C98B52DB.title": "Pale Smoke",
+ "quest.15AC0DA1C98B52DB.quest_desc": [
+  "Pale oak saplings, from sieved moss, burn to &6Phantom Vapor&r. In the distillery it wants a ghast tear and three empty jars, and what drips out is &6Refined Evil&r. It sounds worse than it is.",
+  "",
+  "Ghast tears hide in sieved soul sand. Burn a few saplings more, a poppet needs Phantom Vapor later."
+ ],
+ "quest.055CFBCAD38EF911.title": "Bottled Luck",
+ "quest.055CFBCAD38EF911.quest_desc": [
+  "First &6Mutandis Extremis&r: a crimson fungus, then Mutandis. For the fungus use &6Crimson Nylium Spores&r, sieved from crushed netherrack, on netherrack, and then bone meal.",
+  "",
+  "New water, wait for the bubbles, and then: mandrake root, nether wart, Tear of the Goddess, Refined Evil, Mutandis Extremis. Out comes a &6Drop of Luck&r, the start of every great brew. Each of the two costs 500 power."
+ ],
+ "quest.0ECDE1877CD31698.title": "A Friend Made of Straw",
+ "quest.0ECDE1877CD31698.quest_desc": [
+  "Hay, &6Spanish Moss&r from the Market, string and a bone needle make a &6Poppet&r. With gold nuggets, Phantom Vapor and a Drop of Luck it learns to die in somebody's place.",
+  "",
+  "It has to know in whose. Sleep in a bed, then use a &6Taglock&r on it, that is a glass bottle and a bone needle. Craft the full Taglock together with the poppet and carry it with you. It works once."
+ ],
+ "quest.178F23154F4A75F7.title": "Redstone Soup",
+ "quest.178F23154F4A75F7.quest_desc": [
+  "Bats sit in every dark tunnel, and half of them leave some &6Wool of Bat&r. For the &6Tongue of Dog&r a wolf has to fall, your Summoning Block calls one for a bone. Nobody said witches are nice.",
+  "",
+  "In this order: redstone, Drop of Luck, Wool of Bat, Tongue of Dog, belladonna, mandrake root, and the altar should hold 1,000 power. Take out &6one&r glass bottle and leave the rest in the pot. You will see why."
+ ],
+ "task.7109A38D2629467C.title": "It came back better",
+ "quest.7FBEE09968D54B61.title": "Throw Your Pickaxe In",
+ "quest.7FBEE09968D54B61.quest_desc": [
+  "The rest of the soup is still in the bubbling cauldron. Drop a pickaxe, axe or shovel into it, and for 2,500 power it jumps out again with &6Efficiency V&r. Everything that was on it stays. The pot is empty after that.",
+  "",
+  "Other brews know other tricks. In a &6Brew of Webs&r, for example, a pickaxe gets Silk Touch."
+ ],
+ "quest.30C7E5A2583117D3.title": "Smells Like Flying",
+ "quest.30C7E5A2583117D3.quest_desc": [
+  "The &6Broom&r is two alder logs on a hay bale. To make it fly you brew &6Flying Ointment&r, and that takes 3,000 power.",
+  "",
+  "In this order: Redstone Soup, a feather, a &6Potion of Swiftness&r, Wool of Bat, belladonna. For the potion a brewing stand wants blaze powder as fuel and a water bottle, then nether wart, then sugar. No redstone, it has to be the plain one."
+ ],
+ "quest.61007B2960C25389.title": "Of Course She Flies",
+ "quest.61007B2960C25389.quest_desc": [
+  "The biggest circle so far, two rings of ritual chalk around the gold. Drop broom and ointment on the floor beside the middle and right-click the gold. It takes 3,000 power, or 1,000 if your charged stone lies there too.",
+  "",
+  "[\"\", \"It only works at night under a full moon, every eighth night. Then put the broom down and sit on it. \", {\"keybind\": \"key.forward\", \"color\": \"aqua\"}, \" flies, \", {\"keybind\": \"key.jump\", \"color\": \"aqua\"}, \" goes up, \", {\"keybind\": \"key.sneak\", \"color\": \"aqua\"}, \" goes down, \", {\"keybind\": \"key.witchery.dismount\", \"color\": \"aqua\"}, \" lets you off.\"]"
+ ]
+}

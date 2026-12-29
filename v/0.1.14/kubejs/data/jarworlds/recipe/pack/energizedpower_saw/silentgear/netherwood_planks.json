@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#silentgear:netherwood_logs",
+ "result": {
+  "id": "silentgear:netherwood_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

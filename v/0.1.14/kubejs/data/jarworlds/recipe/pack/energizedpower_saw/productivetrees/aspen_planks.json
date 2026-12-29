@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:aspen_logs",
+ "result": {
+  "id": "productivetrees:aspen_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

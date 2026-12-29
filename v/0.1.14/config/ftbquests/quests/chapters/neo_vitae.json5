@@ -1,0 +1,580 @@
+{
+ "id": "6E387B4A78366415",
+ "group": "080182E36F030B1C",
+ "order_index": 41,
+ "icon": {
+  "id": "neovitae:blood_orb_weak",
+  "count": 1
+ },
+ "filename": "neo_vitae",
+ "default_quest_shape": "",
+ "default_hide_dependency_lines": false,
+ "quests": [
+  {
+   "id": "50B8B8B14D8895FE",
+   "x": 0.0,
+   "y": 0.0,
+   "shape": "gear",
+   "size": 2.0,
+   "tasks": [
+    {
+     "id": "71433E47492DF208",
+     "type": "item",
+     "item": {
+      "id": "neovitae:ara_vitae",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "09D2F805A229A2B5",
+     "type": "item",
+     "item": {
+      "id": "minecraft:golden_carrot",
+      "count": 1
+     },
+     "count": 8
+    },
+    {
+     "id": "619480D0EDBE3239",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "7A8FAF29EE3A4EFB",
+   "x": 2.0,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "50B8B8B14D8895FE",
+    "0BAFE738BF427708"
+   ],
+   "tasks": [
+    {
+     "id": "50036C88EA632F14",
+     "type": "item",
+     "item": {
+      "id": "neovitae:blood_orb_weak",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "0AF419598D41DEF5",
+     "type": "item",
+     "item": {
+      "id": "minecraft:golden_carrot",
+      "count": 1
+     },
+     "count": 8
+    },
+    {
+     "id": "47A4EDBFB6EC9CB1",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "0F8122B54B34EF75",
+   "x": 4.0,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "7A8FAF29EE3A4EFB"
+   ],
+   "tags": [
+    "after_7a8faf29ee3a4efb"
+   ],
+   "tasks": [
+    {
+     "id": "1A3CFC680DFAB272",
+     "type": "item",
+     "item": {
+      "id": "neovitae:tabula_rasa",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "4A3A3AE31D232F8F",
+     "type": "item",
+     "item": {
+      "id": "neovitae:tabula_rasa",
+      "count": 1
+     },
+     "count": 4
+    },
+    {
+     "id": "35EA23F1C78DE3DA",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "0185B83DF2E0CC72",
+   "x": 4.0,
+   "y": -1.75,
+   "shape": "diamond",
+   "size": 1.0,
+   "dependencies": [
+    "7A8FAF29EE3A4EFB"
+   ],
+   "optional": true,
+   "tasks": [
+    {
+     "id": "66B8E6FC2D0F9E18",
+     "type": "item",
+     "item": {
+      "id": "neovitae:incense_altar",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "486FDF9B2CFF41E0",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "242C82BF8FA40231",
+   "x": 6.0,
+   "y": 1.75,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "0F8122B54B34EF75"
+   ],
+   "tasks": [
+    {
+     "id": "6DC39B5D61F70ED9",
+     "type": "item",
+     "item": {
+      "id": "neovitae:tabula_vitae",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7806E7B7CE1B057E",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "2932184796B91382",
+   "x": 6.0,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "0F8122B54B34EF75"
+   ],
+   "tasks": [
+    {
+     "id": "0141BF7CB128E673",
+     "type": "item",
+     "item": {
+      "id": "neovitae:rune_blank",
+      "count": 1
+     },
+     "count": 8
+    }
+   ],
+   "rewards": [
+    {
+     "id": "00B0A4492EB974A3",
+     "type": "item",
+     "item": {
+      "id": "neovitae:rune_blank",
+      "count": 1
+     },
+     "count": 2
+    },
+    {
+     "id": "624C46447F07948E",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "7DD18153862637D4",
+   "x": 8.0,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "2932184796B91382"
+   ],
+   "tags": [
+    "after_2932184796b91382"
+   ],
+   "tasks": [
+    {
+     "id": "7CF8A337C09A7538",
+     "type": "item",
+     "item": {
+      "id": "neovitae:blood_orb_apprentice",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "5ED1516E19F9076D",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "018F87A7400060CF",
+   "x": 10.0,
+   "y": 1.75,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "7DD18153862637D4",
+    "242C82BF8FA40231"
+   ],
+   "tags": [
+    "after_7dd18153862637d4"
+   ],
+   "tasks": [
+    {
+     "id": "66BA51AEE52CB42F",
+     "type": "item",
+     "item": {
+      "id": "neovitae:sigil_divination",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "46BA31C543FF841A",
+     "type": "item",
+     "item": {
+      "id": "minecraft:redstone",
+      "count": 1
+     },
+     "count": 16
+    },
+    {
+     "id": "749A67EB852DAA73",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "69ABC09DC38CE953",
+   "x": 8.0,
+   "y": -1.75,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "0F8122B54B34EF75",
+    "26F5650F7E224272"
+   ],
+   "tasks": [
+    {
+     "id": "500F1DA675117644",
+     "type": "item",
+     "item": {
+      "id": "neovitae:hellfire_forge",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "1BF71CFD7B019A0E",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "242648DF4DAAF079",
+   "x": 10.0,
+   "y": -1.75,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "69ABC09DC38CE953",
+    "7DD18153862637D4"
+   ],
+   "tags": [
+    "after_7dd18153862637d4"
+   ],
+   "tasks": [
+    {
+     "id": "385B975301ED41A2",
+     "type": "item",
+     "item": {
+      "id": "neovitae:spiritus_gem_petty",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "1FF4331F1186C9AA",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "221A256947E51714",
+   "x": 12.0,
+   "y": -1.75,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "242648DF4DAAF079"
+   ],
+   "tasks": [
+    {
+     "id": "71A6DEA2AE527166",
+     "type": "item",
+     "item": {
+      "id": "neovitae:sentient_sword",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "152A47F4466C2E2F",
+     "type": "item",
+     "item": {
+      "id": "neovitae:throwing_dagger",
+      "count": 1
+     },
+     "count": 16
+    },
+    {
+     "id": "7322FA5479121BB0",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "26FDBCF7A095381A",
+   "x": 10.0,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "7DD18153862637D4"
+   ],
+   "tags": [
+    "after_7dd18153862637d4"
+   ],
+   "tasks": [
+    {
+     "id": "581826F6670CAD54",
+     "type": "item",
+     "item": {
+      "id": "neovitae:blood_orb_magician",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "21C3EF1C75C64103",
+     "type": "item",
+     "item": {
+      "id": "minecraft:golden_apple",
+      "count": 1
+     },
+     "count": 2
+    },
+    {
+     "id": "53E2B33F57207CE0",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "48E516E3F3126837",
+   "x": 12.0,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "26FDBCF7A095381A"
+   ],
+   "tags": [
+    "after_26fdbcf7a095381a"
+   ],
+   "tasks": [
+    {
+     "id": "69DE9F9BBE84FB04",
+     "type": "item",
+     "item": {
+      "id": "neovitae:ritual_diviner",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "41736C89F6039D2B",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "48123D8D207FE797",
+   "x": 14.0,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "48E516E3F3126837"
+   ],
+   "tags": [
+    "after_48e516e3f3126837"
+   ],
+   "tasks": [
+    {
+     "id": "75D4D191F04FEB97",
+     "type": "item",
+     "item": {
+      "id": "neovitae:activation_crystal_weak",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "1C9EB168FC2F90D0",
+     "type": "item",
+     "item": {
+      "id": "neovitae:ritual_stone",
+      "count": 1
+     },
+     "count": 4
+    },
+    {
+     "id": "0BC18DB18D01AD8D",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "769E7F7994AB69DE",
+   "x": 16.0,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "48123D8D207FE797"
+   ],
+   "icon": {
+    "id": "neovitae:master_ritual_stone",
+    "count": 1
+   },
+   "tags": [
+    "after_48123d8d207fe797"
+   ],
+   "tasks": [
+    {
+     "id": "0E7F81489CF4906B",
+     "type": "advancement",
+     "advancement": "neovitae:neovitae/first_ritual",
+     "criterion": ""
+    }
+   ],
+   "rewards": [
+    {
+     "id": "0987D5A3FFD5D5BA",
+     "type": "item",
+     "item": {
+      "id": "neovitae:ritual_stone",
+      "count": 1
+     },
+     "count": 8
+    },
+    {
+     "id": "62B0058223079EA8",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "67947FF107CBC313",
+   "x": 18.0,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "769E7F7994AB69DE"
+   ],
+   "icon": {
+    "id": "neovitae:sentient_sword",
+    "count": 1
+   },
+   "tags": [
+    "after_769e7f7994ab69de"
+   ],
+   "tasks": [
+    {
+     "id": "217CCD990793F251",
+     "type": "advancement",
+     "advancement": "neovitae:neovitae/edge_of_hidden_realm",
+     "criterion": ""
+    }
+   ],
+   "rewards": [
+    {
+     "id": "4A220863D93153A2",
+     "type": "item",
+     "item": {
+      "id": "minecraft:golden_apple",
+      "count": 1
+     },
+     "count": 4
+    },
+    {
+     "id": "497A45DD0391795F",
+     "type": "item",
+     "item": {
+      "id": "minecraft:arrow",
+      "count": 1
+     },
+     "count": 64
+    },
+    {
+     "id": "5BB086CB307E7FD9",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  }
+ ],
+ "quest_links": []
+}

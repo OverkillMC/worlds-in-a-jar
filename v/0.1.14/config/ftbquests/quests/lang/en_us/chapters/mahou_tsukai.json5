@@ -1,0 +1,70 @@
+{
+ "quest.4E53172E03CFFDF8.title": "The Red Book",
+ "quest.4E53172E03CFFDF8.quest_desc": [
+  "A &6Mahou Tsukai&r draws a circle on the floor, throws in three powders, and something impossible happens. Loud, bright and a little mad, that is this mod.",
+  "",
+  "The book is paper, one leather and red dye. It lists every circle with its powders, and there are far more than on this page."
+ ],
+ "quest.133637D7ADACB3D5.title": "Hammer and Powder",
+ "quest.133637D7ADACB3D5.quest_desc": [
+  "A &6Hammer&r from this mod and one ender pearl in your crafting grid make one &6Powdered Ender&r. The hammer stays. A &6Mortar and Pestle&r makes two from the same thing, but costs four diamonds.",
+  "",
+  "Every powder is a kind of magic: ender moves things, iron guards, diamond copies, emerald trades. For the first two circles you need six of ender."
+ ],
+ "quest.7306471363D48A16.title": "In Your Own Blood",
+ "quest.7306471363D48A16.quest_desc": [
+  "[\"\", \"Right-click with the \", {\"text\": \"Dagger\", \"color\": \"gold\"}, \". It costs you one heart, and for fifteen seconds you bleed. In that time look along a flat floor and press \", {\"keybind\": \"key.drawMahoujin\", \"color\": \"aqua\"}, \": a red circle appears one step ahead.\"]",
+  "",
+  "From now on you have &6Mahou&r, the number on your screen. It fills slowly, faster when you are well fed, and half of it when you sleep. The more you spend, the more you can hold."
+ ],
+ "quest.57CA52E8FBF88C48.title": "One Step, Another Floor",
+ "quest.57CA52E8FBF88C48.quest_desc": [
+  "Right-click the empty circle with three &6Powdered Ender&r, one after the other. Do the same with a second circle on another floor of your base.",
+  "",
+  "Step onto one and you stand on the other, however deep it lies, as long as it is within twenty blocks to the side. Each trip costs 40 mahou. Sneak, and it leaves you alone."
+ ],
+ "quest.512B4546D94E1F7A.title": "Magic to Take Away",
+ "quest.512B4546D94E1F7A.quest_desc": [
+  "Dagger and white wool make &6Spell Cloth&r. Lay a cloth down first and draw the circle on top, then add two &6Powdered Diamond&r and one &6Powdered Iron&r. Right-click it with an empty hand, and a scroll drops out.",
+  "",
+  "Take your pickaxe in the other hand, hold right-click with the scroll and let go. &6Strengthening&r lets it dig faster, and it does not wear out for a while."
+ ],
+ "quest.0574B409695608A6.title": "Old Swords Into Mahou",
+ "quest.0574B409695608A6.quest_desc": [
+  "Waiting for mahou takes long. Draw a circle on top of a chest, without cloth, and add these three. &6Durability Exchange&r now eats the tools and swords in that chest and gives you up to ten mahou a second until you are full.",
+  "",
+  "Stay nearby, stone swords do fine. Put nothing in there that you like."
+ ],
+ "quest.038E13B31A197A4E.title": "A Bigger Purse",
+ "quest.038E13B31A197A4E.quest_desc": [
+  "Great spells cost more than you can hold. Gold and lapis make an &6Attuner&r, and with a diamond it becomes an &6Attuned Diamond&r for 10,000 mahou.",
+  "",
+  "Hold right-click with it to pour your own mahou in, best beside a full chest of old swords. It pays by itself from your bag."
+ ],
+ "quest.48EC05283D1390E0.title": "Copy, Please",
+ "quest.48EC05283D1390E0.quest_desc": [
+  "Two &6Powdered Diamond&r and one &6Powdered Quartz&r on a cloth. The first use teaches the scroll a tool you look at, for example one in an item frame, and does not use it up. The second makes a copy that does not last long.",
+  "",
+  "Both cost 1,000 mahou."
+ ],
+ "quest.30E38BE1E04F4F6B.title": "Scrolls Up Your Sleeve",
+ "quest.30E38BE1E04F4F6B.quest_desc": [
+  "Six cloth and three &6Powdered Gold&r. The &6Mystic Code&r holds three stacks of scrolls: sneak and right-click to open it, and right-click to use the chosen one.",
+  "",
+  "[\"\", \"Hold \", {\"keybind\": \"key.changeMysticCode\", \"color\": \"aqua\"}, \", point at one of the three and let go to choose.\"]"
+ ],
+ "quest.254AD3B4EDAB76AE.title": "The Sword in the Lake",
+ "quest.254AD3B4EDAB76AE.quest_desc": [
+  "Two &6Powdered Diamond&r and one &6Powdered Emerald&r, no cloth. The circle turns the floor into a dark lake more than twenty blocks wide. Dig a hall far away from everything you built.",
+  "",
+  "[\"\", \"When the circle is gone, carry 5,000 mahou in your gem and throw a sword with \", {\"text\": \"Sharpness\", \"color\": \"gold\"}, \" or \", {\"text\": \"Smite\", \"color\": \"gold\"}, \" into the water with \", {\"keybind\": \"key.drop\", \"color\": \"aqua\"}, \". Swim down in the middle and fetch \", {\"text\": \"Caliburn\", \"color\": \"gold\"}, \", it is gone after three minutes.\"]",
+  "",
+  "The better your sword, the harder it hits, up to 100 damage. Nether stars only lift that limit. Keep them until a sword gets that far."
+ ],
+ "quest.6845E2ADD570D247.title": "A World of Swords",
+ "quest.6845E2ADD570D247.quest_desc": [
+  "You already keep worlds in jars. This one is inside your head: three &6Powdered Diamond&r on a cloth, and 4,000 mahou to go there.",
+  "",
+  "Look at a monster while you use it, and it comes along to fight. Take the &6Dagger&r with you: once you are alone there, one cut brings you home. Falling does not."
+ ]
+}

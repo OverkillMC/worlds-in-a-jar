@@ -1,0 +1,16 @@
+{
+ "category": "misc",
+ "result": {
+  "id": "croptopia:supreme_pizza"
+ },
+ "ingredients": [
+  "#c:doughs",
+  "#c:cheeses",
+  "#c:tomatoes",
+  "#c:bellpeppers",
+  "#c:olives",
+  "#croptopia:meat_replacements",
+  "#c:frying_pans"
+ ],
+ "type": "minecraft:crafting_shapeless"
+}

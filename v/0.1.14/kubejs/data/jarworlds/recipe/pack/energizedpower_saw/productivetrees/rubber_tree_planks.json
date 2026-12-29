@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:rubber_tree_logs",
+ "result": {
+  "id": "productivetrees:rubber_tree_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

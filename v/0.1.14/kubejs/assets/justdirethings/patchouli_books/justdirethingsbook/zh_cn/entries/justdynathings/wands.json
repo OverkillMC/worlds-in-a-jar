@@ -1,0 +1,32 @@
+{
+ "name": "\u66f4\u591a\u624b\u6756",
+ "icon": "justdynathings:swapper_wand",
+ "category": "justdirethings:justdynathings",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "\u8fd9\u4e9b\u624b\u6756\u53ef\u4ee5\u79fb\u52a8\u3001\u66ff\u6362\u3001\u7167\u4eae\u6216\u52a0\u901f\u65b9\u5757\u3002"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "justdynathings:swapper_wand"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "justdynathings:picker_wand"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "justdynathings:advanced_time_wand"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "justdynathings:light_wand"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "justdynathings:advanced_light_wand"
+  }
+ ],
+ "sortnum": 5
+}

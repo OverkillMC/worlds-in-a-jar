@@ -1,0 +1,143 @@
+{
+ "pantryforblockheads/recipe/bacon.json": {
+  "was": "f45a11d6d56b8b3e",
+  "/ingredients/0": "#c:frying_pans"
+ },
+ "pantryforblockheads/recipe/burger.json": {
+  "was": "97942986846b2ac9",
+  "/ingredients/2": "#c:crops/lettuce",
+  "/ingredients/3": "#c:crops/tomato",
+  "/ingredients/4": "#c:crops/onion",
+  "/ingredients/5": "#c:cheeses"
+ },
+ "pantryforblockheads/recipe/burrito.json": {
+  "was": "4dec723e6419a94e",
+  "/ingredients/1": "#c:crops/soybean",
+  "/ingredients/2": "#c:crops/corn",
+  "/ingredients/3": "#c:crops/lettuce",
+  "/ingredients/4": "#c:crops/rice",
+  "/ingredients/5": "#c:crops/tomato"
+ },
+ "pantryforblockheads/recipe/cheese_pizza.json": {
+  "was": "fe48a8f794740caf",
+  "/ingredients/1": "#c:crops/tomato",
+  "/ingredients/2": "#c:cheeses"
+ },
+ "pantryforblockheads/recipe/cheese_pizza_slice.json": {
+  "was": "1b2803eb6f071a70",
+  "/ingredients/0": "#c:cheese_pizzas"
+ },
+ "pantryforblockheads/recipe/chicken_nuggets.json": {
+  "was": "3539ecf8e4c5f7f7",
+  "/ingredients/3": "#c:frying_pans"
+ },
+ "pantryforblockheads/recipe/chocolate_cupcake.json": {
+  "was": "c671c62148db8cd1",
+  "/ingredients/6": "#c:chocolates"
+ },
+ "pantryforblockheads/recipe/chocolate_doughnut.json": {
+  "was": "128fe1ce6cee515f",
+  "/ingredients/4": "#c:frying_pans",
+  "/ingredients/6": "#c:chocolates"
+ },
+ "pantryforblockheads/recipe/chocolate_icecream.json": {
+  "was": "67aaf2e4969397cd",
+  "/ingredients/2": "#c:chocolates"
+ },
+ "pantryforblockheads/recipe/falafel.json": {
+  "was": "57866d8344809657",
+  "/ingredients/0": "#c:crops/soybean",
+  "/ingredients/1": "#c:crops/cauliflower",
+  "/ingredients/2": "#c:crops/bell_pepper"
+ },
+ "pantryforblockheads/recipe/fish_fillet.json": {
+  "was": "7e3433a1c2bf8ee2",
+  "/ingredients/2": "#c:frying_pans"
+ },
+ "pantryforblockheads/recipe/fish_sticks.json": {
+  "was": "d24cc590a6510ad8",
+  "/ingredients/2": "#c:frying_pans"
+ },
+ "pantryforblockheads/recipe/fried_egg.json": {
+  "was": "692c3a2ce48e88d4",
+  "/ingredients/1": "#c:frying_pans"
+ },
+ "pantryforblockheads/recipe/hotdog.json": {
+  "was": "f4c92b88f4d9e9b3",
+  "/ingredients/0": "#c:sausages"
+ },
+ "pantryforblockheads/recipe/inari_sushi.json": {
+  "was": "c16a2ccf4bb1ede1",
+  "/ingredients/0": "#c:crops/rice",
+  "/ingredients/1": "#c:tofu",
+  "/ingredients/2": "#c:frying_pans"
+ },
+ "pantryforblockheads/recipe/maki_sushi.json": {
+  "was": "8ea2ba56b69818b9",
+  "/ingredients/0": "#c:crops/rice"
+ },
+ "pantryforblockheads/recipe/mixing_bowl.json": {
+  "was": "559ed3b517dd2ad6",
+  "/ingredients/2": "minecraft:stick"
+ },
+ "pantryforblockheads/recipe/nigiri_sushi.json": {
+  "was": "257915e48778bf03",
+  "/ingredients/0": "#c:crops/rice"
+ },
+ "pantryforblockheads/recipe/onion_rings.json": {
+  "was": "9224f9bc6b59d9f1",
+  "/ingredients/0": "#c:crops/onion",
+  "/ingredients/2": "#c:frying_pans"
+ },
+ "pantryforblockheads/recipe/pancakes.json": {
+  "was": "2f4f5af08a9b43cb",
+  "/ingredients/4": "#c:frying_pans"
+ },
+ "pantryforblockheads/recipe/pepperoni_pizza.json": {
+  "was": "96654ecdbe39db6f",
+  "/ingredients/1": "#c:crops/tomato",
+  "/ingredients/2": "#c:cheeses",
+  "/ingredients/3": "#c:sausages"
+ },
+ "pantryforblockheads/recipe/pink_doughnut.json": {
+  "was": "665a1df0a119ec7e",
+  "/ingredients/4": "#c:frying_pans"
+ },
+ "pantryforblockheads/recipe/pink_doughnut_sprinkles.json": {
+  "was": "44883bb19303755d",
+  "/ingredients/4": "#c:frying_pans"
+ },
+ "pantryforblockheads/recipe/pot.json": {
+  "was": "ac3711196a2395a0",
+  "/pattern/1": "III"
+ },
+ "pantryforblockheads/recipe/rice_ball.json": {
+  "was": "7921248a8457c393",
+  "/ingredients/0": "#c:crops/rice"
+ },
+ "pantryforblockheads/recipe/rice_cracker.json": {
+  "was": "efd3fb3c4769d5ba",
+  "/ingredients/0": "#c:crops/rice"
+ },
+ "pantryforblockheads/recipe/sandwich.json": {
+  "was": "21d1341815a339d7",
+  "/ingredients/0": "#c:crops/lettuce",
+  "/ingredients/1": "#c:crops/tomato",
+  "/ingredients/2": "#c:cheeses"
+ },
+ "pantryforblockheads/recipe/soy_milk.json": {
+  "was": "e58dfa0e76982c3c",
+  "/ingredients/0": "#c:crops/soybean"
+ },
+ "pantryforblockheads/recipe/taco.json": {
+  "was": "dd76065b18e4d15e",
+  "/ingredients/1": "#c:crops/soybean",
+  "/ingredients/2": "#c:crops/corn",
+  "/ingredients/3": "#c:crops/lettuce"
+ },
+ "pantryforblockheads/recipe/vegetable_pizza.json": {
+  "was": "eeeb9ec84a0ae27d",
+  "/ingredients/1": "#c:crops/tomato",
+  "/ingredients/2": "#c:cheeses"
+ }
+}

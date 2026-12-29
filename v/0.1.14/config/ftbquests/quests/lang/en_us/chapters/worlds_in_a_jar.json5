@@ -1,0 +1,121 @@
+{
+ "quest.6749259910675840.title": "Empty Jar",
+ "quest.6749259910675840.quest_desc": [
+  "Five glass and a wooden slab make an &6Empty Jar&r.",
+  "",
+  "Soil only holds what there was. A living world makes something new, and a small one needs three things: a jar to live in, something to be made of, and a spark to wake it up."
+ ],
+ "quest.1F89B3BA1507A310.title": "Dim Spark",
+ "quest.1F89B3BA1507A310.quest_desc": [
+  "Flint and coal make a &6Dim Spark&r. It glows a little, but it has not decided what it wants to be.",
+  "",
+  "Craft eight cobblestone around it and it wants to be a stone world. Four copper and four cobblestone, and it wants to be copper. Every quest in this circle is a world you can make, in any order you like.",
+  "",
+  "Put a jar down, right-click it with soil and then with the finished spark. Then shake it: right-click with an empty hand, eight times for one harvest."
+ ],
+ "quest.4869A67E65D363B8.title": "Iron Spark",
+ "quest.4869A67E65D363B8.quest_desc": [
+  "Four iron ingots and four cobblestone around a dim spark. Now it knows what it wants.",
+  "",
+  "[\"\", \"Point at any spark and press \", {\"keybind\": \"key.jei.showUses\", \"color\": \"aqua\"}, \" to see the world it wakes, what that world makes and how much of it per minute.\"]"
+ ],
+ "quest.607B4F6EACE7BAE7.title": "Iron Jar",
+ "quest.607B4F6EACE7BAE7.quest_desc": [
+  "Put the jar down, right-click it with soil and then with the spark. Say hello to Rusty Ridge. The crafting grid works too.",
+  "",
+  "Now shake it: right-click with an empty hand. Eight shakes give one &6Raw Iron&r and one cobblestone. Then break the jar and pick it up, so the book sees it. The world inside stays as it is."
+ ],
+ "quest.7727F1F433C144CD.title": "Jar Shaker",
+ "quest.7727F1F433C144CD.quest_desc": [
+  "Tired hand? The &6Jar Shaker&r takes one jar and gives five harvests a minute, for free. With a little power it gives ten.",
+  "",
+  "Hoppers and pipes can empty it. One shaker per world is a fine start for a wall of them."
+ ],
+ "quest.68513EA66909268F.title": "Vitrium Jar",
+ "quest.68513EA66909268F.quest_desc": [
+  "A &6Dim Spark&r in the middle, a block of copper in each corner and glass in the four gaps make the spark. That is 36 ingots, and a &6Copper Jar&r in a shaker digs up that much in a few minutes.",
+  "",
+  "The world this wakes is called Glass Shore, and there is a metal in it that nobody has ever dug up.",
+  "",
+  "Every second harvest gives a piece of &6Raw Vitrium&r. Time for a second shaker."
+ ],
+ "quest.164175E98B938AD0.title": "Vitrium Ingot",
+ "quest.164175E98B938AD0.quest_desc": [
+  "Smelt raw vitrium like any other ore. This is the first metal nobody had before you made a world for it.",
+  "",
+  "Better machines, the first upgrades and a home for all your jars want it, so let that shaker run day and night."
+ ],
+ "quest.1154FB5C8208B5A4.title": "Crystal Jar",
+ "quest.1154FB5C8208B5A4.quest_desc": [
+  "Four lapis lazuli and four vitrium around a dim spark. The ocean world has the lapis.",
+  "",
+  "Glitter Grotto makes amethyst, calcite and &6Nether Quartz&r. Quartz means comparators, and half the machines in this pack start with one of those."
+ ],
+ "quest.6555D1E7025BDECE.title": "Wood Jar",
+ "quest.6555D1E7025BDECE.quest_desc": [
+  "Four soil and four green things, such as saplings, leaves or seeds, around a dim spark. The cheapest world of all.",
+  "",
+  "Pocket Meadow gives logs, seeds and bone meal, and now and then a sapling or an apple. No more waiting for trees."
+ ],
+ "quest.446CF85D328E2360.title": "Coal Jar",
+ "quest.446CF85D328E2360.quest_desc": [
+  "Four coal and four cobblestone around a dim spark.",
+  "",
+  "One shaker with Ember Hollow in it digs enough coal for several Hearth Generators. A world that powers the machine that shakes it: that is the kind of trick this pack likes."
+ ],
+ "quest.652E6E55F3EC90AC.title": "Copper Jar",
+ "quest.652E6E55F3EC90AC.quest_desc": [
+  "Four copper ingots and four cobblestone around a dim spark.",
+  "",
+  "Copper Cove gives two &6Raw Copper&r every harvest, twice as much as the iron world gives iron. You need a lot of it soon, so this one is a good early pick."
+ ],
+ "quest.2D451A622ECDDF95.title": "Redstone Jar",
+ "quest.2D451A622ECDDF95.quest_desc": [
+  "Four redstone and four copper ingots around a dim spark.",
+  "",
+  "Bottled Storm gives three redstone and one glowstone dust every harvest. That is the end of hammering sand into dust."
+ ],
+ "quest.1FE67CB6C94607AA.title": "Gold Jar",
+ "quest.1FE67CB6C94607AA.quest_desc": [
+  "Four gold ingots and four sand around a dim spark. No gold yet? The sieve finds it in sand and gravel.",
+  "",
+  "Gilded Dunes gives raw gold three times out of four, plus red sand and terracotta for the builders among us."
+ ],
+ "quest.2B0D633C6AED3970.title": "Stone Jar",
+ "quest.2B0D633C6AED3970.quest_desc": [
+  "Eight cobblestone around a dim spark. That is the whole recipe.",
+  "",
+  "Pebble Peaks gives four cobblestone and a gravel every harvest, and sometimes flint. In a shaker it never stops: send the gravel into your auto sieve and the cobblestone into a drawer."
+ ],
+ "quest.55C87B1E35A863A1.title": "Ocean Jar",
+ "quest.55C87B1E35A863A1.quest_desc": [
+  "Four water buckets and four sand around a dim spark. You get the buckets back.",
+  "",
+  "Teacup Tide gives sand, clay, kelp and &6Lapis Lazuli&r. Clay and sand without a hammer or a barrel, and no wet feet."
+ ],
+ "quest.65DCB365AB3EA538.title": "Farm Jar",
+ "quest.65DCB365AB3EA538.quest_desc": [
+  "Four wheat seeds and four bone meal around a dim spark.",
+  "",
+  "Thimble Farm gives wheat, carrots, potatoes and sugar cane, with a little leather, wool and egg on the side. Dinner is sorted."
+ ],
+ "quest.76F8992A6DF1A18E.title": "Slime Jar",
+ "quest.76F8992A6DF1A18E.quest_desc": [
+  "Four clay balls and four seeds around a dim spark. Wet clay and something green make a swamp, and a swamp makes slimes.",
+  "",
+  "Slime Moon gives a &6Slimeball&r every harvest and some moss. Sticky pistons, leads and quite a few machines are waiting for it."
+ ],
+ "quest.2932030A1F14FE19.title": "Monster Jar",
+ "quest.2932030A1F14FE19.quest_desc": [
+  "Four coal and four bone meal around a dim spark.",
+  "",
+  "Haunted Hill gives bones, string, gunpowder and rotten flesh. All the nice things about monsters, and nobody jumps out at you."
+ ],
+ "task.038327ADB4ED85C4.title": "Both, please",
+ "quest.6C971F4E1062A710.title": "Two Ways On",
+ "quest.6C971F4E1062A710.quest_desc": [
+  "You hold vitrium, and from here two roads run side by side.",
+  "",
+  "[\"\", {\"text\": \"Ores and More Power\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"3C86CE983AFEA155\", \"page\": 0}}}, \" gets more metal out of every single ore. \", {\"text\": \"The Jar Shelf\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"07A48527A243C615\", \"page\": 0}}}, \" puts all your worlds on one wall and lets them run together.\"]"
+ ]
+}

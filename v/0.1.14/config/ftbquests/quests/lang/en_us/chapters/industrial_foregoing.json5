@@ -1,0 +1,92 @@
+{
+ "quest.20CBE046F23BFC03.title": "Pity Machine Frame",
+ "quest.20CBE046F23BFC03.quest_desc": [
+  "&6Industrial Foregoing&r does the chores. It sows, harvests, milks and shears, and it turns what is left over into power.",
+  "",
+  "Every machine starts with a frame like this, so you will make a lot of them."
+ ],
+ "quest.7C49A5A9F93AD0B6.title": "Fluid Extractor",
+ "quest.7C49A5A9F93AD0B6.quest_desc": [
+  "Put a log behind it, on the side away from its front, and &6Latex&r drips out. It works without power, only slower.",
+  "",
+  "The log is used up after a while. Acacia and mangrove give twice as much as oak."
+ ],
+ "quest.52181456724986A0.title": "Latex Processing Unit",
+ "quest.52181456724986A0.quest_desc": [
+  "Latex, water and a little power make &6Dry Rubber&r.",
+  "",
+  "Machines of this mod keep to themselves at first. Click one of the coloured buttons in a machine's screen to choose a side, then set it to push or pull."
+ ],
+ "quest.61C79551F3451D3D.title": "Plastic",
+ "quest.61C79551F3451D3D.quest_desc": [
+  "Smelt the rubber. Nearly every machine from here on wants two to four of these, so let the extractors run while you do something else.",
+  "",
+  "The plastic from Oritech works in the same recipes, if you have that already."
+ ],
+ "quest.648C543AEAF680FC.title": "Plant Sower",
+ "quest.648C543AEAF680FC.quest_desc": [
+  "Goes under the field and plants the seeds you give it on top. It starts with one spot. A &6Range Addon&r from the Dissolution Chamber makes the field bigger, for the gatherer too, so give both the same.",
+  "",
+  "With nine spots or more its nine slots stand for nine parts of the field, in the colours you see on the block. That is nine crops at once."
+ ],
+ "quest.533E104C83730F54.title": "Plant Gatherer",
+ "quest.533E104C83730F54.quest_desc": [
+  "Harvests everything ripe behind it, and it fells whole trees too. Behind means the side away from its front. The button in its screen shows the place.",
+  "",
+  "Pipe some of the seeds back into the sower, and the farm never needs you again."
+ ],
+ "quest.58E8AFF7F2C39C56.title": "Bioreactor",
+ "quest.58E8AFF7F2C39C56.quest_desc": [
+  "Turns seeds, crops, saplings, mushrooms and dyes into &6Biofuel&r, with water and power.",
+  "",
+  "Mix them. With nine different things in it, every single one gives more than four times as much as it does alone."
+ ],
+ "quest.34A9A81FD115C7B4.title": "Biofuel Generator",
+ "quest.34A9A81FD115C7B4.quest_desc": [
+  "160 FE per tick, out of leftover seeds. When it is full it stops and saves its fuel."
+ ],
+ "quest.7D52A4C464386A10.title": "Dissolution Chamber",
+ "quest.7D52A4C464386A10.quest_desc": [
+  "A crafting table with a tank. Up to eight things and one fluid go in, and it does not matter which slot they are in.",
+  "",
+  "It makes the better frames, and addons that give a machine more speed or a bigger field."
+ ],
+ "quest.5D9BFFB6F37E8FB6.title": "Simple Machine Frame",
+ "quest.5D9BFFB6F37E8FB6.quest_desc": [
+  "Pipe a bit of &6Latex&r into the chamber and add nether bricks, plastic, iron, a gold gear and a pity frame."
+ ],
+ "quest.0625F5B31CB8AF79.title": "Mob Slaughter Factory",
+ "quest.0625F5B31CB8AF79.quest_desc": [
+  "Not for the faint of heart. Whatever stands behind it becomes &6Liquid Meat&r and &6Pink Slime&r, without drops and without experience.",
+  "",
+  "You want it for the pink slime. A cow gives 200 mB of that, a zombie almost nothing."
+ ],
+ "quest.514F4F728C626662.title": "Advanced Machine Frame",
+ "quest.514F4F728C626662.quest_desc": [
+  "This one takes two netherite scraps and half a bucket of &6Pink Slime&r, so three cows. No ancient debris yet? Sieve crushed blackstone."
+ ],
+ "quest.7960DD76ED31A4AE.title": "Mob Crusher",
+ "quest.7960DD76ED31A4AE.quest_desc": [
+  "Kills like a player does, so you get the drops that monsters only leave for you. The experience goes into its tank as &6Essence&r.",
+  "",
+  "Put it at the end of your mob farm."
+ ],
+ "quest.4D3EB2C07755010C.title": "Animal Rancher",
+ "quest.4D3EB2C07755010C.quest_desc": [
+  "Milks the cows and shears the sheep behind it, all day long. They do not mind, and you never carry a bucket again."
+ ],
+ "quest.30BC3689F248C126.title": "Sewer",
+ "quest.30BC3689F248C126.quest_desc": [
+  "Goes under your animals and collects what they leave behind. Yes, that. It picks up experience as well, also yours when you stand on it."
+ ],
+ "quest.607BBB5070F3F556.title": "Fertilizer",
+ "quest.607BBB5070F3F556.quest_desc": [
+  "A &6Sewage Composter&r dries it into fertilizer, and that works like bone meal. Your field will not ask where it came from."
+ ],
+ "quest.7DEB4DD4EFCC9114.title": "Hydroponic Bed",
+ "quest.7DEB4DD4EFCC9114.quest_desc": [
+  "One plant on top, water and power inside, and it grows much faster than in a field. Nether wart works as well.",
+  "",
+  "It is the best place for a single plant you need a lot of."
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "result": {
+  "id": "energizedpower:iron_gear"
+ },
+ "pressMold": "#energizedpower:metal_press/press_molds/gear",
+ "ingredient": {
+  "ingredient": "#c:plates/iron",
+  "count": 4
+ },
+ "type": "energizedpower:metal_press"
+}

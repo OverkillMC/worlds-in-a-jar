@@ -1,0 +1,11 @@
+{
+ "type": "utility:summoning",
+ "input": {
+  "ingredient": "minecraft:blaze_powder",
+  "count": 1
+ },
+ "below_block": {
+  "Name": "minecraft:netherrack"
+ },
+ "entity": "thaumaturge:firebat"
+}

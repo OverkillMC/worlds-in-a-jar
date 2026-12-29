@@ -1,0 +1,68 @@
+{
+ "quest.5DB3D667D58D2136.title": "Always in Stock",
+ "quest.5DB3D667D58D2136.quest_desc": [
+  "Your network can craft. Now let it &6decide&r to. Tell the &6ME Requester&r that you always want 64 torches and 32 glass, and it orders more whenever you fall below that.",
+  "",
+  "It needs a pattern for the thing and a free crafting CPU."
+ ],
+ "quest.3CEBE207388BC915.title": "Another Garden",
+ "quest.3CEBE207388BC915.quest_desc": [
+  "Right-click a block of fluix with an &6Entro Seed&r. It buds like certus quartz, and what grows on it is &6Entro&r.",
+  "",
+  "Growing wears the block down now and then. Left alone, it ends up as plain certus quartz, so keep a few seeds &6and&r fluix blocks."
+ ],
+ "quest.3125B90E50FE4B52.title": "Crystal Assembler",
+ "quest.3125B90E50FE4B52.quest_desc": [
+  "&6ExtendedAE&r builds nearly everything in this machine, and it makes processors four at a time while it is at it.",
+  "",
+  "It needs power, so set it beside a cable of your network. Its frame wants &6Entro Infused Ingots&r: throw entro dust, a gold ingot and lapis into water together."
+ ],
+ "quest.4ECD80E7EFF4A75E.title": "Thirty-Six Patterns",
+ "quest.4ECD80E7EFF4A75E.quest_desc": [
+  "Nine patterns in a provider are never enough. This one holds 36 and still takes a single channel.",
+  "",
+  "There is an upgrade for the ones you already have. Click it on them, and the patterns stay inside."
+ ],
+ "quest.47E8F69FD0FE7422.title": "Assembler Matrix",
+ "quest.47E8F69FD0FE7422.quest_desc": [
+  "A whole wall of assemblers in one box of glass, for a single channel. The smallest is 3 by 3 by 4: frames on the edges, walls or glass on the sides, and two cores inside.",
+  "",
+  "One of them must be a &6Pattern Core&r and one a &6Craft Core&r. Build it bigger and fill it with more: every Craft Core works on eight things at once."
+ ],
+ "quest.5B91D824F999334F.title": "Quantum Computer",
+ "quest.5B91D824F999334F.quest_desc": [
+  "Tired of \"no CPU is free\"? One &6Quantum Core&r has 256M of crafting storage and takes as many orders at once as fit into it. It works all alone, a single block, with a cable from above or below.",
+  "",
+  "The road there goes through the &6Reaction Chamber&r, some &6Stratite&r and a lot of singularities. This is where your cobblestone goes."
+ ],
+ "quest.0159AA041788E343.title": "In Your Pocket",
+ "quest.0159AA041788E343.quest_desc": [
+  "The whole crafting terminal in your hand. Fill its battery in a &6Charger&r, then link it in a &6Wireless Access Point&r. It works as far as the signal goes.",
+  "",
+  "Open its settings and tick &6Restock&r. From then on the stack in your hand fills itself up from your storage while you build."
+ ],
+ "quest.0C3AC9818470249A.title": "Magnet Card",
+ "quest.0C3AC9818470249A.quest_desc": [
+  "Put it into your wireless terminal, open the terminal's settings and tick &6Magnet&r. Now it pulls in everything within 16 blocks. Tick &6Pickup to ME System&r as well, and all of it goes straight into the network, not into your bag.",
+  "",
+  "You can tell it what to leave lying."
+ ],
+ "quest.2405F82821FB3CEA.title": "As Far as You Like",
+ "quest.2405F82821FB3CEA.quest_desc": [
+  "Put this card into an access point, and in this world the signal never ends.",
+  "",
+  "Four of them, four more &6Nether Stars&r and an eye make the &6Dimension Card&r. With that one you open your storage from every world there is."
+ ],
+ "quest.24D9C65F5A01A0E6.title": "Power in a Drive",
+ "quest.24D9C65F5A01A0E6.quest_desc": [
+  "With &6Applied Flux&r the network stores power like any other thing. The smallest cell already holds a billion FE.",
+  "",
+  "A &6Flux Accessor&r anywhere on the cable gives it out to the machines beside it. No power lines through your base any more."
+ ],
+ "quest.6B3A6B51C8339D01.title": "No Bottom",
+ "quest.6B3A6B51C8339D01.quest_desc": [
+  "This cell holds only one kind of thing, but as much of it as you want. Truly without an end. Cobblestone, iron, whatever your farms pour out.",
+  "",
+  "Tell it in the &6Cell Workbench&r what it is for, or it takes nothing at all."
+ ]
+}

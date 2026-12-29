@@ -1,0 +1,12 @@
+{
+ "type": "ftbic:refining_material",
+ "definition": {
+  "material": "c:stratite",
+  "yields": {
+   "ore_to_raw": 2,
+   "refine_output": 4
+  },
+  "ingot": "overkill_metals:stratite_ingot",
+  "raw_output": "overkill_metals:raw_stratite"
+ }
+}

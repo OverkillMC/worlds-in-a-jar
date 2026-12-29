@@ -1,0 +1,108 @@
+{
+ "quest.0E6BEC41125FF93E.title": "Certus Quartz",
+ "quest.0E6BEC41125FF93E.quest_desc": [
+  "&6AE2&r asks for a little planning and gives a lot back: a network that stores everything and crafts whatever you ask for, down to the last screw.",
+  "",
+  "Sieve sand for the first pale blue crystals. A few are enough, soon you grow your own."
+ ],
+ "quest.698FB48F0AA77199.title": "Charger",
+ "quest.698FB48F0AA77199.quest_desc": [
+  "Put a certus crystal in, give the &6Charger&r power and it starts to sparkle. No generator nearby? A wooden &6Crank&r on top works as well.",
+  "",
+  "A book in the charger turns into the AE2 guide, and that one is really good."
+ ],
+ "quest.64A0AC04F8A20408.title": "Fluix Crystal",
+ "quest.64A0AC04F8A20408.quest_desc": [
+  "Throw a charged certus crystal, a nether quartz and a redstone into water and wait a moment. Two purple crystals come out.",
+  "",
+  "The same trick makes more certus: one charged crystal and one certus dust give two."
+ ],
+ "quest.7BC483BFDDF7FC26.title": "A Crystal Garden",
+ "quest.7BC483BFDDF7FC26.quest_desc": [
+  "Throw a charged crystal and a block of certus into water. The block starts to grow crystals on every side.",
+  "",
+  "Break the big ones only, small ones give dust. In time the block wears out and is plain certus again, and then you do the same thing once more."
+ ],
+ "quest.63603B8F5DCEE338.title": "Growth Accelerator",
+ "quest.63603B8F5DCEE338.quest_desc": [
+  "Put it next to the budding block and give it power. Each side can hold another one, and with a few of them the crystals grow while you watch."
+ ],
+ "quest.58C74EE8F361E839.title": "Inscriber",
+ "quest.58C74EE8F361E839.quest_desc": [
+  "The &6Inscriber&r stamps circuits, and it also grinds crystals into dust.",
+  "",
+  "You can start with one. Five of them, one for each of the four presses and one to put it all together, will save you a lot of running."
+ ],
+ "quest.2B7C8967B17217F9.title": "Sky Stone",
+ "quest.2B7C8967B17217F9.quest_desc": [
+  "Dust in the sieve gives &6Sky Stone Dust&r. Smelt it and you have the black stone that normally falls from the sky.",
+  "",
+  "Four go into each press. Smelt a few once more for the smooth kind, the controller wants four of those."
+ ],
+ "quest.6496BF5C78E9C414.title": "The Four Presses",
+ "quest.6496BF5C78E9C414.quest_desc": [
+  "Four sky stone and four iron around the thing it should print: silicon, gold, certus or diamond.",
+  "",
+  "You need each press only once. They are never used up, and with an iron block the inscriber copies them."
+ ],
+ "quest.0FA1B3F9E4DD455E.title": "Logic Processor",
+ "quest.0FA1B3F9E4DD455E.quest_desc": [
+  "Print gold with the logic press and silicon with the silicon press. Then put both around a redstone, without any press.",
+  "",
+  "The other two work the same way: certus makes a &6Calculation Processor&r, diamond an &6Engineering Processor&r."
+ ],
+ "quest.00401DAC9CF3D420.title": "Fluix Glass Cable",
+ "quest.00401DAC9CF3D420.quest_desc": [
+  "Every drive, terminal, bus and pattern provider needs one &6channel&r. The acceptor and the assembler need none. A thin cable carries eight of them. When something at the end of a line stays dark, that is nearly always the reason.",
+  "",
+  "Without a controller a whole network has only eight, which is plenty for a start."
+ ],
+ "quest.680A93F071C616F0.title": "Energy Acceptor",
+ "quest.680A93F071C616F0.quest_desc": [
+  "AE2 speaks its own kind of power. The &6Energy Acceptor&r translates: FE from your pipes goes in, and the network it touches has light."
+ ],
+ "quest.2F7D1846E6C1EF7C.title": "ME Drive",
+ "quest.2F7D1846E6C1EF7C.quest_desc": [
+  "Ten slots for storage cells. The small lamps show how full each one is, from green to red."
+ ],
+ "quest.5B6EBA82188B01CB.title": "1k Storage Cell",
+ "quest.5B6EBA82188B01CB.quest_desc": [
+  "This cell holds about 8,000 of one thing. It can take 63 different things, but every new one costs a bit of that room. So AE2 loves big piles, and it hates a chest full of single swords.",
+  "",
+  "Give those a chest with a &6Storage Bus&r, and the network sees them too."
+ ],
+ "quest.3A5712F7BBF8ECAF.title": "Everything on One Screen",
+ "quest.3A5712F7BBF8ECAF.quest_desc": [
+  "Hang a &6Crafting Terminal&r on the cable and your whole network lies on the workbench. The plus in JEI fills in the recipe for you.",
+  "",
+  "Acceptor, drive with a cell, terminal, and cable between them. That is a complete network, and it already works."
+ ],
+ "quest.589DB7319748BC26.title": "ME Controller",
+ "quest.589DB7319748BC26.quest_desc": [
+  "When eight channels are no longer enough. Each side of a &6Controller&r gives 32, and several blocks together form one big controller with more sides.",
+  "",
+  "Use &6Dense Cable&r right behind it. That one carries all 32."
+ ],
+ "quest.71023308A847AE8B.title": "Pattern Encoding Terminal",
+ "quest.71023308A847AE8B.quest_desc": [
+  "Now the part AE2 is famous for. Write a recipe onto a &6Blank Pattern&r here, straight from JEI.",
+  "",
+  "There are two kinds: crafting for the workbench, and processing for machines. For a machine you only say what goes in and what comes out."
+ ],
+ "quest.272E4833295A6FC7.title": "Pattern Provider",
+ "quest.272E4833295A6FC7.quest_desc": [
+  "It keeps your patterns and hands the ingredients to the machine beside it. For workbench recipes that machine is a &6Molecular Assembler&r, so put one against it."
+ ],
+ "quest.731EED75662CE59F.title": "1k Crafting Storage",
+ "quest.731EED75662CE59F.quest_desc": [
+  "Somebody has to remember what is being made. One &6Crafting Storage&r on the network is already a small crafting computer.",
+  "",
+  "Build it bigger as a solid box, and add &6Co-Processing Units&r to work on more steps at once."
+ ],
+ "quest.114E6181259AE205.title": "Please Make Me One",
+ "quest.114E6181259AE205.quest_desc": [
+  "Click something you do not have in the terminal, say how many, and press start. The network makes every part it knows, in the right order, while you do something else.",
+  "",
+  "Give it one new pattern every time you craft something by hand twice. In a week you will not remember how that felt."
+ ]
+}

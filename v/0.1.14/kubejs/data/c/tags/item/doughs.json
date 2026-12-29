@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "refurbished_furniture:dough",
+   "required": false
+  },
+  {
+   "id": "xycraft_machines:dough",
+   "required": false
+  }
+ ]
+}

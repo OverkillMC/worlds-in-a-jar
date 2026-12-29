@@ -1,0 +1,21 @@
+{
+ "category": "misc",
+ "group": "hostilenetworks",
+ "key": {
+  "E": "minecraft:echo_shard",
+  "L": "hostilenetworks:loot_fabricator",
+  "N": "minecraft:nether_star",
+  "O": "#c:obsidians",
+  "S": "hostilenetworks:sim_chamber",
+  "X": "#c:ingots/stratite"
+ },
+ "pattern": [
+  "ENE",
+  "SOL",
+  "OXO"
+ ],
+ "result": {
+  "id": "hostilenetworks:data_center"
+ },
+ "type": "minecraft:crafting_shaped"
+}

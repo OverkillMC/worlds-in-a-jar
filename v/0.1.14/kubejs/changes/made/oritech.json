@@ -1,0 +1,24 @@
+{
+ "oritech/recipe/assembler/blazerod.json": {
+  "was": "91ae9587af3984bc",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "oritech/recipe/crafting/platinum_nugget_from_unpacking.json": {
+  "was": "4a927b6d2777916c",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "oritech/recipe/nuclear_reactor_controller.json": {
+  "was": "124d1f268a0fc84b",
+  "/key/S": "#c:ingots/stratite",
+  "/pattern/0": " S ",
+  "/pattern/2": " S "
+ }
+}

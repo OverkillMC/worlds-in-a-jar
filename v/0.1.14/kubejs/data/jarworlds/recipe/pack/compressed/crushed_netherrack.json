@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "BBB",
+  "BBB",
+  "BBB"
+ ],
+ "key": {
+  "B": "exdeorum:crushed_netherrack"
+ },
+ "result": {
+  "id": "exdeorum:compressed_crushed_netherrack",
+  "count": 1
+ }
+}

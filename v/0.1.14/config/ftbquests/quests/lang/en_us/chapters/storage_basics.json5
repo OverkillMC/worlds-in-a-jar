@@ -1,0 +1,54 @@
+{
+ "task.51496B40586DBF64.title": "Show me",
+ "quest.46BDBE4289F80AEF.title": "So Much Stuff",
+ "quest.46BDBE4289F80AEF.quest_desc": [
+  "A lot of mods in this pack store things, and each one is the best at something. This page says which is good for what, so you do not have to try them all.",
+  "",
+  "Take what fits your problem today. They work together, and moving house later is easy."
+ ],
+ "quest.673A89CB0783847C.title": "Chests With Upgrades",
+ "quest.673A89CB0783847C.quest_desc": [
+  "&6Sophisticated Storage&r is best at chests that do things: sort, craft, smelt, press ingots into blocks, or pick up what lies around.",
+  "",
+  "Surround a barrel with better metal and it grows, with everything still in it. Upgrades go into the side of its window."
+ ],
+ "quest.0CB0A9300A269CED.title": "Compacting Drawer",
+ "quest.0CB0A9300A269CED.quest_desc": [
+  "Drawers are best at endless amounts of one thing. This one holds ingots, nuggets and blocks of a metal at once: put in ingots, take out blocks.",
+  "",
+  "Upgrades multiply how much fits, up to billions."
+ ],
+ "quest.439ABFF227B681B6.title": "Drawer Controller",
+ "quest.439ABFF227B681B6.quest_desc": [
+  "One block that speaks for a whole wall of drawers. Link them with the &6Linking Tool&r, then pour everything in here and it finds the right drawer.",
+  "",
+  "Pipes and networks need to touch only this one block."
+ ],
+ "quest.0484E58F29E41D57.title": "Dank Storage",
+ "quest.0484E58F29E41D57.quest_desc": [
+  "Best at carrying masses of the same few things. It picks up cobblestone, soil or ore while you dig, and your inventory stays free.",
+  "",
+  "A backpack does more, a &6Dank&r holds more. Many people carry both."
+ ],
+ "quest.29862F4113EB9BD0.title": "Packing Tape",
+ "quest.29862F4113EB9BD0.quest_desc": [
+  "Moving house? Tape a full chest, pick it up like a parcel and put it down somewhere else. Everything inside stays where it was."
+ ],
+ "quest.6AF148FA42BD48AF.title": "Item Trash Can",
+ "quest.6AF148FA42BD48AF.quest_desc": [
+  "The best storage for the hundredth stack of seeds. Pipe the overflow in here and your farms never stop because a chest is full.",
+  "",
+  "It has a filter, so set it before something precious goes missing."
+ ],
+ "quest.6748399A6901F71C.title": "Dimensional Chest",
+ "quest.6748399A6901F71C.quest_desc": [
+  "Two of these with the same settings share one inventory, however far apart they stand. Put ore into one at the mine and take it out of the other at home."
+ ],
+ "task.45752B77D6BAF582.title": "Good to know",
+ "quest.6E09ACA35D4A100D.title": "A Whole Network",
+ "quest.6E09ACA35D4A100D.quest_desc": [
+  "When you search for something in the third chest, it is time for a network: one window for everything, with crafting inside.",
+  "",
+  "[\"\", {\"text\": \"Refined Storage\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"4028DCBE53ED1CC5\", \"page\": 0}}}, \" is easy to build and best at sheer amount. AE2 asks for more planning and is best at crafting on its own. You can own both.\"]"
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "quest.09E0F28E88609F3E.title": "One Frame for Everything",
+ "quest.09E0F28E88609F3E.quest_desc": [
+  "&6RFTools&r is a box of clever blocks. One builds, one digs, one sends you to the other side of the world.",
+  "",
+  "Nearly all of them start with this frame: four iron, two gold nuggets and two blue dye made of lapis. The book beside it explains every block of the mod."
+ ],
+ "quest.7B0F0D4AA1822F74.title": "It Remembers the Recipe",
+ "quest.7B0F0D4AA1822F74.quest_desc": [
+  "A crafting table that works alone. Give it power, then click the first line of the list on the left. Lay a recipe into the small grid on the right and press &6Apply&r.",
+  "",
+  "Put ingredients into the big field, by hand or by pipe, and it crafts as long as they last. This one knows two recipes. With two more crafting tables and two redstone torches it learns four, then eight."
+ ],
+ "quest.4F7463A36193D715.title": "The Wall Tells You",
+ "quest.4F7463A36193D715.quest_desc": [
+  "See from your chair how full the battery is. Right-click the battery with the &6Energy Module&r. Then sneak and right-click the screen with an empty hand and put the module in.",
+  "",
+  "The &6Screen Controller&r stands anywhere within thirty-two blocks. Give it power, open it and press &6Scan&r. One controller serves all screens around it. There are modules for chests, tanks, text and buttons too."
+ ],
+ "quest.2A934D5D55BD56BE.title": "From This Corner to That One",
+ "quest.2A934D5D55BD56BE.quest_desc": [
+  "[\"\", \"Many people install RFTools for this block alone. It wants power, a lever, a \", {\"text\": \"Shape Card\", \"color\": \"gold\"}, \" and a chest of blocks \", {\"text\": \"right on top of it\", \"color\": \"gold\"}, \". Your first card, domes and roofs are in \", {\"text\": \"Make It Yours\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"1ADD482BFD7C0D8E\", \"page\": 0}}}, \".\"]",
+  "",
+  "Or show it a place. Sneak and right-click the Builder with the card, then right-click a block in one corner and a block in the opposite corner. Put the card in and pull the lever. It fills every empty spot between them, for 500 FE a block. The floor of a hall takes seconds."
+ ],
+ "quest.1DB3A6EE76E35B00.title": "Dig Me a Hall",
+ "quest.1DB3A6EE76E35B00.quest_desc": [
+  "A diamond pickaxe, a diamond shovel, two iron and four redstone around your &6Shape Card&r. It keeps the size and now takes blocks out, from the top down, into the chest. Soft ground costs 900 FE a block, hard stone more.",
+  "",
+  "It leaves dirt behind. Eight glass around the card, and it leaves nothing but air.",
+  "",
+  "It takes &6everything&r inside the box, your machines and chests too. Only the blocks right around the Builder are safe. So look twice at your two corners."
+ ],
+ "quest.185227FA47B261BA.title": "Here, Then There",
+ "quest.185227FA47B261BA.quest_desc": [
+  "Put the &6Matter Receiver&r where you want to arrive, open it and give it a name. The &6Matter Transmitter&r stays at home with two blocks of air above it, and the &6Dialing Device&r beside it. All three need power.",
+  "",
+  "In the Dialing Device, click the receiver in the lower list and press &6Dial&r. Now stand on the transmitter for a moment.",
+  "",
+  "It reaches other dimensions too, but that costs the transmitter 100,000 FE a trip. An arrival takes 5,000 FE from the receiver. If it is empty, the landing hurts."
+ ],
+ "quest.27E3402610F4A800.title": "Home in Your Pocket",
+ "quest.27E3402610F4A800.quest_desc": [
+  "Sneak and right-click a receiver with the &6Charged Porter&r. From then on a right-click anywhere brings you there. The best place for that receiver is your own living room.",
+  "",
+  "Charge it like any battery first. From another dimension one trip takes 150,000 of the 200,000 FE it holds."
+ ],
+ "quest.75D048C98C00819B.title": "Not Through Here",
+ "quest.75D048C98C00819B.quest_desc": [
+  "A wall that you walk through and monsters do not. Build it from &6Blue Shield Templates&r, with one of them touching the &6Shield Projector&r. Give the projector power and right-click it with the &6Smart Wrench&r. The templates turn into the shield.",
+  "",
+  "It stops nobody yet. Open the projector, choose &6Hostile&r and &6Solid&r, and press &6Add&r."
+ ],
+ "quest.6E94A7DC00986D33.title": "A Little Sparkle",
+ "quest.6E94A7DC00986D33.quest_desc": [
+  "A &6Dimensional Shard&r is a bit of everything: diamond, emerald, gold, iron, redstone, quartz, glowstone, glass and prismarine.",
+  "",
+  "Four go into the &6Machine Infuser&r itself. The others lie in its left slot, a block of RFTools in the right one, and with power every shard makes that block a little better, up to 256. A fully infused Builder is more than three times as fast and needs a third less power."
+ ],
+ "quest.1A00BA0A26A765DD.title": "Never Hungry at Home",
+ "quest.1A00BA0A26A765DD.quest_desc": [
+  "The &6Environmental Controller&r costs a block each of diamond, emerald, gold and iron, a &6Machine Frame&r and four ender pearls. It gives everyone within fifty blocks an effect, and the &6Saturation Module&r keeps you fed.",
+  "",
+  "[\"\", \"For the module, go to your \", {\"text\": \"mob farm\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"306FE07A7A254E3A\", \"page\": 0}}}, \" and hit zombies ten times with a \", {\"text\": \"Syringe\", \"color\": \"gold\"}, \", and nothing else in between. The full syringe goes on top of a \", {\"text\": \"Module Template\", \"color\": \"gold\"}, \", with seven rotten flesh around them.\"]",
+  "",
+  "It starts at height 30 to 70, so set both numbers around your home. It takes about 320 FE a tick, a smaller circle far less."
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "id": "75601C141850725F",
+ "order_index": 1,
+ "loot_size": 1,
+ "rewards": [
+  {
+   "id": "0434F1FFB7CD11C7",
+   "item": {
+    "id": "minecraft:iron_ingot",
+    "count": 1
+   },
+   "count": 4
+  },
+  {
+   "id": "516552CC2644ED05",
+   "item": {
+    "id": "minecraft:coal",
+    "count": 1
+   },
+   "count": 16
+  },
+  {
+   "id": "08B45A55724CB054",
+   "item": {
+    "id": "minecraft:glass",
+    "count": 1
+   },
+   "count": 24
+  }
+ ]
+}

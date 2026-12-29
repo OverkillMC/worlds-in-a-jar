@@ -1,0 +1,66 @@
+{
+ "quest.5634C58DC59308B9.title": "It Smells Like a Workshop",
+ "quest.5634C58DC59308B9.quest_desc": [
+  "Copper cables, humming boxes, a machine for every step: &6FTB Industrial Contraptions&r is the old school of tech, and many players learned the trade with it.",
+  "",
+  "It begins with rubber. Put slime balls into a furnace, each gives eight. Three copper between two rows of rubber are six &6LV Cables&r. You will want two dozen soon."
+ ],
+ "quest.7818101CBDD01319.title": "Coal In, Zaps Out",
+ "quest.7818101CBDD01319.quest_desc": [
+  "Smelt iron once more and it becomes &6Industrial Grade Metal&r. Three of it, an &6LV Battery&r and the &6Iron Furnace&r of this mod make the generator. The battery is four tin, two redstone and a cable. Tin hides in sieved gravel.",
+  "",
+  "Put coal in. It makes ten &6zaps&r a tick, and one zap is as much as 8 FE. Cables carry them, but only cables of this mod."
+ ],
+ "quest.1824911756126862.title": "A Translator",
+ "quest.1824911756126862.quest_desc": [
+  "These machines do not understand the power you already have. The &6LV Rectifier&r turns it into zaps.",
+  "",
+  "Your pipe has to end at its &6front&r, zaps come out at all other sides. One rectifier passes on 32 zaps a tick, that is 256 FE."
+ ],
+ "quest.5F5074CF4A87E1B9.title": "The First Machine",
+ "quest.5F5074CF4A87E1B9.quest_desc": [
+  "Every machine is a &6Machine Block&r, an &6Electronic Circuit&r and something that shows what it does. Here it is flint, because the &6Macerator&r grinds. The block is eight Industrial Grade Metal around a &6Fuse&r, the circuit six cables, two redstone and one more metal.",
+  "",
+  "Join it to the generator with LV Cable. Raw ore becomes dust, and about a third of the time there is a second one.",
+  "",
+  "Too thick a cable burns a machine out. Right-click it with a fuse and it runs again."
+ ],
+ "quest.2ED6411F03F6B607.title": "Drawn Thin",
+ "quest.2ED6411F03F6B607.quest_desc": [
+  "The &6Extruder&r makes two rods of an ingot, and two wires of a rod. Eight copper wires around one iron rod are a &6Copper Coil&r.",
+  "",
+  "You will need a lot of coils, so fill it with copper and leave it alone."
+ ],
+ "quest.7A256D5AEE6BF773.title": "Harder Than It Looks",
+ "quest.7A256D5AEE6BF773.quest_desc": [
+  "Grind coal in the Macerator. Four coal dust in a square are &6Carbon Fibers&r, four fibers are a mesh, and the &6Compressor&r presses each mesh into a &6Carbon Plate&r.",
+  "",
+  "That is sixteen coal for one plate."
+ ],
+ "quest.5A39AA90840C7A23.title": "The Good Metal",
+ "quest.5A39AA90840C7A23.quest_desc": [
+  "The &6Alloy Smelter&r melts metals into one. One steel, two bronze and one aluminum become an &6Advanced Alloy&r. It makes the steel too, from Industrial Grade Metal and coal, and the bronze from three copper and one tin. Aluminum comes from gravel: four ore chunks make an ore.",
+  "",
+  "For its &6Advanced Circuit&r you need silicon and glowstone dust. It draws 48 zaps a tick, and one LV Cable carries only 32, so set two rectifiers right against it."
+ ],
+ "quest.23BD184AEBCF4937.title": "Down to the Bottom",
+ "quest.23BD184AEBCF4937.quest_desc": [
+  "Mark a rectangle with a &6Landmark&r in every corner. &6Then&r set the &6Quarry&r down outside it, with one landmark directly at its back, and give it power.",
+  "",
+  "It digs out everything between them, down and down, for three zaps a tick, which is next to nothing. Lead a pipe away from it first. When it is full it pauses, and you have to open it and press the button to go on.",
+  "",
+  "The hole gets deep, so mind the edge."
+ ],
+ "quest.4D40F4843F99C435.title": "Step Here, Please",
+ "quest.4D40F4843F99C435.quest_desc": [
+  "Give the &6Charge Pad&r a cable and step on it. Every battery and every tool of this mod in your bag is charged while you stand there. Things from other mods it leaves alone.",
+  "",
+  "Three coils, two Advanced Circuits and a Machine Block. It fits nicely in front of your door."
+ ],
+ "quest.766350483C719786.title": "Wings With a Battery",
+ "quest.766350483C719786.quest_desc": [
+  "[\"\", \"Four carbon plates, two \", {\"text\": \"Heat Vents\", \"color\": \"gold\"}, \", an \", {\"text\": \"MV Battery\", \"color\": \"gold\"}, \" and an \", {\"text\": \"LV Solar Panel\", \"color\": \"gold\"}, \" around an elytra, and every dragon in the End leaves one of those behind. It flies only while it has power, a full battery is good for about eight minutes, and \", {\"keybind\": \"key.sneak\", \"color\": \"aqua\"}, \" brakes.\"]",
+  "",
+  "The cloth still wears, twice as fast as the battery. Mend it with iron in an anvil before a long trip."
+ ]
+}

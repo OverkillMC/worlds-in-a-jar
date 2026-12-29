@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "SSS",
+  "SQS",
+  "SSS"
+ ],
+ "key": {
+  "S": "minecraft:stone",
+  "Q": "minecraft:quartz"
+ },
+ "result": {
+  "id": "xycraft_world:kivi",
+  "count": 8
+ }
+}

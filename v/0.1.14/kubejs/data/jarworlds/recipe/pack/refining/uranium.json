@@ -1,0 +1,12 @@
+{
+ "type": "ftbic:refining_material",
+ "definition": {
+  "material": "c:uranium",
+  "yields": {
+   "ore_to_raw": 2,
+   "refine_output": 4
+  },
+  "ingot": "overkill_materials:uranium_ingot",
+  "raw_output": "overkill_materials:raw_uranium"
+ }
+}

@@ -1,0 +1,3 @@
+# With one of these in the hand, R must reload and not open the belt's wheel (features/pack/comfort.md). The mod writes the rest of this file itself.
+[general]
+	blacklist = ["irons_artifice:flintlock", "irons_artifice:musket", "irons_artifice:blunderbuss", "irons_artifice:blackpowder_revolver", "irons_artifice:six_shooter", "irons_artifice:arquebus", "irons_artifice:clockwork_rifle", "ltxi:wayfinder", "ltxi:serenity", "ltxi:mirage", "ltxi:aurora", "ltxi:stargazer", "ltxi:hanabi", "ltxi:daybreak", "ltxi:nova"]

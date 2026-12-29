@@ -1,0 +1,6 @@
+{
+ "witchery/neoforge/biome_modifier/hellhound_spawns.json": {
+  "was": "1bc7c0008f4b1c33",
+  "/biomes": ["minecraft:nether_wastes", "minecraft:crimson_forest", "minecraft:basalt_deltas"]
+ }
+}

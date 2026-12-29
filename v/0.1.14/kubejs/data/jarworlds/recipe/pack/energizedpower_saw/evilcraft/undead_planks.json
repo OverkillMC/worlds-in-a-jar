@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#evilcraft:undead_logs",
+ "result": {
+  "id": "evilcraft:undead_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

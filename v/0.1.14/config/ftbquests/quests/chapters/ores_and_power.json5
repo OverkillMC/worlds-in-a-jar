@@ -1,0 +1,922 @@
+{
+ "id": "66A6E04B3C39F7D2",
+ "group": "5DA37CD6A952EAD3",
+ "order_index": 2,
+ "icon": {
+  "id": "overkill_machines:quake_crusher",
+  "count": 1
+ },
+ "filename": "ores_and_power",
+ "default_quest_shape": "",
+ "default_hide_dependency_lines": false,
+ "quests": [
+  {
+   "id": "3C86CE983AFEA155",
+   "x": 0.0,
+   "y": 0.0,
+   "shape": "gear",
+   "size": 2.0,
+   "dependencies": [
+    "26F5650F7E224272"
+   ],
+   "tasks": [
+    {
+     "id": "52A41D33196BB228",
+     "type": "item",
+     "item": {
+      "id": "overkill_machines:quake_crusher",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "0E0F27CB5A793C49",
+     "type": "item",
+     "item": {
+      "id": "minecraft:raw_iron",
+      "count": 1
+     },
+     "count": 8
+    },
+    {
+     "id": "1B3A478902B341C1",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "495A89098B2A78BA",
+   "x": -2.5,
+   "y": -1.25,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "3C86CE983AFEA155"
+   ],
+   "tags": [
+    "after_3c86ce983afea155"
+   ],
+   "tasks": [
+    {
+     "id": "061232B1AF6C4A3F",
+     "type": "item",
+     "item": {
+      "id": "overkill_machines:magma_smelter",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "1A8856476EB12801",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "24957D4A396919F7",
+   "x": -2.5,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "3C86CE983AFEA155"
+   ],
+   "tags": [
+    "after_3c86ce983afea155"
+   ],
+   "tasks": [
+    {
+     "id": "02EC42C0F71A9169",
+     "type": "item",
+     "item": {
+      "id": "pipez:item_pipe",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "52FDB5E060A04503",
+     "type": "item",
+     "item": {
+      "id": "pipez:item_pipe",
+      "count": 1
+     },
+     "count": 4
+    },
+    {
+     "id": "5A537AF0D001A70A",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "1DF90F114A48D185",
+   "x": -2.5,
+   "y": 1.25,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "3C86CE983AFEA155"
+   ],
+   "tags": [
+    "after_3c86ce983afea155"
+   ],
+   "tasks": [
+    {
+     "id": "6F9BB6065FA17D55",
+     "type": "item",
+     "item": {
+      "id": "pipez:energy_pipe",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "0375412A364A6596",
+     "type": "item",
+     "item": {
+      "id": "pipez:energy_pipe",
+      "count": 1
+     },
+     "count": 4
+    },
+    {
+     "id": "7DD056D73568037F",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "00B797878834288F",
+   "x": 0.0,
+   "y": -2.5,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "3C86CE983AFEA155"
+   ],
+   "tags": [
+    "after_3c86ce983afea155"
+   ],
+   "tasks": [
+    {
+     "id": "5E4E0789AEA8EC4A",
+     "type": "item",
+     "item": {
+      "id": "jarworlds:iron_maw_grinder",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "52821CA1BB6EBEA0",
+     "type": "item",
+     "item": {
+      "id": "jarworlds:world_soil",
+      "count": 1
+     },
+     "count": 64
+    },
+    {
+     "id": "269619F7EE298ED8",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "15FFBF22213999D2",
+   "x": 3.0,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.75,
+   "dependencies": [
+    "3C86CE983AFEA155",
+    "164175E98B938AD0"
+   ],
+   "tags": [
+    "after_3c86ce983afea155"
+   ],
+   "tasks": [
+    {
+     "id": "417E35572DC848C7",
+     "type": "item",
+     "item": {
+      "id": "overkill_machines:tide_washer",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "204FE2954B238AD4",
+     "type": "choice",
+     "exclude_from_claim_all": true,
+     "table_id": 4691830789885429266
+    },
+    {
+     "id": "080F531500428D1F",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "711A6C19E912CEC5",
+   "x": 1.75,
+   "y": 2.5,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "15FFBF22213999D2"
+   ],
+   "tags": [
+    "after_15ffbf22213999d2"
+   ],
+   "tasks": [
+    {
+     "id": "08EE7A2FFBEBC909",
+     "type": "item",
+     "item": {
+      "id": "overkill_metals:vitrium_plate",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "33DE1AB28699AFCE",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "6130A0E4A62788C2",
+   "x": 3.25,
+   "y": 2.5,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "711A6C19E912CEC5"
+   ],
+   "tasks": [
+    {
+     "id": "27D78A794CEBE3A9",
+     "type": "item",
+     "item": {
+      "id": "overkill_machines:vitrium_speed_upgrade",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7E3A1DF39D6000C2",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "579464530022201A",
+   "x": 3.25,
+   "y": 3.75,
+   "shape": "diamond",
+   "size": 1.0,
+   "dependencies": [
+    "711A6C19E912CEC5"
+   ],
+   "optional": true,
+   "tasks": [
+    {
+     "id": "21ADAAC65050D777",
+     "type": "item",
+     "item": {
+      "id": "overkill_machines:vitrium_parallel_upgrade",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "6D98DF1BEE896282",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "15B9EDB94ED47F01",
+   "x": 1.75,
+   "y": 3.75,
+   "shape": "diamond",
+   "size": 1.0,
+   "dependencies": [
+    "711A6C19E912CEC5"
+   ],
+   "optional": true,
+   "tasks": [
+    {
+     "id": "737ACD2CF7348F39",
+     "type": "item",
+     "item": {
+      "id": "overkill_machines:vitrium_efficiency_upgrade",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "360C5DE81E5A0673",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "779AC311367845CF",
+   "x": 1.5,
+   "y": -4.25,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "3C86CE983AFEA155",
+    "607B4F6EACE7BAE7"
+   ],
+   "icon": {
+    "id": "minecraft:iron_chestplate",
+    "count": 1
+   },
+   "tags": [
+    "after_3c86ce983afea155",
+    "after_607b4f6eace7bae7"
+   ],
+   "tasks": [
+    {
+     "id": "6083C701DA6DA1BA",
+     "type": "item",
+     "item": {
+      "id": "ftbfiltersystem:smart_filter",
+      "count": 1,
+      "components": {
+       "ftbfiltersystem:filter": "or(item(minecraft:iron_helmet)item(minecraft:diamond_helmet)item(minecraft:netherite_helmet)item(silentgear:helmet)item(railcraft:steel_helmet)item(justdirethings:ferricore_helmet)item(mysticalagriculture:inferium_helmet))"
+      }
+     }
+    },
+    {
+     "id": "23C266F5C856A400",
+     "type": "item",
+     "item": {
+      "id": "ftbfiltersystem:smart_filter",
+      "count": 1,
+      "components": {
+       "ftbfiltersystem:filter": "or(item(minecraft:iron_chestplate)item(minecraft:diamond_chestplate)item(minecraft:netherite_chestplate)item(silentgear:chestplate)item(railcraft:steel_chestplate)item(justdirethings:ferricore_chestplate)item(mysticalagriculture:inferium_chestplate))"
+      }
+     }
+    },
+    {
+     "id": "3B3F84559B9B2418",
+     "type": "item",
+     "item": {
+      "id": "ftbfiltersystem:smart_filter",
+      "count": 1,
+      "components": {
+       "ftbfiltersystem:filter": "or(item(minecraft:iron_leggings)item(minecraft:diamond_leggings)item(minecraft:netherite_leggings)item(silentgear:leggings)item(railcraft:steel_leggings)item(justdirethings:ferricore_leggings)item(mysticalagriculture:inferium_leggings))"
+      }
+     }
+    },
+    {
+     "id": "5076559DE4B162A7",
+     "type": "item",
+     "item": {
+      "id": "ftbfiltersystem:smart_filter",
+      "count": 1,
+      "components": {
+       "ftbfiltersystem:filter": "or(item(minecraft:iron_boots)item(minecraft:diamond_boots)item(minecraft:netherite_boots)item(silentgear:boots)item(railcraft:steel_boots)item(justdirethings:ferricore_boots)item(mysticalagriculture:inferium_boots))"
+      }
+     }
+    },
+    {
+     "id": "04BCEAC182993688",
+     "type": "item",
+     "item": {
+      "id": "ftbfiltersystem:smart_filter",
+      "count": 1,
+      "components": {
+       "ftbfiltersystem:filter": "or(item(minecraft:iron_sword)item(minecraft:diamond_sword)item(minecraft:netherite_sword)item(silentgear:sword)item(railcraft:steel_sword)item(justdirethings:ferricore_sword)item(mysticalagriculture:inferium_sword))"
+      }
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "5F887193E149B607",
+     "type": "item",
+     "item": {
+      "id": "minecraft:shield",
+      "count": 1
+     }
+    },
+    {
+     "id": "13B388A47D325130",
+     "type": "item",
+     "item": {
+      "id": "minecraft:bread",
+      "count": 1
+     },
+     "count": 16
+    },
+    {
+     "id": "33B0BF07BD67462B",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "7B88A03D1CB57B2E",
+   "x": 3.0,
+   "y": -2.5,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "779AC311367845CF",
+    "0BAFE738BF427708"
+   ],
+   "icon": {
+    "id": "minecraft:obsidian",
+    "count": 1
+   },
+   "hide_dependency_lines": true,
+   "tags": [
+    "after_779ac311367845cf",
+    "after_0bafe738bf427708"
+   ],
+   "tasks": [
+    {
+     "id": "5E203D78031CE663",
+     "type": "dimension",
+     "dimension": "minecraft:the_nether"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "144E0C4F0A54DCEF",
+     "type": "item",
+     "item": {
+      "id": "minecraft:cooked_beef",
+      "count": 1
+     },
+     "count": 16
+    },
+    {
+     "id": "6514F92FFC64224A",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "79C3C586710C0CB2",
+   "x": 1.5,
+   "y": -1.5,
+   "shape": "diamond",
+   "size": 1.0,
+   "dependencies": [
+    "7B88A03D1CB57B2E"
+   ],
+   "icon": {
+    "id": "cobblegengalore:block_gen_stone",
+    "count": 1
+   },
+   "optional": true,
+   "tags": [
+    "after_7b88a03d1cb57b2e"
+   ],
+   "tasks": [
+    {
+     "id": "62B251273A78827A",
+     "type": "item",
+     "item": {
+      "id": "ftbfiltersystem:smart_filter",
+      "count": 1,
+      "components": {
+       "ftbfiltersystem:filter": "or(item(cobblegengalore:block_gen_stone)item(cobblegengalore:block_gen_copper)item(cobblegengalore:block_gen_iron)item(cobblegengalore:block_gen_gold)item(cobblegengalore:block_gen_diamond))"
+      }
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "6E6412F6CB868507",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "13266ACE1AD68B6E",
+   "x": 4.75,
+   "y": -2.5,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "7B88A03D1CB57B2E",
+    "040BA0DB1B5C17A9"
+   ],
+   "tags": [
+    "after_7b88a03d1cb57b2e",
+    "after_040ba0db1b5c17a9"
+   ],
+   "tasks": [
+    {
+     "id": "4CAF3C1A1BEAA685",
+     "type": "item",
+     "item": {
+      "id": "minecraft:blaze_rod",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "1BF9C1188C0AC7E1",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "05C6D47BED4E06BE",
+   "x": 6.5,
+   "y": -2.5,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "13266ACE1AD68B6E",
+    "164175E98B938AD0"
+   ],
+   "tags": [
+    "after_13266ace1ad68b6e"
+   ],
+   "tasks": [
+    {
+     "id": "4DF4C89D9FE96813",
+     "type": "item",
+     "item": {
+      "id": "overkill_machines:lava_rift_generator",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "448792B2F5FCA2FE",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "771926CAC71A8F83",
+   "x": 4.75,
+   "y": 2.5,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "26F5650F7E224272"
+   ],
+   "hide_dependency_lines": true,
+   "tasks": [
+    {
+     "id": "065D40962EA50C88",
+     "type": "item",
+     "item": {
+      "id": "exdeorum:iron_mesh",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "1269A8170ADF1DBD",
+     "type": "item",
+     "item": {
+      "id": "minecraft:gravel",
+      "count": 1
+     },
+     "count": 32
+    },
+    {
+     "id": "59380B47CAB13AD3",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "0BAFE738BF427708",
+   "x": 6.5,
+   "y": 2.5,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "771926CAC71A8F83"
+   ],
+   "tags": [
+    "after_771926cac71a8f83"
+   ],
+   "tasks": [
+    {
+     "id": "0A348AB08F28FE6E",
+     "type": "item",
+     "item": {
+      "id": "minecraft:diamond",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "70F67B85D0D71B8B",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "7E342011C92DA63B",
+   "x": 8.25,
+   "y": 2.5,
+   "shape": "diamond",
+   "size": 1.0,
+   "dependencies": [
+    "0BAFE738BF427708"
+   ],
+   "optional": true,
+   "tasks": [
+    {
+     "id": "714767CBFA1FC153",
+     "type": "item",
+     "item": {
+      "id": "jarworlds:vitrium_maw_grinder",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7F437B6F4241540B",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "040BA0DB1B5C17A9",
+   "x": 4.75,
+   "y": -4.25,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "779AC311367845CF"
+   ],
+   "tags": [
+    "after_779ac311367845cf"
+   ],
+   "tasks": [
+    {
+     "id": "1D5039FB392511BE",
+     "type": "item",
+     "item": {
+      "id": "minecraft:ender_pearl",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "6AB9A0A41CE7E061",
+     "type": "item",
+     "item": {
+      "id": "minecraft:ender_pearl",
+      "count": 1
+     },
+     "count": 3
+    },
+    {
+     "id": "2F24D4D8FD3BFB32",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "7F4B684DBF1AC636",
+   "x": 4.75,
+   "y": -5.75,
+   "shape": "diamond",
+   "size": 1.0,
+   "dependencies": [
+    "779AC311367845CF"
+   ],
+   "icon": {
+    "id": "minecraft:ender_eye",
+    "count": 1
+   },
+   "optional": true,
+   "tags": [
+    "fought",
+    "others_8",
+    "after_779ac311367845cf"
+   ],
+   "tasks": [
+    {
+     "id": "2B34659BEC1C54F8",
+     "type": "kill",
+     "entity": "minecraft:enderman",
+     "value": 1
+    }
+   ],
+   "rewards": [
+    {
+     "id": "76F2C8DA4686A3B8",
+     "type": "item",
+     "item": {
+      "id": "minecraft:ender_pearl",
+      "count": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "050AD7410A7A665A",
+   "x": 8.5,
+   "y": -4.25,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "040BA0DB1B5C17A9"
+   ],
+   "tasks": [
+    {
+     "id": "31D71FB983F4A754",
+     "type": "item",
+     "item": {
+      "id": "overkill_machines:gale_charm",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "3A5315D5C3A9F591",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "0F1E461506A2BC4F",
+   "x": 6.5,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.75,
+   "dependencies": [
+    "15FFBF22213999D2",
+    "0BAFE738BF427708",
+    "050AD7410A7A665A"
+   ],
+   "tags": [
+    "after_15ffbf22213999d2",
+    "after_050ad7410a7a665a"
+   ],
+   "tasks": [
+    {
+     "id": "3241D16FBAAE44C1",
+     "type": "item",
+     "item": {
+      "id": "overkill_machines:gale_separator",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "170DE20F269489F4",
+     "type": "choice",
+     "exclude_from_claim_all": true,
+     "table_id": 4691830789885429266
+    },
+    {
+     "id": "213BC70DDAAC99E9",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "65FA0ACADA5D37F8",
+   "x": 9.5,
+   "y": 0.0,
+   "shape": "gear",
+   "size": 1.75,
+   "dependencies": [
+    "0F1E461506A2BC4F"
+   ],
+   "icon": {
+    "id": "jarworlds:jar_rack",
+    "count": 1
+   },
+   "tags": [
+    "after_0f1e461506a2bc4f"
+   ],
+   "tasks": [
+    {
+     "id": "1294894CCC6FFDC5",
+     "type": "checkmark"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "3CEFF72AB75EA224",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "537FFCB82D909B68",
+   "x": 0.0,
+   "y": 2.5,
+   "shape": "diamond",
+   "size": 1.0,
+   "dependencies": [
+    "3C86CE983AFEA155"
+   ],
+   "optional": true,
+   "tags": [
+    "after_3c86ce983afea155"
+   ],
+   "tasks": [
+    {
+     "id": "58D29DC608B14C87",
+     "type": "item",
+     "item": {
+      "id": "ironfurnaces:iron_furnace",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "597594025504925F",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "791903808439647C",
+   "x": 0.0,
+   "y": 4.25,
+   "shape": "diamond",
+   "size": 1.0,
+   "dependencies": [
+    "537FFCB82D909B68"
+   ],
+   "optional": true,
+   "tags": [
+    "after_537ffcb82d909b68"
+   ],
+   "tasks": [
+    {
+     "id": "2750ED3DBE9C4E00",
+     "type": "item",
+     "item": {
+      "id": "ironfurnaces:obsidian_furnace",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "025986B1C92156C4",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  }
+ ],
+ "quest_links": []
+}

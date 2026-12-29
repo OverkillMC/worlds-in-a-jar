@@ -1,0 +1,400 @@
+{
+ "id": "177AFFF0040567C7",
+ "group": "7CDECC5561526912",
+ "order_index": 20,
+ "icon": {
+  "id": "integrateddynamics:variable",
+  "count": 1
+ },
+ "filename": "integrated_dynamics",
+ "default_quest_shape": "",
+ "default_hide_dependency_lines": false,
+ "quests": [
+  {
+   "id": "2342138129C05FEB",
+   "x": 0.0,
+   "y": 0.0,
+   "shape": "gear",
+   "size": 2.0,
+   "tasks": [
+    {
+     "id": "482058AA26EF8E88",
+     "type": "item",
+     "item": {
+      "id": "integrateddynamics:menril_sapling",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "4F5CEE444E173DC1",
+     "type": "item",
+     "item": {
+      "id": "minecraft:bone_meal",
+      "count": 1
+     },
+     "count": 16
+    },
+    {
+     "id": "40B7347DE32040FA",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "79F2F2D7F59DCAF8",
+   "x": 2.25,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "2342138129C05FEB"
+   ],
+   "tags": [
+    "after_2342138129c05feb"
+   ],
+   "tasks": [
+    {
+     "id": "78DC8154A6367A47",
+     "type": "item",
+     "item": {
+      "id": "integrateddynamics:squeezer",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "601223036433FFA4",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "1657DDF9D0EB5BCF",
+   "x": 4.25,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "79F2F2D7F59DCAF8"
+   ],
+   "tasks": [
+    {
+     "id": "63BE25338E9FBC86",
+     "type": "item",
+     "item": {
+      "id": "integrateddynamics:crystalized_menril_block",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "5409833C7A52E87E",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "4750A6AC407638C4",
+   "x": 6.25,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "1657DDF9D0EB5BCF"
+   ],
+   "tasks": [
+    {
+     "id": "7D90DF933C276E40",
+     "type": "item",
+     "item": {
+      "id": "integrateddynamics:cable",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7635AA00536A5587",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "7F527D9FE20ABFC3",
+   "x": 8.25,
+   "y": -1.75,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "65B0719A14A16014"
+   ],
+   "tasks": [
+    {
+     "id": "59838191BD9BECE9",
+     "type": "item",
+     "item": {
+      "id": "integratedtunnels:part_importer_item",
+      "count": 1
+     }
+    },
+    {
+     "id": "31A55E5D2A658E63",
+     "type": "item",
+     "item": {
+      "id": "integratedtunnels:part_interface_item",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "597C76EA72B9B866",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "65B0719A14A16014",
+   "x": 8.25,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "4750A6AC407638C4"
+   ],
+   "tags": [
+    "after_4750a6ac407638c4"
+   ],
+   "tasks": [
+    {
+     "id": "4A5577123B8A4E73",
+     "type": "item",
+     "item": {
+      "id": "integrateddynamics:variable",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "21BC7C023A5D79A7",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "10740C0B18FB4C73",
+   "x": 10.25,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "65B0719A14A16014"
+   ],
+   "tasks": [
+    {
+     "id": "754CF0C0FCBABCA9",
+     "type": "item",
+     "item": {
+      "id": "integrateddynamics:part_inventory_reader",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "68D70A6869DF3AE7",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "16DFBB4B0D303C5A",
+   "x": 12.25,
+   "y": -1.75,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "10740C0B18FB4C73"
+   ],
+   "tags": [
+    "after_10740c0b18fb4c73"
+   ],
+   "tasks": [
+    {
+     "id": "761E35249CD4DDDD",
+     "type": "item",
+     "item": {
+      "id": "integrateddynamics:part_display_panel",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "2A281F4CB64C237C",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "1B7A2974AB5DB57A",
+   "x": 12.25,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "10740C0B18FB4C73"
+   ],
+   "tags": [
+    "after_10740c0b18fb4c73"
+   ],
+   "tasks": [
+    {
+     "id": "1E692BBA8C067086",
+     "type": "item",
+     "item": {
+      "id": "integrateddynamics:logic_programmer",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "0D6D7E88086665B8",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "2B007F6328713D8C",
+   "x": 12.25,
+   "y": 1.75,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "10740C0B18FB4C73"
+   ],
+   "tags": [
+    "after_10740c0b18fb4c73"
+   ],
+   "tasks": [
+    {
+     "id": "033B0C48A27DE35C",
+     "type": "item",
+     "item": {
+      "id": "integrateddynamics:variablestore",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "645B24312AB29648",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "197DAE30E7ADB4A0",
+   "x": 14.5,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.75,
+   "dependencies": [
+    "1B7A2974AB5DB57A",
+    "2B007F6328713D8C"
+   ],
+   "tags": [
+    "after_1b7a2974ab5db57a",
+    "after_2b007f6328713d8c"
+   ],
+   "tasks": [
+    {
+     "id": "28FD278515010E98",
+     "type": "item",
+     "item": {
+      "id": "integrateddynamics:part_redstone_writer",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "2F779BDC4C6D5B16",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "475E16BA42F4AB57",
+   "x": 14.5,
+   "y": -1.75,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "16DFBB4B0D303C5A"
+   ],
+   "tasks": [
+    {
+     "id": "03524AEF46CCD1D2",
+     "type": "item",
+     "item": {
+      "id": "integratedterminals:part_terminal_storage",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "486366DBEA02DD85",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "203CF0E1BFEE8A01",
+   "x": 4.25,
+   "y": 1.75,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "1657DDF9D0EB5BCF"
+   ],
+   "tasks": [
+    {
+     "id": "5FAAA4DA46FB6D7B",
+     "type": "item",
+     "item": {
+      "id": "integrateddynamics:mechanical_squeezer",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "4A201825D590B0EB",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  }
+ ],
+ "quest_links": []
+}

@@ -1,0 +1,23 @@
+{
+ "category": "misc",
+ "key": {
+  "1": "minecraft:egg",
+  "2": "minecraft:sugar",
+  "3": "minecraft:pumpkin",
+  "4": "#c:flour",
+  "5": "#c:crops/cinnamon",
+  "6": "#c:salts",
+  "7": "#c:butters",
+  "8": "#c:vanilla"
+ },
+ "pattern": [
+  "586",
+  "124",
+  "373"
+ ],
+ "result": {
+  "id": "croptopia:pumpkin_bars",
+  "count": 3
+ },
+ "type": "minecraft:crafting_shaped"
+}

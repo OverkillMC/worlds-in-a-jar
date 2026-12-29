@@ -1,0 +1,338 @@
+{
+ "id": "3CA5E5D7BA252EA8",
+ "group": "79BE8D1CC3C00440",
+ "order_index": 11,
+ "icon": {
+  "id": "starcatcher:starcatcher_rod",
+  "count": 1
+ },
+ "filename": "fishing",
+ "default_quest_shape": "",
+ "default_hide_dependency_lines": false,
+ "quests": [
+  {
+   "id": "3BAE868FDB2AFF36",
+   "x": 0.0,
+   "y": 0.0,
+   "shape": "gear",
+   "size": 2.0,
+   "tasks": [
+    {
+     "id": "469CD2DB1754E1BB",
+     "type": "item",
+     "item": {
+      "id": "starcatcher:starcatcher_rod",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "56D3F6C96A59584A",
+     "type": "item",
+     "item": {
+      "id": "minecraft:string",
+      "count": 1
+     },
+     "count": 8
+    },
+    {
+     "id": "37C65610CCE4AFF0",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "3A27BE421F00828D",
+   "x": 2.25,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "3BAE868FDB2AFF36"
+   ],
+   "icon": {
+    "id": "starcatcher:driftfin",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "id": "637A5B006A85E54E",
+     "type": "item",
+     "item": {
+      "id": "ftbfiltersystem:smart_filter",
+      "count": 1,
+      "components": {
+       "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:fishes)"
+      }
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7BB60BD6DECE7CC3",
+     "type": "item",
+     "item": {
+      "id": "minecraft:bread",
+      "count": 1
+     },
+     "count": 4
+    },
+    {
+     "id": "3A350E4182469A0D",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "74104D2DE0F161DB",
+   "x": 4.5,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "3A27BE421F00828D"
+   ],
+   "tags": [
+    "after_3a27be421f00828d"
+   ],
+   "tasks": [
+    {
+     "id": "6B7F5EEF70A7598E",
+     "type": "item",
+     "item": {
+      "id": "selling_bin:selling_bin",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "39EE9FAF8899A6B3",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "3684AA3ED301E54B",
+   "x": 2.25,
+   "y": 2.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "3A27BE421F00828D"
+   ],
+   "tags": [
+    "after_3a27be421f00828d"
+   ],
+   "tasks": [
+    {
+     "id": "2925173E085B77F4",
+     "type": "item",
+     "item": {
+      "id": "starcatcher:worm",
+      "count": 1
+     },
+     "count": 4
+    }
+   ],
+   "rewards": [
+    {
+     "id": "3FD2A187E547C5DC",
+     "type": "item",
+     "item": {
+      "id": "minecraft:bone_meal",
+      "count": 1
+     },
+     "count": 4
+    },
+    {
+     "id": "2786F0070900F29C",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "202B22966AD9D753",
+   "x": 4.5,
+   "y": 2.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "3684AA3ED301E54B"
+   ],
+   "tags": [
+    "after_3684aa3ed301e54b"
+   ],
+   "tasks": [
+    {
+     "id": "66A4A1089ABD2A9D",
+     "type": "item",
+     "item": {
+      "id": "starcatcher:tackle_box",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "6104A28DD39E5BB1",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "465841A1F748F15B",
+   "x": 6.75,
+   "y": 2.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "202B22966AD9D753"
+   ],
+   "tags": [
+    "after_202b22966ad9d753"
+   ],
+   "tasks": [
+    {
+     "id": "163E496F62A3D680",
+     "type": "item",
+     "item": {
+      "id": "starcatcher:shiny_hook",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "6EAFA5CE846F0443",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "07B426B842BD9460",
+   "x": 0.0,
+   "y": 2.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "3BAE868FDB2AFF36"
+   ],
+   "tags": [
+    "after_3bae868fdb2aff36"
+   ],
+   "tasks": [
+    {
+     "id": "59AF4E9B5A041BA5",
+     "type": "item",
+     "item": {
+      "id": "starcatcher:vanilla_bobber",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "639E9A20CA624C06",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "7BCCB14352944177",
+   "x": 0.0,
+   "y": 4.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "07B426B842BD9460"
+   ],
+   "tags": [
+    "after_07b426b842bd9460"
+   ],
+   "tasks": [
+    {
+     "id": "2BAA4E52CC5DCB27",
+     "type": "item",
+     "item": {
+      "id": "industrialforegoing:marine_fisher",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "3DE28566C6F93251",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "27AA7D1942A5B83C",
+   "x": 0.0,
+   "y": -2.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "3BAE868FDB2AFF36"
+   ],
+   "tasks": [
+    {
+     "id": "19FA0FFD68B31393",
+     "type": "item",
+     "item": {
+      "id": "starcatcher:starcatcher_guide",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "3A172E27273DDD9A",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "621D8108850A98CF",
+   "x": 6.75,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "74104D2DE0F161DB"
+   ],
+   "tags": [
+    "after_74104d2de0f161db"
+   ],
+   "tasks": [
+    {
+     "id": "7BA8EA355D1D5365",
+     "type": "item",
+     "item": {
+      "id": "starcatcher:amethyst_hook",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "5A04AB37CE5C95F2",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  }
+ ],
+ "quest_links": []
+}

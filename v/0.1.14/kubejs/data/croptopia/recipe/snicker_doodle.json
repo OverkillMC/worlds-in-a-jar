@@ -1,0 +1,13 @@
+{
+ "category": "misc",
+ "result": {
+  "id": "croptopia:snicker_doodle",
+  "count": 4
+ },
+ "ingredients": [
+  "#c:crops/cinnamon",
+  "minecraft:sugar",
+  "#c:flour"
+ ],
+ "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,64 @@
+{
+ "quest.3BAE868FDB2AFF36.title": "A Rod Worth Holding",
+ "quest.3BAE868FDB2AFF36.quest_desc": [
+  "A normal fishing rod does nothing here. &6Starcatcher's Rod&r does: sticks, string, an &6Iron Hook&r and a &6Bobber&r of planks, sticks and one wool. No sheep yet? Four string make a wool.",
+  "",
+  "Then dig a small pond. They bite even where you see no fish at all."
+ ],
+ "quest.3A27BE421F00828D.title": "It Pulls!",
+ "quest.3A27BE421F00828D.quest_desc": [
+  "[\"\", \"Right-click to cast, wait until the bobber goes under, and right-click again. Now the fish fights. A pointer runs round a circle: press \", {\"keybind\": \"key.starcatcher.minigame_hit\", \"color\": \"aqua\"}, \" or click when it crosses a \", {\"text\": \"green\", \"color\": \"gold\"}, \" spot, and leave the frozen ones alone. Keep going until the bar is full, because when you wait the fish swims off.\"]",
+  "",
+  "Morning, night, high up or deep down, everywhere other fish bite. More than a hundred kinds are waiting."
+ ],
+ "quest.74104D2DE0F161DB.title": "Fish for Emeralds",
+ "quest.74104D2DE0F161DB.quest_desc": [
+  "Somebody out there loves fish. A barrel, five wooden slabs and three carpets make a &6Selling Bin&r. Fill it, press &6Sell All&r, and it pays in emeralds. About four common fish make one. Rare, big and golden fish bring far more. Only the four old kinds, such as cod, nobody wants.",
+  "",
+  "[\"\", \"And what do you do with emeralds? You go to the \", {\"text\": \"Market\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"7542BB63AEE6F91D\", \"page\": 0}}}, \".\"]"
+ ],
+ "quest.3684AA3ED301E54B.title": "Breakfast for Fish",
+ "quest.3684AA3ED301E54B.quest_desc": [
+  "Use bone meal on &6farmland&r and a &6Worm&r comes up. With a worm on the hook they bite sooner, but every bite eats one, even the ones you miss.",
+  "",
+  "Now and then you dig up an &6Almighty Worm&r, or you make one from four others. Many fish come out alive with it."
+ ],
+ "quest.202B22966AD9D753.title": "Tackle Box",
+ "quest.202B22966AD9D753.quest_desc": [
+  "Hook, bobber and bait are changed in here. Put the box down, open it and lay the rod into its place. The slots beside it are for hook, bobber and, with the picture of a worm, your bait. Take the rod out again and it is ready.",
+  "",
+  "There is room for spare hooks too, and one place swallows fish by the hundred. Break the box and everything comes along."
+ ],
+ "quest.465841A1F748F15B.title": "Something Heavy",
+ "quest.465841A1F748F15B.quest_desc": [
+  "Sometimes a chest hangs on the line beside the fish. &6Golden&r spots on the circle fill its bar, so hit those, but do not lose the fish over it. Fill the bar and the chest is yours too: enchanted books, name tags and other things from the bottom.",
+  "",
+  "With a &6Shiny Hook&r a chest appears after three hits in a row. It takes an Iron Hook, three diamonds and an iron nugget, and it hides what is on the line until you have it."
+ ],
+ "quest.07B426B842BD9460.title": "The Old Way",
+ "quest.07B426B842BD9460.quest_desc": [
+  "You miss cod and salmon on the hook? Put a normal fishing rod alone into the crafting grid, and it becomes a &6Vanilla-flavoured Bobber&r. A second one with an iron nugget above it makes the hook that belongs to it.",
+  "",
+  "Fit both in a &6Tackle Box&r. Then everything is as it always was, and you do not even have to fight.",
+  "",
+  "Or let them come to you: a pool sixteen blocks wide and long and six deep, dug at height 54, soon fills with cod, salmon and squid. &bF3&r shows your height."
+ ],
+ "quest.7BCCB14352944177.title": "Gone Fishing Without You",
+ "quest.7BCCB14352944177.quest_desc": [
+  "Water three blocks wide and three long, one deep, all of it still. Put the &6Marine Fisher&r right above the middle one and give him power.",
+  "",
+  "Every five seconds he pulls out what a normal rod would catch, for 5,000 FE each time. Now and then it is treasure. A pipe takes it out. The Selling Bin does not want these fish, but your kitchen does, and so does every cat."
+ ],
+ "quest.27AA7D1942A5B83C.title": "Every Fish There Is",
+ "quest.27AA7D1942A5B83C.quest_desc": [
+  "&6Starcatcher's Guide&r keeps a page for every fish you catch and tells you where the others hide. It also names the fish of the day, which bites more often and sells for ten times the price.",
+  "",
+  "It is made of a book and a whole rod, so build a second rod for it."
+ ],
+ "quest.621D8108850A98CF.title": "Fishing in Lava",
+ "quest.621D8108850A98CF.quest_desc": [
+  "Your hook in the middle, amethyst shards left, right and below, a diamond in the top left corner. The &6Amethyst Hook&r does not burn. Put it on the rod in the Tackle Box.",
+  "",
+  "A small pool of lava at home is enough, you need not go to the Nether for it. Things live in there that you will not find on any plate."
+ ]
+}

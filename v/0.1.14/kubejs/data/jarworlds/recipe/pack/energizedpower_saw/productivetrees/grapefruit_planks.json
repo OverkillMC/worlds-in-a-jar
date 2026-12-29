@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:grapefruit_logs",
+ "result": {
+  "id": "productivetrees:grapefruit_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

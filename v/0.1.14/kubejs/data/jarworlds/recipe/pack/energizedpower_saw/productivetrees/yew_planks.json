@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:yew_logs",
+ "result": {
+  "id": "productivetrees:yew_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:rowan_logs",
+ "result": {
+  "id": "productivetrees:rowan_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

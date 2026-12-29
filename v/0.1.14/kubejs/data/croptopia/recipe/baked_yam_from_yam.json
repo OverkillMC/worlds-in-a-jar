@@ -1,0 +1,10 @@
+{
+ "category": "food",
+ "ingredient": "#c:crops/yam",
+ "result": {
+  "id": "croptopia:baked_yam"
+ },
+ "experience": 0.2,
+ "cookingtime": 200,
+ "type": "minecraft:smelting"
+}

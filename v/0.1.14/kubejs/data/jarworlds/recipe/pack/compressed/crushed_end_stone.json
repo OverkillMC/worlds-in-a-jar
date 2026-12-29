@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "BBB",
+  "BBB",
+  "BBB"
+ ],
+ "key": {
+  "B": "exdeorum:crushed_end_stone"
+ },
+ "result": {
+  "id": "exdeorum:compressed_crushed_end_stone",
+  "count": 1
+ }
+}

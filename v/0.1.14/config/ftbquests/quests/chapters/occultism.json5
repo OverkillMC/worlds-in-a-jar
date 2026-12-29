@@ -1,0 +1,447 @@
+{
+ "id": "2AB4DD00FA8AE2E2",
+ "group": "080182E36F030B1C",
+ "order_index": 34,
+ "icon": {
+  "id": "occultism:dictionary_of_spirits",
+  "count": 1
+ },
+ "filename": "occultism",
+ "default_quest_shape": "",
+ "default_hide_dependency_lines": false,
+ "quests": [
+  {
+   "id": "5A53B5883F461BA8",
+   "x": 0.0,
+   "y": 0.0,
+   "shape": "gear",
+   "size": 2.0,
+   "tasks": [
+    {
+     "id": "42B864BF8C8803A5",
+     "type": "item",
+     "item": {
+      "id": "occultism:datura_seeds",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "1329B285E26341D8",
+     "type": "item",
+     "item": {
+      "id": "minecraft:bone_meal",
+      "count": 1
+     },
+     "count": 32
+    },
+    {
+     "id": "45B0E6CE68BE0289",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "2043C61C0463507F",
+   "x": 2.25,
+   "y": -1.75,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "5A53B5883F461BA8"
+   ],
+   "tasks": [
+    {
+     "id": "77E2862EC9EA1771",
+     "type": "item",
+     "item": {
+      "id": "occultism:dictionary_of_spirits",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "569D40C6537281EB",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "59E116BFEC941DF1",
+   "x": 2.25,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "5A53B5883F461BA8"
+   ],
+   "tasks": [
+    {
+     "id": "26B15A0CD2C76EE1",
+     "type": "item",
+     "item": {
+      "id": "occultism:otherstone",
+      "count": 1
+     },
+     "count": 8
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7C1588EF594C79EB",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "6251FDA587CB26D6",
+   "x": 4.5,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "59E116BFEC941DF1"
+   ],
+   "tags": [
+    "after_59e116bfec941df1"
+   ],
+   "tasks": [
+    {
+     "id": "3452617AE054FBFA",
+     "type": "item",
+     "item": {
+      "id": "occultism:chalk_white",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "293EBEC0CAF6BCCD",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "686E4B282C4386F0",
+   "x": 4.5,
+   "y": 1.75,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "59E116BFEC941DF1"
+   ],
+   "tags": [
+    "after_59e116bfec941df1"
+   ],
+   "tasks": [
+    {
+     "id": "40CD370E2DFE9E1A",
+     "type": "item",
+     "item": {
+      "id": "occultism:golden_sacrificial_bowl",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "77828B68AA0873BB",
+     "type": "item",
+     "item": {
+      "id": "occultism:sacrificial_bowl",
+      "count": 1
+     },
+     "count": 2
+    },
+    {
+     "id": "2AD6232704B9461A",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "399958EB8595AD4C",
+   "x": 4.5,
+   "y": -1.75,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "2043C61C0463507F"
+   ],
+   "tasks": [
+    {
+     "id": "036962C58F19967A",
+     "type": "item",
+     "item": {
+      "id": "occultism:book_of_binding_bound_foliot",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "3D25A7948BBE8849",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "294D41F87AE05FFB",
+   "x": 6.75,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.75,
+   "dependencies": [
+    "6251FDA587CB26D6",
+    "686E4B282C4386F0",
+    "399958EB8595AD4C"
+   ],
+   "icon": {
+    "id": "occultism:sacrificial_bowl",
+    "count": 1
+   },
+   "tags": [
+    "after_6251fda587cb26d6",
+    "after_686e4b282c4386f0",
+    "after_399958eb8595ad4c"
+   ],
+   "tasks": [
+    {
+     "id": "65BCC787CBC237BC",
+     "type": "advancement",
+     "advancement": "occultism:occultism/summon_foliot_crusher",
+     "criterion": ""
+    }
+   ],
+   "rewards": [
+    {
+     "id": "0B5C2314CA98E3C3",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "77B7E66382CB7877",
+   "x": 9.0,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "294D41F87AE05FFB"
+   ],
+   "tags": [
+    "after_294d41f87ae05ffb"
+   ],
+   "tasks": [
+    {
+     "id": "3501A59DD009F59D",
+     "type": "item",
+     "item": {
+      "id": "occultism:chalk_yellow",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "59C518145464EE20",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "07E6FA87C54F2A42",
+   "x": 9.0,
+   "y": 2.25,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "77B7E66382CB7877"
+   ],
+   "tags": [
+    "after_77b7e66382cb7877"
+   ],
+   "tasks": [
+    {
+     "id": "215845FE0409DB31",
+     "type": "item",
+     "item": {
+      "id": "minecraft:skeleton_skull",
+      "count": 1
+     },
+     "count": 8
+    }
+   ],
+   "rewards": [
+    {
+     "id": "673E2FA1EC5C80C7",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "58C381C47CDAE9CE",
+   "x": 11.25,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "77B7E66382CB7877"
+   ],
+   "tags": [
+    "after_77b7e66382cb7877"
+   ],
+   "tasks": [
+    {
+     "id": "77AB5C6E9A9ACAE7",
+     "type": "item",
+     "item": {
+      "id": "occultism:chalk_purple",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "50802DCA4626F7E4",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "76980A5B24D27323",
+   "x": 9.0,
+   "y": -1.75,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "294D41F87AE05FFB"
+   ],
+   "tags": [
+    "after_294d41f87ae05ffb"
+   ],
+   "tasks": [
+    {
+     "id": "7EF89267DB85463E",
+     "type": "item",
+     "item": {
+      "id": "occultism:iesnium_ingot",
+      "count": 1
+     },
+     "count": 12
+    }
+   ],
+   "rewards": [
+    {
+     "id": "429B95324EF95C4E",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "287CCB178CB743AC",
+   "x": 13.5,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "58C381C47CDAE9CE"
+   ],
+   "tasks": [
+    {
+     "id": "13B8F7F163F54C25",
+     "type": "item",
+     "item": {
+      "id": "occultism:chalk_lime",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "3F3F029BA4A2CC25",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "6D69B0E622FB31B6",
+   "x": 15.75,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "287CCB178CB743AC",
+    "07E6FA87C54F2A42",
+    "76980A5B24D27323"
+   ],
+   "tags": [
+    "after_07e6fa87c54f2a42",
+    "after_76980a5b24d27323"
+   ],
+   "tasks": [
+    {
+     "id": "0EA19A2328338902",
+     "type": "item",
+     "item": {
+      "id": "occultism:dimensional_mineshaft",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "1D72BD6DADD1650F",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "30570CF1EA1A015C",
+   "x": 18.25,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.75,
+   "dependencies": [
+    "6D69B0E622FB31B6"
+   ],
+   "tags": [
+    "after_6d69b0e622fb31b6"
+   ],
+   "tasks": [
+    {
+     "id": "71248725EB4A665E",
+     "type": "item",
+     "item": {
+      "id": "occultism:miner_foliot_unspecialized",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "167502C63988D671",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  }
+ ],
+ "quest_links": []
+}

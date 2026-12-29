@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:pistachio_logs",
+ "result": {
+  "id": "productivetrees:pistachio_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

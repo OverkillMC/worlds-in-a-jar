@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "productivefarming:garlic",
+   "required": false
+  },
+  {
+   "id": "witchery:garlic",
+   "required": false
+  }
+ ]
+}

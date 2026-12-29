@@ -1,0 +1,50 @@
+{
+ "productivetrees/recipe/crates/almond_crate.json": {
+  "was": "1b857f80895baf61",
+  "/key/R": "#c:crops/almond"
+ },
+ "productivetrees/recipe/crates/avocado_crate.json": {
+  "was": "ba4a91494433eb7e",
+  "/key/R": "#c:crops/avocado"
+ },
+ "productivetrees/recipe/crates/cashew_crate.json": {
+  "was": "7740e280d67216bf",
+  "/key/R": "#c:crops/cashew"
+ },
+ "productivetrees/recipe/crates/cinnamon_crate.json": {
+  "was": "28a44bfda9e608ea",
+  "/key/R": "#c:crops/cinnamon"
+ },
+ "productivetrees/recipe/crates/coconut_crate.json": {
+  "was": "5205ad4a78cd31ce",
+  "/key/R": "#c:crops/coconut"
+ },
+ "productivetrees/recipe/crates/coffee_bean_crate.json": {
+  "was": "fd17cc756aee48e4",
+  "/key/R": "#c:crops/coffee_beans"
+ },
+ "productivetrees/recipe/crates/elderberry_crate.json": {
+  "was": "6b06f17b923529e6",
+  "/key/R": "#c:crops/elderberry"
+ },
+ "productivetrees/recipe/crates/lemon_crate.json": {
+  "was": "4a1bb162d8cc3b88",
+  "/key/R": "#c:crops/lemon"
+ },
+ "productivetrees/recipe/crates/nutmeg_crate.json": {
+  "was": "3620ba4b2d2e4162",
+  "/key/R": "#c:crops/nutmeg"
+ },
+ "productivetrees/recipe/crates/peach_crate.json": {
+  "was": "50c15a1bb5e92ae8",
+  "/key/R": "#c:crops/peach"
+ },
+ "productivetrees/recipe/crates/pecan_crate.json": {
+  "was": "74607539232d5245",
+  "/key/R": "#c:crops/pecan"
+ },
+ "productivetrees/recipe/crates/walnut_crate.json": {
+  "was": "de31f33b99d3cc66",
+  "/key/R": "#c:crops/walnut"
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "quest.25645AAC13ECFCFD.title": "An Oven You Can Walk Around",
+ "quest.25645AAC13ECFCFD.quest_desc": [
+  "&6Railcraft&r is slow, heavy and smells of tar, and that is why people love it. It starts with an oven of three by three by three bricks, with one block of air in the middle.",
+  "",
+  "Sand, bricks and a block of clay make two of them. Thirteen rounds and it stands. No power, no fuel, it closes by itself."
+ ],
+ "quest.0E0801D472CF555E.title": "Black and Sticky",
+ "quest.0E0801D472CF555E.quest_desc": [
+  "Right-click any brick and put coal in. Every piece becomes &6Coal Coke&r, which burns twice as long, and leaves half a bucket of &6Creosote&r in the oven.",
+  "",
+  "An empty bucket in the slot at the tank fills itself. That stuff keeps wood from rotting."
+ ],
+ "quest.35182D1CA2A18CA8.title": "Something to Lie On",
+ "quest.35182D1CA2A18CA8.quest_desc": [
+  "Three wooden slabs with a bucket of creosote above the middle one make three &6Wooden Ties&r. Four ties are a &6Wooden Railbed&r.",
+  "",
+  "Two rounds of ties use up the two buckets from your first coal. One bed with six standard rails becomes thirty-two rails, so it goes a long way."
+ ],
+ "quest.3BD1BE7270B9F8AF.title": "Rolled, Not Hammered",
+ "quest.3BD1BE7270B9F8AF.quest_desc": [
+  "Rails in this world are not crafted, they are rolled. The &6Manual Rolling Machine&r wants four pistons, four &6Bronze Gears&r and a crafting table, but no power.",
+  "",
+  "Lay six iron into it, three down the left side and three down the right. Then click the rails it shows once and wait a moment, and out come eight &6Standard Rails&r."
+ ],
+ "quest.59612B5D927E9316.title": "The First Track",
+ "quest.59612B5D927E9316.quest_desc": [
+  "Six standard rails and one railbed make thirty-two rails at once. That is far cheaper than you are used to.",
+  "",
+  "Carts roll on them as ever, with powered rails and a push. The good part comes when you stop pushing."
+ ],
+ "quest.37A075E1EDDA8DBC.title": "Hook Them Up",
+ "quest.37A075E1EDDA8DBC.quest_desc": [
+  "Three iron and three red dye make a &6Crowbar&r. Sneak and right-click one cart with it, then the next one, and they hang together. The same again takes them apart.",
+  "",
+  "That way a train grows as long as you like, with chests, tanks and one seat for you."
+ ],
+ "quest.40D299C92FE46DAE.title": "Bricks From the Hot Place",
+ "quest.40D299C92FE46DAE.quest_desc": [
+  "Soul sand, nether bricks and one magma cream make four. Two of them line the boiler of your locomotive.",
+  "",
+  "For soul sand, use &6Mycelium Spores&r from sieved dirt on dirt and set a water barrel on the mycelium. The water turns into &6Witch Water&r. Right-click it with sand.",
+  "",
+  "With thirty-four you can build a &6Blast Furnace&r, three by three and four high with a hollow core. It turns iron into steel with coal alone, if you have no machine for that yet."
+ ],
+ "quest.77259187BC00745D.title": "Full Steam",
+ "quest.77259187BC00745D.quest_desc": [
+  "Set it on a track and pour water in with a bucket. Right-click it, put coal or coke in, and choose &6Running&r. The boiler takes a while to get hot.",
+  "",
+  "[\"\", \"You cannot sit in it. Link a minecart to it with the crowbar and ride there. Faster is [\", {\"keybind\": \"key.railcraft.loco.faster\", \"color\": \"aqua\"}, \"], slower [\", {\"keybind\": \"key.railcraft.loco.slower\", \"color\": \"aqua\"}, \"], [\", {\"keybind\": \"key.railcraft.loco.reverse\", \"color\": \"aqua\"}, \"] turns it round and [\", {\"keybind\": \"key.railcraft.loco.mode\", \"color\": \"aqua\"}, \"] changes the mode. It takes coal from chest carts behind it. Do not stand on the track.\"]"
+ ],
+ "quest.4C40A41068ADF99E.title": "All Aboard, Please Wait",
+ "quest.4C40A41068ADF99E.quest_desc": [
+  "The &6Item Loader&r hangs above the track and fills a cart from the full chest beside it. The &6Item Unloader&r lies below the track and empties a cart into the empty chest beside it.",
+  "",
+  "Use a &6Locking Track Kit&r on the straight rail at each of them. The cart stops there until the work is done. Give those rails no redstone. Loader and unloader want a detector of stripped acacia wood, and that sapling hides in sieved moss."
+ ],
+ "quest.0654EC8E7FFE6524.title": "Teeth",
+ "quest.0654EC8E7FFE6524.quest_desc": [
+  "Eight steel around a block of iron. Good for 1,500 blocks, and there is a lot of soil out there.",
+  "",
+  "A &6Diamond Tunnel Bore Head&r lasts four times as long and cuts faster."
+ ],
+ "quest.0BAFCE1C149AD260.title": "It Digs and Lays Its Own Track",
+ "quest.0BAFCE1C149AD260.quest_desc": [
+  "Dig a start three wide and three high with two free blocks ahead, and lay a straight, flat rail in it. With no cart on that rail, stand in line with the track and place the &6Tunnel Bore&r. It drives towards you, so step aside.",
+  "",
+  "Hook on chest carts behind it first. Then give it a head, plenty of coal and rails, and gravel for holes in the floor. The track is ready behind it. It stops at lava and at anything that is not ground."
+ ]
+}

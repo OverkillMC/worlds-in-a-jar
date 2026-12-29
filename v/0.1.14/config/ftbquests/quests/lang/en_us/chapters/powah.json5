@@ -1,0 +1,60 @@
+{
+ "quest.3036F96422BFE0A3.title": "Dielectric Paste",
+ "quest.3036F96422BFE0A3.quest_desc": [
+  "&6Powah&r has seven sizes of everything. You start small and never have to throw a machine away, because the old one is a part of the next.",
+  "",
+  "It all begins with this black goo: coal, clay and a bucket of lava. One batch lasts you a while."
+ ],
+ "quest.70A5AE12340135F1.title": "Dielectric Casing",
+ "quest.70A5AE12340135F1.quest_desc": [
+  "The box every machine here is built in. Iron bars and paste make the rods, rods and iron make the casing."
+ ],
+ "quest.13AB0FB2C3E916C9.title": "Your First Generator",
+ "quest.13AB0FB2C3E916C9.quest_desc": [
+  "Pick one. The &6Furnator&r burns coal, the &6Magmator&r drinks lava. The &6Thermo Generator&r sits on top of lava, never uses it up and only wants a little water."
+ ],
+ "quest.11E1063D3CE640DC.title": "Energizing Orb",
+ "quest.11E1063D3CE640DC.quest_desc": [
+  "Things you put into this glass ball get loaded with power until they turn into something else. The orb itself needs no cable. The rods do."
+ ],
+ "quest.07A4DFEC4E35E0AE.title": "Energizing Rod",
+ "quest.07A4DFEC4E35E0AE.quest_desc": [
+  "Put the rods near the orb, no more than four blocks away, and give them power from a cable or a cell. More rods, more speed."
+ ],
+ "quest.53D1BA32F0EEA999.title": "Energized Steel",
+ "quest.53D1BA32F0EEA999.quest_desc": [
+  "One iron and one gold in the orb, and you get two. This is what lifts your generators, cells and cables to &6Hardened&r."
+ ],
+ "quest.3151F262B7D1BD88.title": "Blazing Crystal",
+ "quest.3151F262B7D1BD88.quest_desc": [
+  "A blaze rod in the orb. It takes twelve times the power of the steel, so this is a good moment for a second and a third rod."
+ ],
+ "quest.25C41AC64D1408D4.title": "Niotic Crystal",
+ "quest.25C41AC64D1408D4.quest_desc": [
+  "From here on Powah wants the good metal: a diamond and a &6Vitrium Ingot&r. Everything you build with it is several times stronger than the blazing kind."
+ ],
+ "quest.47F3163C3D1CBDB4.title": "Uraninite",
+ "quest.47F3163C3D1CBDB4.quest_desc": [
+  "Uranium hides in sieved crushed deepslate. Smelt it and load the ingots in the orb.",
+  "",
+  "[\"\", \"A reactor takes 36 of these to build and then burns more of them. Leave that to a row of \", {\"text\": \"Auto Sieves\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"1B7767096C05E9EC\", \"page\": 0}}}, \" while you do nicer things.\"]"
+ ],
+ "quest.463B419220002BBC.title": "Reactor",
+ "quest.463B419220002BBC.quest_desc": [
+  "Hold all 36 blocks in your hand and place one on a free spot, three by three and four high. The rest builds itself.",
+  "",
+  "It runs on uraninite. Give it something cold as well, water to begin with, because the hotter it runs, the less you get out of it. Coal and redstone are not needed, but both give you more power."
+ ],
+ "quest.78B91D1F04912311.title": "Ender Cell",
+ "quest.78B91D1F04912311.quest_desc": [
+  "Power without a cable, from anywhere to anywhere. All your &6Ender Cells&r on the same channel share one store.",
+  "",
+  "That store starts at zero. Shift-click an &6Energy Cell&r or a battery into its screen to make it bigger."
+ ],
+ "quest.78D0E4BDAC4A5FA7.title": "Player Transmitter",
+ "quest.78D0E4BDAC4A5FA7.quest_desc": [
+  "Charges everything you wear and carry, wherever you are in this dimension. Right-click a &6Binding Card&r so it knows you, then put it in.",
+  "",
+  "Its pearl is a strange one: craft an &6Aerial Pearl&r and use it on a zombie."
+ ]
+}

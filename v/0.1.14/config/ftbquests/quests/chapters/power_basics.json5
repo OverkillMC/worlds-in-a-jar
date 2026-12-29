@@ -1,0 +1,226 @@
+{
+ "id": "0F40918EB9D69D22",
+ "group": "68BF6A9E22E502D4",
+ "order_index": 21,
+ "icon": {
+  "id": "minecraft:redstone_block",
+  "count": 1
+ },
+ "filename": "power_basics",
+ "default_quest_shape": "",
+ "default_hide_dependency_lines": false,
+ "quests": [
+  {
+   "id": "2460E2AE10C1DA6B",
+   "x": 0.0,
+   "y": 0.0,
+   "shape": "gear",
+   "size": 2.0,
+   "icon": {
+    "id": "minecraft:redstone_block",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "id": "177E68F090AB4E3D",
+     "type": "checkmark"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "17FC0908AECC185F",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "61BE87DF76D6D2CA",
+   "x": -2.5,
+   "y": -1.75,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "2460E2AE10C1DA6B"
+   ],
+   "icon": {
+    "id": "powah:furnator_basic",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "id": "0B604F2AB1BCC759",
+     "type": "item",
+     "item": {
+      "id": "ftbfiltersystem:smart_filter",
+      "count": 1,
+      "components": {
+       "ftbfiltersystem:filter": "or(item(powah:furnator_basic)item(powah:furnator_hardened)item(powah:furnator_blazing))"
+      }
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "20F53F2D2B3DC29E",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "7780887E0C1E57C2",
+   "x": -2.5,
+   "y": 1.75,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "2460E2AE10C1DA6B"
+   ],
+   "icon": {
+    "id": "powah:thermo_generator_basic",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "id": "45C2BC26D768F104",
+     "type": "item",
+     "item": {
+      "id": "ftbfiltersystem:smart_filter",
+      "count": 1,
+      "components": {
+       "ftbfiltersystem:filter": "or(item(powah:thermo_generator_basic)item(powah:thermo_generator_hardened)item(powah:thermo_generator_blazing))"
+      }
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "721403C7EF173BCB",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "1645E9F03CF54B2F",
+   "x": -3.25,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "2460E2AE10C1DA6B"
+   ],
+   "icon": {
+    "id": "generatorgalore:copper_generator",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "id": "2868BC99633E5EFD",
+     "type": "item",
+     "item": {
+      "id": "generatorgalore:copper_generator",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "44AAC961CA5577F2",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "71E63D42DBE1D305",
+   "x": 2.5,
+   "y": -1.75,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "2460E2AE10C1DA6B"
+   ],
+   "icon": {
+    "id": "powah:energy_cell_basic",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "id": "4CCF4B7C48DC651C",
+     "type": "item",
+     "item": {
+      "id": "ftbfiltersystem:smart_filter",
+      "count": 1,
+      "components": {
+       "ftbfiltersystem:filter": "or(item(powah:energy_cell_starter)item(powah:energy_cell_basic)item(powah:energy_cell_hardened))"
+      }
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "62C6E43704E3E6C1",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "593C5C1894520A84",
+   "x": 2.5,
+   "y": 1.75,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "2460E2AE10C1DA6B"
+   ],
+   "tasks": [
+    {
+     "id": "6CE63AF9507456C1",
+     "type": "item",
+     "item": {
+      "id": "charginggadgets:charging_station",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "790AE3F0991DEC4F",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "02561B8A36B9A4F4",
+   "x": 3.25,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "2460E2AE10C1DA6B"
+   ],
+   "tasks": [
+    {
+     "id": "1C26CBEE0C7CBBD9",
+     "type": "item",
+     "item": {
+      "id": "energymeter:meter",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "10F6297A7E499D2A",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  }
+ ],
+ "quest_links": []
+}

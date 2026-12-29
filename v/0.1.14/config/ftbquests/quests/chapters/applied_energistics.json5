@@ -1,0 +1,639 @@
+{
+ "id": "598FD35684C9E83F",
+ "group": "11E37E3A12345A8C",
+ "order_index": 15,
+ "icon": {
+  "id": "ae2:controller",
+  "count": 1
+ },
+ "filename": "applied_energistics",
+ "default_quest_shape": "",
+ "default_hide_dependency_lines": false,
+ "quests": [
+  {
+   "id": "0E6BEC41125FF93E",
+   "x": 0.0,
+   "y": 0.0,
+   "shape": "gear",
+   "size": 2.0,
+   "dependencies": [
+    "70F626B354DC147C"
+   ],
+   "tasks": [
+    {
+     "id": "2A294882851CEC92",
+     "type": "item",
+     "item": {
+      "id": "ae2:certus_quartz_crystal",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "688577D859B5ACAE",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "698FB48F0AA77199",
+   "x": 2.25,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "0E6BEC41125FF93E"
+   ],
+   "tags": [
+    "after_0e6bec41125ff93e"
+   ],
+   "tasks": [
+    {
+     "id": "539604CC5C8FAECF",
+     "type": "item",
+     "item": {
+      "id": "ae2:charger",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "6400A35677A48131",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "64A0AC04F8A20408",
+   "x": 4.5,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "698FB48F0AA77199"
+   ],
+   "tags": [
+    "after_698fb48f0aa77199"
+   ],
+   "tasks": [
+    {
+     "id": "02E2A70F972C7521",
+     "type": "item",
+     "item": {
+      "id": "ae2:fluix_crystal",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "07522F3E55C4FF4E",
+     "type": "item",
+     "item": {
+      "id": "minecraft:quartz",
+      "count": 1
+     },
+     "count": 4
+    },
+    {
+     "id": "5A96202B38DBD70F",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "7BC483BFDDF7FC26",
+   "x": 2.25,
+   "y": 2.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "698FB48F0AA77199"
+   ],
+   "hide_dependency_lines": true,
+   "tags": [
+    "after_698fb48f0aa77199"
+   ],
+   "tasks": [
+    {
+     "id": "10647DD5C1DDDFD5",
+     "type": "item",
+     "item": {
+      "id": "ae2:damaged_budding_quartz",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "3ED1F689C16F6B0B",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "63603B8F5DCEE338",
+   "x": 4.5,
+   "y": 2.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "7BC483BFDDF7FC26",
+    "00401DAC9CF3D420"
+   ],
+   "tags": [
+    "after_7bc483bfddf7fc26"
+   ],
+   "tasks": [
+    {
+     "id": "7F929445BE870F5B",
+     "type": "item",
+     "item": {
+      "id": "ae2:growth_accelerator",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "45446A0A30E99D83",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "58C74EE8F361E839",
+   "x": 4.5,
+   "y": -2.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "2B7C8967B17217F9"
+   ],
+   "tags": [
+    "after_2b7c8967b17217f9"
+   ],
+   "tasks": [
+    {
+     "id": "68CC3734E89B9B4F",
+     "type": "item",
+     "item": {
+      "id": "ae2:inscriber",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "25412C1716D14058",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "2B7C8967B17217F9",
+   "x": 2.25,
+   "y": -2.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "7F85C681956C9B85"
+   ],
+   "hide_dependency_lines": true,
+   "tasks": [
+    {
+     "id": "437A529A3D22AF86",
+     "type": "item",
+     "item": {
+      "id": "ae2:sky_stone_block",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "3F4BB6A6D96542BE",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "6496BF5C78E9C414",
+   "x": 6.75,
+   "y": -2.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "58C74EE8F361E839",
+    "0E6BEC41125FF93E"
+   ],
+   "icon": {
+    "id": "ae2:logic_processor_press",
+    "count": 1
+   },
+   "tags": [
+    "after_58c74ee8f361e839",
+    "after_0e6bec41125ff93e"
+   ],
+   "tasks": [
+    {
+     "id": "4DF05ECFF4F700CE",
+     "type": "item",
+     "item": {
+      "id": "ae2:silicon_press",
+      "count": 1
+     }
+    },
+    {
+     "id": "21A3D5D7875D65ED",
+     "type": "item",
+     "item": {
+      "id": "ae2:logic_processor_press",
+      "count": 1
+     }
+    },
+    {
+     "id": "05A1DB1660E1A804",
+     "type": "item",
+     "item": {
+      "id": "ae2:calculation_processor_press",
+      "count": 1
+     }
+    },
+    {
+     "id": "4F075A1D8A006998",
+     "type": "item",
+     "item": {
+      "id": "ae2:engineering_processor_press",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "1FC1F5EF2EFC9A6D",
+     "type": "choice",
+     "exclude_from_claim_all": true,
+     "table_id": 4063312245551893210
+    },
+    {
+     "id": "3869C94E9FB813C1",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "0FA1B3F9E4DD455E",
+   "x": 9.0,
+   "y": -2.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "6496BF5C78E9C414"
+   ],
+   "tags": [
+    "after_6496bf5c78e9c414"
+   ],
+   "tasks": [
+    {
+     "id": "1C0656D44699DE3E",
+     "type": "item",
+     "item": {
+      "id": "ae2:logic_processor",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7E1CBECDBAAC709A",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "00401DAC9CF3D420",
+   "x": 6.75,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "64A0AC04F8A20408"
+   ],
+   "tasks": [
+    {
+     "id": "07FF67F473BBCD0E",
+     "type": "item",
+     "item": {
+      "id": "ae2:fluix_glass_cable",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "76885D1D132B392A",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "680A93F071C616F0",
+   "x": 6.75,
+   "y": 2.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "64A0AC04F8A20408"
+   ],
+   "hide_dependency_lines": true,
+   "tags": [
+    "after_64a0ac04f8a20408"
+   ],
+   "tasks": [
+    {
+     "id": "01938293DA2AC73D",
+     "type": "item",
+     "item": {
+      "id": "ae2:energy_acceptor",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "47D66340EE55B500",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "2F7D1846E6C1EF7C",
+   "x": 9.0,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "00401DAC9CF3D420",
+    "0FA1B3F9E4DD455E"
+   ],
+   "tags": [
+    "after_0fa1b3f9e4dd455e"
+   ],
+   "tasks": [
+    {
+     "id": "09A0328954946810",
+     "type": "item",
+     "item": {
+      "id": "ae2:drive",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "37E08ECCE04AB52A",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "5B6EBA82188B01CB",
+   "x": 9.0,
+   "y": 2.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "0FA1B3F9E4DD455E"
+   ],
+   "hide_dependency_lines": true,
+   "tasks": [
+    {
+     "id": "1E8D39A789BE11F4",
+     "type": "item",
+     "item": {
+      "id": "ae2:item_storage_cell_1k",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "61DF23098A4889B9",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "3A5712F7BBF8ECAF",
+   "x": 11.25,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 2.0,
+   "dependencies": [
+    "2F7D1846E6C1EF7C",
+    "5B6EBA82188B01CB",
+    "680A93F071C616F0"
+   ],
+   "tags": [
+    "after_2f7d1846e6c1ef7c",
+    "after_5b6eba82188b01cb",
+    "after_680a93f071c616f0"
+   ],
+   "tasks": [
+    {
+     "id": "27A2AE0105EF9E62",
+     "type": "item",
+     "item": {
+      "id": "ae2:crafting_terminal",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "69D7A98635B7BA06",
+     "type": "choice",
+     "exclude_from_claim_all": true,
+     "table_id": 4063312245551893210
+    },
+    {
+     "id": "71B59906AEE170BB",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "589DB7319748BC26",
+   "x": 11.25,
+   "y": -2.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "0FA1B3F9E4DD455E"
+   ],
+   "tags": [
+    "after_0fa1b3f9e4dd455e"
+   ],
+   "tasks": [
+    {
+     "id": "72B70550CB405903",
+     "type": "item",
+     "item": {
+      "id": "ae2:controller",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7A67D62676BF0B56",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "71023308A847AE8B",
+   "x": 13.5,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "3A5712F7BBF8ECAF"
+   ],
+   "tasks": [
+    {
+     "id": "419778E0569D517F",
+     "type": "item",
+     "item": {
+      "id": "ae2:pattern_encoding_terminal",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7D3BCF88E2D19289",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "272E4833295A6FC7",
+   "x": 15.5,
+   "y": -1.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "71023308A847AE8B"
+   ],
+   "tags": [
+    "after_71023308a847ae8b"
+   ],
+   "tasks": [
+    {
+     "id": "40A83C7B29724AC9",
+     "type": "item",
+     "item": {
+      "id": "ae2:pattern_provider",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "44EF0074EE0575F6",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "731EED75662CE59F",
+   "x": 15.5,
+   "y": 1.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "71023308A847AE8B"
+   ],
+   "tags": [
+    "after_71023308a847ae8b"
+   ],
+   "tasks": [
+    {
+     "id": "482067B573FDFE2A",
+     "type": "item",
+     "item": {
+      "id": "ae2:1k_crafting_storage",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "131B18792E0F3415",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "114E6181259AE205",
+   "x": 17.75,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.75,
+   "dependencies": [
+    "272E4833295A6FC7",
+    "731EED75662CE59F"
+   ],
+   "tags": [
+    "after_272e4833295a6fc7",
+    "after_731eed75662ce59f"
+   ],
+   "tasks": [
+    {
+     "id": "43A8B139AE8A47C1",
+     "type": "item",
+     "item": {
+      "id": "ae2:molecular_assembler",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "46CA12A82F1AAA55",
+     "type": "choice",
+     "exclude_from_claim_all": true,
+     "table_id": 4063312245551893210
+    },
+    {
+     "id": "52B0BA0D9026AFFE",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  }
+ ],
+ "quest_links": []
+}

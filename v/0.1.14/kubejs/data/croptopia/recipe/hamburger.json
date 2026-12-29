@@ -1,0 +1,12 @@
+{
+ "category": "misc",
+ "result": {
+  "id": "croptopia:hamburger"
+ },
+ "ingredients": [
+  "minecraft:bread",
+  "#c:frying_pans",
+  "minecraft:beef"
+ ],
+ "type": "minecraft:crafting_shapeless"
+}

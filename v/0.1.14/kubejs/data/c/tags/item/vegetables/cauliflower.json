@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "pantryforblockheads:cauliflower",
+   "required": false
+  },
+  {
+   "id": "productivefarming:cauliflower",
+   "required": false
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+{
+ "mffs/advancement/smelt_steel.json": {
+  "was": "ab5ba342dcbe0159",
+  "/criteria/has_steel_ingot/conditions/items/0/items": "overkill_materials:steel_ingot",
+  "/display/icon/id": "overkill_materials:steel_ingot"
+ }
+}

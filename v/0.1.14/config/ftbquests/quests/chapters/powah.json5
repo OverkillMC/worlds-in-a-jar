@@ -1,0 +1,380 @@
+{
+ "id": "3BA3B975C933CDE0",
+ "group": "68BF6A9E22E502D4",
+ "order_index": 22,
+ "icon": {
+  "id": "powah:crystal_blazing",
+  "count": 1
+ },
+ "filename": "powah",
+ "default_quest_shape": "",
+ "default_hide_dependency_lines": false,
+ "quests": [
+  {
+   "id": "3036F96422BFE0A3",
+   "x": 0.0,
+   "y": 0.0,
+   "shape": "gear",
+   "size": 2.0,
+   "tasks": [
+    {
+     "id": "696D4ACB2CB55B6B",
+     "type": "item",
+     "item": {
+      "id": "powah:dielectric_paste",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "127A08AE33095FBB",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "70A5AE12340135F1",
+   "x": 2.25,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "3036F96422BFE0A3"
+   ],
+   "tasks": [
+    {
+     "id": "280A5EEC82633A9E",
+     "type": "item",
+     "item": {
+      "id": "powah:dielectric_casing",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "668167637FCAEA4A",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "13AB0FB2C3E916C9",
+   "x": 4.5,
+   "y": -1.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "70A5AE12340135F1"
+   ],
+   "icon": {
+    "id": "powah:magmator_starter",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "id": "0F4FEE92C2D401B8",
+     "type": "item",
+     "item": {
+      "id": "ftbfiltersystem:smart_filter",
+      "count": 1,
+      "components": {
+       "ftbfiltersystem:filter": "or(item(powah:magmator_starter)item(powah:furnator_starter)item(powah:thermo_generator_starter))"
+      }
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "296B328493DF5733",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "11E1063D3CE640DC",
+   "x": 4.5,
+   "y": 1.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "70A5AE12340135F1"
+   ],
+   "tasks": [
+    {
+     "id": "26D072F860A42470",
+     "type": "item",
+     "item": {
+      "id": "powah:energizing_orb",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "616B38CA9E94965C",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "07A4DFEC4E35E0AE",
+   "x": 6.75,
+   "y": 1.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "11E1063D3CE640DC"
+   ],
+   "tags": [
+    "after_11e1063d3ce640dc"
+   ],
+   "tasks": [
+    {
+     "id": "789CE32D8D47DFF5",
+     "type": "item",
+     "item": {
+      "id": "powah:energizing_rod_starter",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "11F7C4915F67D8C4",
+     "type": "item",
+     "item": {
+      "id": "powah:dielectric_paste",
+      "count": 1
+     },
+     "count": 8
+    },
+    {
+     "id": "53DC600FFE7C2FB7",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "53D1BA32F0EEA999",
+   "x": 9.0,
+   "y": 1.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "07A4DFEC4E35E0AE"
+   ],
+   "tasks": [
+    {
+     "id": "474CA7D1B45F4765",
+     "type": "item",
+     "item": {
+      "id": "powah:steel_energized",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "68FC39A81DED0444",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "3151F262B7D1BD88",
+   "x": 11.25,
+   "y": 1.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "53D1BA32F0EEA999"
+   ],
+   "tags": [
+    "after_53d1ba32f0eea999"
+   ],
+   "tasks": [
+    {
+     "id": "477014DCCDD4D1D2",
+     "type": "item",
+     "item": {
+      "id": "powah:crystal_blazing",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "490002339A5941F3",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "25C41AC64D1408D4",
+   "x": 13.5,
+   "y": 1.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "3151F262B7D1BD88",
+    "164175E98B938AD0",
+    "0BAFE738BF427708"
+   ],
+   "tags": [
+    "after_3151f262b7d1bd88"
+   ],
+   "tasks": [
+    {
+     "id": "21B5F3F103943B60",
+     "type": "item",
+     "item": {
+      "id": "powah:crystal_niotic",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "5DBEACE19EE2C473",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "47F3163C3D1CBDB4",
+   "x": 9.0,
+   "y": -1.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "07A4DFEC4E35E0AE",
+    "13AB0FB2C3E916C9"
+   ],
+   "tags": [
+    "after_13ab0fb2c3e916c9"
+   ],
+   "tasks": [
+    {
+     "id": "5450F64716BA3FE7",
+     "type": "item",
+     "item": {
+      "id": "powah:uraninite",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "22571DFFAE3B3147",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "463B419220002BBC",
+   "x": 11.25,
+   "y": -1.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "47F3163C3D1CBDB4"
+   ],
+   "tasks": [
+    {
+     "id": "145BA070ADB4482D",
+     "type": "item",
+     "item": {
+      "id": "powah:reactor_starter",
+      "count": 1
+     },
+     "count": 36
+    }
+   ],
+   "rewards": [
+    {
+     "id": "53ABBB37AEE99FAD",
+     "type": "item",
+     "item": {
+      "id": "powah:uraninite",
+      "count": 1
+     },
+     "count": 4
+    },
+    {
+     "id": "5E7FE9DECF92458A",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "78B91D1F04912311",
+   "x": 6.75,
+   "y": 3.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "07A4DFEC4E35E0AE"
+   ],
+   "tasks": [
+    {
+     "id": "132D5CBF0B0336EE",
+     "type": "item",
+     "item": {
+      "id": "powah:ender_cell_starter",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "76EF2C0E51016956",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "78D0E4BDAC4A5FA7",
+   "x": 9.0,
+   "y": 3.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "78B91D1F04912311"
+   ],
+   "tags": [
+    "after_78b91d1f04912311"
+   ],
+   "tasks": [
+    {
+     "id": "7848BC2D9408DDB8",
+     "type": "item",
+     "item": {
+      "id": "powah:player_transmitter_starter",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "1B85C2E5D9F5CE49",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  }
+ ],
+ "quest_links": []
+}

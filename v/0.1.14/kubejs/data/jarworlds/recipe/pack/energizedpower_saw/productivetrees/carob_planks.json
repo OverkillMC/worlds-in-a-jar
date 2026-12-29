@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:carob_logs",
+ "result": {
+  "id": "productivetrees:carob_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

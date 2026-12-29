@@ -1,0 +1,366 @@
+{
+ "id": "0C67D7D6EAF89435",
+ "group": "79BE8D1CC3C00440",
+ "order_index": 9,
+ "icon": {
+  "id": "hephaestus_tools:sledge_hammer",
+  "count": 1
+ },
+ "filename": "hephaestus",
+ "default_quest_shape": "",
+ "default_hide_dependency_lines": false,
+ "quests": [
+  {
+   "id": "1CDF3668421E6ED1",
+   "x": 0.0,
+   "y": 0.0,
+   "shape": "gear",
+   "size": 2.0,
+   "dependencies": [
+    "26F5650F7E224272"
+   ],
+   "tasks": [
+    {
+     "id": "1F47D9EB188A2207",
+     "type": "item",
+     "item": {
+      "id": "hephaestus_tools:pick_head",
+      "count": 1
+     }
+    },
+    {
+     "id": "372FBA87D94C23F4",
+     "type": "item",
+     "item": {
+      "id": "hephaestus_tools:tool_handle",
+      "count": 1
+     }
+    },
+    {
+     "id": "0380500EDC291B29",
+     "type": "item",
+     "item": {
+      "id": "hephaestus_tools:tool_binding",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "4EBE2A1CCC0A4514",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "73CE40AFA3AC8DA4",
+   "x": 2.25,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "1CDF3668421E6ED1"
+   ],
+   "tags": [
+    "after_1cdf3668421e6ed1"
+   ],
+   "tasks": [
+    {
+     "id": "7EACE277D567392A",
+     "type": "item",
+     "item": {
+      "id": "hephaestus_tools:arsenal_table",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "4DC4B6BC8E654008",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "63CCD39F9FD75622",
+   "x": 4.5,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "73CE40AFA3AC8DA4"
+   ],
+   "tasks": [
+    {
+     "id": "24A7934468B6BF67",
+     "type": "item",
+     "item": {
+      "id": "hephaestus_tools:pickaxe",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "77A19DE0648E9BFB",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "17D381237EA628B2",
+   "x": 6.75,
+   "y": -1.75,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "63CCD39F9FD75622"
+   ],
+   "tags": [
+    "after_63ccd39f9fd75622"
+   ],
+   "tasks": [
+    {
+     "id": "6897B575A55A03A1",
+     "type": "item",
+     "item": {
+      "id": "minecraft:redstone_block",
+      "count": 1
+     },
+     "count": 4
+    }
+   ],
+   "rewards": [
+    {
+     "id": "59B234B7F4A29A66",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "2A044B259C6864FD",
+   "x": 6.75,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "63CCD39F9FD75622"
+   ],
+   "tags": [
+    "after_63ccd39f9fd75622"
+   ],
+   "tasks": [
+    {
+     "id": "4BC17344C5C6A8FD",
+     "type": "item",
+     "item": {
+      "id": "hephaestus:seared_bricks",
+      "count": 1
+     },
+     "count": 28
+    }
+   ],
+   "rewards": [
+    {
+     "id": "5AE1657FCF6BE9C4",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "0614E4EA58E117AB",
+   "x": 9.0,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "2A044B259C6864FD"
+   ],
+   "tags": [
+    "after_2a044b259c6864fd"
+   ],
+   "tasks": [
+    {
+     "id": "7D3B0A92B0B3E4C7",
+     "type": "item",
+     "item": {
+      "id": "hephaestus:seared_fuel_tank",
+      "count": 1
+     }
+    },
+    {
+     "id": "754BA039C657DBF1",
+     "type": "item",
+     "item": {
+      "id": "hephaestus:seared_melter",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "6AD272F63202345B",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "20E9AF668A9AB213",
+   "x": 11.25,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "0614E4EA58E117AB"
+   ],
+   "tags": [
+    "after_0614e4ea58e117ab"
+   ],
+   "tasks": [
+    {
+     "id": "2F17EC500A4C240B",
+     "type": "item",
+     "item": {
+      "id": "hephaestus:seared_faucet",
+      "count": 1
+     }
+    },
+    {
+     "id": "1FE58D3A6C7B3AE2",
+     "type": "item",
+     "item": {
+      "id": "hephaestus:seared_table",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "07284B7863B0EE3A",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "12E263240D76DF79",
+   "x": 13.5,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "20E9AF668A9AB213"
+   ],
+   "tasks": [
+    {
+     "id": "64CBC3B61F31F51F",
+     "type": "item",
+     "item": {
+      "id": "hephaestus_tools:pick_head_cast",
+      "count": 1
+     }
+    },
+    {
+     "id": "10AC144BB4F8585B",
+     "type": "item",
+     "item": {
+      "id": "hephaestus_tools:tool_handle_cast",
+      "count": 1
+     }
+    },
+    {
+     "id": "4D1278AE018CB52F",
+     "type": "item",
+     "item": {
+      "id": "hephaestus_tools:tool_binding_cast",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "166CCEC4AF0B7A87",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "5AD440BF867E2D69",
+   "x": 15.75,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "12E263240D76DF79"
+   ],
+   "tags": [
+    "after_12e263240d76df79"
+   ],
+   "tasks": [
+    {
+     "id": "309A60E6BC0D682A",
+     "type": "item",
+     "item": {
+      "id": "hephaestus_tools:pick_head",
+      "count": 1,
+      "components": {
+       "hephaestus_tools:part_material": "hephaestus_tools:iron"
+      }
+     },
+     "match_components": "fuzzy"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "12B6D200DE77D8EB",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "12CAE38F3964AD9B",
+   "x": 18.0,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.75,
+   "dependencies": [
+    "5AD440BF867E2D69"
+   ],
+   "tags": [
+    "after_5ad440bf867e2d69"
+   ],
+   "tasks": [
+    {
+     "id": "44EBBD86E1041F4A",
+     "type": "item",
+     "item": {
+      "id": "hephaestus_tools:sledge_hammer",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "45A29134A46C5E44",
+     "type": "choice",
+     "exclude_from_claim_all": true,
+     "table_id": 4691830789885429266
+    },
+    {
+     "id": "295291DF19A2219E",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  }
+ ],
+ "quest_links": []
+}

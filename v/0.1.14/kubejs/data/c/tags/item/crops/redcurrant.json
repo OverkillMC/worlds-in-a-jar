@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "productivefarming:redcurrant",
+   "required": false
+  },
+  {
+   "id": "rootsclassic:redcurrant",
+   "required": false
+  }
+ ]
+}

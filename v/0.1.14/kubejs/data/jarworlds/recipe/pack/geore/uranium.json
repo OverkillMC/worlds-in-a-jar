@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " A ",
+  "ABA",
+  " A "
+ ],
+ "key": {
+  "A": "minecraft:amethyst_shard",
+  "B": "#c:storage_blocks/uranium"
+ },
+ "result": {
+  "id": "geore:uranium_shard",
+  "count": 1
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "name": "thermogen",
+ "icon": "minecraft:paper",
+ "category": "justdirethings:justdynathings",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "-"
+  }
+ ],
+ "flag": "!mod:justdynathings"
+}

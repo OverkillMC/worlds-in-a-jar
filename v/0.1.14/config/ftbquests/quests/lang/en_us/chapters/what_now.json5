@@ -1,0 +1,51 @@
+{
+ "task.4DF5D08987D6192D.title": "Let's go",
+ "quest.190D3DEAC0A1F86E.title": "Any Way You Like",
+ "quest.190D3DEAC0A1F86E.quest_desc": [
+  "The shelf runs, and from now on metal is no longer the problem. What do you want to do with it?",
+  "",
+  "There is no right order here. Every tile in this circle is the big goal at the end of one direction, and its text tells you which chapter leads there. Take the one that makes you curious."
+ ],
+ "quest.4527C3CAE58A24A1.title": "Never Full Again",
+ "quest.4527C3CAE58A24A1.quest_desc": [
+  "The biggest cell of &6AE2&r or the biggest block of &6Refined Storage&r. After that you stop counting.",
+  "",
+  "[\"\", \"Both networks also craft for you: you ask for a machine, and all its parts make themselves. \", {\"text\": \"Applied Energistics 2\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"0E6BEC41125FF93E\", \"page\": 0}}}, \" is the clever one, \", {\"text\": \"Refined Storage\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"4028DCBE53ED1CC5\", \"page\": 0}}}, \" the easy one. Pick one.\"]"
+ ],
+ "quest.1ECCBA631BB1BE36.title": "As Big as You Like",
+ "quest.1ECCBA631BB1BE36.quest_desc": [
+  "[\"\", \"The reactor of \", {\"text\": \"Colossal Reactors\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"3ED0D2B3D751FE8A\", \"page\": 0}}}, \" has no fixed size. You build the box, up to 32 blocks along each side, and a bigger one has room for more rods and better cooling.\"]",
+  "",
+  "[\"\", \"Start with a small one. \", {\"text\": \"Powah\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"3036F96422BFE0A3\", \"page\": 0}}}, \" has a reactor that builds itself, if you want to learn on something easy first.\"]"
+ ],
+ "quest.07FFF15F7A7A0910.title": "A Suit With a Plug",
+ "quest.07FFF15F7A7A0910.quest_desc": [
+  "Armour that runs on power. The boots even take the fall damage away.",
+  "",
+  "[\"\", \"It sits at the far end of \", {\"text\": \"Oritech\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"14998B620C229403\", \"page\": 0}}}, \", the mod with the longest and prettiest chain of machines. \", {\"text\": \"Ender IO\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"2A066943D56337A1\", \"page\": 0}}}, \" and \", {\"text\": \"Industrial Foregoing\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"20CBE046F23BFC03\", \"page\": 0}}}, \" do the everyday work beside it.\"]"
+ ],
+ "quest.38348C18A959210D.title": "Grown, Not Forged",
+ "quest.38348C18A959210D.quest_desc": [
+  "A chestplate made of plants. It has slots for &6Augments&r, and those make you stronger, faster or safe from a fall.",
+  "",
+  "[\"\", {\"text\": \"Mystical Agriculture\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"5BB385A3BC3B9A63\", \"page\": 0}}}, \" turns nearly every material into a crop. On the way there you end up with a field that grows diamonds.\"]"
+ ],
+ "quest.48DF51EBA0CDE50F.title": "Somebody Big",
+ "quest.48DF51EBA0CDE50F.quest_desc": [
+  "[\"\", \"There is a dragon behind \", {\"text\": \"the other portal\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"4C965083A6FE93F4\", \"page\": 0}}}, \", and she does not come to you.\"]",
+  "",
+  "[\"\", \"Better gear first: \", {\"text\": \"Apotheosis\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"55E368174B1B1B34\", \"page\": 0}}}, \" gives it powers, and the world tiers there bring stronger monsters with better loot. For the small ones there is a \", {\"text\": \"Bounty Board\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"1CD62EE364168102\", \"page\": 0}}}, \".\"]"
+ ],
+ "quest.1613975E5FEE41E9.title": "Build It Once",
+ "quest.1613975E5FEE41E9.quest_desc": [
+  "Build one beautiful corner, copy it and set it down as often as you want. The gadget takes the blocks out of your pockets.",
+  "",
+  "[\"\", \"You still live in a hole, after all. \", {\"text\": \"Make It Yours\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"206EB49E9E6414F0\", \"page\": 0}}}, \" has the tools and the pretty blocks to change that.\"]"
+ ],
+ "quest.2B8E116405AC62AE.title": "Turn It Into Gold",
+ "quest.2B8E116405AC62AE.quest_desc": [
+  "[\"\", \"Iron into gold, and gold into netherite. No wires and no power, only glass, salt and patience. \", {\"text\": \"Theurgy\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"42054E2ACC4AD61B\", \"page\": 0}}}, \" leads you there step by step.\"]",
+  "",
+  "[\"\", \"More of the kind: \", {\"text\": \"Occultism\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"5A53B5883F461BA8\", \"page\": 0}}}, \" hires spirits, \", {\"text\": \"Neo Vitae\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"50B8B8B14D8895FE\", \"page\": 0}}}, \" pays with blood, and \", {\"text\": \"Thaumaturge\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"47AD9EC90EC7E2AC\", \"page\": 0}}}, \" turns everything you scan into knowledge.\"]"
+ ]
+}

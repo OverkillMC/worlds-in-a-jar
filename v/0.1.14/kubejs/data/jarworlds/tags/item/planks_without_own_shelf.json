@@ -1,0 +1,116 @@
+{
+ "values": [
+  {
+   "id": "animusnv:blood_wood_planks",
+   "required": false
+  },
+  {
+   "id": "arsmagicalegacy:witchwood_planks",
+   "required": false
+  },
+  {
+   "id": "evilcraft:undead_planks",
+   "required": false
+  },
+  {
+   "id": "forbidden_arcanus:arcane_edelwood_planks",
+   "required": false
+  },
+  {
+   "id": "forbidden_arcanus:aurum_planks",
+   "required": false
+  },
+  {
+   "id": "forbidden_arcanus:edelwood_planks",
+   "required": false
+  },
+  {
+   "id": "forbidden_arcanus:fungyss_planks",
+   "required": false
+  },
+  {
+   "id": "forcecraft:force_planks",
+   "required": false
+  },
+  {
+   "id": "integrateddynamics:menril_planks",
+   "required": false
+  },
+  {
+   "id": "minecraft:acacia_planks",
+   "required": false
+  },
+  {
+   "id": "minecraft:bamboo_planks",
+   "required": false
+  },
+  {
+   "id": "minecraft:birch_planks",
+   "required": false
+  },
+  {
+   "id": "minecraft:cherry_planks",
+   "required": false
+  },
+  {
+   "id": "minecraft:crimson_planks",
+   "required": false
+  },
+  {
+   "id": "minecraft:dark_oak_planks",
+   "required": false
+  },
+  {
+   "id": "minecraft:jungle_planks",
+   "required": false
+  },
+  {
+   "id": "minecraft:mangrove_planks",
+   "required": false
+  },
+  {
+   "id": "minecraft:oak_planks",
+   "required": false
+  },
+  {
+   "id": "minecraft:pale_oak_planks",
+   "required": false
+  },
+  {
+   "id": "minecraft:spruce_planks",
+   "required": false
+  },
+  {
+   "id": "minecraft:warped_planks",
+   "required": false
+  },
+  {
+   "id": "occultism:otherplanks",
+   "required": false
+  },
+  {
+   "id": "silentgear:netherwood_planks",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:plank_greatwood",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:plank_silverwood",
+   "required": false
+  },
+  {
+   "id": "witchery:alder_planks",
+   "required": false
+  },
+  {
+   "id": "witchery:hawthorn_planks",
+   "required": false
+  },
+  {
+   "id": "witchery:rowan_planks",
+   "required": false
+  }
+ ]
+}

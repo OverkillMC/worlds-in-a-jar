@@ -1,0 +1,13 @@
+{
+ "category": "misc",
+ "result": {
+  "id": "croptopia:tortilla",
+  "count": 2
+ },
+ "ingredients": [
+  "#c:flour",
+  "#c:frying_pans",
+  "#c:water_bottles"
+ ],
+ "type": "minecraft:crafting_shapeless"
+}

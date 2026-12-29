@@ -1,0 +1,18 @@
+{
+ "category": "misc",
+ "key": {
+  "E": "mysticalagriculture:prosperity_shard",
+  "G": "matc:tertium_crystal",
+  "P": "mysticalagriculture:imperium_essence",
+  "S": "#c:ingots/stratite"
+ },
+ "pattern": [
+  "PEP",
+  "SGS",
+  "PEP"
+ ],
+ "result": {
+  "id": "matc:imperium_crystal"
+ },
+ "type": "minecraft:crafting_shaped"
+}
