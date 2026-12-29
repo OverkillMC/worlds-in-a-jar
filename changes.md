@@ -1,0 +1,12 @@
+- You are new at building worlds, and yours is still full: soil in every direction, one tree and a torch. The rest is up to you.
+- Start with the tree. Then press J: the quest book takes it from there, one small step at a time.
+- Soil is not just soil. Sieve it and you find pebbles, seeds, the first metals and the first grass.
+- Soon you make little worlds and keep them in jars. Two of them hold metals nobody has dug up before, vitrium and stratite.
+- A Quake Crusher gets twice the metal out of raw ore, and a Hearth Generator gives your first machines their power.
+- Forty-eight chapters wait in the book, and most of the big technology and magic mods have their own. Pick the one that tempts you.
+- Lost? Point at any item and press R to see how it is made, or U to see what it is good for.
+- Little comforts are in too: whole ore veins and trees at once, chests that sort with a click, a map, backpacks. And you keep everything when you die.
+- Pipes no longer lose items at Dank Storage docks or in Classic Pipes, and no power at DimEnergy blocks.
+- Ender IO capacitor banks no longer lose power when a pipe asks how much fits in. Drawers and cupboards from Macaw's Furniture and the RFTools storage scanner keep what pipes put into them.
+- Compacting drawers and many other storage blocks and machines no longer lose what is in them when broken with the wrong tool. A capacitor bank keeps its power when you mine it with a pickaxe.
+- Wireless player chargers no longer stop the game. A stack of fluid cells from FTB Industrial Contraptions no longer shrinks to one under a switched-on Dark Tank of EvilCraft.
