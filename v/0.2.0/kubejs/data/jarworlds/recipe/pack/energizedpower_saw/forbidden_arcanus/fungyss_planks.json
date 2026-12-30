@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#forbidden_arcanus:fungyss_stems",
+ "result": {
+  "id": "forbidden_arcanus:fungyss_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

@@ -1,0 +1,23 @@
+{
+ "model": {
+  "type": "minecraft:condition",
+  "property": "minecraft:has_component",
+  "component": "enderio:block_paint",
+  "on_true": {
+   "type": "enderio:painted",
+   "model": {
+    "Name": "enderio:painted_stairs",
+    "Properties": {
+     "facing": "west",
+     "half": "bottom",
+     "shape": "straight",
+     "waterlogged": "false"
+    }
+   }
+  },
+  "on_false": {
+   "type": "minecraft:model",
+   "model": "minecraft:block/oak_stairs"
+  }
+ }
+}

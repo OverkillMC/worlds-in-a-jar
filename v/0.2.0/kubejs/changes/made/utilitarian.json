@@ -1,0 +1,986 @@
+{
+ "utilitarian/recipe/utility/green_dye.json": {
+  "was": "10c92789eb6b743f",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "utilitarian/recipe/utility/ice.json": {
+  "was": "eb0c87db0ffc8533",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "utilitarian/recipe/utility/packed_ice.json": {
+  "was": "279ae97ef474101d",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "utilitarian/recipe/utility/redying/black_candle.json": {
+  "was": "876921518eaf2d21",
+  "/ingredients/1": [
+   "minecraft:white_candle",
+   "minecraft:orange_candle",
+   "minecraft:magenta_candle",
+   "minecraft:light_blue_candle",
+   "minecraft:yellow_candle",
+   "minecraft:lime_candle",
+   "minecraft:pink_candle",
+   "minecraft:gray_candle",
+   "minecraft:light_gray_candle",
+   "minecraft:cyan_candle",
+   "minecraft:purple_candle",
+   "minecraft:blue_candle",
+   "minecraft:brown_candle",
+   "minecraft:green_candle",
+   "minecraft:red_candle"
+  ]
+ },
+ "utilitarian/recipe/utility/redying/black_stained_glass.json": {
+  "was": "a5f8fd50e702ace4",
+  "/key/#": [
+   "minecraft:white_stained_glass",
+   "minecraft:orange_stained_glass",
+   "minecraft:magenta_stained_glass",
+   "minecraft:light_blue_stained_glass",
+   "minecraft:yellow_stained_glass",
+   "minecraft:lime_stained_glass",
+   "minecraft:pink_stained_glass",
+   "minecraft:gray_stained_glass",
+   "minecraft:light_gray_stained_glass",
+   "minecraft:cyan_stained_glass",
+   "minecraft:purple_stained_glass",
+   "minecraft:blue_stained_glass",
+   "minecraft:brown_stained_glass",
+   "minecraft:green_stained_glass",
+   "minecraft:red_stained_glass"
+  ]
+ },
+ "utilitarian/recipe/utility/redying/black_stained_glass_pane.json": {
+  "was": "328de6f7ac9ce3ab",
+  "/key/#": [
+   "minecraft:white_stained_glass_pane",
+   "minecraft:orange_stained_glass_pane",
+   "minecraft:magenta_stained_glass_pane",
+   "minecraft:light_blue_stained_glass_pane",
+   "minecraft:yellow_stained_glass_pane",
+   "minecraft:lime_stained_glass_pane",
+   "minecraft:pink_stained_glass_pane",
+   "minecraft:gray_stained_glass_pane",
+   "minecraft:light_gray_stained_glass_pane",
+   "minecraft:cyan_stained_glass_pane",
+   "minecraft:purple_stained_glass_pane",
+   "minecraft:blue_stained_glass_pane",
+   "minecraft:brown_stained_glass_pane",
+   "minecraft:green_stained_glass_pane",
+   "minecraft:red_stained_glass_pane"
+  ]
+ },
+ "utilitarian/recipe/utility/redying/blue_candle.json": {
+  "was": "9a95817501701eb1",
+  "/ingredients/1": [
+   "minecraft:white_candle",
+   "minecraft:orange_candle",
+   "minecraft:magenta_candle",
+   "minecraft:light_blue_candle",
+   "minecraft:yellow_candle",
+   "minecraft:lime_candle",
+   "minecraft:pink_candle",
+   "minecraft:gray_candle",
+   "minecraft:light_gray_candle",
+   "minecraft:cyan_candle",
+   "minecraft:purple_candle",
+   "minecraft:brown_candle",
+   "minecraft:green_candle",
+   "minecraft:red_candle",
+   "minecraft:black_candle"
+  ]
+ },
+ "utilitarian/recipe/utility/redying/blue_stained_glass.json": {
+  "was": "5c82e0eb58957ee0",
+  "/key/#": [
+   "minecraft:white_stained_glass",
+   "minecraft:orange_stained_glass",
+   "minecraft:magenta_stained_glass",
+   "minecraft:light_blue_stained_glass",
+   "minecraft:yellow_stained_glass",
+   "minecraft:lime_stained_glass",
+   "minecraft:pink_stained_glass",
+   "minecraft:gray_stained_glass",
+   "minecraft:light_gray_stained_glass",
+   "minecraft:cyan_stained_glass",
+   "minecraft:purple_stained_glass",
+   "minecraft:brown_stained_glass",
+   "minecraft:green_stained_glass",
+   "minecraft:red_stained_glass",
+   "minecraft:black_stained_glass"
+  ]
+ },
+ "utilitarian/recipe/utility/redying/blue_stained_glass_pane.json": {
+  "was": "499bc2003f595381",
+  "/key/#": [
+   "minecraft:white_stained_glass_pane",
+   "minecraft:orange_stained_glass_pane",
+   "minecraft:magenta_stained_glass_pane",
+   "minecraft:light_blue_stained_glass_pane",
+   "minecraft:yellow_stained_glass_pane",
+   "minecraft:lime_stained_glass_pane",
+   "minecraft:pink_stained_glass_pane",
+   "minecraft:gray_stained_glass_pane",
+   "minecraft:light_gray_stained_glass_pane",
+   "minecraft:cyan_stained_glass_pane",
+   "minecraft:purple_stained_glass_pane",
+   "minecraft:brown_stained_glass_pane",
+   "minecraft:green_stained_glass_pane",
+   "minecraft:red_stained_glass_pane",
+   "minecraft:black_stained_glass_pane"
+  ]
+ },
+ "utilitarian/recipe/utility/redying/brown_candle.json": {
+  "was": "ad46b3e8fc5800ca",
+  "/ingredients/1": [
+   "minecraft:white_candle",
+   "minecraft:orange_candle",
+   "minecraft:magenta_candle",
+   "minecraft:light_blue_candle",
+   "minecraft:yellow_candle",
+   "minecraft:lime_candle",
+   "minecraft:pink_candle",
+   "minecraft:gray_candle",
+   "minecraft:light_gray_candle",
+   "minecraft:cyan_candle",
+   "minecraft:purple_candle",
+   "minecraft:blue_candle",
+   "minecraft:green_candle",
+   "minecraft:red_candle",
+   "minecraft:black_candle"
+  ]
+ },
+ "utilitarian/recipe/utility/redying/brown_stained_glass.json": {
+  "was": "ad2edbcc2b37ddaf",
+  "/key/#": [
+   "minecraft:white_stained_glass",
+   "minecraft:orange_stained_glass",
+   "minecraft:magenta_stained_glass",
+   "minecraft:light_blue_stained_glass",
+   "minecraft:yellow_stained_glass",
+   "minecraft:lime_stained_glass",
+   "minecraft:pink_stained_glass",
+   "minecraft:gray_stained_glass",
+   "minecraft:light_gray_stained_glass",
+   "minecraft:cyan_stained_glass",
+   "minecraft:purple_stained_glass",
+   "minecraft:blue_stained_glass",
+   "minecraft:green_stained_glass",
+   "minecraft:red_stained_glass",
+   "minecraft:black_stained_glass"
+  ]
+ },
+ "utilitarian/recipe/utility/redying/brown_stained_glass_pane.json": {
+  "was": "9f048facca6db0af",
+  "/key/#": [
+   "minecraft:white_stained_glass_pane",
+   "minecraft:orange_stained_glass_pane",
+   "minecraft:magenta_stained_glass_pane",
+   "minecraft:light_blue_stained_glass_pane",
+   "minecraft:yellow_stained_glass_pane",
+   "minecraft:lime_stained_glass_pane",
+   "minecraft:pink_stained_glass_pane",
+   "minecraft:gray_stained_glass_pane",
+   "minecraft:light_gray_stained_glass_pane",
+   "minecraft:cyan_stained_glass_pane",
+   "minecraft:purple_stained_glass_pane",
+   "minecraft:blue_stained_glass_pane",
+   "minecraft:green_stained_glass_pane",
+   "minecraft:red_stained_glass_pane",
+   "minecraft:black_stained_glass_pane"
+  ]
+ },
+ "utilitarian/recipe/utility/redying/cyan_candle.json": {
+  "was": "fde0ad3168b1a54c",
+  "/ingredients/1": [
+   "minecraft:white_candle",
+   "minecraft:orange_candle",
+   "minecraft:magenta_candle",
+   "minecraft:light_blue_candle",
+   "minecraft:yellow_candle",
+   "minecraft:lime_candle",
+   "minecraft:pink_candle",
+   "minecraft:gray_candle",
+   "minecraft:light_gray_candle",
+   "minecraft:purple_candle",
+   "minecraft:blue_candle",
+   "minecraft:brown_candle",
+   "minecraft:green_candle",
+   "minecraft:red_candle",
+   "minecraft:black_candle"
+  ]
+ },
+ "utilitarian/recipe/utility/redying/cyan_stained_glass.json": {
+  "was": "85834d7a8221ac1d",
+  "/key/#": [
+   "minecraft:white_stained_glass",
+   "minecraft:orange_stained_glass",
+   "minecraft:magenta_stained_glass",
+   "minecraft:light_blue_stained_glass",
+   "minecraft:yellow_stained_glass",
+   "minecraft:lime_stained_glass",
+   "minecraft:pink_stained_glass",
+   "minecraft:gray_stained_glass",
+   "minecraft:light_gray_stained_glass",
+   "minecraft:purple_stained_glass",
+   "minecraft:blue_stained_glass",
+   "minecraft:brown_stained_glass",
+   "minecraft:green_stained_glass",
+   "minecraft:red_stained_glass",
+   "minecraft:black_stained_glass"
+  ]
+ },
+ "utilitarian/recipe/utility/redying/cyan_stained_glass_pane.json": {
+  "was": "00ed0d25f362ca62",
+  "/key/#": [
+   "minecraft:white_stained_glass_pane",
+   "minecraft:orange_stained_glass_pane",
+   "minecraft:magenta_stained_glass_pane",
+   "minecraft:light_blue_stained_glass_pane",
+   "minecraft:yellow_stained_glass_pane",
+   "minecraft:lime_stained_glass_pane",
+   "minecraft:pink_stained_glass_pane",
+   "minecraft:gray_stained_glass_pane",
+   "minecraft:light_gray_stained_glass_pane",
+   "minecraft:purple_stained_glass_pane",
+   "minecraft:blue_stained_glass_pane",
+   "minecraft:brown_stained_glass_pane",
+   "minecraft:green_stained_glass_pane",
+   "minecraft:red_stained_glass_pane",
+   "minecraft:black_stained_glass_pane"
+  ]
+ },
+ "utilitarian/recipe/utility/redying/gray_candle.json": {
+  "was": "7310ee65295f4aff",
+  "/ingredients/1": [
+   "minecraft:white_candle",
+   "minecraft:orange_candle",
+   "minecraft:magenta_candle",
+   "minecraft:light_blue_candle",
+   "minecraft:yellow_candle",
+   "minecraft:lime_candle",
+   "minecraft:pink_candle",
+   "minecraft:light_gray_candle",
+   "minecraft:cyan_candle",
+   "minecraft:purple_candle",
+   "minecraft:blue_candle",
+   "minecraft:brown_candle",
+   "minecraft:green_candle",
+   "minecraft:red_candle",
+   "minecraft:black_candle"
+  ]
+ },
+ "utilitarian/recipe/utility/redying/gray_stained_glass.json": {
+  "was": "eccf4695230a0df0",
+  "/key/#": [
+   "minecraft:white_stained_glass",
+   "minecraft:orange_stained_glass",
+   "minecraft:magenta_stained_glass",
+   "minecraft:light_blue_stained_glass",
+   "minecraft:yellow_stained_glass",
+   "minecraft:lime_stained_glass",
+   "minecraft:pink_stained_glass",
+   "minecraft:light_gray_stained_glass",
+   "minecraft:cyan_stained_glass",
+   "minecraft:purple_stained_glass",
+   "minecraft:blue_stained_glass",
+   "minecraft:brown_stained_glass",
+   "minecraft:green_stained_glass",
+   "minecraft:red_stained_glass",
+   "minecraft:black_stained_glass"
+  ]
+ },
+ "utilitarian/recipe/utility/redying/gray_stained_glass_pane.json": {
+  "was": "9b7f429aa13d1957",
+  "/key/#": [
+   "minecraft:white_stained_glass_pane",
+   "minecraft:orange_stained_glass_pane",
+   "minecraft:magenta_stained_glass_pane",
+   "minecraft:light_blue_stained_glass_pane",
+   "minecraft:yellow_stained_glass_pane",
+   "minecraft:lime_stained_glass_pane",
+   "minecraft:pink_stained_glass_pane",
+   "minecraft:light_gray_stained_glass_pane",
+   "minecraft:cyan_stained_glass_pane",
+   "minecraft:purple_stained_glass_pane",
+   "minecraft:blue_stained_glass_pane",
+   "minecraft:brown_stained_glass_pane",
+   "minecraft:green_stained_glass_pane",
+   "minecraft:red_stained_glass_pane",
+   "minecraft:black_stained_glass_pane"
+  ]
+ },
+ "utilitarian/recipe/utility/redying/green_candle.json": {
+  "was": "58a170cf1b26371d",
+  "/ingredients/1": [
+   "minecraft:white_candle",
+   "minecraft:orange_candle",
+   "minecraft:magenta_candle",
+   "minecraft:light_blue_candle",
+   "minecraft:yellow_candle",
+   "minecraft:lime_candle",
+   "minecraft:pink_candle",
+   "minecraft:gray_candle",
+   "minecraft:light_gray_candle",
+   "minecraft:cyan_candle",
+   "minecraft:purple_candle",
+   "minecraft:blue_candle",
+   "minecraft:brown_candle",
+   "minecraft:red_candle",
+   "minecraft:black_candle"
+  ]
+ },
+ "utilitarian/recipe/utility/redying/green_stained_glass.json": {
+  "was": "c87d5e7e05aa6bb6",
+  "/key/#": [
+   "minecraft:white_stained_glass",
+   "minecraft:orange_stained_glass",
+   "minecraft:magenta_stained_glass",
+   "minecraft:light_blue_stained_glass",
+   "minecraft:yellow_stained_glass",
+   "minecraft:lime_stained_glass",
+   "minecraft:pink_stained_glass",
+   "minecraft:gray_stained_glass",
+   "minecraft:light_gray_stained_glass",
+   "minecraft:cyan_stained_glass",
+   "minecraft:purple_stained_glass",
+   "minecraft:blue_stained_glass",
+   "minecraft:brown_stained_glass",
+   "minecraft:red_stained_glass",
+   "minecraft:black_stained_glass"
+  ]
+ },
+ "utilitarian/recipe/utility/redying/green_stained_glass_pane.json": {
+  "was": "84d78ddfb76ef445",
+  "/key/#": [
+   "minecraft:white_stained_glass_pane",
+   "minecraft:orange_stained_glass_pane",
+   "minecraft:magenta_stained_glass_pane",
+   "minecraft:light_blue_stained_glass_pane",
+   "minecraft:yellow_stained_glass_pane",
+   "minecraft:lime_stained_glass_pane",
+   "minecraft:pink_stained_glass_pane",
+   "minecraft:gray_stained_glass_pane",
+   "minecraft:light_gray_stained_glass_pane",
+   "minecraft:cyan_stained_glass_pane",
+   "minecraft:purple_stained_glass_pane",
+   "minecraft:blue_stained_glass_pane",
+   "minecraft:brown_stained_glass_pane",
+   "minecraft:red_stained_glass_pane",
+   "minecraft:black_stained_glass_pane"
+  ]
+ },
+ "utilitarian/recipe/utility/redying/light_blue_candle.json": {
+  "was": "081b456d40c8fb98",
+  "/ingredients/1": [
+   "minecraft:white_candle",
+   "minecraft:orange_candle",
+   "minecraft:magenta_candle",
+   "minecraft:yellow_candle",
+   "minecraft:lime_candle",
+   "minecraft:pink_candle",
+   "minecraft:gray_candle",
+   "minecraft:light_gray_candle",
+   "minecraft:cyan_candle",
+   "minecraft:purple_candle",
+   "minecraft:blue_candle",
+   "minecraft:brown_candle",
+   "minecraft:green_candle",
+   "minecraft:red_candle",
+   "minecraft:black_candle"
+  ]
+ },
+ "utilitarian/recipe/utility/redying/light_blue_stained_glass.json": {
+  "was": "6128e952a2101fc0",
+  "/key/#": [
+   "minecraft:white_stained_glass",
+   "minecraft:orange_stained_glass",
+   "minecraft:magenta_stained_glass",
+   "minecraft:yellow_stained_glass",
+   "minecraft:lime_stained_glass",
+   "minecraft:pink_stained_glass",
+   "minecraft:gray_stained_glass",
+   "minecraft:light_gray_stained_glass",
+   "minecraft:cyan_stained_glass",
+   "minecraft:purple_stained_glass",
+   "minecraft:blue_stained_glass",
+   "minecraft:brown_stained_glass",
+   "minecraft:green_stained_glass",
+   "minecraft:red_stained_glass",
+   "minecraft:black_stained_glass"
+  ]
+ },
+ "utilitarian/recipe/utility/redying/light_blue_stained_glass_pane.json": {
+  "was": "051658dd8feeb545",
+  "/key/#": [
+   "minecraft:white_stained_glass_pane",
+   "minecraft:orange_stained_glass_pane",
+   "minecraft:magenta_stained_glass_pane",
+   "minecraft:yellow_stained_glass_pane",
+   "minecraft:lime_stained_glass_pane",
+   "minecraft:pink_stained_glass_pane",
+   "minecraft:gray_stained_glass_pane",
+   "minecraft:light_gray_stained_glass_pane",
+   "minecraft:cyan_stained_glass_pane",
+   "minecraft:purple_stained_glass_pane",
+   "minecraft:blue_stained_glass_pane",
+   "minecraft:brown_stained_glass_pane",
+   "minecraft:green_stained_glass_pane",
+   "minecraft:red_stained_glass_pane",
+   "minecraft:black_stained_glass_pane"
+  ]
+ },
+ "utilitarian/recipe/utility/redying/light_gray_candle.json": {
+  "was": "471b7be4163b0bac",
+  "/ingredients/1": [
+   "minecraft:white_candle",
+   "minecraft:orange_candle",
+   "minecraft:magenta_candle",
+   "minecraft:light_blue_candle",
+   "minecraft:yellow_candle",
+   "minecraft:lime_candle",
+   "minecraft:pink_candle",
+   "minecraft:gray_candle",
+   "minecraft:cyan_candle",
+   "minecraft:purple_candle",
+   "minecraft:blue_candle",
+   "minecraft:brown_candle",
+   "minecraft:green_candle",
+   "minecraft:red_candle",
+   "minecraft:black_candle"
+  ]
+ },
+ "utilitarian/recipe/utility/redying/light_gray_stained_glass.json": {
+  "was": "5f8358dbe583e90e",
+  "/key/#": [
+   "minecraft:white_stained_glass",
+   "minecraft:orange_stained_glass",
+   "minecraft:magenta_stained_glass",
+   "minecraft:light_blue_stained_glass",
+   "minecraft:yellow_stained_glass",
+   "minecraft:lime_stained_glass",
+   "minecraft:pink_stained_glass",
+   "minecraft:gray_stained_glass",
+   "minecraft:cyan_stained_glass",
+   "minecraft:purple_stained_glass",
+   "minecraft:blue_stained_glass",
+   "minecraft:brown_stained_glass",
+   "minecraft:green_stained_glass",
+   "minecraft:red_stained_glass",
+   "minecraft:black_stained_glass"
+  ]
+ },
+ "utilitarian/recipe/utility/redying/light_gray_stained_glass_pane.json": {
+  "was": "6ae842e0b7ff4c4a",
+  "/key/#": [
+   "minecraft:white_stained_glass_pane",
+   "minecraft:orange_stained_glass_pane",
+   "minecraft:magenta_stained_glass_pane",
+   "minecraft:light_blue_stained_glass_pane",
+   "minecraft:yellow_stained_glass_pane",
+   "minecraft:lime_stained_glass_pane",
+   "minecraft:pink_stained_glass_pane",
+   "minecraft:gray_stained_glass_pane",
+   "minecraft:cyan_stained_glass_pane",
+   "minecraft:purple_stained_glass_pane",
+   "minecraft:blue_stained_glass_pane",
+   "minecraft:brown_stained_glass_pane",
+   "minecraft:green_stained_glass_pane",
+   "minecraft:red_stained_glass_pane",
+   "minecraft:black_stained_glass_pane"
+  ]
+ },
+ "utilitarian/recipe/utility/redying/lime_candle.json": {
+  "was": "243ef6ba24e2e5f1",
+  "/ingredients/1": [
+   "minecraft:white_candle",
+   "minecraft:orange_candle",
+   "minecraft:magenta_candle",
+   "minecraft:light_blue_candle",
+   "minecraft:yellow_candle",
+   "minecraft:pink_candle",
+   "minecraft:gray_candle",
+   "minecraft:light_gray_candle",
+   "minecraft:cyan_candle",
+   "minecraft:purple_candle",
+   "minecraft:blue_candle",
+   "minecraft:brown_candle",
+   "minecraft:green_candle",
+   "minecraft:red_candle",
+   "minecraft:black_candle"
+  ]
+ },
+ "utilitarian/recipe/utility/redying/lime_stained_glass.json": {
+  "was": "6255896988e94e50",
+  "/key/#": [
+   "minecraft:white_stained_glass",
+   "minecraft:orange_stained_glass",
+   "minecraft:magenta_stained_glass",
+   "minecraft:light_blue_stained_glass",
+   "minecraft:yellow_stained_glass",
+   "minecraft:pink_stained_glass",
+   "minecraft:gray_stained_glass",
+   "minecraft:light_gray_stained_glass",
+   "minecraft:cyan_stained_glass",
+   "minecraft:purple_stained_glass",
+   "minecraft:blue_stained_glass",
+   "minecraft:brown_stained_glass",
+   "minecraft:green_stained_glass",
+   "minecraft:red_stained_glass",
+   "minecraft:black_stained_glass"
+  ]
+ },
+ "utilitarian/recipe/utility/redying/lime_stained_glass_pane.json": {
+  "was": "b356af2bab1ca7bd",
+  "/key/#": [
+   "minecraft:white_stained_glass_pane",
+   "minecraft:orange_stained_glass_pane",
+   "minecraft:magenta_stained_glass_pane",
+   "minecraft:light_blue_stained_glass_pane",
+   "minecraft:yellow_stained_glass_pane",
+   "minecraft:pink_stained_glass_pane",
+   "minecraft:gray_stained_glass_pane",
+   "minecraft:light_gray_stained_glass_pane",
+   "minecraft:cyan_stained_glass_pane",
+   "minecraft:purple_stained_glass_pane",
+   "minecraft:blue_stained_glass_pane",
+   "minecraft:brown_stained_glass_pane",
+   "minecraft:green_stained_glass_pane",
+   "minecraft:red_stained_glass_pane",
+   "minecraft:black_stained_glass_pane"
+  ]
+ },
+ "utilitarian/recipe/utility/redying/magenta_candle.json": {
+  "was": "1ae48e70d292206c",
+  "/ingredients/1": [
+   "minecraft:white_candle",
+   "minecraft:orange_candle",
+   "minecraft:light_blue_candle",
+   "minecraft:yellow_candle",
+   "minecraft:lime_candle",
+   "minecraft:pink_candle",
+   "minecraft:gray_candle",
+   "minecraft:light_gray_candle",
+   "minecraft:cyan_candle",
+   "minecraft:purple_candle",
+   "minecraft:blue_candle",
+   "minecraft:brown_candle",
+   "minecraft:green_candle",
+   "minecraft:red_candle",
+   "minecraft:black_candle"
+  ]
+ },
+ "utilitarian/recipe/utility/redying/magenta_stained_glass.json": {
+  "was": "9bcc7c813560630a",
+  "/key/#": [
+   "minecraft:white_stained_glass",
+   "minecraft:orange_stained_glass",
+   "minecraft:light_blue_stained_glass",
+   "minecraft:yellow_stained_glass",
+   "minecraft:lime_stained_glass",
+   "minecraft:pink_stained_glass",
+   "minecraft:gray_stained_glass",
+   "minecraft:light_gray_stained_glass",
+   "minecraft:cyan_stained_glass",
+   "minecraft:purple_stained_glass",
+   "minecraft:blue_stained_glass",
+   "minecraft:brown_stained_glass",
+   "minecraft:green_stained_glass",
+   "minecraft:red_stained_glass",
+   "minecraft:black_stained_glass"
+  ]
+ },
+ "utilitarian/recipe/utility/redying/magenta_stained_glass_pane.json": {
+  "was": "38ac06ba5b884054",
+  "/key/#": [
+   "minecraft:white_stained_glass_pane",
+   "minecraft:orange_stained_glass_pane",
+   "minecraft:light_blue_stained_glass_pane",
+   "minecraft:yellow_stained_glass_pane",
+   "minecraft:lime_stained_glass_pane",
+   "minecraft:pink_stained_glass_pane",
+   "minecraft:gray_stained_glass_pane",
+   "minecraft:light_gray_stained_glass_pane",
+   "minecraft:cyan_stained_glass_pane",
+   "minecraft:purple_stained_glass_pane",
+   "minecraft:blue_stained_glass_pane",
+   "minecraft:brown_stained_glass_pane",
+   "minecraft:green_stained_glass_pane",
+   "minecraft:red_stained_glass_pane",
+   "minecraft:black_stained_glass_pane"
+  ]
+ },
+ "utilitarian/recipe/utility/redying/orange_candle.json": {
+  "was": "363ff4f083eff56e",
+  "/ingredients/1": [
+   "minecraft:white_candle",
+   "minecraft:magenta_candle",
+   "minecraft:light_blue_candle",
+   "minecraft:yellow_candle",
+   "minecraft:lime_candle",
+   "minecraft:pink_candle",
+   "minecraft:gray_candle",
+   "minecraft:light_gray_candle",
+   "minecraft:cyan_candle",
+   "minecraft:purple_candle",
+   "minecraft:blue_candle",
+   "minecraft:brown_candle",
+   "minecraft:green_candle",
+   "minecraft:red_candle",
+   "minecraft:black_candle"
+  ]
+ },
+ "utilitarian/recipe/utility/redying/orange_stained_glass.json": {
+  "was": "b4c27541d6810ee3",
+  "/key/#": [
+   "minecraft:white_stained_glass",
+   "minecraft:magenta_stained_glass",
+   "minecraft:light_blue_stained_glass",
+   "minecraft:yellow_stained_glass",
+   "minecraft:lime_stained_glass",
+   "minecraft:pink_stained_glass",
+   "minecraft:gray_stained_glass",
+   "minecraft:light_gray_stained_glass",
+   "minecraft:cyan_stained_glass",
+   "minecraft:purple_stained_glass",
+   "minecraft:blue_stained_glass",
+   "minecraft:brown_stained_glass",
+   "minecraft:green_stained_glass",
+   "minecraft:red_stained_glass",
+   "minecraft:black_stained_glass"
+  ]
+ },
+ "utilitarian/recipe/utility/redying/orange_stained_glass_pane.json": {
+  "was": "994e9fa69fdee7de",
+  "/key/#": [
+   "minecraft:white_stained_glass_pane",
+   "minecraft:magenta_stained_glass_pane",
+   "minecraft:light_blue_stained_glass_pane",
+   "minecraft:yellow_stained_glass_pane",
+   "minecraft:lime_stained_glass_pane",
+   "minecraft:pink_stained_glass_pane",
+   "minecraft:gray_stained_glass_pane",
+   "minecraft:light_gray_stained_glass_pane",
+   "minecraft:cyan_stained_glass_pane",
+   "minecraft:purple_stained_glass_pane",
+   "minecraft:blue_stained_glass_pane",
+   "minecraft:brown_stained_glass_pane",
+   "minecraft:green_stained_glass_pane",
+   "minecraft:red_stained_glass_pane",
+   "minecraft:black_stained_glass_pane"
+  ]
+ },
+ "utilitarian/recipe/utility/redying/pink_candle.json": {
+  "was": "d9a3a9963ed01d4a",
+  "/ingredients/1": [
+   "minecraft:white_candle",
+   "minecraft:orange_candle",
+   "minecraft:magenta_candle",
+   "minecraft:light_blue_candle",
+   "minecraft:yellow_candle",
+   "minecraft:lime_candle",
+   "minecraft:gray_candle",
+   "minecraft:light_gray_candle",
+   "minecraft:cyan_candle",
+   "minecraft:purple_candle",
+   "minecraft:blue_candle",
+   "minecraft:brown_candle",
+   "minecraft:green_candle",
+   "minecraft:red_candle",
+   "minecraft:black_candle"
+  ]
+ },
+ "utilitarian/recipe/utility/redying/pink_stained_glass.json": {
+  "was": "e1a24d490129fb0a",
+  "/key/#": [
+   "minecraft:white_stained_glass",
+   "minecraft:orange_stained_glass",
+   "minecraft:magenta_stained_glass",
+   "minecraft:light_blue_stained_glass",
+   "minecraft:yellow_stained_glass",
+   "minecraft:lime_stained_glass",
+   "minecraft:gray_stained_glass",
+   "minecraft:light_gray_stained_glass",
+   "minecraft:cyan_stained_glass",
+   "minecraft:purple_stained_glass",
+   "minecraft:blue_stained_glass",
+   "minecraft:brown_stained_glass",
+   "minecraft:green_stained_glass",
+   "minecraft:red_stained_glass",
+   "minecraft:black_stained_glass"
+  ]
+ },
+ "utilitarian/recipe/utility/redying/pink_stained_glass_pane.json": {
+  "was": "8c3371d7a64690ab",
+  "/key/#": [
+   "minecraft:white_stained_glass_pane",
+   "minecraft:orange_stained_glass_pane",
+   "minecraft:magenta_stained_glass_pane",
+   "minecraft:light_blue_stained_glass_pane",
+   "minecraft:yellow_stained_glass_pane",
+   "minecraft:lime_stained_glass_pane",
+   "minecraft:gray_stained_glass_pane",
+   "minecraft:light_gray_stained_glass_pane",
+   "minecraft:cyan_stained_glass_pane",
+   "minecraft:purple_stained_glass_pane",
+   "minecraft:blue_stained_glass_pane",
+   "minecraft:brown_stained_glass_pane",
+   "minecraft:green_stained_glass_pane",
+   "minecraft:red_stained_glass_pane",
+   "minecraft:black_stained_glass_pane"
+  ]
+ },
+ "utilitarian/recipe/utility/redying/purple_candle.json": {
+  "was": "4a23ac8113e2942a",
+  "/ingredients/1": [
+   "minecraft:white_candle",
+   "minecraft:orange_candle",
+   "minecraft:magenta_candle",
+   "minecraft:light_blue_candle",
+   "minecraft:yellow_candle",
+   "minecraft:lime_candle",
+   "minecraft:pink_candle",
+   "minecraft:gray_candle",
+   "minecraft:light_gray_candle",
+   "minecraft:cyan_candle",
+   "minecraft:blue_candle",
+   "minecraft:brown_candle",
+   "minecraft:green_candle",
+   "minecraft:red_candle",
+   "minecraft:black_candle"
+  ]
+ },
+ "utilitarian/recipe/utility/redying/purple_stained_glass.json": {
+  "was": "dce7e78e763fc4f2",
+  "/key/#": [
+   "minecraft:white_stained_glass",
+   "minecraft:orange_stained_glass",
+   "minecraft:magenta_stained_glass",
+   "minecraft:light_blue_stained_glass",
+   "minecraft:yellow_stained_glass",
+   "minecraft:lime_stained_glass",
+   "minecraft:pink_stained_glass",
+   "minecraft:gray_stained_glass",
+   "minecraft:light_gray_stained_glass",
+   "minecraft:cyan_stained_glass",
+   "minecraft:blue_stained_glass",
+   "minecraft:brown_stained_glass",
+   "minecraft:green_stained_glass",
+   "minecraft:red_stained_glass",
+   "minecraft:black_stained_glass"
+  ]
+ },
+ "utilitarian/recipe/utility/redying/purple_stained_glass_pane.json": {
+  "was": "9c63288f04458f52",
+  "/key/#": [
+   "minecraft:white_stained_glass_pane",
+   "minecraft:orange_stained_glass_pane",
+   "minecraft:magenta_stained_glass_pane",
+   "minecraft:light_blue_stained_glass_pane",
+   "minecraft:yellow_stained_glass_pane",
+   "minecraft:lime_stained_glass_pane",
+   "minecraft:pink_stained_glass_pane",
+   "minecraft:gray_stained_glass_pane",
+   "minecraft:light_gray_stained_glass_pane",
+   "minecraft:cyan_stained_glass_pane",
+   "minecraft:blue_stained_glass_pane",
+   "minecraft:brown_stained_glass_pane",
+   "minecraft:green_stained_glass_pane",
+   "minecraft:red_stained_glass_pane",
+   "minecraft:black_stained_glass_pane"
+  ]
+ },
+ "utilitarian/recipe/utility/redying/red_candle.json": {
+  "was": "b6e92803bbd8431b",
+  "/ingredients/1": [
+   "minecraft:white_candle",
+   "minecraft:orange_candle",
+   "minecraft:magenta_candle",
+   "minecraft:light_blue_candle",
+   "minecraft:yellow_candle",
+   "minecraft:lime_candle",
+   "minecraft:pink_candle",
+   "minecraft:gray_candle",
+   "minecraft:light_gray_candle",
+   "minecraft:cyan_candle",
+   "minecraft:purple_candle",
+   "minecraft:blue_candle",
+   "minecraft:brown_candle",
+   "minecraft:green_candle",
+   "minecraft:black_candle"
+  ]
+ },
+ "utilitarian/recipe/utility/redying/red_stained_glass.json": {
+  "was": "61f41e31888fe430",
+  "/key/#": [
+   "minecraft:white_stained_glass",
+   "minecraft:orange_stained_glass",
+   "minecraft:magenta_stained_glass",
+   "minecraft:light_blue_stained_glass",
+   "minecraft:yellow_stained_glass",
+   "minecraft:lime_stained_glass",
+   "minecraft:pink_stained_glass",
+   "minecraft:gray_stained_glass",
+   "minecraft:light_gray_stained_glass",
+   "minecraft:cyan_stained_glass",
+   "minecraft:purple_stained_glass",
+   "minecraft:blue_stained_glass",
+   "minecraft:brown_stained_glass",
+   "minecraft:green_stained_glass",
+   "minecraft:black_stained_glass"
+  ]
+ },
+ "utilitarian/recipe/utility/redying/red_stained_glass_pane.json": {
+  "was": "732f35423195e585",
+  "/key/#": [
+   "minecraft:white_stained_glass_pane",
+   "minecraft:orange_stained_glass_pane",
+   "minecraft:magenta_stained_glass_pane",
+   "minecraft:light_blue_stained_glass_pane",
+   "minecraft:yellow_stained_glass_pane",
+   "minecraft:lime_stained_glass_pane",
+   "minecraft:pink_stained_glass_pane",
+   "minecraft:gray_stained_glass_pane",
+   "minecraft:light_gray_stained_glass_pane",
+   "minecraft:cyan_stained_glass_pane",
+   "minecraft:purple_stained_glass_pane",
+   "minecraft:blue_stained_glass_pane",
+   "minecraft:brown_stained_glass_pane",
+   "minecraft:green_stained_glass_pane",
+   "minecraft:black_stained_glass_pane"
+  ]
+ },
+ "utilitarian/recipe/utility/redying/white_candle.json": {
+  "was": "e4ecd256dc07e123",
+  "/ingredients/1": [
+   "minecraft:orange_candle",
+   "minecraft:magenta_candle",
+   "minecraft:light_blue_candle",
+   "minecraft:yellow_candle",
+   "minecraft:lime_candle",
+   "minecraft:pink_candle",
+   "minecraft:gray_candle",
+   "minecraft:light_gray_candle",
+   "minecraft:cyan_candle",
+   "minecraft:purple_candle",
+   "minecraft:blue_candle",
+   "minecraft:brown_candle",
+   "minecraft:green_candle",
+   "minecraft:red_candle",
+   "minecraft:black_candle"
+  ]
+ },
+ "utilitarian/recipe/utility/redying/white_stained_glass.json": {
+  "was": "65ea495a6269829e",
+  "/key/#": [
+   "minecraft:orange_stained_glass",
+   "minecraft:magenta_stained_glass",
+   "minecraft:light_blue_stained_glass",
+   "minecraft:yellow_stained_glass",
+   "minecraft:lime_stained_glass",
+   "minecraft:pink_stained_glass",
+   "minecraft:gray_stained_glass",
+   "minecraft:light_gray_stained_glass",
+   "minecraft:cyan_stained_glass",
+   "minecraft:purple_stained_glass",
+   "minecraft:blue_stained_glass",
+   "minecraft:brown_stained_glass",
+   "minecraft:green_stained_glass",
+   "minecraft:red_stained_glass",
+   "minecraft:black_stained_glass"
+  ]
+ },
+ "utilitarian/recipe/utility/redying/white_stained_glass_pane.json": {
+  "was": "917eb33c82c7997c",
+  "/key/#": [
+   "minecraft:orange_stained_glass_pane",
+   "minecraft:magenta_stained_glass_pane",
+   "minecraft:light_blue_stained_glass_pane",
+   "minecraft:yellow_stained_glass_pane",
+   "minecraft:lime_stained_glass_pane",
+   "minecraft:pink_stained_glass_pane",
+   "minecraft:gray_stained_glass_pane",
+   "minecraft:light_gray_stained_glass_pane",
+   "minecraft:cyan_stained_glass_pane",
+   "minecraft:purple_stained_glass_pane",
+   "minecraft:blue_stained_glass_pane",
+   "minecraft:brown_stained_glass_pane",
+   "minecraft:green_stained_glass_pane",
+   "minecraft:red_stained_glass_pane",
+   "minecraft:black_stained_glass_pane"
+  ]
+ },
+ "utilitarian/recipe/utility/redying/yellow_candle.json": {
+  "was": "abf4e2a7952bedc1",
+  "/ingredients/1": [
+   "minecraft:white_candle",
+   "minecraft:orange_candle",
+   "minecraft:magenta_candle",
+   "minecraft:light_blue_candle",
+   "minecraft:lime_candle",
+   "minecraft:pink_candle",
+   "minecraft:gray_candle",
+   "minecraft:light_gray_candle",
+   "minecraft:cyan_candle",
+   "minecraft:purple_candle",
+   "minecraft:blue_candle",
+   "minecraft:brown_candle",
+   "minecraft:green_candle",
+   "minecraft:red_candle",
+   "minecraft:black_candle"
+  ]
+ },
+ "utilitarian/recipe/utility/redying/yellow_stained_glass.json": {
+  "was": "9d5fa8ff254d1229",
+  "/key/#": [
+   "minecraft:white_stained_glass",
+   "minecraft:orange_stained_glass",
+   "minecraft:magenta_stained_glass",
+   "minecraft:light_blue_stained_glass",
+   "minecraft:lime_stained_glass",
+   "minecraft:pink_stained_glass",
+   "minecraft:gray_stained_glass",
+   "minecraft:light_gray_stained_glass",
+   "minecraft:cyan_stained_glass",
+   "minecraft:purple_stained_glass",
+   "minecraft:blue_stained_glass",
+   "minecraft:brown_stained_glass",
+   "minecraft:green_stained_glass",
+   "minecraft:red_stained_glass",
+   "minecraft:black_stained_glass"
+  ]
+ },
+ "utilitarian/recipe/utility/redying/yellow_stained_glass_pane.json": {
+  "was": "3d7dcb6f7471a1a7",
+  "/key/#": [
+   "minecraft:white_stained_glass_pane",
+   "minecraft:orange_stained_glass_pane",
+   "minecraft:magenta_stained_glass_pane",
+   "minecraft:light_blue_stained_glass_pane",
+   "minecraft:lime_stained_glass_pane",
+   "minecraft:pink_stained_glass_pane",
+   "minecraft:gray_stained_glass_pane",
+   "minecraft:light_gray_stained_glass_pane",
+   "minecraft:cyan_stained_glass_pane",
+   "minecraft:purple_stained_glass_pane",
+   "minecraft:blue_stained_glass_pane",
+   "minecraft:brown_stained_glass_pane",
+   "minecraft:green_stained_glass_pane",
+   "minecraft:red_stained_glass_pane",
+   "minecraft:black_stained_glass_pane"
+  ]
+ }
+}

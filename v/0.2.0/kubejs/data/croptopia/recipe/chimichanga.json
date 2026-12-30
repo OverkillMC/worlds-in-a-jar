@@ -1,0 +1,12 @@
+{
+ "category": "misc",
+ "result": {
+  "id": "croptopia:chimichanga"
+ },
+ "ingredients": [
+  "#c:burritos",
+  "#c:flour",
+  "croptopia:cooking_pot"
+ ],
+ "type": "minecraft:crafting_shapeless"
+}

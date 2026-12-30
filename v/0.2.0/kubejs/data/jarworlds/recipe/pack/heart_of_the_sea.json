@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "PCP",
+  "CEC",
+  "PCP"
+ ],
+ "key": {
+  "P": "minecraft:prismarine_shard",
+  "C": "minecraft:prismarine_crystals",
+  "E": "minecraft:ender_eye"
+ },
+ "result": {
+  "id": "minecraft:heart_of_the_sea",
+  "count": 1
+ }
+}

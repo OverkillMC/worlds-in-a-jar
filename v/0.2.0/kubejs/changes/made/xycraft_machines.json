@@ -1,0 +1,38 @@
+{
+ "xycraft/recipe/buildings/ore_tap.json": {
+  "was": "e2ab71c9eb512174",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "xycraft/recipe/ore_tap/ore_slurry.json": {
+  "was": "e410b058df7c8fbb",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "xycraft/recipe/ore_tap/steam.json": {
+  "was": "0734fce6fe40b353",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "xycraft/recipe/ore_tap/super_heated_ore.json": {
+  "was": "7cb510a618b78db5",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "xycraft_machines/recipe/isolator/fluix_block.json": {
+  "was": "8de72f11c1146a8f",
+  "/type": "xycraft:isolator"
+ }
+}

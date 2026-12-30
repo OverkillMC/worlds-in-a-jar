@@ -1,0 +1,11 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "powah:energizing_rod_nitro"
+ ],
+ "result": {
+  "id": "powah:energizing_rod_nitro",
+  "count": 1
+ }
+}

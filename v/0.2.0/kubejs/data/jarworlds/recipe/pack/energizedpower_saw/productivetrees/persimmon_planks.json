@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:persimmon_logs",
+ "result": {
+  "id": "productivetrees:persimmon_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

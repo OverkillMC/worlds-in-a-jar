@@ -1,0 +1,109 @@
+{
+ "task.0574DE2BCD715BF7.title": "Room is ready",
+ "quest.306FE07A7A254E3A.title": "A Dark Room",
+ "quest.306FE07A7A254E3A.quest_desc": [
+  "Monsters come to a dark floor of stone or planks, but never to World Soil, glass or ice. And they only come while you are more than 24 blocks away.",
+  "",
+  "[\"\", \"The \", {\"text\": \"room for your first pearl\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"6C6FF00583C2560D\", \"page\": 0}}}, \" will do. No room yet? Dig a tunnel of thirty blocks and at its end a room of eleven by eleven, three high, lay cobblestone and keep it dark. The things you want from it can travel to you, that is what the next steps are for.\"]"
+ ],
+ "quest.23ADB4B8C2EC67EB.title": "Flow Pads",
+ "quest.23ADB4B8C2EC67EB.quest_desc": [
+  "&6Mob Flow Utilities&r builds the cheapest mob farm there is. These pads carry everything that stands on them, the way you look when you place them.",
+  "",
+  "Lay them so the whole room flows to one spot. Gold makes them faster, but you can wait with that."
+ ],
+ "quest.2D49948A231D14D1.title": "Damage Pads",
+ "quest.2D49948A231D14D1.quest_desc": [
+  "They go where the flow ends, and what stands there gets hit. On their own they do nothing yet, they need a controller nearby.",
+  "",
+  "The recipe eats four iron swords for five pads. That hurts once and pays for years."
+ ],
+ "quest.7C64ED53CA609A62.title": "Controller",
+ "quest.7C64ED53CA609A62.quest_desc": [
+  "Place it within eight blocks of the pads and give it a redstone signal. A lever will do.",
+  "",
+  "It runs without power. Its slots take modules for damage, fire and looting, up to ten of each, and that is where a farm becomes a good farm."
+ ],
+ "quest.4C6158E82DB62EAF.title": "Pad Wrench",
+ "quest.4C6158E82DB62EAF.quest_desc": [
+  "This links the damage pads to the controller, one by one or a whole area at once. Up to 25 pads belong to one controller."
+ ],
+ "quest.4090C797A11C27EF.title": "Collector",
+ "quest.4090C797A11C27EF.quest_desc": [
+  "It picks up drops and experience around it, and you can move that area in its menu until it sits on your pads.",
+  "",
+  "Put a pipe on it for the loot. The experience stays inside until you want it, so one click gives you your levels back."
+ ],
+ "quest.7F083C4D3F20DBF7.title": "Looting Module",
+ "quest.7F083C4D3F20DBF7.quest_desc": [
+  "More drops from every kill. Put this into the controller before you think about damage, dead is dead.",
+  "",
+  "The &6Sharpness Module&r comes second."
+ ],
+ "quest.637145DBE434FE10.title": "Liquid Experience",
+ "quest.637145DBE434FE10.quest_desc": [
+  "Click the collector with an empty bucket once it has saved up some experience. You can pipe the fluid out as well."
+ ],
+ "quest.0C7AAA9544DD59C0.title": "Gloom Spore",
+ "quest.0C7AAA9544DD59C0.quest_desc": [
+  "A bucket of experience, some seeds and anything a monster dropped. Use it on a floor of dirt and a patch of five by five turns into &6Dark Dirt&r.",
+  "",
+  "Dark dirt makes monsters come far faster, and you need not stand close. It needs full darkness, and the sun turns it back into plain dirt."
+ ],
+ "quest.66DAA233B2A7F5B9.title": "Fan",
+ "quest.66DAA233B2A7F5B9.quest_desc": [
+  "Pushes mobs through the air, or pulls them if you turn it round. Good for a big room, and for the ones that like to stand in corners."
+ ],
+ "quest.7A252EF4C89EFA1F.title": "Genesis Chamber",
+ "quest.7A252EF4C89EFA1F.quest_desc": [
+  "For when you want one certain mob. It takes a spawn egg and burns coal, and that egg is never used up. Look up the &6Life Catalyst&r to see how eggs are made.",
+  "",
+  "[\"\", \"Eighteen diamonds is a lot. A model in the \", {\"text\": \"Simulation Chamber\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"0C6BF0577F4900F2\", \"page\": 0}}}, \" gives the same loot without a mob, but only a real farm gives real experience.\"]"
+ ],
+ "quest.0433CD66BBBB86A5.title": "A Weak Moment",
+ "quest.0433CD66BBBB86A5.quest_desc": [
+  "There is no village here, but now and then a zombie wears a villager's face. You can heal him, and this is the first half of the cure.",
+  "",
+  "Spider eye, sugar and a brown mushroom make a &6Fermented Spider Eye&r. With blaze powder as fuel the &6Brewing Stand&r puts it into a bottle of water, then add gunpowder.",
+  "",
+  "Mushrooms: stand a barrel of water in the middle of a bit of &6mycelium&r. While the water turns into &6Witch Water&r, some grow around it. Empty it and fill it again for more. Dirt in a sieve gives the spores."
+ ],
+ "quest.638FB2C08CAF890C.title": "The First Villager",
+ "quest.638FB2C08CAF890C.quest_desc": [
+  "Switch your damage pads off and wait for the zombie with the big nose. Wall him in, throw the potion, and right-click him with a &6Golden Apple&r at once. That is an apple with eight gold ingots around it.",
+  "",
+  "He shakes for up to five minutes, then he is healed. Sneak and right-click him with an empty hand, and he travels in your bag."
+ ],
+ "quest.299E3DB7DDACBB51.title": "Two Make Three",
+ "quest.299E3DB7DDACBB51.quest_desc": [
+  "Heal a second one, then right-click the &6Breeder&r with both. Open it and put food in: six bread or twenty-four carrots or potatoes for every child. One comes out each minute.",
+  "",
+  "To get a villager back out of any of these blocks, sneak and right-click it with an empty hand."
+ ],
+ "quest.0F596B3C3CB32424.title": "Open for Business",
+ "quest.0F596B3C3CB32424.quest_desc": [
+  "Right-click the &6Trader&r with a grown villager, then with his workplace. One in a green coat never learns a job. A composter makes a farmer, who pays emeralds for crops, a lectern makes a librarian, who may have enchanted books.",
+  "",
+  "[\"\", \"Right-click once more to trade. The button in the top left corner rolls new offers, but only until your first deal. Emeralds also buy seeds and saplings at the \", {\"text\": \"Market\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"7542BB63AEE6F91D\", \"page\": 0}}}, \".\"]"
+ ],
+ "quest.1825F101C1A3C48F.title": "Iron for Nothing",
+ "quest.1825F101C1A3C48F.quest_desc": [
+  "Right-click it with any villager, even a child will do. Every four minutes a golem comes, goes again and leaves you three to five iron.",
+  "",
+  "No power, no fuel. One is slow, but a row of them with a pipe behind it works while you sleep."
+ ],
+ "quest.161ED6EFF3BA697A.title": "Any Animal You Like",
+ "quest.161ED6EFF3BA697A.quest_desc": [
+  "Some animals never come by on their own. Put the &6Summoning Block&r on dirt, keep the space above it free, right-click it and lay one thing in. A bone calls a wolf, a fish a cat, a slime ball a frog, a carrot a rabbit. Five seconds, no power, and a redstone signal stops it.",
+  "",
+  "[\"\", \"Point at the block and press \", {\"keybind\": \"key.jei.showUses\", \"color\": \"aqua\"}, \" to see them all. Some want water, sand or leaves below instead.\"]"
+ ],
+ "quest.7A1B5A57A90C9260.title": "A Piglin Who Stays",
+ "quest.7A1B5A57A90C9260.quest_desc": [
+  "Piglins swap gold for &6Crying Obsidian&r, Ender Pearls, quartz and now and then something rare. In the Nether, close to your portal but well away from other piglins, put the &6Summoning Block&r on blackstone and lay in a gold ingot.",
+  "",
+  "Wear one piece of gold armour, keep a slot in your bag free, then sneak and right-click him while he is calm. Only a grown one comes along. Do it at once, a called piglin may wander off.",
+  "",
+  "At home, right-click the &6Barterer&r with him and fill in gold. An ingot buys something every six seconds."
+ ]
+}

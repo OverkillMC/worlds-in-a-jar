@@ -1,0 +1,16 @@
+{
+ "name": "Stabilizer",
+ "icon": "justdynathings:stabilizer",
+ "category": "justdirethings:justdynathings",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "It keeps the goo above it alive with energy, so you do not have to feed it."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "justdynathings:stabilizer"
+  }
+ ],
+ "sortnum": 10
+}

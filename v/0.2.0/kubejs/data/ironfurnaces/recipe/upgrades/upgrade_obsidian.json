@@ -1,0 +1,18 @@
+{
+ "category": "misc",
+ "key": {
+  "#": "#c:obsidians",
+  "X": "#c:gems/emerald",
+  "Y": "#c:rods/blaze",
+  "V": "#c:ingots/vitrium"
+ },
+ "pattern": [
+  "#Y#",
+  "VXV",
+  "#Y#"
+ ],
+ "result": {
+  "id": "ironfurnaces:upgrade_obsidian"
+ },
+ "type": "minecraft:crafting_shaped"
+}

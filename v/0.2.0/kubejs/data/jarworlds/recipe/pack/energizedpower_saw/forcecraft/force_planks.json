@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#forcecraft:force_logs",
+ "result": {
+  "id": "forcecraft:force_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "ABA",
+  "CDE",
+  "ABA"
+ ],
+ "key": {
+  "A": "extendedcrafting:enhanced_ender_ingot",
+  "B": "extendedcrafting:ender_star",
+  "C": "ae2:annihilation_core",
+  "D": "extendedcrafting:auto_ender_crafter",
+  "E": "ae2:formation_core"
+ },
+ "result": {
+  "id": "applied_extended_crafting:ender_crafter_pattern_provider"
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:beliy_naliv_apple_logs",
+ "result": {
+  "id": "productivetrees:beliy_naliv_apple_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

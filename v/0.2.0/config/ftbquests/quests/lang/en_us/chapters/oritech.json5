@@ -1,0 +1,90 @@
+{
+ "quest.14998B620C229403.title": "Steel",
+ "quest.14998B620C229403.quest_desc": [
+  "&6Oritech&r is best at getting the last bit out of every ore, with machines you can watch while they work. It is also the longest road there is for that.",
+  "",
+  "Two iron and two coal make one steel by hand. That is a bad deal, but it does not last."
+ ],
+ "quest.07E8D6502AEAC701.title": "Nickel",
+ "quest.07E8D6502AEAC701.quest_desc": [
+  "Four nickel chunks from sieved gravel make an ore, and you smelt that like any other. You need a good handful for the first machines.",
+  "",
+  "[\"\", \"Later your \", {\"text\": \"Tide Washer\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"15FFBF22213999D2\", \"page\": 0}}}, \" finds it by itself, about one for every twenty raw iron.\"]"
+ ],
+ "quest.323F3BD7126DCFA5.title": "Magnetic Coil",
+ "quest.323F3BD7126DCFA5.quest_desc": [
+  "Six nickel and three steel, and you get four. Everything here that turns has one of these inside."
+ ],
+ "quest.6CBBE9C475D54DA1.title": "Motor",
+ "quest.6CBBE9C475D54DA1.quest_desc": [
+  "The heart of every machine in this mod. Make one by hand now, the &6Assembler&r does it for much less later."
+ ],
+ "quest.2D85E8FE0587E22C.title": "Pulverizer",
+ "quest.2D85E8FE0587E22C.quest_desc": [
+  "Grinds things to dust, and for us that means &6coal dust&r, which the next machines want. For ore your Quake Crusher is better."
+ ],
+ "quest.7A238F6D0190EE45.title": "Machine Core",
+ "quest.7A238F6D0190EE45.quest_desc": [
+  "Bigger machines are more than one block. Right-click such a machine and it shows you where its cores belong.",
+  "",
+  "Wooden cores are fine. Better ones do not make it faster, they let you attach more addons."
+ ],
+ "quest.25596CC61ED1037A.title": "Foundry",
+ "quest.25596CC61ED1037A.quest_desc": [
+  "One iron and one coal dust are one steel now, half of what it cost you before. It makes every alloy in this mod.",
+  "",
+  "This is the machine that pays for itself first."
+ ],
+ "quest.482EC628D62EEFC9.title": "Adamant",
+ "quest.482EC628D62EEFC9.quest_desc": [
+  "A diamond and a nickel ingot in the foundry. By hand it takes two of each, so do not."
+ ],
+ "quest.65AD203C974C045C.title": "Assembler",
+ "quest.65AD203C974C045C.quest_desc": [
+  "Makes motors, coils and other parts from fewer metals. The order of the parts inside does not matter, and AE2 or Refined Storage can order from it like from a crafting table."
+ ],
+ "quest.03C9F6F8DB77BDBE.title": "Centrifuge",
+ "quest.03C9F6F8DB77BDBE.quest_desc": [
+  "Spins coal dust into &6Carbon Fibre&r and crushed pearls into &6Enderic Compound&r. It is also the second half of the better ore line."
+ ],
+ "quest.26A6F4836B712C03.title": "Plastic Sheet",
+ "quest.26A6F4836B712C03.quest_desc": [
+  "Plastic out of wheat, no oil needed. Attach a &6Fluid Addon&r to the centrifuge and give it water. Packed wheat turns into biopolymer, and that into plastic on a second run.",
+  "",
+  "Nothing happens? Open the machine once after you attached the addon."
+ ],
+ "quest.504549A6DF53CEB1.title": "Speed Addon",
+ "quest.504549A6DF53CEB1.quest_desc": [
+  "Half as fast again, for a fifth more power. Stick it to the machine itself, and use an &6Extender&r when you run out of places."
+ ],
+ "quest.027414BB660FFAB1.title": "Enderic Laser",
+ "quest.027414BB660FFAB1.quest_desc": [
+  "You aim it with the &6Target Designator&r, and it digs through everything in that direction, up to 128 blocks. So never aim at your house. Glass is safe.",
+  "",
+  "Some things change when the beam hits them: an amethyst cluster gives &6Fluxite&r, which you need next."
+ ],
+ "quest.37E5899568DC9609.title": "Fragment Forge",
+ "quest.37E5899568DC9609.quest_desc": [
+  "It needs a &6Flux Gate&r, and that needs platinum, which hides in sieved crushed deepslate.",
+  "",
+  "The forge breaks raw ore into clumps, with small clumps of another metal on the side. The centrifuge turns them into dust and the furnace into ingots. From here the road goes on for a long time, and every step gives you more from the same ore."
+ ],
+ "quest.54CA8B77B1F6EAC2.title": "Better Than Skin and Bone",
+ "quest.54CA8B77B1F6EAC2.quest_desc": [
+  "Why only improve machines? The &6Cybernetic Augmentation Center&r improves you, and what it builds in stays with you when you die.",
+  "",
+  "It wants ten cores, and wooden ones will do. Right-click it to see where they belong, and keep free space on every side. Choose its place well: break it, and its power and all research you did not install are gone."
+ ],
+ "quest.4F130642659D388C.title": "Synthetic Muscles",
+ "quest.4F130642659D388C.quest_desc": [
+  "A &6Research Station&r with three cores goes into one of its places right beside or behind the center. Then fill the center with power and walk into it.",
+  "",
+  "&6Synthetic Muscles&r is a good first one: five million RF, two motors and four biosteel, and you know it at once. Installing it costs one more motor, and from then on you simply run faster."
+ ],
+ "quest.67046B6BF28BF654.title": "Take a Bath in Lava",
+ "quest.67046B6BF28BF654.quest_desc": [
+  "Under your skin there is room for &6Vitrium&r, and then fire and lava cannot hurt you any more.",
+  "",
+  "The way there: &6Hardened Plating&r, then &6Carbon-Reinforced Lungs&r, both for steel, iron, biosteel, carbon fibre and fifty million RF together. After that an &6Arcane Research Station&r, 32 vitrium, 64 blaze powder and 200 million RF, and four more vitrium to put it in. Leave a good generator running for a while, the center stores enough."
+ ]
+}

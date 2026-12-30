@@ -9,9 +9,12 @@ this repository holds no copy. Our own mods, configs, scripts and quests are lis
 | Advanced Core Info (ACI) | 1.7.0 | MIT | https://www.curseforge.com/minecraft/mc-mods/advanced-core-info | https://github.com/yanny7/AdvancedLootInfo |
 | Advanced Loot Info (ALI) | 3.0.0 | MIT | https://www.curseforge.com/minecraft/mc-mods/advanced-loot-info | https://github.com/yanny7/AdvancedLootInfo |
 | AdvancedAE | 26.1.7 | LGPL-3.0 | https://modrinth.com/mod/advancedae | https://github.com/pedroksl/AdvancedAE/tree/master |
+| AE2 Crafting Time | 1.4.1 | MIT | https://www.curseforge.com/minecraft/mc-mods/ae2-crafting-time | https://github.com/cTux/ae2-crafting-time |
 | AE2 Import Export Card | 26.1.2-2.3.1 | MIT | https://www.curseforge.com/minecraft/mc-mods/ae2-import-export-card | https://github.com/starforcraft/AE2-Import-Export-Card |
 | AE2 Network Analyser | 26.1-1.0.1-neoforge | LGPL-3.0 | https://www.curseforge.com/minecraft/mc-mods/ae2-network-analyser | https://github.com/GlodBlock/ExtendedAE |
 | AE2 Pattern Restocker | 1.1.0 | MIT | https://www.curseforge.com/minecraft/mc-mods/ae2-pattern-restocker | https://github.com/sawces/ae2-pattern-restocker |
+| AE2 Tangible Bookmarks | 26.0.1 | GNU LGPL 3.0 | https://www.curseforge.com/minecraft/mc-mods/ae2-tangible-bookmarks | https://github.com/mc-myo-s-mod/AE2-Tangible-Bookmarks |
+| AE2 Toggleable View Cell | 26.1-1.0.1 | MIT | https://www.curseforge.com/minecraft/mc-mods/ae2-toogleable-view-cell | https://github.com/Lapis256/AE2ToggleableViewCell |
 | AEInfinityBooster | 2.1.2 | GNU Lesser General Public License | https://www.curseforge.com/minecraft/mc-mods/aeinfinitybooster | https://github.com/Hexeption/AEInfinityBooster |
 | Agritech: Evolved (ATE) | 2.2.0.9+neoforge-mc26.1.2 | MIT | https://www.curseforge.com/minecraft/mc-mods/agritech-evolved | https://github.com/deonjonker123/AgritechEvolved |
 | AllTheCompressed | 5.0.1 | MIT | https://www.curseforge.com/minecraft/mc-mods/allthecompressed | https://github.com/Pdiddy973/AllTheCompressed |
@@ -19,7 +22,7 @@ this repository holds no copy. Our own mods, configs, scripts and quests are lis
 | Animal Pens | 2.6.1 | GNU GPL 3.0 | https://www.curseforge.com/minecraft/mc-mods/animal-pens | https://github.com/BONNePlayground/AnimalPen |
 | Animus | 5.2.23 | MIT | https://www.curseforge.com/minecraft/mc-mods/animus | https://github.com/TeamDman/Animus |
 | Another Config Manager | 1.1.0.0.1 | MIT | https://www.curseforge.com/minecraft/mc-mods/another-config-manager | https://github.com/Another-Mod-Dev-Team/AnotherConfigManager |
-| Apotheosis | 9.1.0 | MIT License (code) / All Rights Reserved (assets) | https://modrinth.com/mod/apotheosis | https://github.com/Shadows-of-Fire/Apotheosis |
+| Apotheosis | 9.2.0 | MIT License (code) / All Rights Reserved (assets) | https://modrinth.com/mod/apotheosis | https://github.com/Shadows-of-Fire/Apotheosis |
 | Apothic Attributes | 3.1.0 | MIT License | https://modrinth.com/mod/apothic-attributes | https://github.com/Shadows-of-Fire/Apothic-Attributes |
 | Apothic Compats | 0.3.1.1 | MIT | https://www.curseforge.com/minecraft/mc-mods/apothic-compats | https://github.com/ianm1647/apothic-compats |
 | Apothic-Enchanting | 2.1.0 | MIT License | https://modrinth.com/mod/apothic-enchanting | https://github.com/Shadows-of-Fire/Apothic-Enchanting |
@@ -29,9 +32,13 @@ this repository holds no copy. Our own mods, configs, scripts and quests are lis
 | Applied Cooking | 7.2.0 | MIT | https://www.curseforge.com/minecraft/mc-mods/applied-cooking | https://github.com/Sebastrn/AppliedCooking |
 | Applied Energistics 2 | 26.1.16-beta | See GitHub repository for details | https://modrinth.com/mod/ae2 | https://github.com/AppliedEnergistics/Applied-Energistics-2 |
 | Applied Energistics 2 Wireless Terminals | 26.1.4-beta | MIT | https://www.curseforge.com/minecraft/mc-mods/applied-energistics-2-wireless-terminals | https://github.com/Mari023/AE2WirelessTerminalLibrary |
+| Applied Experienced | 2.0.2-build-3 | GNU Lesser General Public License v3.0 | https://www.curseforge.com/minecraft/mc-mods/applied-experienced | https://github.com/alec016/Applied-Experienced |
+| Applied Extended Crafting | 1.2.0 | GNU LGPL 3.0 | https://www.curseforge.com/minecraft/mc-mods/applied-extended-crafting | https://github.com/GaLicn/Applied-Extended-Crafting |
 | Applied Flow Analytics | 26.1.2-2.0.1 | GPL-3.0 | https://www.curseforge.com/minecraft/mc-mods/applied-flow-analytics | https://github.com/starforcraft/Applied-Flow-Analytics |
 | Applied Flux | 26.1-1.1.1-neoforge | LGPL-3.0 | https://www.curseforge.com/minecraft/mc-mods/applied-flux | https://github.com/GlodBlock/ExtendedAE |
 | Applied Oritech | 1.0.9+26.1.2 | MIT | https://www.curseforge.com/minecraft/mc-mods/applied-oritech | - |
+| Applied Sorting | 2.1.0 | MIT | https://www.curseforge.com/minecraft/mc-mods/applied-sorting | https://github.com/Meatwo310/applied-sorting |
+| Applied Soul | 26.1-build.1 | MIT | https://www.curseforge.com/minecraft/mc-mods/applied-soul | https://github.com/Y-Xiao233/AppliedSoul |
 | Applied Thaumaturge | 1.2.1-BETA | MIT | https://www.curseforge.com/minecraft/mc-mods/applied-thaumaturge | https://github.com/Traverse-Joe/AppliedThaumics |
 | Architectural Building Wand | 1.3.2 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/architectural-building-wand | https://github.com/in2bubble/Architectural-Building-Wand |
 | Architectury API | 20.2.19 | GNU LGPLv3 | https://www.curseforge.com/minecraft/mc-mods/architectury-api | https://github.com/architectury/architectury-api |
@@ -113,7 +120,6 @@ this repository holds no copy. Our own mods, configs, scripts and quests are lis
 | Dyenamics and Friends | 26.1.2-3.0.0 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/dyenamicsandfriends | https://github.com/JDKDigital/dyenamicsandfriends |
 | Dynamic FPS | 3.11.7 | MIT | https://modrinth.com/mod/dynamic-fps | https://go.lostluma.net/dynamic-fps-source |
 | Easy Anvils | 26.1.5 | MPL-2.0 | https://modrinth.com/mod/easy-anvils | https://github.com/Fuzss/easyanvils |
-| Easy Magic | 26.1.0 | MPL-2.0 | https://modrinth.com/mod/easy-magic | https://github.com/Fuzss/easymagic |
 | Easy Piglins | 1.1.9+26.1.2 | All rights reserved | https://www.curseforge.com/minecraft/mc-mods/easy-piglins | https://github.com/henkelmax/easy-piglins |
 | Easy Villagers | 1.1.49+26.1.2 | All rights reserved | https://www.curseforge.com/minecraft/mc-mods/easy-villagers | https://github.com/henkelmax/easy-villagers |
 | Eccentric Tome | 26.1-1.2.1 | LGPL-3.0 | https://www.curseforge.com/minecraft/mc-mods/eccentric-tome | https://github.com/Porting-Dead-Mods/EccentricTome-Updated |
@@ -131,8 +137,10 @@ this repository holds no copy. Our own mods, configs, scripts and quests are lis
 | EvilCraft | 1.2.114 | MIT | https://www.curseforge.com/minecraft/mc-mods/evilcraft | https://github.com/CyclopsMC/EvilCraft |
 | Ex Compressum | 26.1.2.2 | All Rights Reserved | https://modrinth.com/mod/ex-compressum | https://github.com/TwelveIterations/ExCompressum |
 | Ex Deorum | 4.0 | GNU GPLv3 | https://modrinth.com/mod/ex-deorum | https://github.com/thedarkcolour/ExDeorum |
+| ExperienceLib | 2.1.1-build-29 | GNU LGPL 3.0 | https://www.curseforge.com/minecraft/mc-mods/experiencelib | - |
 | Extended Crafting | 8.0.3 | MIT | https://www.curseforge.com/minecraft/mc-mods/extended-crafting | https://github.com/BlakeBr0/ExtendedCrafting |
 | ExtendedAE | 26.1-1.1.3-neoforge | LGPL-3.0 | https://www.curseforge.com/minecraft/mc-mods/ex-pattern-provider | https://github.com/GlodBlock/ExPatternProvider |
+| ExtendedAE-Plus | 1.6.3 | LGPL-3.0-or-later | https://www.curseforge.com/minecraft/mc-mods/extendedae-plus | https://github.com/GaLicn/ExtendedAE_Plus |
 | Extra Disks | 26.1.1 | The Apache License, Version 2.0 | https://modrinth.com/mod/extra-disks | https://github.com/ChaoticTrials/ExtraDisks |
 | ExtraStorage | 6.1.0 | GNU AGPLv3 | https://modrinth.com/mod/extrastorage | https://github.com/Edivad99/ExtraStorage |
 | Extreme sound muffler - (Neo)Forge | 4.04 | GNU LESSER GENERAL PUBLIC LICENSE | https://www.curseforge.com/minecraft/mc-mods/extreme-sound-muffler | https://github.com/LeoBeliik/ExtremeSoundMuffler |
@@ -251,6 +259,7 @@ this repository holds no copy. Our own mods, configs, scripts and quests are lis
 | MalisisSwitches Reborn | 1.0.13 | ARR | https://www.curseforge.com/minecraft/mc-mods/malisisswitchesreborn | - |
 | Max Health Fix | 26.1.2.3 | LGPL 2.1 | https://www.curseforge.com/minecraft/mc-mods/max-health-fix | https://github.com/Darkhax-Minecraft/Max-Health-Fix |
 | McJtyLib | 26.1.2-10.0.4 | MIT | https://modrinth.com/mod/mcjtylib | https://github.com/McJty/McJtyLib |
+| ME Placement Tool | 2.1.3-beta1-neoforge26.1.2 | LGPL-3.0-only | https://www.curseforge.com/minecraft/mc-mods/me-placement-tool | https://github.com/MOAKIEE/ME-Placement-Tool |
 | ME Requester | 26.1.2-1.5.2 | GNU Lesser General Public License v3.0 | https://modrinth.com/mod/merequester | https://github.com/AlmostReliable/merequester |
 | Measurements | 4.0.0 | MIT | https://www.curseforge.com/minecraft/mc-mods/measurements | https://github.com/Mrbysco/Measurements |
 | Mega Cells Reforged | 1.0.0 | LGPL-3.0-only | https://www.curseforge.com/minecraft/mc-mods/mega-cells-reforged | https://github.com/Velron-Devs/MegaCells-Reforged |
@@ -258,7 +267,7 @@ this repository holds no copy. Our own mods, configs, scripts and quests are lis
 | MezzConfigGUI | 0.8.1 | The MIT License (MIT) | https://www.curseforge.com/minecraft/mc-mods/mezzconfiggui | https://github.com/mezz/MezzConfigGui |
 | Mining Gadgets | 1.19.3 | MIT (https://github.com/Direwolf20-MC/MiningGadgets/blob/master/LICENSE.txt) | https://www.curseforge.com/minecraft/mc-mods/mining-gadgets | https://github.com/Direwolf20-MC/MiningGadgets |
 | Mob Flow Utilities | 3.2.1.13-mc-26.1.2 | MIT | https://modrinth.com/mod/mob-flow-utilities | https://github.com/deonjonker123/MobFlowUtilities |
-| Mob Lassos | 26.1.1 | MPL-2.0 | https://modrinth.com/mod/mob-lassos | https://github.com/Fuzss/moblassos |
+| Mob Lassos | 26.1.1 | MPL-2.0 (code); assets All Rights Reserved | https://modrinth.com/mod/mob-lassos | https://github.com/Fuzss/moblassos |
 | Modern Dynamics | 26.1.2.1 | LGPLv3 | https://www.curseforge.com/minecraft/mc-mods/modern-dynamics | https://github.com/Technici4n/Modern-Dynamics |
 | ModernFix | 5.27.27+mc26.1.2 | GNU LGPL 3.0 | https://www.curseforge.com/minecraft/mc-mods/modernfix | https://github.com/embeddedt/ModernFix |
 | Modonomicon | 2.27.0 | MIT AND CC-BY-4.0 | https://modrinth.com/mod/modonomicon | https://github.com/klikli-dev/modonomicon |
@@ -270,6 +279,7 @@ this repository holds no copy. Our own mods, configs, scripts and quests are lis
 | More Red | 26.1.2.3 | MIT License | https://www.curseforge.com/minecraft/mc-mods/more-red | https://github.com/Commoble/morered |
 | Mouse Tweaks | 2.31 | BSD-3-Clause | https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks | https://github.com/YaLTeR/MouseTweaks |
 | MrCrayfish's Furniture Mod: Refurbished | 1.0.23 | MIT | https://www.curseforge.com/minecraft/mc-mods/refurbished-furniture | https://github.com/MrCrayfish/MrCrayfishFurnitureMod-Refurbished |
+| Myotus Lib | 26.1.1 | GNU LGPL 3.0 | https://www.curseforge.com/minecraft/mc-mods/myotus-lib | https://github.com/mc-myo-s-mod/Myotus |
 | Mystical Agradditions | 9.0.5 | MIT | https://modrinth.com/mod/mystical-agradditions | https://github.com/BlakeBr0/MysticalAgradditions |
 | Mystical Agriculture | 9.0.12 | MIT | https://modrinth.com/mod/mystical-agriculture | https://github.com/BlakeBr0/MysticalAgriculture |
 | Mystical Agriculture Tiered Crystals | 1.8.0 | MIT | https://modrinth.com/mod/mystical-agriculture-tiered-crystals | https://github.com/Electrolyte220/MysticalAgricultureTieredCrystals |
@@ -280,6 +290,7 @@ this repository holds no copy. Our own mods, configs, scripts and quests are lis
 | NetherPortalFix | 26.1.0.1 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/netherportalfix | https://github.com/TwelveIterations/NetherPortalFix |
 | Not Enough Animations | 1.12.8 | tr7zw Protective License | https://modrinth.com/mod/not-enough-animations | https://github.com/tr7zw/NotEnoughAnimations |
 | Not Enough Recipe Book [NERB] | 0.6.2+26.1.2 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/notenoughrecipebook | https://github.com/SSKirillSS/nerb |
+| Occult AE | 0.4.1 | MIT | https://www.curseforge.com/minecraft/mc-mods/occult-ae | - |
 | Occult Cooking | 2.0.0 | MIT | https://www.curseforge.com/minecraft/mc-mods/occult-cooking | https://github.com/Sebastrn/OccultCooking |
 | Occulted Jars | 1.1.0 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/occulted-jars | - |
 | Occultism | 1.268.1 | MIT | https://modrinth.com/mod/occultism | https://github.com/klikli-dev/occultism |
@@ -298,6 +309,7 @@ this repository holds no copy. Our own mods, configs, scripts and quests are lis
 | Player Animation Library | 1.3.1+mc.26.x | MIT License | https://modrinth.com/mod/player-animation-library | https://github.com/ZigyTheBird/PlayerAnimationLibrary |
 | Plonk | 10.0.10 | MIT | https://www.curseforge.com/minecraft/mc-mods/plonk | https://github.com/breakinblocks/Plonk |
 | PolyLib | 2.0.11 | BSD 4-Clause | https://www.curseforge.com/minecraft/mc-mods/polylib | https://github.com/CreeperHost/PolyLib |
+| Polymorphic Refined Storage | 1.3.0 | Apache-2.0 | https://www.curseforge.com/minecraft/mc-mods/rs-polymorph | https://github.com/Team-Arcadia/Arcadia-RsPolymorph |
 | Powah! | 7.0.4-alpha | LGPLv3 | https://modrinth.com/mod/powah | https://github.com/Technici4n/Powah |
 | Prickle | 26.1.2.6 | LGPL 2.1 | https://www.curseforge.com/minecraft/mc-mods/prickle | https://github.com/Darkhax-Minecraft/PrickleMC |
 | Prism [Neo/Forge] | 1.1.1 | CC BY-NC-ND 4.0 | https://www.curseforge.com/minecraft/mc-mods/prism-lib | https://github.com/AHilyard/Prism |
@@ -349,11 +361,13 @@ this repository holds no copy. Our own mods, configs, scripts and quests are lis
 | Sodium Extra | 0.9.5+mc26.1.2 | LGPLv3 | https://www.curseforge.com/minecraft/mc-mods/sodium-extra | https://github.com/FlashyReese/sodium-extra-fabric |
 | Sophisticated Advanced Crafting | 1.0.7+mc26.1.2 | MIT | https://www.curseforge.com/minecraft/mc-mods/sophisticated-advanced-crafting | - |
 | Sophisticated Backpacks | 3.26.29 | All Rights Reserved | https://modrinth.com/mod/sophisticated-backpacks | https://github.com/P3pp3rF1y/SophisticatedBackpacks |
+| Sophisticated Backpacks: Digital Storage (AE2, RS, TOMS, SCC,  ID) | 0.12.0-beta.1+26.1.2 | MIT | https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks-digital-storage-expansion | - |
 | Sophisticated Core | 1.5.53 | All Rights Reserved | https://modrinth.com/mod/sophisticated-core | https://github.com/P3pp3rF1y/SophisticatedCore |
 | Sophisticated Inventory Interactions | 0.1.21 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/sophisticated-inventory-interactions | https://github.com/P3pp3rF1y/SophisticatedInventoryInteractions |
 | Sophisticated Item Actions | 0.4.20 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/sophisticated-item-actions | https://github.com/P3pp3rF1y/SophisticatedItemActions |
 | Sophisticated Storage | 1.5.146 | All Rights Reserved | https://modrinth.com/mod/sophisticated-storage | https://github.com/P3pp3rF1y/SophisticatedStorage |
 | Sophisticated Storage in Motion | 0.10.42 | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage-in-motion | https://github.com/P3pp3rF1y/SophisticatedStorageInMotion |
+| Soulplied Energistics | 1.0.3 | MIT | https://www.curseforge.com/minecraft/mc-mods/soulplied-energistics | https://github.com/InnovativeOnlineIndustries/Soulplied-Energistics |
 | spark | 1.10.199 | GPLv3 | https://www.curseforge.com/minecraft/mc-mods/spark | https://github.com/lucko/spark |
 | Spice of Life: Carrot Edition | 1.19.0 | LGPL-2.1 | https://www.curseforge.com/minecraft/mc-mods/spice-of-life-carrot-edition | https://github.com/Cazsius/Spice-of-Life-Carrot-Edition |
 | Squat Grow (Shift / Twerk to grow plants) | 26.1.2.2 | All rights reserved | https://www.curseforge.com/minecraft/mc-mods/squat-grow | - |
@@ -416,7 +430,8 @@ All of them: Copyright (c) 2026 OverkillMC, All Rights Reserved. Each file holds
 | `overkill_materials`, `overkill_metals`, `overkill_fixes`, `overkill_quests` | only the picture in the list of mods, made from the parts above |
 | `jarworlds_jars` | Unused Textures (CC BY 4.0): jar, sparks, shelf. Modern Industrialization (CC0): shaker, lamps |
 | `jarworlds_world` | Modern Industrialization (CC0): steel parts of the grinders |
-| `jarworlds`, `jarworlds_wonders`, `jarworlds_pack` | none |
+| `jarworlds_wonders` | Modern Industrialization (CC0): parts of the machine fronts |
+| `jarworlds`, `jarworlds_pack` | none |
 
 The sections below say what was changed and where each part comes from.
 
@@ -424,17 +439,21 @@ The sections below say what was changed and where each part comes from.
 
 The Worlds in a Jar title lettering, glass and oak emblem are original pixel art. The six panorama faces are in-game screenshots of this pack’s opening room in Minecraft Java Edition 26.1.2, captured without interface elements or shaders. The same exposure adjustment lifts the shadows on all six faces. Minecraft belongs to Mojang Studios and Microsoft. No Minecraft logo, font file or menu controls are included. See the [Minecraft Usage Guidelines](https://www.minecraft.net/usage-guidelines).
 
-The geometry in `tools/art/parts/build.py`, `tools/art/parts/wheel.py` and `tools/art/parts/storm.py` is original. The shared machine textures use [Modern Industrialization assets](https://github.com/AztechMC/Modern-Industrialization/tree/a37b54ee5ee4af0dddd76c3ac8b175bc23c060eb/src/main/resources/assets/modern_industrialization/textures) by the Modern Industrialization team. [The authors dedicate their assets to CC0](https://github.com/AztechMC/Modern-Industrialization/blob/a37b54ee5ee4af0dddd76c3ac8b175bc23c060eb/README.md#license) and credit GregoriusT, Falkory, Spool and VirtualLilith. The source revision is `a37b54ee5ee4af0dddd76c3ac8b175bc23c060eb`. The table gives paths relative to that texture directory.
+The geometry in `tools/art/parts/build.py`, `tools/art/parts/wheel.py`, `tools/art/parts/console.py` and `tools/art/parts/storm.py` is original. The shared machine textures use [Modern Industrialization assets](https://github.com/AztechMC/Modern-Industrialization/tree/a37b54ee5ee4af0dddd76c3ac8b175bc23c060eb/src/main/resources/assets/modern_industrialization/textures) by the Modern Industrialization team. [The authors dedicate their assets to CC0](https://github.com/AztechMC/Modern-Industrialization/blob/a37b54ee5ee4af0dddd76c3ac8b175bc23c060eb/README.md#license) and credit GregoriusT, Falkory, Spool and VirtualLilith. The source revision is `a37b54ee5ee4af0dddd76c3ac8b175bc23c060eb`. The table gives paths relative to that texture directory.
 
 | Source PNG | Changes |
 |---|---|
-| `block/basic_machine_hull.png` | Reduced to three steel tones and layered with corners. Sampled edges for the feed rim, recoloured the sheet for the stacks, wall casing, paddle edges, bearings and both states of the charging contact. |
+| `block/machines/fusion_reactor/overlay_front.png` | Mirrored the port contour for the round gauge in `tools/art/parts/collector.py`. In `tools/art/parts/ports.py` the same contour shapes two round displays. Original fork, bowl and leaves use the hulls below in aeonite, copper and gold. |
+| `block/basic_machine_hull.png` | Reduced to three steel tones and layered with corners. Sampled edges for the feed rim, recoloured the sheet for the stacks, wall casing, paddle edges, bearings and both states of the charging contact. The bar display in `tools/art/parts/console.py` uses the same plate and brackets. |
+| `materialsets/common/coil_side.png` | Remapped to copper, cut and mirrored into the windings and folded into square turns on the end plates. The depth display in `tools/art/parts/well.py` uses the basic hull and advanced brackets in the same family. Its housing and marks are original. |
 | `materialsets/common/machine_casing.png` | Mirrored the casing edges into a single inset side panel in the three casing tones. |
 | `block/advanced_machine_hull.png` | Cut out a bracket, reflected it into the corners and sampled its highlights for the status lamp. |
-| `fluid/template/lava_like.png`, `fluid/template/water_like.png` | Recoloured and sampled alternate frames for the open crucible, wash drum, water gauge and basin. The controller item uses a brighter mirrored still from frame 26 of the same water. |
-| `block/machines/macerator/overlay_front.png` | Extracted and centred the roller recess. |
+| `fluid/template/lava_like.png`, `fluid/template/water_like.png` | Recoloured and sampled alternate frames for the open crucible, wash drum, water gauge and basin. The controller item uses a brighter mirrored still from frame 26 of the same water. A mirrored lava sample forms part of a display in `tools/art/parts/ports.py`. |
+| `block/machines/macerator/overlay_front.png` | Extracted and centred the roller recess. Mirrored the opening for a display in `tools/art/parts/ports.py`, with short arms from the advanced hull. |
 | `block/machines/furnace/overlay_front.png` | Extracted the grate and reused it as a side vent. |
 | `block/machines/boiler/overlay_front.png`, `block/machines/boiler/overlay_front_active.png` | Extracted the idle firebox and four burning frames, recoloured and centred them. |
+
+The roof optic uses [Malcolm Riley’s gem lens](https://github.com/malcolmriley/unused-textures/blob/8b85ad732023174d9a9da74e6bf2272d6c0bef17/items/gem_lens.png) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We rotated the cut into concentric bands, mirrored the reflections and tinted the inner rings blue. The original mount and rim reuse the CC0 hulls above.
 
 ### References resolved by the game
 
@@ -450,6 +469,7 @@ Loose and compressed grit use Minecraft 26.1.2 `block/sand` and `block/sandstone
 - `magic_essence_soul_gem_tiny.png`, `plant_glasstree_leaf.png`, `material_crystal_ender_big.png` and `plant_petals_lotus.png` provide the faceted clasp, wing feathers, shield and corner leaves for the two tooltip ornaments. Cropped, stacked, mirrored and recoloured in `tools/art/parts/trim.py`.
 - `artifact_runestone_overlay_5.png` provides the crown and strokes of the hourglass. Cropped, mirrored and recoloured for the two emissive marks. The stone and reinforced rim use the installed Neo Vitae sprites by reference. The tool heads use the installed Just Dire Things Eclipse Alloy sprites the same way. Neither mod's artwork is included.
 - `artifact_amulet.png` provides the wind charm. Centred and reflected its cord and jewel, then recoloured them in amethyst and turquoise.
+- [Mob Lassos 26.1.1](https://modrinth.com/mod/mob-lassos/version/QfWRTT8M) by Fuzs. The code is MPL-2.0. The archive’s `LICENSE-ASSETS.md` reserves all artwork rights to @heyitsfuzs. At load time we recolour only the knot of the installed `moblassos:item/diamond_lasso` and reference its `lasso_overlay_light` and `lasso_overlay_dark` layers. No host art is included.
 
 ### Inventory spacing
 
@@ -460,13 +480,14 @@ For the grid in Q46 we removed two inner strips from the plate and gear, shorten
 - Gear from the CC0 Modern Industrialization revision credited above, `materialsets/common/gear.png`. Mirrored the left half, reduced to eight greys, then tinted in the game.
 - Rod and wire from the same CC0 Modern Industrialization revision, `materialsets/common/rod.png` and `materialsets/common/wire.png`. Reduced to six and eight greys respectively, then tinted in the game.
 - Plate adapted from [Malcolm Riley’s annealed copper plate](https://github.com/malcolmriley/unused-textures/blob/8b85ad732023174d9a9da74e6bf2272d6c0bef17/items/annealed_copper_plate.png), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Reduced to eight greys, then tinted in the game.
-- Jar glass and lid adapted from [Malcolm Riley’s large alchemy bottle](https://github.com/malcolmriley/unused-textures/blob/8b85ad732023174d9a9da74e6bf2272d6c0bef17/items/alchemy_bottle_large.png), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Tinted the glass, reflected the lip and glints, thickened the base and extended the cork to fit the model. The two pack listing logos in `features/art/` combine the original title oak with the glass colours and glints from this adaptation. The angled version also samples the cork grain. Both use a grey floor.
+- Jar glass and lid adapted from [Malcolm Riley’s large alchemy bottle](https://github.com/malcolmriley/unused-textures/blob/8b85ad732023174d9a9da74e6bf2272d6c0bef17/items/alchemy_bottle_large.png), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Tinted the glass, reflected the lip and glints, thickened the base and extended the cork to fit the model. The four seamless glass textures extend the two side reflections into staggered diagonal streaks at half opacity. The two pack listing logos in `features/art/` combine the original title oak with the glass colours and glints from this adaptation. The angled version also samples the cork grain. Both use a grey floor.
 
 
 ### Jar fittings and sparks
 
 The jar fittings in `tools/art/parts/jars.py` reuse the CC0 hull and bracket credited above for the shaker, its posts and the status lights. The following parts are from [Malcolm Riley’s Unused Textures at 8b85ad732023174d9a9da74e6bf2272d6c0bef17](https://github.com/malcolmriley/unused-textures/tree/8b85ad732023174d9a9da74e6bf2272d6c0bef17), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
+- `items/material_crystal_dark_inert.png` supplies the point and shaft of the packed obelisk. Recoloured two rows of `items/container_crate_big.png` for the stone foot. Cut a single cord from `items/artifact_bound_runestone_inert_2.png` and tied it with a shortened, red `items/book_scroll_closed_ribbon.png`.
 - `blocks/device_table_oak_top.png` and `blocks/device_table_spruce_top.png` supply the wooden panels. Turned the ends, cut the rails and reflected the grain to fit the rack and controller.
 - `blocks/device_computer_front_off.png` supplies the display. Reduced to six steel tones and framed it in oak with four status lights.
 - `items/artifact_star.png` supplies both sparks. Reflected the facets, darkened the outline and split the lit version into a fixed glint and a greyscale layer tinted in the game.
@@ -481,7 +502,7 @@ The optional grinding balls and data model upgrades read `enderio:item/dark_stee
 
 Applied Energistics 2 supplies `ae2:block/crafting/256k_storage`, `ae2:block/crafting/accelerator`, their `_light` variants and `ae2:block/drive/drive_cells` at runtime. The optional pack contains references and palette strips. The frame, light pattern and drive status indicator remain in AE2.
 
-Apotheosis 9.1.0 (Modrinth EXaIH7Xm, assets All Rights Reserved) supplies `assets/apotheosis/textures/items/gems/splendor.png` at runtime. Only the reference and six-colour tables are included.
+Apotheosis 9.2.0 (Modrinth zu7FY2Ww, assets All Rights Reserved) supplies `assets/apotheosis/textures/items/gems/splendor.png` at runtime. Only the reference and six-colour tables are included.
 
 Iron Furnaces 4.4.2 (Modrinth kUNp0q7z, Apache-2.0) supplies the installed sprites `assets/ironfurnaces/textures/block/allthemodium_furnace_{side,top_smoke,front,front_on,front_blast,front_on_blast,front_smoke,front_on_smoke}.png` and `assets/ironfurnaces/textures/item/upgrade_{allthemodium,vibranium,unobtainium}.png`. Only colour tables and model references ship here. The client preserves the fire and host animation data.
 
@@ -495,6 +516,12 @@ Generator Galore supplies its installed `generatorgalore:block/netherite_generat
 
 Starcatcher supplies `starcatcher:item/hook` and Iron’s Arms ’n Artifice supplies `irons_artifice:item/steel_core_modifier` at runtime. Only the palette strips and model references ship here. Each pack loads with its own mod.
 
+Time in a Bottle 8.0.1 (MIT) supplies `tiab:item/time_in_a_bottle` and its animation at runtime. Our two palettes recolour the blue dial and rim. The host image stays in the installed mod.
+
+Ex Deorum 4.0 (GPLv3) supplies `exdeorum:item/netherite_mesh` and `exdeorum:item/mesh/netherite_mesh` at runtime. We supply only two sets of palette strips and references to the installed sprites.
+
+Construction Sticks 26.1.2-3.2.2 (MIT) supplies `constructionstick:item/netherite_stick`, `overlay_angel` and `overlay_destruction` at runtime. We supply six-colour palette tables and model references. No host pixels are distributed.
+
 EvilCraft supplies `evilcraft:item/template_promise` and both sprite layers at runtime. We set the centre and ring tints using our own metal colours.
 
 LaserIO `laserio:item/overclocker_card` and FTB Industrial Contraptions `ftbic:item/parallel_processing_upgrade` come from the player's installed mods. Only palette strips and references ship. The game recolours the grey plate and gold trim on the first item and the four teal blades on the second.
@@ -503,7 +530,11 @@ Logistics Networks supplies `logisticsnetworks:item/netherite_upgrade` through t
 
 Industrial Foregoing supplies `industrialforegoing:item/laser_lens0` and `industrialforegoing:item/processing_addon_2` at runtime. Modular Routers supplies `modularrouters:item/upgrade/upgrade_layer0` and `upgrade_layer1` at runtime. The mod files stay in the installed packs. The router mark uses the mirrored crest from the MIT Functional Storage card credited below, stacked twice and recoloured for the lighter face.
 
+Sophisticated Backpacks 3.26.29 by P3pp3rF1y (All Rights Reserved) supplies `sophisticatedbackpacks:block/netherite_clips` at runtime. Our colour tables change only the metal fasteners. The installed mod supplies the image, shape, straps and leather dyes.
+
 The game reads `sophisticatedstorage:item/stack_upgrade_tier_4` or, when only Backpacks is installed, `sophisticatedbackpacks:item/stack_upgrade_tier_4`. Both are All Rights Reserved. We ship resource identifiers, corner colour tables and an original overlay of four points generated by reflecting one highlight across both axes. The original sprite stays in its host mod.
+
+The jar upgrade also references the installed `item/upgrade_base` of the same host. Neither mod’s base is distributed. The two stamps shorten the sides and lid of the jar made from Malcolm Riley’s large alchemy bottle (CC BY 4.0, source and revision above), recolour them as dark impressions and balance the glass reflections.
 
 ### Drawer upgrade
 
@@ -534,3 +565,31 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
+
+[Modular Drones 26.1.2-1.3.2](https://www.curseforge.com/minecraft/mc-mods/modular-drones/files/8319522) by KesslerCascade and rearth, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The stratite thruster recolours the five gold shades of `assets/drones/textures/block/ion_thruster.png` in red. Its models and flame come from the installed mod.
+
+[Mining Gadgets 1.19.3](https://www.curseforge.com/minecraft/mc-mods/mining-gadgets/files/8417455) by Direwolf20 and ErrorMikey, [MIT](https://github.com/Direwolf20-MC/MiningGadgets/blob/master/LICENSE.txt). Both depth upgrades add stacked metal plates to `assets/mininggadgets/textures/item/upgrade_empty.png`. Each appears on the item and its window switch.
+
+> Copyright © 2019 Direwolf20
+>
+> Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+>
+> The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+>
+> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+[Railcraft Reborn 1.4.15](https://github.com/railcraft-reborn/railcraft) by the Railcraft Reborn team. Its [licence](https://github.com/railcraft-reborn/railcraft/blob/26.1.x/LICENSE.md) permits modified PNGs with attribution and a GitHub link in texture packs for Railcraft Reborn and allows art in integrations that operate alongside the mod. Our optional `bores` pack recolours only the cutting teeth of `railcraft:textures/item/netherite_tunnel_bore_head.png` and `railcraft:textures/entity/tunnel_bore/netherite_tunnel_bore.png` for vitrium and stratite. It contains no Railcraft code.
+
+Wireless Chargers 1.1.0 by SuperMartijn642 (All rights reserved) supplies its advanced charger's models at runtime for our two chargers; our files only name them and choose the picture of the rings. Nothing of it is copied into our files.
+
+### Guide text of Occult AE
+
+`pack/kubejs/assets/occultae/lang/en_us.json` holds three texts of the guide of Occult AE 0.4.1 (CurseForge 1717260, MIT, author as in its line above), shortened by the two demons that are off in this pack. The MIT text above applies.
+
+### Names of ExtendedAE Plus
+
+`pack/kubejs/assets/extendedae_plus/lang/en_us.json` repeats fourteen block names of ExtendedAE Plus 1.6.3 (LGPL-3.0-or-later, source and author as in its line above) under the names that its items ask for.
+
+### MixinSquared
+
+Our compatibility service uses the MixinCanceller interface from [MixinSquared](https://github.com/Bawnorton/MixinSquared) 0.3.7-beta.1 (MIT, LICENSE_MixinSquared). Cable Facades 2.1.4 supplies the library on both sides. Our mod includes only our own service and registration.

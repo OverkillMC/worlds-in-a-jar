@@ -1,0 +1,87 @@
+{
+ "task.46BA76FEC35F5329.title": "Let me see",
+ "quest.69A56B650BE148D2.title": "One Good Idea Each",
+ "quest.69A56B650BE148D2.quest_desc": [
+  "Some mods are big enough to live in. Others have a single good idea, and you would never find them between fifty thousand items.",
+  "",
+  "Here are a few of those. None needs another one, so look around and take what you are missing."
+ ],
+ "quest.255032A00469058D.title": "A Garden in a Pot",
+ "quest.255032A00469058D.quest_desc": [
+  "No light, no water, no field: a wooden &6Planter&r grows one plant and harvests it every two minutes, day and night. Put in sugar cane and a block of dirt, and a chest below it. A row of them feeds a machine for good.",
+  "",
+  "Wheat and its friends want farmland. A hoe and dirt in the crafting grid make some."
+ ],
+ "quest.42A02A20BE6251F1.title": "A Herd in One Block",
+ "quest.42A02A20BE6251F1.quest_desc": [
+  "Sixty cows in a hole make a lot of noise. Right-click them with an &6Animal Cage&r instead, one after the other, as many as you like. Then right-click an &6Animal Pen&r with the cage, and the whole herd moves in.",
+  "",
+  "Feed, shear and milk the block as if it were the animal. A hit with a sword takes one of them. One pen holds one kind."
+ ],
+ "quest.0C5A0A967ADD0BDB.title": "The Field Works Alone",
+ "quest.0C5A0A967ADD0BDB.quest_desc": [
+  "Set a &6Harvester Pylon&r in the middle of your field, right where the water is, and it carries the water from now on. A chest on top, a hoe inside, and &69x9&r on its screen.",
+  "",
+  "Now it cuts what is ripe and plants it again, and you only empty the chest. Every plant costs the hoe one use, and an iron one has 250, so better metal pays off here."
+ ],
+ "quest.7A9E64018F93E3DD.title": "It Does Not Hit Back",
+ "quest.7A9E64018F93E3DD.quest_desc": [
+  "Is the new sword really better? An armour stand and a hay bale make a &6Training Dummy&r. Hit it, and the chat tells you how much that was.",
+  "",
+  "It wears any armour you give it: right-click it with a stick. A hit with the stick packs it up again."
+ ],
+ "quest.4220782CF21F8C72.title": "One Torch for the Whole House",
+ "quest.4220782CF21F8C72.quest_desc": [
+  "Four diamonds keep monsters from turning up by themselves, in the dark too: sixty-four blocks to every side, about half of that up and down.",
+  "",
+  "That goes for your dark mob room as well, so leave some distance. Spawners and the &6Summoning Block&r do not mind it."
+ ],
+ "quest.076B005EE0A2DC19.title": "Your Own Ring",
+ "quest.076B005EE0A2DC19.quest_desc": [
+  "Two copper ingots and four planks make the &6Jewelcrafting Station&r. Choose the &6Gemset Ring&r, then give it four ingots and one gem.",
+  "",
+  "The gem decides what the ring does: diamond is armour, emerald makes you faster, lapis brings more experience. Gold makes that twice as strong as iron. You can wear two."
+ ],
+ "quest.7A0C87DC1DA09A18.title": "Room for Two Billion",
+ "quest.7A0C87DC1DA09A18.quest_desc": [
+  "A &6Void Tear&r takes in one kind of thing from your bag, up to two billion of it. With cobblestone in it you can build a bridge out of one slot. Right-click with it empty, and it takes what you have the most of.",
+  "",
+  "It wants a Ghast Tear, a lapis, a &6Nebulous Heart&r from Endermen and a &6Slime Pearl&r from slimes. You have to kill them yourself: one in twenty-five leaves one, with &6Looting III&r one in eight."
+ ],
+ "quest.5C7C4A45286139C9.title": "More Hearts Than Ten",
+ "quest.5C7C4A45286139C9.quest_desc": [
+  "About one monster in seven leaves a &6Red Heart&r. Do not eat it: with an empty &6Canister&r, a &6Relic Apple&r and a &6Wither Bone&r it becomes a &6Heart Canister&r. A wither skeleton skull and three bones make six Wither Bones.",
+  "",
+  "Hold the &6Heart Amulet&r, right-click, lay the canister in, then wear it. Each canister is one heart more while you do. There is room for ten of every colour, and red is only the first."
+ ],
+ "quest.173A3E4AD574F7C2.title": "A Table in Your Pocket",
+ "quest.173A3E4AD574F7C2.quest_desc": [
+  "Far from home, and all you want is a new pickaxe. Put a stick into the grid and a crafting table diagonally above it, to the right. That makes one you can carry: right-click, and it opens wherever you stand.",
+  "",
+  "The anvil, the stonecutter and the smithing table go on a stick the same way."
+ ],
+ "quest.3D57A52AC0BBC49A.title": "Ore out of Gravel",
+ "quest.3D57A52AC0BBC49A.quest_desc": [
+  "A &6Strainer&r sifts gravel without power and without you. The meshes of your sieve do not fit, it has its own: four sticks around a stick. Make two. One goes into the Strainer with six logs, the other gets four flint around it.",
+  "",
+  "Give it the flint one, a bucket of water and gravel, and look in again later. You get flint, and now and then a &6Purifying Drop&r. Keep those."
+ ],
+ "quest.2E72473F1BF273CB.title": "Washed Twice",
+ "quest.2E72473F1BF273CB.quest_desc": [
+  "Right-click the ground with four &6Purifying Drops&r and lift the water with a bucket. A second strainer with this water and a flint mesh turns gravel into &6Purified Gravel&r.",
+  "",
+  "Back in plain water, that gives bits of ore. Four of a kind make a block. A flint mesh finds coal, copper and tin among others, a copper mesh also iron. It is slow, but it never sleeps."
+ ],
+ "quest.35124DEB3A48E97F.title": "Forty Stones a Minute",
+ "quest.35124DEB3A48E97F.quest_desc": [
+  "A big house eats diorite, andesite and granite by the hundred. Four pebbles of a kind make the first block. Give it still water on one side and still lava on the opposite one, just as for a &6Block Generator&r.",
+  "",
+  "Set the &6Extractor&r on top of that block and a chest on top of the extractor. It makes forty a minute, needs no power, and the block is never used up."
+ ],
+ "quest.4F84FA089769CDA7.title": "Time You Saved",
+ "quest.4F84FA089769CDA7.quest_desc": [
+  "The machine needs ten more minutes, and you are standing in front of it. Carry a &6Time in a Bottle&r: every second you play goes into it.",
+  "",
+  "Right-click a machine, and for half a minute most of them run twice as fast. Click again and again for more, but the later clicks are the expensive ones. Your jars and generators take no notice of it."
+ ]
+}

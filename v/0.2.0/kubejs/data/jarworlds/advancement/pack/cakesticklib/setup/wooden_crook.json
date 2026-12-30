@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "has": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "exdeorum:crook"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "rewards": {
+  "function": "jarworlds:pack/cakesticklib/setup/wooden_crook"
+ }
+}

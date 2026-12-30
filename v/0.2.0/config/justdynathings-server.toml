@@ -1,0 +1,11 @@
+# The permanent speed block goes no faster than the hand wand: 256 instead of the mod's 1200 (features/balance/ore-sources-and-time.md).
+[entry_blocks]
+	advanced_ticker_max_tick_limit = 256
+
+# Four solar panels. The mod's own numbers (240, 960, 3840, 11520 FE a tick) were many times what one block
+# without fuel may give at that stage (features/balance/power.md, decision 8). The mod writes the rest of this file itself.
+[entry_solar_panels]
+	ferricore_solar_panel_energy_every_tick = 8
+	blazegold_solar_panel_energy_every_tick = 16
+	celestigem_solar_panel_energy_every_tick = 16
+	eclipse_alloy_solar_panel_energy_every_tick = 128

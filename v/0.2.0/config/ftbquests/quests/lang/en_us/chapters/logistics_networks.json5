@@ -1,0 +1,75 @@
+{
+ "quest.26EDFDD27D10C491.title": "No Pipes at All",
+ "quest.26EDFDD27D10C491.quest_desc": [
+  "A node sticks to a chest, a tank or a machine like a picture on a wall. From there it moves items, fluids and power to any other node in the same dimension. Nothing in between.",
+  "",
+  "The &6Wrench&r opens a node and places new ones. Craft it with a sheet of paper and you get the mod's own handbook."
+ ],
+ "task.5082C38F12C258C7.title": "It moves!",
+ "quest.59E4A5D4DE54A9E2.title": "One Sends, One Takes",
+ "quest.59E4A5D4DE54A9E2.quest_desc": [
+  "Put a node on a full chest and one on an empty one, both in the same network. Set channel 1 to &6Sender&r on the first and to &6Receiver&r on the second, and switch its &6Status&r to &6Enabled&r on both.",
+  "",
+  "A node has nine channels, and each talks only to its own number. So one node can send ore on 1, take coal on 2 and power on 3."
+ ],
+ "task.3CB02796460C3852.title": "Filtered",
+ "quest.35E645180BCB17EF.title": "Only the Iron, Please",
+ "quest.35E645180BCB17EF.quest_desc": [
+  "Beside every channel are six empty filter buttons. Click one, choose &6Normal&r and put in what may pass. It costs nothing.",
+  "",
+  "On a sender the filter says what leaves the chest, on a receiver what comes in. One sender on a messy chest and a few choosy receivers, and your sorting is done."
+ ],
+ "quest.3C955FEF102E5BE3.title": "Recipe Card",
+ "quest.3C955FEF102E5BE3.quest_desc": [
+  "A machine full of the wrong half of a recipe stops everything. With this card a channel sends only complete sets: two iron and one bucket, or nothing.",
+  "",
+  "Open the card, look up the recipe and press the &6+&r. Then click with it on a filter button of the &6sending&r node. Turn on &6Blocking&r if one machine makes different things."
+ ],
+ "task.4CD31FDC71B39BD7.title": "Copied",
+ "quest.15D880E292D16939.title": "Set It Up Once",
+ "quest.15D880E292D16939.quest_desc": [
+  "[\"\", \"Eight furnaces do not need eight times the work. Hold \", {\"keybind\": \"key.logisticsnetworks.wrench_modes\", \"color\": \"aqua\"}, \" and switch the wrench to \", {\"text\": \"Copy/Paste\", \"color\": \"gold\"}, \". Right-click a finished node to copy it, sneak and right-click the next one to paste.\"]",
+  "",
+  "&6Mass Placement&r goes further: mark two corners, choose a block, and every one of them in between gets a node."
+ ],
+ "quest.07FCC9E6577BB717.title": "The Computer",
+ "quest.07FCC9E6577BB717.quest_desc": [
+  "All your networks on one screen: every node with its place, and what flows on which channel right now.",
+  "",
+  "You can open any node from here, however far away it stands. Something is stuck? Look here first."
+ ],
+ "quest.1220F00A5F80DA52.title": "Iron Upgrade",
+ "quest.1220F00A5F80DA52.quest_desc": [
+  "A bare node moves 16 items a second. With this one in it, 32 go twice a second.",
+  "",
+  "It counts for all nine channels. Turn down the &6Delay&r of the channel yourself, or it keeps its old pace. Upgrade the sender, because that is the one who does the work."
+ ],
+ "quest.08649FA5CF596831.title": "Gold Upgrade",
+ "quest.08649FA5CF596831.quest_desc": [
+  "A full stack, four times a second. That is enough for most machines you will ever build.",
+  "",
+  "Only the best upgrade in a node counts, so take the iron one out and use it in the next."
+ ],
+ "quest.3D02E89D9D4A4CED.title": "Diamond Upgrade",
+ "quest.3D02E89D9D4A4CED.quest_desc": [
+  "Now it moves every single tick: 128 items at a time, more than two and a half thousand a second. A big chest is empty before you have closed it."
+ ],
+ "quest.227B3494E8D9EE62.title": "Straight Into Storage",
+ "quest.227B3494E8D9EE62.quest_desc": [
+  "Put a node with this upgrade on an &6Interface&r of AE2 or Refined Storage, and it reaches the storage behind it. With AE2 that is everything you own. With Refined Storage it takes anything in, but gives out only what you have set in the interface first.",
+  "",
+  "One node like that feeds every machine you own, and takes back what they make."
+ ],
+ "quest.5FD86A9F6D046B9F.title": "Netherite Upgrade",
+ "quest.5FD86A9F6D046B9F.quest_desc": [
+  "A thousand items every tick, or a thousand buckets, or ten million FE. Your chests are now the slow part.",
+  "",
+  "Four ingots for one, so give it to the node in the middle and leave the rest on diamond."
+ ],
+ "quest.2468D797FD3264CB.title": "From One World to the Next",
+ "quest.2468D797FD3264CB.quest_desc": [
+  "With this one in &6both&r nodes, a chest in the Nether feeds a machine at home. No portal, no loading screen, no walking.",
+  "",
+  "Each one takes a &6Nether Star&r, two bottles of dragon breath, two end crystals and four crying obsidian, and you need two. Worth it for a farm you would rather not live beside."
+ ]
+}

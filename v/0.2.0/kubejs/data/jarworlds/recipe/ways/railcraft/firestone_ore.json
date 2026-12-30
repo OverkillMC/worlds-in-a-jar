@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "RNR",
+  "NBN",
+  "RNR"
+ ],
+ "key": {
+  "R": "minecraft:redstone",
+  "N": "minecraft:netherrack",
+  "B": "minecraft:blaze_rod"
+ },
+ "result": {
+  "id": "railcraft:firestone_ore",
+  "count": 1
+ }
+}

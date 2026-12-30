@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#witchery:rowan_logs",
+ "result": {
+  "id": "witchery:rowan_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

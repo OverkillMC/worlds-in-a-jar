@@ -1,0 +1,76 @@
+{
+ "quest.390F57DC2AE6E6CA.title": "An Honest Metal Box",
+ "quest.390F57DC2AE6E6CA.quest_desc": [
+  "One block, one screen, one job: machines do not come simpler than in &6Energized Power&r. And the road ends at two big ones that set the hour and the weather with a click.",
+  "",
+  "Most machines start as a &6Basic Machine Frame&r: four iron, four copper and a block of silicon. Smelt nine quartz for the silicon."
+ ],
+ "quest.6B4F5A11FE3B3F23.title": "Flat Metal",
+ "quest.6B4F5A11FE3B3F23.quest_desc": [
+  "Nearly everything here is made of plates. Beat the first four out of iron with an &6Iron Hammer&r, right in the crafting grid. Then build a &6Compressor&r, and it presses one plate out of one ingot. It knows iron, copper, tin, gold, steel and a few more, not every metal there is.",
+  "",
+  "Keep it running. Some metals further on are too hard for any hammer."
+ ],
+ "quest.70BC7B1F58870E72.title": "Six Pieces of Clay",
+ "quest.70BC7B1F58870E72.quest_desc": [
+  "The &6Metal Press&r is built from steel and blocks of iron. It turns one plate into three wires, but only with a mold.",
+  "",
+  "Open the &6Press Mold Maker&r, give it six clay balls and pick the wire. The mold is still soft, so bake it in a furnace. It lasts for two thousand pressings."
+ ],
+ "quest.04A8D96F2C287D78.title": "Never Craft It Again",
+ "quest.04A8D96F2C287D78.quest_desc": [
+  "Something you make by the hundred? Lay its recipe into the grid of an &6Auto Crafter&r, give it power and put the ingredients in the slots below, but not in the first three: those are for what is finished. It makes one every five seconds.",
+  "",
+  "You only lay down a picture, nothing in the grid is used up. A hopper below takes out the finished things and leaves the rest.",
+  "",
+  "Start with &6Basic Circuits&r. You need more than thirty."
+ ],
+ "quest.4A4CD16DFF2D2428.title": "Nine Become One",
+ "quest.4A4CD16DFF2D2428.quest_desc": [
+  "The &6Alloy Furnace&r burns coal and melts up to three metals into one. Three steel, three copper and three tin make a single &6Advanced Alloy Ingot&r, and that takes two minutes. No steel? The same furnace makes it from one iron and three coal.",
+  "",
+  "Seven ingots bring you to the first big machine. Fill it up and go do something else."
+ ],
+ "quest.019118CA15C8432A.title": "Small Parts, Big Plans",
+ "quest.019118CA15C8432A.quest_desc": [
+  "Steel, iron gears and iron rods turn your frame into a &6Hardened Machine Frame&r. Two blocks of silicon, two &6Basic Circuits&r, more gears and more steel, and you have the &6Assembling Machine&r.",
+  "",
+  "It puts up to four kinds of parts together and builds what no crafting table can: better circuits, and the crystals you need soon."
+ ],
+ "quest.65E5E09041EDBB21.title": "The Expensive Ingot",
+ "quest.65E5E09041EDBB21.quest_desc": [
+  "A &6Charger&r fills batteries. Put a copper ingot in, and it fills that too. It takes a bit more than four million FE and seven minutes.",
+  "",
+  "That is a terrible price. Pay it six times anyway: the machine that does it for less than a hundredth of that is built from this very copper."
+ ],
+ "quest.79767C26C47E3BD7.title": "A Hundred Times Cheaper",
+ "quest.79767C26C47E3BD7.quest_desc": [
+  "There it is. Four of the six ingots go into an &6Advanced Machine Frame&r, and two you press into plates.",
+  "",
+  "From now on a copper ingot costs 33,000 FE instead of four million. Gold works too, and you need some of that next."
+ ],
+ "quest.11A8F967D09710A2.title": "A Crystal That Hums",
+ "quest.11A8F967D09710A2.quest_desc": [
+  "Two diamonds, two emeralds, six amethyst and a &6Redstone Alloy Ingot&r go into the Assembling Machine. The alloy comes from your Alloy Furnace: tin, silicon and two redstone.",
+  "",
+  "The &6Crystal Matrix&r then belongs in the Energizer. One big machine takes six, so twelve diamonds, twelve emeralds and 36 amethyst. The crystal jar grows the amethyst, and emeralds hide in sieved gravel."
+ ],
+ "quest.2E69CEE19B1E717F.title": "The Clever Part",
+ "quest.2E69CEE19B1E717F.quest_desc": [
+  "Four &6Basic Circuits&r become an &6Advanced Circuit&r, and four of those a &6Processing Unit&r. All of it happens in the Assembling Machine, with wires of energized copper and gold.",
+  "",
+  "[\"\", \"Two units swallow 32 \", {\"text\": \"Basic Circuits\", \"color\": \"gold\"}, \". An \", {\"text\": \"Auto Crafter\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"04A8D96F2C287D78\", \"page\": 0}}}, \" does those while you fish.\"]"
+ ],
+ "quest.44BE232D04273541.title": "It Is Noon When You Say So",
+ "quest.44BE232D04273541.quest_desc": [
+  "Four buttons: day, noon, night and midnight. The &6Time Controller&r works only when it is full to the top, and that takes 8.4 million FE. Press one, and the sun jumps there. Time only runs forward, so going back an hour costs you a day.",
+  "",
+  "[\"\", \"Some \", {\"text\": \"fish\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"3A27BE421F00828D\", \"page\": 0}}}, \" bite only at night, and now the night comes when you have your rod ready. Tell your friends first, it is their sun too.\"]"
+ ],
+ "quest.6E2E697D9C74FA1F.title": "Thunder on Order",
+ "quest.6E2E697D9C74FA1F.quest_desc": [
+  "Clear, rain or thunder: the &6Weather Controller&r holds what you choose for sixteen minutes, for the same 8.4 million FE as the clock. The &6Rainfin&r bites only in the rain, the &6Thunder Bass&r only in a storm.",
+  "",
+  "It takes everything the clock took once more: a frame of its own, six crystals, two units. Your machines know the way by now."
+ ]
+}

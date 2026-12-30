@@ -1,0 +1,15 @@
+{
+ "category": "misc",
+ "key": {
+  "#": "energizedpower:advanced_alloy_ingot"
+ },
+ "pattern": [
+  "###",
+  "###",
+  "###"
+ ],
+ "result": {
+  "id": "energizedpower:advanced_alloy_block"
+ },
+ "type": "minecraft:crafting_shaped"
+}

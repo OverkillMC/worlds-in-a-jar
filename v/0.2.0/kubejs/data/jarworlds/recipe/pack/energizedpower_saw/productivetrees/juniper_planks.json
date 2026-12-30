@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:juniper_logs",
+ "result": {
+  "id": "productivetrees:juniper_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

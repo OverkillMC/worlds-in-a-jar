@@ -1,0 +1,10 @@
+{
+ "mercury": "theurgy:mercury_shard",
+ "salt": "theurgy:alchemical_salt_mineral",
+ "sulfur": "theurgy:alchemical_sulfur_prismarine",
+ "result": {
+  "id": "minecraft:prismarine_crystals",
+  "type": "theurgy:item"
+ },
+ "type": "theurgy:incubation"
+}

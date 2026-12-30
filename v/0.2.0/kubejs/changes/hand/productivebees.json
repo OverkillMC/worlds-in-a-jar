@@ -1,0 +1,16 @@
+{
+ "productivebees/recipe/tconstruct/cobalt_bee_no_tinker.json": {
+  "was": "2ea4d01751e0dcdf",
+  "/key/N/item": null,
+  "/key/N/neoforge:ingredient_type": "neoforge:components",
+  "/key/N/items": "productivebees:spawn_egg_configurable_bee",
+  "/neoforge:conditions/0/value/type": "neoforge:tag_empty",
+  "/neoforge:conditions/0/value/modid": null,
+  "/neoforge:conditions/0/value/tag": "c:ingots/cobalt",
+  "/neoforge:conditions/1/type": "productivebees:bee_exists",
+  "/neoforge:conditions/1/value": null,
+  "/neoforge:conditions/1/bee": "productivebees:raw_materials/iron",
+  "/neoforge:conditions/2/bee": "productivebees:tconstruct/cobalt",
+  "/neoforge:conditions/3": null
+ }
+}

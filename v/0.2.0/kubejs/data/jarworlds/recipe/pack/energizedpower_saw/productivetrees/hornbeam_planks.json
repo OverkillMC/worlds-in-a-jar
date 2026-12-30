@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:hornbeam_logs",
+ "result": {
+  "id": "productivetrees:hornbeam_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

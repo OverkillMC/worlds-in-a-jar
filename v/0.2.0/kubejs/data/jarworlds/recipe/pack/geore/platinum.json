@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " A ",
+  "ABA",
+  " A "
+ ],
+ "key": {
+  "A": "minecraft:amethyst_shard",
+  "B": "#c:storage_blocks/platinum"
+ },
+ "result": {
+  "id": "geore:platinum_shard",
+  "count": 1
+ }
+}

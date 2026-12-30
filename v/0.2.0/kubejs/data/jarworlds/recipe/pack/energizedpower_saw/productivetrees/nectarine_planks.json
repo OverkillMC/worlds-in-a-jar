@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:nectarine_logs",
+ "result": {
+  "id": "productivetrees:nectarine_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

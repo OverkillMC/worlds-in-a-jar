@@ -1,0 +1,10 @@
+{
+ "category": "food",
+ "ingredient": "#c:bacon",
+ "result": {
+  "id": "croptopia:cooked_bacon"
+ },
+ "experience": 0.2,
+ "cookingtime": 200,
+ "type": "minecraft:smelting"
+}

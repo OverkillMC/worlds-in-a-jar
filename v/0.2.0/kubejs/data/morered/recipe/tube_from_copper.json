@@ -1,0 +1,17 @@
+{
+ "category": "building",
+ "key": {
+  "G": "#c:glass_blocks/colorless",
+  "i": "#c:ingots/copper"
+ },
+ "pattern": [
+  "i  ",
+  " G ",
+  "  i"
+ ],
+ "result": {
+  "id": "morered:tube",
+  "count": 2
+ },
+ "type": "minecraft:crafting_shaped"
+}

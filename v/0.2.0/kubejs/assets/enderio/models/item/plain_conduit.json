@@ -1,0 +1,7 @@
+{
+ "parent": "enderio:block/conduit_item",
+ "textures": {
+  "missing": "enderio:block/conduit/energy",
+  "particle": "enderio:block/conduit/energy"
+ }
+}

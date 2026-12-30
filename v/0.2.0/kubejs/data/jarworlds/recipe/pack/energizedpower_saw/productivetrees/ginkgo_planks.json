@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:ginkgo_logs",
+ "result": {
+  "id": "productivetrees:ginkgo_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

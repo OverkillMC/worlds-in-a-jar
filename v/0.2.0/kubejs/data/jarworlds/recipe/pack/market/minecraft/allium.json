@@ -1,0 +1,15 @@
+{
+ "type": "farmingforblockheads:market",
+ "defaults": "selling.flowers",
+ "category": "farmingforblockheads:flowers",
+ "result": {
+  "item": "minecraft:allium",
+  "count": 4
+ },
+ "payment": {
+  "ingredient": [
+   "minecraft:emerald"
+  ],
+  "count": 1
+ }
+}

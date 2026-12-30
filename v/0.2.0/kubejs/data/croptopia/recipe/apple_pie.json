@@ -1,0 +1,15 @@
+{
+ "category": "misc",
+ "result": {
+  "id": "croptopia:apple_pie"
+ },
+ "ingredients": [
+  "#c:apples",
+  "minecraft:sugar",
+  "minecraft:egg",
+  "#c:flour",
+  "#c:doughs",
+  "#c:frying_pans"
+ ],
+ "type": "minecraft:crafting_shapeless"
+}

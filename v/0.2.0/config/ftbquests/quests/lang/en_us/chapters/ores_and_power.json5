@@ -1,0 +1,176 @@
+{
+ "quest.3C86CE983AFEA155.title": "Two From One",
+ "quest.3C86CE983AFEA155.quest_desc": [
+  "A small earthquake in a box. The &6Quake Crusher&r breaks one raw ore into two &6Ore Shards&r, and each shard smelts into a whole ingot. Same gravel, twice the metal.",
+  "",
+  "It takes the ores of every mod. A warm Hearth Generator can run four of these."
+ ],
+ "quest.495A89098B2A78BA.title": "Magma Smelter",
+ "quest.495A89098B2A78BA.quest_desc": [
+  "Any furnace can smelt ore shards. The &6Magma Smelter&r does it with power instead of coal, so it can stand at the end of a line and never needs refilling.",
+  "",
+  "Later you can give it an upgrade and it smelts many pieces at once."
+ ],
+ "quest.24957D4A396919F7.title": "Item Pipe",
+ "quest.24957D4A396919F7.quest_desc": [
+  "Connect a crusher and a smelter with &6Item Pipes&r and you never carry ore again.",
+  "",
+  "A pipe has to be told where to pull: craft the &6Pipe Wrench&r, then sneak and right-click the end of the pipe at the crusher. The other end fills the smelter by itself."
+ ],
+ "quest.1DF90F114A48D185.title": "Energy Pipe",
+ "quest.1DF90F114A48D185.quest_desc": [
+  "A generator gives power to machines that touch it. For everything else there are &6Energy Pipes&r.",
+  "",
+  "They work like item pipes: use the wrench where the pipe should pull power out of the generator."
+ ],
+ "quest.00B797878834288F.title": "Iron Maw Grinder",
+ "quest.00B797878834288F.quest_desc": [
+  "Four &6Grit&r every second, and no hand on the handle. Soil goes in, grit comes out, and a pipe can do both.",
+  "",
+  "Put your Auto Sieves behind it and what you dig out of the wall turns into metal while you do something else."
+ ],
+ "quest.15FFBF22213999D2.title": "Three From One",
+ "quest.15FFBF22213999D2.quest_desc": [
+  "This box holds a tide. Rinse two shards in the &6Tide Washer&r and three &6Ore Grains&r come out. Once in a while there is a second metal hiding in the dirt, one you never sieved.",
+  "",
+  "It uses 60 FE per tick and some water: one bucket is enough for eight shards."
+ ],
+ "quest.711A6C19E912CEC5.title": "Vitrium Plate",
+ "quest.711A6C19E912CEC5.quest_desc": [
+  "Three vitrium ingots in an L make two &6Vitrium Plates&r: two on top, one below on the left.",
+  "",
+  "Every upgrade needs four plates and four redstone. What goes into the middle decides what it does."
+ ],
+ "quest.6130A0E4A62788C2.title": "Speed Upgrade",
+ "quest.6130A0E4A62788C2.quest_desc": [
+  "Sugar in the middle, of course. A &6Speed Upgrade&r makes a machine run twice as fast.",
+  "",
+  "It also needs more power for every item, so look at your generator before you put one everywhere. A machine takes one of these."
+ ],
+ "quest.579464530022201A.title": "Parallel Upgrade",
+ "quest.579464530022201A.quest_desc": [
+  "A hopper in the middle gives a &6Parallel Upgrade&r. The machine takes just as long, but works on four items at the same time.",
+  "",
+  "Speed and parallel fit in the same machine, and then they multiply: two times four is eight."
+ ],
+ "quest.15B9EDB94ED47F01.title": "Efficiency Upgrade",
+ "quest.15B9EDB94ED47F01.quest_desc": [
+  "An amethyst shard in the middle gives an &6Efficiency Upgrade&r. The machine does the same work with less power.",
+  "",
+  "The crystal world makes amethyst, and gravel has a little of it too."
+ ],
+ "quest.779AC311367845CF.title": "Ready for a Fight",
+ "quest.779AC311367845CF.quest_desc": [
+  "Nobody has bothered you so far. The next things you need are with monsters, so dress for it.",
+  "",
+  "[\"\", \"Four pieces of \", {\"text\": \"Iron Armour\", \"color\": \"gold\"}, \" and an \", {\"text\": \"Iron Sword\", \"color\": \"gold\"}, \" take 26 ingots, a few minutes for an iron world in a shaker. Wear all of it. A \", {\"text\": \"Shield\", \"color\": \"gold\"}, \" comes with this page: put it into your other hand with \", {\"keybind\": \"key.swapOffhand\", \"color\": \"aqua\"}, \" and hold right-click to raise it.\"]",
+  "",
+  "A creeper hisses before it goes off. You have a second and a half: shield up, or seven steps back."
+ ],
+ "quest.7B88A03D1CB57B2E.title": "The First Portal",
+ "quest.7B88A03D1CB57B2E.quest_desc": [
+  "[\"\", \"Pour water over lava to make \", {\"text\": \"Obsidian\", \"color\": \"gold\"}, \". Only a diamond pickaxe or a better one picks it up, so spend your first three \", {\"text\": \"diamonds\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"0BAFE738BF427708\", \"page\": 0}}}, \" on that.\"]",
+  "",
+  "Ten pieces make a portal frame, four wide and five high with the corners left out, and flint and steel lights it.",
+  "",
+  "Wear your armour, and take food, your sword and plenty of blocks. The first visit has to be your own."
+ ],
+ "quest.79C3C586710C0CB2.title": "Stone Without End",
+ "quest.79C3C586710C0CB2.quest_desc": [
+  "Set a &6Block Generator&r down with water on one side and lava on the opposite one, both still, and it makes cobblestone for ever. Nothing is used up. Take it with an empty hand, or put a chest on top.",
+  "",
+  "What lies under it decides what comes out: granite makes granite. With lava on both sides, netherrack and &6Blackstone&r work the same way.",
+  "",
+  "The first blackstone: a &6Stone Barrel&r full of lava, with &6Witch Water&r poured right above it. Water turns into that in a barrel on mycelium, and sieved dirt has the &6Mycelium Spores&r."
+ ],
+ "quest.13266ACE1AD68B6E.title": "Blaze Rod",
+ "quest.13266ACE1AD68B6E.quest_desc": [
+  "Nobody has built a fortress here, so you invite the blazes yourself. Five blaze powder, an ender pearl and three blocks of nether bricks make a &6Blaze Gateway&r. The powder hides in sieved dust.",
+  "",
+  "The bricks are twelve netherrack out of the furnace. Take that from beside your portal, or make it at home: lava poured right above a &6Stone Barrel&r full of &6Witch Water&r turns into netherrack.",
+  "",
+  "Right-click an open floor with the gateway, step back and bring a shield. The rods they drop make magma cream, and later a small hot world of your own."
+ ],
+ "quest.05C6D47BED4E06BE.title": "Lava Rift Generator",
+ "quest.05C6D47BED4E06BE.quest_desc": [
+  "The &6Lava Rift Generator&r drinks lava and warms itself on hot blocks. With five of them touching it, such as lava, magma or a campfire, it makes 320 FE per tick.",
+  "",
+  "It burns one bucket in 50 seconds, so give it a crucible of its own."
+ ],
+ "quest.771926CAC71A8F83.title": "Iron Mesh",
+ "quest.771926CAC71A8F83.quest_desc": [
+  "Four iron ingots around your flint mesh. The &6Iron Mesh&r finds more of everything in gravel, and above all more diamonds.",
+  "",
+  "It fits in the auto sieve too."
+ ],
+ "quest.0BAFE738BF427708.title": "Diamond",
+ "quest.0BAFE738BF427708.quest_desc": [
+  "No jar makes &6Diamonds&r, so this is still a job for the sieve. With an iron mesh about one gravel in twenty has one.",
+  "",
+  "A diamond mesh finds even more. Your first three make a pickaxe, though: nothing below that picks up &6Obsidian&r."
+ ],
+ "quest.7E342011C92DA63B.title": "Vitrium Maw Grinder",
+ "quest.7E342011C92DA63B.quest_desc": [
+  "Sixty-four &6Grit&r a second, a whole stack. Now the sieves are the slow part, not the grinder.",
+  "",
+  "It is hungry in both ways: every piece of soil costs 80 FE, so give it a cable of its own."
+ ],
+ "task.526BA2888751F7AB.title": "The room is dark",
+ "quest.6C6FF00583C2560D.title": "A Room for Guests",
+ "quest.6C6FF00583C2560D.quest_desc": [
+  "The pearl you need next belongs to somebody tall and black, and he only comes when invited.",
+  "",
+  "Dig a straight tunnel, one wide, two high, thirty long. Lead it away from where your world began: no monster appears within 24 blocks of that spot. No big hammer for this: in a higher tunnel he fits in. At its end dig a room, eleven by eleven, three high. Lay cobblestone or planks on its floor, no torch.",
+  "",
+  "Monsters come only while you are more than 24 blocks away, and beyond 32 they may vanish again. So wait in the tunnel."
+ ],
+ "quest.040BA0DB1B5C17A9.title": "Ender Pearl",
+ "quest.040BA0DB1B5C17A9.quest_desc": [
+  "Stand 25 blocks from the room, wall the tunnel off and wait three minutes. Open it, walk up behind your shield and stay two blocks inside the tunnel. Look the tall one in the eye once, then down at his feet: he comes, but does not fit in. Hit his legs.",
+  "",
+  "Your shield stops arrows and booms. Under six hearts, a boom, too many? Five blocks back, wall it off, eat.",
+  "",
+  "[\"\", \"All quiet? Step to the mouth, look round both corners, step back: one may follow. Nobody? Again. Your first \", {\"text\": \"pays a pearl\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"7F4B684DBF1AC636\", \"page\": 0}}}, \", so do a few others.\"]"
+ ],
+ "quest.7F4B684DBF1AC636.title": "The First Tall One",
+ "quest.7F4B684DBF1AC636.quest_desc": [
+  "Tall ones do not always leave a pearl. Beat one, and you get yours here for sure.",
+  "",
+  "Look him in the eyes and he comes. Hit his legs from inside the tunnel. Arrows never hit him, a sword does.",
+  "",
+  "Gone all at once? He is often back in a few seconds. Spiders do not fit in either: look past them.",
+  "",
+  "None comes near? Beat &6eight other monsters&r at home instead. One of them had picked a pearl up."
+ ],
+ "quest.050AD7410A7A665A.title": "Gale Charm",
+ "quest.050AD7410A7A665A.quest_desc": [
+  "[\"\", \"A pearl moves things without touching them, and so does the wind. Four amethyst shards around it make a \", {\"text\": \"Gale Charm\", \"color\": \"gold\"}, \", and the \", {\"text\": \"crystal world\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"1154FB5C8208B5A4\", \"page\": 0}}}, \" has those. A breeze rod does it as well.\"]",
+  "",
+  "[\"\", \"A charm goes into the machine it is made for and never wears out. Make two more, the shelf wants them, and keep a fourth pearl for the \", {\"text\": \"Blaze Gateway\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"13266ACE1AD68B6E\", \"page\": 0}}}, \".\"]"
+ ],
+ "quest.0F1E461506A2BC4F.title": "Four From One",
+ "quest.0F1E461506A2BC4F.quest_desc": [
+  "The &6Gale Separator&r blows on three ore grains until they become four pieces of &6Ore Concentrate&r. Put the charm into its own slot first.",
+  "",
+  "It needs 120 FE per tick, six times as much as the crusher. If the lights go out, you know why."
+ ],
+ "task.1294894CCC6FFDC5.title": "To the shelf",
+ "quest.65FA0ACADA5D37F8.title": "There Is More in There",
+ "quest.65FA0ACADA5D37F8.quest_desc": [
+  "Two, three, four. And there are still two pieces left in every ore. Getting those out takes real pressure, and a metal that a single jar cannot make.",
+  "",
+  "[\"\", \"It grows on \", {\"text\": \"The Jar Shelf\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"07A48527A243C615\", \"page\": 0}}}, \".\"]"
+ ],
+ "quest.537FFCB82D909B68.title": "A Better Furnace",
+ "quest.537FFCB82D909B68.quest_desc": [
+  "Eight iron around a furnace, and it works a quarter faster. Every better one is built around the one before.",
+  "",
+  "Look at its slots for &6augments&r too: &6Speed&r halves the time and doubles the fuel, &6Factory&r smelts two things at once and wants power instead of coal."
+ ],
+ "quest.791903808439647C.title": "Ten Times the Furnace",
+ "quest.791903808439647C.quest_desc": [
+  "The way there goes over gold, diamond and then emerald or crystal. Craft them, or sneak and right-click the one that stands there with an &6upgrade&r. Then pick it up once, so this page sees it.",
+  "",
+  "An &6Obsidian Furnace&r smelts ten times as fast as the first one you built. With the &6Factory&r augment it does that six times at once."
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "quest.50B8B8B14D8895FE.title": "Altar of Life",
+ "quest.50B8B8B14D8895FE.quest_desc": [
+  "&6Neo Vitae&r runs on blood. Yours, to begin with.",
+  "",
+  "What you get for it is worth the scratches: water and lava from a coin in your pocket, fields that grow by themselves, and a door to a place you will not like. It all starts with the &6Ara Vitae&r, a furnace in deepslate and gold."
+ ],
+ "quest.7A8FAF29EE3A4EFB.title": "The First Orb",
+ "quest.7A8FAF29EE3A4EFB.quest_desc": [
+  "Lay a diamond on the altar and stand close. It drinks half a heart at a time, and stops before it kills you. Eat, wait, and stay near until the diamond turns into an &6Orb&r.",
+  "",
+  "Right-click with the orb once and it is yours. From then on every right-click near the altar gives it one heart, which is 200 &6EV&r."
+ ],
+ "quest.0F8122B54B34EF75.title": "Tabula Rasa",
+ "quest.0F8122B54B34EF75.quest_desc": [
+  "One deepslate and 1,000 EV. Nearly everything in this guide is built from these tablets.",
+  "",
+  "Tired of your own blood? Hold the orb in your &6off hand&r while you fight, and it takes its share of whatever you kill. When it is full, put it on the altar and it pours everything in, as long as there is room."
+ ],
+ "quest.0185B83DF2E0CC72.title": "A Calm Heart",
+ "quest.0185B83DF2E0CC72.quest_desc": [
+  "Set it in the middle of a floor of three by three and stay close for a moment. Your next offering is then worth more, but it takes nearly all your hearts at once.",
+  "",
+  "Lay paths out to all four sides, three blocks wide, with water, crops and trees beside them, and the bonus grows. &6Wood Brick Paths&r carry it three steps far, stone ones further. A path dug with a shovel is good for one."
+ ],
+ "quest.242C82BF8FA40231.title": "Tabula Vitae",
+ "quest.242C82BF8FA40231.quest_desc": [
+  "A table for powders, reagents and small wonders. Your orb goes into the slot on the right, and the table pays with the blood in your &6Anima&r.",
+  "",
+  "That is your account. Lay your orb &6empty&r on an altar that has blood in it, and the account fills up. If it has just poured its own blood in, lift it off once and put it back."
+ ],
+ "quest.2932184796B91382.title": "Eight Runes",
+ "quest.2932184796B91382.quest_desc": [
+  "The altar grows with what stands around it. Lay eight &6Blank Runes&r in a ring around the block under the altar, one step lower than the altar itself.",
+  "",
+  "Do not worry about the orb in the recipe, you get it back. Later you can swap runes for better ones: &6Speed Runes&r are cheap and a good start."
+ ],
+ "quest.7DD18153862637D4.title": "Discipulus",
+ "quest.7DD18153862637D4.quest_desc": [
+  "With the ring in place the altar takes a block of redstone and 5,000 EV. Right-click with the new orb to make it yours, like the first one. From here on this is the one that belongs into the table.",
+  "",
+  "The altar now also turns a Tabula Rasa into a &6Tabula Robur&r, all on its own if you leave the tablet lying there. Take it out in time if you wanted the plain one."
+ ],
+ "quest.018F87A7400060CF.title": "Draw a Circle",
+ "quest.018F87A7400060CF.quest_desc": [
+  "Make an &6Arcane Scribe Tool&r in the table, with the second orb in it. The first click only makes the tool yours, the next one draws a circle on the floor. On the circle goes redstone, then a Tabula Rasa, and out comes this &6Sigil&r.",
+  "",
+  "Click it in the air to see your account, or on the altar to see how full it is. A &6Water Sigil&r is made the same way, with &6Reagent Water&r from the table."
+ ],
+ "quest.69ABC09DC38CE953.title": "Hellfire Forge",
+ "quest.69ABC09DC38CE953.quest_desc": [
+  "Blood is one half of this magic. The other half is &6Spiritus&r, the anger that monsters are made of.",
+  "",
+  "The forge works with it. You need to catch some first, so keep reading."
+ ],
+ "quest.242648DF4DAAF079.title": "Bottled Anger",
+ "quest.242648DF4DAAF079.quest_desc": [
+  "With the second orb the table makes sixteen &6Throwing Daggers&r from two iron and a string. Hit a zombie or a skeleton with one, then finish it with your own hands within a minute. It drops &6Spiritus Essence&r.",
+  "",
+  "The essence is the fuel of the forge and has a slot of its own. Glass, gold, redstone and lapis go into the four corners. Make &6two&r gems if you can."
+ ],
+ "quest.221A256947E51714.title": "It Wants More",
+ "quest.221A256947E51714.quest_desc": [
+  "An iron sword and a gem, both into corners of the forge. The gem is used up, so keep a second one in your bag.",
+  "",
+  "This blade takes spiritus from the zombies and skeletons it kills, no daggers needed, and your gem collects it. Very small monsters may have none. The more it holds, the harder you hit. Better gems hold four times as much each, so there is always a next one."
+ ],
+ "quest.26FDBCF7A095381A.title": "Veneficus",
+ "quest.26FDBCF7A095381A.quest_desc": [
+  "Sixteen more runes in a wider ring, one step lower, and beyond it four caps of &6Blood Stained Glass&r. Each stands on two solid blocks, any kind. The glass is soul sand, given to the altar and then smelted. The mod's own book, &6Scriptura Vitae&r, draws the shape for you.",
+  "",
+  "Now a block of gold and 25,000 EV, more than fits in at once, so keep giving. Make the orb yours, too: your account can now hold 150,000.",
+  "",
+  "The plan is on the next page.",
+  "{@pagebreak}",
+  "{image:jarworlds:textures/plan/neo_vitae_third_orb.png width:72 height:72}",
+  "[\"\", {\"text\": \"■ \", \"color\": \"#c0392b\"}, \"the altar\"]",
+  "[\"\", {\"text\": \"■ \", \"color\": \"#8f8fa0\"}, \"your eight runes, one step lower\"]",
+  "[\"\", {\"text\": \"■ \", \"color\": \"#55556a\"}, \"sixteen more, one step lower again\"]",
+  "[\"\", {\"text\": \"■ \", \"color\": \"#b07a3a\"}, \"Blood Stained Glass, on two solid blocks from one step below the altar\"]"
+ ],
+ "quest.48E516E3F3126837.title": "Ritual Diviner",
+ "quest.48E516E3F3126837.quest_desc": [
+  "Rituals are patterns of stones, and this stick lays them for you. The four tools in its recipe come from the altar: a ghast tear, a magma cream, an obsidian and a block of lapis.",
+  "",
+  "Right-click in the air to choose a ritual. Sneak and right-click turns it."
+ ],
+ "quest.48123D8D207FE797.title": "Something to Light It",
+ "quest.48123D8D207FE797.quest_desc": [
+  "A &6Lava Crystal&r on the altar and 10,000 EV make an &6Activation Crystal&r. Right-click with it once, so it knows whose blood it spends.",
+  "",
+  "While the altar works, make &6Ritual Stones&r and one &6Master Ritual Stone&r."
+ ],
+ "quest.769E7F7994AB69DE.title": "The First Ritual",
+ "quest.769E7F7994AB69DE.quest_desc": [
+  "Bring 1,000 EV into your account, and some more to keep it going. Choose the &6Ritual of Overgrowth&r, put the master stone down in the middle of your field and click it with the diviner. Twelve stones fall into place. Now click it with the crystal.",
+  "",
+  "Crops, saplings and even crystal buds above it grow much faster, as long as there is blood in your account. A lever on the master stone switches it off."
+ ],
+ "quest.67947FF107CBC313.title": "Behind the Door",
+ "quest.67947FF107CBC313.quest_desc": [
+  "&6Breaching the Edge of Demon Realm&r: thirty-six stones, plenty of room around them, and 80,000 EV in your account. It leaves a pillar. Right-click it when you are ready.",
+  "",
+  "Take armour, food and light. The things in there were not made by you, and they have been waiting. What you find makes the altar grow again."
+ ]
+}

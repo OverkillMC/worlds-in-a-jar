@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#witchery:hawthorn_logs",
+ "result": {
+  "id": "witchery:hawthorn_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

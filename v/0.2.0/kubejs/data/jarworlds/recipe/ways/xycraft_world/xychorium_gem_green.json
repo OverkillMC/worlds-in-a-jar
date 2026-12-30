@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "AAA",
+  "ADA",
+  "AAA"
+ ],
+ "key": {
+  "A": "minecraft:amethyst_shard",
+  "D": "#c:dyes/green"
+ },
+ "result": {
+  "id": "xycraft_world:xychorium_gem_green",
+  "count": 4
+ }
+}

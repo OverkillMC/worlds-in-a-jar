@@ -1,0 +1,14 @@
+{
+ "category": "misc",
+ "result": {
+  "id": "croptopia:tofuburger"
+ },
+ "ingredients": [
+  "minecraft:bread",
+  "#c:lettuce",
+  "#c:frying_pans",
+  "#c:tofu",
+  "#c:onions"
+ ],
+ "type": "minecraft:crafting_shapeless"
+}

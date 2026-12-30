@@ -1,0 +1,88 @@
+{
+ "quest.2A066943D56337A1.title": "Grains of Infinity",
+ "quest.2A066943D56337A1.quest_desc": [
+  "&6Ender IO&r is best at two things: alloys, and cables of every kind that all fit into one single block.",
+  "",
+  "It begins with this black dust. You find it in the sieve, in the fine &6Dust&r that sand becomes under the hammer."
+ ],
+ "quest.5C0791CF81E30D49.title": "Void Chassis",
+ "quest.5C0791CF81E30D49.quest_desc": [
+  "The empty case that nearly all of these machines are built in. Four iron, four grains.",
+  "",
+  "Make a few at once. You are going to want more than one machine."
+ ],
+ "quest.1476DB2AC3B4116A.title": "Alloy Smelter",
+ "quest.1476DB2AC3B4116A.quest_desc": [
+  "Three slots, one new metal. The &6Alloy Smelter&r melts things together that a furnace never would, and it does plain smelting as well.",
+  "",
+  "A button on its screen chooses between alloys, smelting or both."
+ ],
+ "quest.4DD367ACAAC46F6B.title": "Basic Capacitor",
+ "quest.4DD367ACAAC46F6B.quest_desc": [
+  "No machine here runs without a &6Capacitor&r in its slot, so make one for each.",
+  "",
+  "A better one makes the same machine faster and lets it hold more power. You never have to build a second machine to get an upgrade."
+ ],
+ "quest.0B30645F456753B4.title": "Conductive Alloy",
+ "quest.0B30645F456753B4.quest_desc": [
+  "Iron and copper, one of each, and two ingots come out. The easiest alloy of all, and all the cables are made of it."
+ ],
+ "quest.6EAB197F297C8396.title": "Conduit Binder",
+ "quest.6EAB197F297C8396.quest_desc": [
+  "Mix gravel, sand and clay balls, then smelt the result. It is the grey coat around every conduit, and you need six for eight pieces."
+ ],
+ "quest.3528A13B220BB6D8.title": "Energy Conduit",
+ "quest.3528A13B220BB6D8.quest_desc": [
+  "Now the good part. Lay an energy conduit, then click the same place with an item conduit and with a fluid conduit. They share one block and never mix.",
+  "",
+  "Right-click an end with an empty hand to decide what goes in and out there."
+ ],
+ "quest.030A0B2A6C0E3A19.title": "Item Conduit",
+ "quest.030A0B2A6C0E3A19.quest_desc": [
+  "Eight pieces want one &6Pulsating Alloy&r. Each end can pull, push, filter and even have its own colour, so many different things travel through the same line without ever meeting."
+ ],
+ "quest.15EA2E20993F51DF.title": "Yeta Wrench",
+ "quest.15EA2E20993F51DF.quest_desc": [
+  "Right-click one side of a machine with it to change what may go in or out there. Much quicker than opening the screen of every machine in a row."
+ ],
+ "quest.75D5FC4F69BEAF5E.title": "SAG Mill",
+ "quest.75D5FC4F69BEAF5E.quest_desc": [
+  "It grinds ore into dust, about 1.8 for each raw ore. Put a &6Grinding Ball&r of a good alloy into the extra slot and that number grows a lot.",
+  "",
+  "One machine for good yield is hard to beat while your base is still small."
+ ],
+ "quest.5FA49A60B99793DB.title": "Pulsating Alloy",
+ "quest.5FA49A60B99793DB.quest_desc": [
+  "Iron with an ender pearl in it. It hums a little.",
+  "",
+  "Item conduits need it, and everything that has to do with travelling."
+ ],
+ "quest.34AF08E3D1E7A3DC.title": "Travel Anchor",
+ "quest.34AF08E3D1E7A3DC.quest_desc": [
+  "Build two. Stand on one, look at the other and jump: you are there. Sneak to go down to the one below.",
+  "",
+  "Paint them with the &6Painting Machine&r and your guests will never understand how you do it."
+ ],
+ "quest.5B77CE7912780338.title": "Energetic Alloy",
+ "quest.5B77CE7912780338.quest_desc": [
+  "Conductive alloy, gold and redstone. Two of these turn two basic capacitors into a &6Double-Layer Capacitor&r, and every machine that gets one wakes up."
+ ],
+ "quest.14746945DCFC62A8.title": "Double-Layer Capacitor",
+ "quest.14746945DCFC62A8.quest_desc": [
+  "The first real upgrade. The coal dust in the middle comes out of your SAG Mill. Swap it in by hand, the old one drops out and can live on in the next machine.",
+  "",
+  "Put it into the alloy smelter first. Everything else you build here comes out of that one."
+ ],
+ "quest.36099AD6C69181E3.title": "Octadic Capacitor",
+ "quest.36099AD6C69181E3.quest_desc": [
+  "Two &6Vibrant Alloy&r ingots, two double-layer capacitors and a &6Vitrium Ingot&r in the middle. Vibrant alloy is energetic alloy with a pearl and glowstone dust.",
+  "",
+  "Every machine you own wants one, and now you can afford it."
+ ],
+ "quest.171F67C7977D3BFE.title": "Better Than the Best",
+ "quest.171F67C7977D3BFE.quest_desc": [
+  "The Octadic Capacitor has strength three, and there Ender IO stops. Two of them, two &6Vitrium Ingots&r and one &6Vibrant Alloy&r ingot make a capacitor of strength five.",
+  "",
+  "It fits into every machine that takes one. Look at your power first: the machine asks for a lot more of it."
+ ]
+}

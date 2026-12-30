@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:breadfruit_logs",
+ "result": {
+  "id": "productivetrees:breadfruit_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

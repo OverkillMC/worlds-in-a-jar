@@ -1,0 +1,10 @@
+{
+ "type": "ftbic:refining_material",
+ "definition": {
+  "material": "c:zinc",
+  "yields": {
+   "ore_to_raw": 2,
+   "refine_output": 4
+  }
+ }
+}

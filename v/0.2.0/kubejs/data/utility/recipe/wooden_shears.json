@@ -1,0 +1,15 @@
+{
+ "category": "equipment",
+ "group": "utility",
+ "key": {
+  "A": "#jarworlds:planks_for_shears"
+ },
+ "pattern": [
+  " A",
+  "A "
+ ],
+ "result": {
+  "id": "utility:wooden_shears"
+ },
+ "type": "minecraft:crafting_shaped"
+}

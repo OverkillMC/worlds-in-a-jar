@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#thaumaturge:silverwood_logs",
+ "result": {
+  "id": "thaumaturge:plank_silverwood",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

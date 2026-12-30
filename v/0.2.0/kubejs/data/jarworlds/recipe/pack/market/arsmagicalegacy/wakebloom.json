@@ -1,0 +1,15 @@
+{
+ "type": "farmingforblockheads:market",
+ "defaults": "selling.flowers",
+ "category": "farmingforblockheads:flowers",
+ "result": {
+  "item": "arsmagicalegacy:wakebloom",
+  "count": 2
+ },
+ "payment": {
+  "ingredient": [
+   "minecraft:emerald"
+  ],
+  "count": 1
+ }
+}

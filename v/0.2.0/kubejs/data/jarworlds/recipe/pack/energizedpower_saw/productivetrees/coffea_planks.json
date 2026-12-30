@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:coffea_logs",
+ "result": {
+  "id": "productivetrees:coffea_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

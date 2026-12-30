@@ -1,0 +1,68 @@
+{
+ "quest.29F5B171B32A639D.title": "Something Shiny",
+ "quest.29F5B171B32A639D.quest_desc": [
+  "Every monster you kill yourself can drop an &6Apothic Gem&r, about one in twenty-five. Hold the mouse over it to see what it does in a sword, in a helmet or in a pickaxe.",
+  "",
+  "A dark room and a good sword will find you a few."
+ ],
+ "quest.1E4F00E24F56014F.title": "Crush It",
+ "quest.1E4F00E24F56014F.quest_desc": [
+  "Some gems are just not for you. Throw one on the ground and let an &6anvil&r fall on it. What is left is &6Gem Dust&r, and nearly everything on this page needs some.",
+  "",
+  "Later the Salvaging Table does it without the noise."
+ ],
+ "quest.5DEDCAA7C01ABC1E.title": "A Gem From Your Jars",
+ "quest.5DEDCAA7C01ABC1E.quest_desc": [
+  "You do not have to hope for this one. Four gem dust around a block of vitrium make a &6Vitrium Gem&r, whenever you like.",
+  "",
+  "If your sword already has Looting, it adds a level, and in a tool you dig faster under water. And because you can make two of them, you can also cut them into better ones."
+ ],
+ "quest.060BDB0303753EB3.title": "A Place for a Gem",
+ "quest.060BDB0303753EB3.quest_desc": [
+  "Go to a smithing table and leave the first slot empty. The sword goes in the middle and this &6Sigil&r on the right, and the sword has a socket. A second one works too, but not a third.",
+  "",
+  "Then do the same with the gem instead of the sigil."
+ ],
+ "quest.003D5F1110083EF5.title": "A Potion That Stays",
+ "quest.003D5F1110083EF5.quest_desc": [
+  "Three equal potions between six blaze powder make a &6Potion Charm&r. It has to be a potion with one effect that lasts, such as night vision or fire resistance. Right-click it to switch it on and off.",
+  "",
+  "It wears out in the end, so switch it off when you are at home."
+ ],
+ "quest.0A256BA6DBA808F1.title": "Changed Your Mind?",
+ "quest.0A256BA6DBA808F1.quest_desc": [
+  "A &6Sigil of Withdrawal&r takes all gems out of an item in the smithing table, and you get them back. So a good gem can move to your next sword.",
+  "",
+  "You make four at a time."
+ ],
+ "quest.4AF9DE9D0E42A3ED.title": "Gem Cutting Table",
+ "quest.4AF9DE9D0E42A3ED.quest_desc": [
+  "Two gems of the same kind and the same purity become one better gem here. &6Cracked&r is the lowest, &6Perfect&r is the highest, and that is five steps.",
+  "",
+  "It also takes dust and some of what the Salvaging Table gives you. So keep your doubles."
+ ],
+ "quest.18C2518302EDF716.title": "Gem Case",
+ "quest.18C2518302EDF716.quest_desc": [
+  "By now you have a drawer full of gems. This case keeps them all, sorted by kind and purity.",
+  "",
+  "One look, and you see where you have two to cut together."
+ ],
+ "quest.78EF010AD86AB905.title": "The Same Sword, Only Better",
+ "quest.78EF010AD86AB905.quest_desc": [
+  "A lucky &6iron&r sword does not have to stay iron. This template and four gold ingots make it golden, the next one and four diamonds make it diamond. Its name, its powers and its gems stay on it.",
+  "",
+  "Gold is weak, so do both steps right after each other."
+ ],
+ "quest.6D41F64E378ED760.title": "The Big Reforging Table",
+ "quest.6D41F64E378ED760.quest_desc": [
+  "Your simple table stops at &6rare&r. This one goes on to epic and mythic, for a lot of levels and some Sigils of Rebirth.",
+  "",
+  "It takes &6Arcane Sands&r. Those are left when you salvage epic gear, and the Gateway of the Ascent is a good place to win some."
+ ],
+ "quest.75039F2D1190986C.title": "Make It Perfect",
+ "quest.75039F2D1190986C.quest_desc": [
+  "On this table you pick &6one&r power on your gear and make it stronger, or swap it for another. No more rolling everything and hoping.",
+  "",
+  "It wants a &6Nether Star&r and two &6Godforged Pearls&r, which is what mythic gear leaves behind when you salvage it. A third pearl makes the sigils it runs on."
+ ]
+}

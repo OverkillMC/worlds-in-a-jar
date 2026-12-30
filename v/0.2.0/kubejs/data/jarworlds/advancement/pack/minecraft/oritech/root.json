@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "has": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "overkill_materials:raw_nickel"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "rewards": {
+  "function": "jarworlds:pack/minecraft/oritech/root"
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "category": "misc",
+ "result": {
+  "id": "croptopia:refried_beans",
+  "count": 2
+ },
+ "ingredients": [
+  "#c:blackbeans",
+  "#c:blackbeans",
+  "#c:chile_peppers",
+  "#c:cheeses",
+  "#c:frying_pans"
+ ],
+ "type": "minecraft:crafting_shapeless"
+}

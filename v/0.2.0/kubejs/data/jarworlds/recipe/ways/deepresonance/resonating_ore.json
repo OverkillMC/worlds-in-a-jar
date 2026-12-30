@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "DDD",
+  "DAD",
+  "DDD"
+ ],
+ "key": {
+  "D": "exdeorum:crushed_deepslate",
+  "A": "minecraft:amethyst_shard"
+ },
+ "result": {
+  "id": "deepresonance:resonating_ore_deepslate",
+  "count": 1
+ }
+}

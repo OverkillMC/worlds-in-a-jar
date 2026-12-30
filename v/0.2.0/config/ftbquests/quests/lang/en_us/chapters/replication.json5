@@ -1,0 +1,30 @@
+{
+ "quest.15688FEC254FD579.title": "It Looks Back",
+ "quest.15688FEC254FD579.quest_desc": [
+  "What if you could take things apart into what they are made of, and build something else from it? &6Replication&r does exactly that.",
+  "",
+  "It starts with &6Raw Replica&r. It hides in sieved crushed deepslate, about one block in twenty with an iron mesh. The &6Stratite Jar&r gives you deepslate and a hammer crushes it. Smelt what you find."
+ ],
+ "quest.7643E231056A5835.title": "Taken Apart",
+ "quest.7643E231056A5835.quest_desc": [
+  "The &6Disintegrator&r turns three items into matter every two seconds, for 1,500 FE each. Cobblestone becomes &6Earth&r, iron becomes &6Metallic&r. Hold &bShift&r over a thing to see what is in it. Ores and many other things stay whole.",
+  "",
+  "The &6Matter Network Pipe&r carries matter and power. Let your energy pipe touch it anywhere. It joins the Disintegrator at the back or below, and a &6Matter Tank&r only on top or below. Each tank holds one kind."
+ ],
+ "quest.47189B52DB569F57.title": "Remember This One",
+ "quest.47189B52DB569F57.quest_desc": [
+  "Before you can copy a thing, the machine must know it. Set the &6Chip Storage&r right on top of the &6Identification Chamber&r, with a &6Memory Chip&r in it, and join both to the pipe.",
+  "",
+  "Lay one item into the chamber. It is scanned twice, and then it is gone, but the chip knows it for good. One chip remembers sixteen things."
+ ],
+ "quest.305002E2278D8885.title": "Something From Something Else",
+ "quest.305002E2278D8885.quest_desc": [
+  "The &6Replicator&r builds it. The &6Replication Terminal&r is where you order: click a picture, type how many and press &6Replicate&r. The terminal joins the pipe only at its back.",
+  "",
+  "An item takes ten seconds and 16,000 FE, and it lands in the terminal. More replicators on the same pipe share the work. That is how a chest full of things nobody wants turns into something you do want."
+ ],
+ "quest.65BD8BAC475D5E6C.title": "Behind Purple Glass",
+ "quest.65BD8BAC475D5E6C.quest_desc": [
+  "One replica ingot in eight purple stained glass panes. Right-click a replicator with it, and it works in eight seconds instead of ten. It also looks a lot more like science."
+ ]
+}

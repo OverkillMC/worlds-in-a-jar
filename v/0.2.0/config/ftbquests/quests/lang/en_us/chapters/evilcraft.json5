@@ -1,0 +1,74 @@
+{
+ "quest.49B47BBB6823C3EE.title": "Dark Gem",
+ "quest.49B47BBB6823C3EE.quest_desc": [
+  "A gem that seems to look back at you. Sieve crushed deepslate: about one block in twenty has one with an iron mesh, one in fifteen with a diamond mesh.",
+  "",
+  "&6EvilCraft&r does small, wicked things very well: chests that mend your tools, books that steal enchantments, and a broom. All of it runs on blood, and this time it does not have to be yours."
+ ],
+ "quest.5B8DCE53FBA6CD81.title": "Not Mine, Theirs",
+ "quest.5B8DCE53FBA6CD81.quest_desc": [
+  "Keep the &6Blood Extractor&r in your bag and go hunting. Everything you kill fills it a little, and the bigger the beast, the more there is.",
+  "",
+  "It holds five buckets. Two extractors in the crafting grid become one that holds ten."
+ ],
+ "quest.6830DF61C7AB7CE5.title": "Dark Tank",
+ "quest.6830DF61C7AB7CE5.quest_desc": [
+  "Sixteen buckets of anything, and it keeps them when you pick it up. Put two together in the crafting grid and you get one of thirty-two, and so on for a very long time.",
+  "",
+  "Right-click a placed one, and it fills whatever stands below it."
+ ],
+ "quest.066452B8CEF6E2C0.title": "A Very Bad Pool",
+ "quest.066452B8CEF6E2C0.quest_desc": [
+  "Dig a plus sign into the floor, one deep: a middle and four arms. Right-click each of the five holes with a full extractor, one bucket for each. Now throw a &6Dark Gem&r onto the middle.",
+  "",
+  "The pool is gone and the gem has changed. You only have to do it like this once or twice. If the blood dries up before you are ready, break it by hand and it is wet again."
+ ],
+ "quest.1F4162DC7198984B.title": "Dried Blood",
+ "quest.1F4162DC7198984B.quest_desc": [
+  "Pour out a bucket of blood and leave it alone, with no water within four blocks. After a while it goes hard.",
+  "",
+  "Break it with &6Flint and Steel&r in your hand, and it falls into five to nine shards. With a bare hand or an ordinary pickaxe it only gets wet again."
+ ],
+ "quest.7B456D88B1A6D683.title": "Blood Infuser",
+ "quest.7B456D88B1A6D683.quest_desc": [
+  "Eight shards around a dark power gem make a &6Blood Infusion Core&r, and cobblestone around that makes this machine. Put your extractor into its slot, and it drinks.",
+  "",
+  "From now on a dark power gem costs a quarter of a bucket. It also fills everything that runs on blood. No power needed."
+ ],
+ "quest.5B5B2CCAB0DF1906.title": "A Chest That Mends",
+ "quest.5B5B2CCAB0DF1906.quest_desc": [
+  "Put blood in, lay your worn tools beside it, and go and do something else. When you come back they are as good as new.",
+  "",
+  "Now and then it leaves a small curse on one of them. Nothing is free. But look at the next quest."
+ ],
+ "quest.2221540724813413.title": "And One That Cleans",
+ "quest.2221540724813413.quest_desc": [
+  "It holds three buckets. Right-click it with your extractor until it is full, then with the cursed tool. The curse comes off, for one bucket per level, and an empty hand takes the tool back.",
+  "",
+  "It can do something better. Fill it to the top again and put in an enchanted thing and a &6Blook&r, a book the infuser makes once it has its first promise. One enchantment moves into the book, and the thing stays whole."
+ ],
+ "quest.6610F706211613DB.title": "Dead Wood",
+ "quest.6610F706211613DB.quest_desc": [
+  "Kill a sapling with shears in the crafting grid, then wake it up again in the infuser. Plant the &6Undead Sapling&r on dirt and it grows into a tree the colour of old wine.",
+  "",
+  "Its planks and a dark gem make &6Dark Sticks&r. You need them for the best thing in this guide."
+ ],
+ "quest.2DAC7447045798B5.title": "Fly Like a Witch",
+ "quest.2DAC7447045798B5.quest_desc": [
+  "[\"\", \"A rod, a brush and a cap, put together in the crafting grid. They want seven \", {\"text\": \"Crushed Dark Gems\", \"color\": \"gold\"}, \". \", {\"text\": \"Jump on\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"79F2F2D7F59DCAF8\", \"page\": 0}}}, \" a gem in the \", {\"text\": \"Squeezer\", \"color\": \"gold\"}, \" to get one, and lift the squeezer with redstone before the next. Fill the broom with blood in the infuser, right-click, and up you go. Sneak to get off.\"]",
+  "",
+  "Every part can be made of many things, and each flies differently: feathers, bamboo, slime, a skull."
+ ],
+ "quest.37C9740C34028D68.title": "It Comes by Itself",
+ "quest.37C9740C34028D68.quest_desc": [
+  "A &6Spiked Plate&r on top of a &6Sanguinary Pedestal&r, somewhere monsters walk. The plate kills them, the pedestal keeps the blood, and they drop everything as if you had done it yourself.",
+  "",
+  "Any fluid pipe carries the blood away, for example straight into the infuser."
+ ],
+ "quest.03AF891D52AB6373.title": "Promise Me",
+ "quest.03AF891D52AB6373.quest_desc": [
+  "The infuser learns better recipes when you put a &6Promise of Tenacity&r into it.",
+  "",
+  "[\"\", \"Three dark power gems make a bowl. Two \", {\"text\": \"Crushed Dark Gems\", \"color\": \"gold\"}, \" go into it; the \", {\"text\": \"Squeezer\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"79F2F2D7F59DCAF8\", \"page\": 0}}}, \" makes them one by one, so lift it with redstone in between. Now infuse the bowl for five buckets of blood and a block of iron for ten; that is three full extractors. Bowl, iron and a spider eye make the promise, and you get the empty bowl back.\"]"
+ ]
+}

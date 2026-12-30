@@ -1,0 +1,16 @@
+{
+ "values": [
+  {
+   "id": "pantryforblockheads:cheese",
+   "required": false
+  },
+  {
+   "id": "refurbished_furniture:cheese",
+   "required": false
+  },
+  {
+   "id": "xycraft_machines:cheese",
+   "required": false
+  }
+ ]
+}

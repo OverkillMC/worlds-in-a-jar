@@ -1,0 +1,10 @@
+{
+ "exdeorum/recipe/compressed_hammer/crushed_deepslate.json": {
+  "was": "4fcb9608b4c09536",
+  "/ingredient": "#jarworlds:hammered_to_crushed_deepslate"
+ },
+ "exdeorum/recipe/compressed_hammer/gravel.json": {
+  "was": "5f15ffe3871f02c6",
+  "/ingredient": "#jarworlds:hammered_to_gravel"
+ }
+}

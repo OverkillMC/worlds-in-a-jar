@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:thunder_bolt_logs",
+ "result": {
+  "id": "productivetrees:thunder_bolt_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

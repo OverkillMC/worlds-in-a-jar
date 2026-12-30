@@ -1,0 +1,349 @@
+{
+ "id": "64D54E3907722D8D",
+ "group": "11E37E3A12345A8C",
+ "order_index": 17,
+ "icon": {
+  "id": "extendedae:ex_pattern_provider",
+  "count": 1
+ },
+ "filename": "ae2_addons",
+ "default_quest_shape": "",
+ "default_hide_dependency_lines": false,
+ "quests": [
+  {
+   "id": "5DB3D667D58D2136",
+   "x": 0.0,
+   "y": 0.0,
+   "shape": "gear",
+   "size": 2.0,
+   "tasks": [
+    {
+     "id": "3F790091E98DCBCB",
+     "type": "item",
+     "item": {
+      "id": "merequester:requester",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "30F8D21FD08682EB",
+     "type": "item",
+     "item": {
+      "id": "ae2:blank_pattern",
+      "count": 1
+     },
+     "count": 4
+    },
+    {
+     "id": "22E354F65F71855A",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "3CEBE207388BC915",
+   "x": 2.25,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "5DB3D667D58D2136"
+   ],
+   "tags": [
+    "after_5db3d667d58d2136"
+   ],
+   "tasks": [
+    {
+     "id": "0C88CD83ADFCED88",
+     "type": "item",
+     "item": {
+      "id": "extendedae:entro_crystal",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "76D671E8687927C5",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "3125B90E50FE4B52",
+   "x": 4.5,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "3CEBE207388BC915"
+   ],
+   "tasks": [
+    {
+     "id": "1092ADD23A840495",
+     "type": "item",
+     "item": {
+      "id": "extendedae:crystal_assembler",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "3D2FAF80BCE745BD",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "4ECD80E7EFF4A75E",
+   "x": 6.75,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "3125B90E50FE4B52"
+   ],
+   "tasks": [
+    {
+     "id": "47E6A49209A4E369",
+     "type": "item",
+     "item": {
+      "id": "extendedae:ex_pattern_provider",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "63882B9A3B2C8B28",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "47E8F69FD0FE7422",
+   "x": 9.0,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.75,
+   "dependencies": [
+    "4ECD80E7EFF4A75E"
+   ],
+   "tasks": [
+    {
+     "id": "1544103580B3B2B0",
+     "type": "item",
+     "item": {
+      "id": "extendedae:assembler_matrix_pattern",
+      "count": 1
+     }
+    },
+    {
+     "id": "68C7BB65A7E18D5C",
+     "type": "item",
+     "item": {
+      "id": "extendedae:assembler_matrix_crafter",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "5720EF240B398673",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "5B91D824F999334F",
+   "x": 11.25,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.75,
+   "dependencies": [
+    "47E8F69FD0FE7422",
+    "2811D3681B1656C1"
+   ],
+   "tags": [
+    "after_47e8f69fd0fe7422"
+   ],
+   "tasks": [
+    {
+     "id": "41B7587160B092A5",
+     "type": "item",
+     "item": {
+      "id": "advanced_ae:quantum_core",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "092E8AFC3AF6DF6F",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "0159AA041788E343",
+   "x": 2.25,
+   "y": -1.75,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "5DB3D667D58D2136"
+   ],
+   "tags": [
+    "after_5db3d667d58d2136"
+   ],
+   "tasks": [
+    {
+     "id": "375990816E8C2A1E",
+     "type": "item",
+     "item": {
+      "id": "ae2:wireless_crafting_terminal",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "36B69C08C9FE2D30",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "0C3AC9818470249A",
+   "x": 4.5,
+   "y": -1.75,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "0159AA041788E343"
+   ],
+   "tags": [
+    "after_0159aa041788e343"
+   ],
+   "tasks": [
+    {
+     "id": "78EE3DA6A33C2BD3",
+     "type": "item",
+     "item": {
+      "id": "ae2wtlib:magnet_card",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "1E5751046B61676A",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "2405F82821FB3CEA",
+   "x": 6.75,
+   "y": -1.75,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "0C3AC9818470249A"
+   ],
+   "tags": [
+    "after_0c3ac9818470249a"
+   ],
+   "tasks": [
+    {
+     "id": "72364FBA90538941",
+     "type": "item",
+     "item": {
+      "id": "aeinfinitybooster:infinity_card",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "4E60726BC0238468",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "24D9C65F5A01A0E6",
+   "x": 4.5,
+   "y": 1.75,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "5DB3D667D58D2136"
+   ],
+   "tags": [
+    "after_5db3d667d58d2136"
+   ],
+   "tasks": [
+    {
+     "id": "60F5E4AA829C0E30",
+     "type": "item",
+     "item": {
+      "id": "appflux:fe_1k_cell",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7641B8E508C4B86E",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "6B3A6B51C8339D01",
+   "x": 6.75,
+   "y": 1.75,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "24D9C65F5A01A0E6",
+    "2811D3681B1656C1"
+   ],
+   "tags": [
+    "after_24d9c65f5a01a0e6"
+   ],
+   "tasks": [
+    {
+     "id": "1B6C0D08F4613EA9",
+     "type": "item",
+     "item": {
+      "id": "megacells:bulk_item_cell",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "46C26F025B4614A8",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  }
+ ],
+ "quest_links": []
+}

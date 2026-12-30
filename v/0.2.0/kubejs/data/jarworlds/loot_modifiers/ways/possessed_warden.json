@@ -1,0 +1,10 @@
+{
+ "type": "neoforge:add_table",
+ "conditions": [
+  {
+   "condition": "neoforge:loot_table_id",
+   "loot_table_id": "occultism:entities/possessed_warden"
+  }
+ ],
+ "table": "jarworlds:ways/possessed_warden"
+}

@@ -1,0 +1,36 @@
+{
+ "values": [
+  {
+   "id": "pantryforblockheads:bell_pepper",
+   "required": false
+  },
+  {
+   "id": "pantryforblockheads:lemon",
+   "required": false
+  },
+  {
+   "id": "pantryforblockheads:peach",
+   "required": false
+  },
+  {
+   "id": "productivefarming:blackberry",
+   "required": false
+  },
+  {
+   "id": "productivefarming:blueberry",
+   "required": false
+  },
+  {
+   "id": "productivefarming:cranberry",
+   "required": false
+  },
+  {
+   "id": "productivefarming:raspberry",
+   "required": false
+  },
+  {
+   "id": "rootsclassic:elderberry",
+   "required": false
+  }
+ ]
+}

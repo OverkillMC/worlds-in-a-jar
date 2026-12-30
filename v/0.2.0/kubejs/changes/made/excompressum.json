@@ -1,0 +1,74 @@
+{
+ "excompressum/recipe/auto_sieve.json": {
+  "was": "b247fa0fe8369e9c",
+  "/key/B": "minecraft:iron_ingot"
+ },
+ "excompressum/recipe/coal.json": {
+  "was": "ad3cdd38b440607d",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "excompressum/recipe/compressed_crushed_end_stone.json": {
+  "was": "a345236c986b3853",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "excompressum/recipe/compressed_crushed_netherrack.json": {
+  "was": "3310e0c975b3f5ae",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "excompressum/recipe/compressed_dust.json": {
+  "was": "5741ca335b85312e",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "excompressum/recipe/cow_bait.json": {
+  "was": "1cf103ef81648c3d",
+  "/ingredients/2": "minecraft:wheat_seeds"
+ },
+ "excompressum/recipe/heavy_sieve/cobblestone.json": {
+  "was": "2beef6c7dbf9c358",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "excompressum/recipe/heavy_sieve/end_stone.json": {
+  "was": "fa782d253044c7c4",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "excompressum/recipe/heavy_sieve/netherrack.json": {
+  "was": "d7d480726a17028c",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "excompressum/recipe/uncompressed_coal.json": {
+  "was": "2f87c9e31f4241b1",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ }
+}

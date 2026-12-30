@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#witchery:alder_logs",
+ "result": {
+  "id": "witchery:alder_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

@@ -1,0 +1,80 @@
+{
+ "quest.2342138129C05FEB.title": "A Blue Tree",
+ "quest.2342138129C05FEB.quest_desc": [
+  "With &6Integrated Dynamics&r your base can make decisions: a lamp that comes on when a chest is full, a farm that stops when you have enough.",
+  "",
+  "[\"\", \"It all grows on the \", {\"text\": \"Menril Tree\", \"color\": \"gold\"}, \". The \", {\"text\": \"Market\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"7542BB63AEE6F91D\", \"page\": 0}}}, \" sells the sapling for two emeralds. Keep the glowing berries from its leaves, you will need them.\"]"
+ ],
+ "quest.79F2F2D7F59DCAF8.title": "Jump on It",
+ "quest.79F2F2D7F59DCAF8.quest_desc": [
+  "Put a menril log into the &6Squeezer&r and jump on it until it is flat. The resin runs out at two of its sides.",
+  "",
+  "A redstone pulse lifts it up again. And yes, a cow that falls on it works too."
+ ],
+ "quest.1657DDF9D0EB5BCF.title": "Let It Dry",
+ "quest.1657DDF9D0EB5BCF.quest_desc": [
+  "Place a &6Drying Basin&r right beside the squeezer, where the resin comes out. A few seconds later there is a block of crystallised menril in it.",
+  "",
+  "One log makes one block, and one block is nine chunks. Everything in this mod is made of them."
+ ],
+ "quest.4750A6AC407638C4.title": "Cable",
+ "quest.4750A6AC407638C4.quest_desc": [
+  "All that hangs on one cable is one network. The parts sit on the cable like stickers and look at the block in front of them.",
+  "",
+  "It needs no controller and no power to think."
+ ],
+ "quest.7F527D9FE20ABFC3.title": "Pull Here, Push There",
+ "quest.7F527D9FE20ABFC3.quest_desc": [
+  "Put an &6Item Importer&r on the chest you want to empty and an &6Item Interface&r on the one you want to fill, with a cable between them. Then open the importer and lay an &6empty&r card beside &6Import All Items&r.",
+  "",
+  "An exporter does it the other way round. They have brothers for fluids and for power."
+ ],
+ "quest.65B0719A14A16014.title": "Variable Card",
+ "quest.65B0719A14A16014.quest_desc": [
+  "This card holds a question, not an answer: how many items are in that chest &6right now&r? Whoever reads the card gets the newest number.",
+  "",
+  "You get 24 at a time, so do not be shy with them."
+ ],
+ "quest.10740C0B18FB4C73.title": "What Is in the Chest?",
+ "quest.10740C0B18FB4C73.quest_desc": [
+  "Put the &6Inventory Reader&r on a cable so that it faces a chest, and open it. It lists everything it knows: is it empty, is it full, how much is inside.",
+  "",
+  "Lay an empty card beside &6Inventory Count&r, and the card now carries that question."
+ ],
+ "quest.16DFBB4B0D303C5A.title": "Write It on the Wall",
+ "quest.16DFBB4B0D303C5A.quest_desc": [
+  "Give a &6Display Panel&r on the same network your card, and the number stands on the wall for everybody to see.",
+  "",
+  "There are readers for tanks, machines, redstone and the weather too. A panel shows them all."
+ ],
+ "quest.1B7A2974AB5DB57A.title": "Logic Programmer",
+ "quest.1B7A2974AB5DB57A.quest_desc": [
+  "Here two questions become a new one. Search for &6greater than&r, put your card into the first slot, type 1000 into the second and press Enter. An empty card goes into the last.",
+  "",
+  "That card now says yes or no: are there more than a thousand items in the chest?"
+ ],
+ "quest.2B007F6328713D8C.title": "Variable Store",
+ "quest.2B007F6328713D8C.quest_desc": [
+  "The new card only knows that it needs the old one, so the old one has to be around. Put the card from your chest into this box, on the same network.",
+  "",
+  "If something shows an error, a missing card is nearly always the reason."
+ ],
+ "quest.197DAE30E7ADB4A0.title": "The First Decision",
+ "quest.197DAE30E7ADB4A0.quest_desc": [
+  "Give the &6Redstone Writer&r the card with yes or no. As long as the answer is yes, redstone comes out.",
+  "",
+  "Now a lamp tells you when there are more than a thousand, or your farm stops by itself. From here on you can build whatever you can put into a sentence."
+ ],
+ "quest.475E16BA42F4AB57.title": "Storage Terminal, the Clever Way",
+ "quest.475E16BA42F4AB57.quest_desc": [
+  "Put &6Item Interfaces&r on all your chests, connect them with cable, and this screen shows everything as if it were one big chest. You can search in it and craft from it.",
+  "",
+  "No disks and no power, only your own chests."
+ ],
+ "quest.203CF0E1BFEE8A01.title": "No More Jumping",
+ "quest.203CF0E1BFEE8A01.quest_desc": [
+  "It squeezes by itself with a bit of power. Put your menril logs in and never jump again.",
+  "",
+  "Do you have whole &6ore blocks&r? Squeeze those here too: one block of iron ore gives three to five raw iron."
+ ]
+}

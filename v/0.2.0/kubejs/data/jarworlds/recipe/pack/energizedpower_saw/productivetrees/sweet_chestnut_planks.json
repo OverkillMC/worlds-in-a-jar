@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:sweet_chestnut_logs",
+ "result": {
+  "id": "productivetrees:sweet_chestnut_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

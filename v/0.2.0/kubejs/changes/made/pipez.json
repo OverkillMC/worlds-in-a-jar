@@ -1,0 +1,10 @@
+{
+ "pipez/recipe/copy_upgrade_infinity.json": {
+  "was": "c5b09ba4d7745752",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ }
+}

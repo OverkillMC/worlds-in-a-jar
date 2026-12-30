@@ -1,0 +1,16 @@
+{
+ "category": "misc",
+ "result": {
+  "id": "croptopia:quesadilla",
+  "count": 2
+ },
+ "ingredients": [
+  "#c:tortillas",
+  "#c:tortillas",
+  "#c:cheeses",
+  "#c:avocados",
+  "#croptopia:chicken_replacements",
+  "#c:frying_pans"
+ ],
+ "type": "minecraft:crafting_shapeless"
+}

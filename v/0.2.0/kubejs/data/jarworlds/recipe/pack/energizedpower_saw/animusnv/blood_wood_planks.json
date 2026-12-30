@@ -1,0 +1,12 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": [
+  "animusnv:blood_wood",
+  "animusnv:blood_wood_stripped"
+ ],
+ "result": {
+  "id": "animusnv:blood_wood_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

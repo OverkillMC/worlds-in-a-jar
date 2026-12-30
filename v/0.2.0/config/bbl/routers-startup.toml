@@ -1,0 +1,13 @@
+# Only what this pack sets; the game adds the rest. The fifth level moved 25 million items and 250 million FE at once.
+["RF Upgrades"]
+	"RF Per Operation 5" = 10000000
+
+["Item Upgrades"]
+	"Items Per Operation 1" = 4
+	"Items Per Operation 2" = 16
+	"Items Per Operation 3" = 64
+	"Items Per Operation 4" = 256
+	"Items Per Operation 5" = 1024
+
+["Fluid Upgrades"]
+	"Fluid Per Operation 5" = 1000000

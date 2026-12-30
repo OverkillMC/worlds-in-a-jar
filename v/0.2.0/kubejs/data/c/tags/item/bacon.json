@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "croptopia:bacon",
+   "required": false
+  },
+  {
+   "id": "pantryforblockheads:bacon",
+   "required": false
+  }
+ ]
+}

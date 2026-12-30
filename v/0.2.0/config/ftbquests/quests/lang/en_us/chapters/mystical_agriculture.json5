@@ -1,0 +1,138 @@
+{
+ "quest.5BB385A3BC3B9A63.title": "Inferium Essence",
+ "quest.5BB385A3BC3B9A63.quest_desc": [
+  "&6Mystical Agriculture&r is best at one thing: anything you own a little of can become a crop. Iron, diamonds, even zombies.",
+  "",
+  "It starts with this green dust. One mob in five drops it, and it hides in sieved dirt. Eight will do."
+ ],
+ "quest.5FCCC4B2FCF3997B.title": "Inferium Seeds",
+ "quest.5FCCC4B2FCF3997B.quest_desc": [
+  "Eight essence around one wheat seed. From now on the dust grows by itself.",
+  "",
+  "Right-click farmland with essence before you plant. On that ground a crop can drop a second seed, and inferium gives more the better the ground is."
+ ],
+ "quest.5A5E368E020604AE.title": "Prosperity Shards",
+ "quest.5A5E368E020604AE.quest_desc": [
+  "The second thing this mod is made of. These pale shards come out of sieved gravel, with a flint mesh or better.",
+  "",
+  "Keep the sieve running for a while. Every seed you ever make here wants four of them."
+ ],
+ "quest.3486291E739B9844.title": "Inferium Crystal",
+ "quest.3486291E739B9844.quest_desc": [
+  "Put it in the middle with four inferium around it, and you get one essence of the next colour. The crystal stays in the grid and works again and again.",
+  "",
+  "Every colour needs a crystal of its own here. The plain &6Infusion Crystal&r from the mod's own book does not fit, so do not waste a diamond on it."
+ ],
+ "quest.3A007EE2A82FF288.title": "Prudentium Essence",
+ "quest.3A007EE2A82FF288.quest_desc": [
+  "Four inferium for one of these. Every colour after it costs four of the one before, so plant more inferium than you think you need."
+ ],
+ "quest.6B84D467D0C15CFD.title": "Prudentium Crystal",
+ "quest.6B84D467D0C15CFD.quest_desc": [
+  "The next crystal grows out of the last one, with four prudentium, two shards and two &6Vitrium Ingots&r.",
+  "",
+  "It is the key to the orange essence, and that is where the metals begin."
+ ],
+ "quest.03564DCFF6F31457.title": "Infusion Pedestals",
+ "quest.03564DCFF6F31457.quest_desc": [
+  "Eight of them, in a ring around the altar. That is 16 gold and 8 red wool.",
+  "",
+  "No red dye? Sieved &6World Soil&r has &6Beetroot Seeds&r, with any mesh from string to gold, and one beetroot is one dye."
+ ],
+ "quest.2B0D7798DA9A0C0A.title": "Infusion Altar",
+ "quest.2B0D7798DA9A0C0A.quest_desc": [
+  "Set the altar down first. It shows you where the pedestals go.",
+  "",
+  "Seed in the middle, the rest in the ring, then a button or a lever beside the altar to start it. Hoppers and pipes work as well."
+ ],
+ "quest.067FABB7112A17A7.title": "Coal Seeds",
+ "quest.067FABB7112A17A7.quest_desc": [
+  "Four coal, four prudentium and a &6Prosperity Seed Base&r. This is how all of them work: four of the thing, four essence of the right colour.",
+  "",
+  "Too much for a start? Dirt, stone and wood want only inferium."
+ ],
+ "quest.4B5BA2E05A631A6F.title": "Tertium Essence",
+ "quest.4B5BA2E05A631A6F.quest_desc": [
+  "Orange, and the colour of iron, copper, redstone and glowstone. Sixteen inferium went into each one."
+ ],
+ "quest.5588694E6F6D45D1.title": "Iron Seeds",
+ "quest.5588694E6F6D45D1.quest_desc": [
+  "Iron out of the ground, in a world without iron in the ground.",
+  "",
+  "[\"\", \"Eight iron essence in a ring make six ingots. Press \", {\"keybind\": \"key.jei.showUses\", \"color\": \"aqua\"}, \" on any essence to see everything it can turn into, it is often more than one thing.\"]"
+ ],
+ "quest.053BAE80153116DB.title": "Imperium Essence",
+ "quest.053BAE80153116DB.quest_desc": [
+  "Blue, for gold and lapis. A &6Tertium Crystal&r makes it, and that one grows out of your prudentium crystal. Make a second one of those first, or you have no way back to orange.",
+  "",
+  "By hand this is a lot of clicking, so let an autocrafter fold the essence while you do something nice."
+ ],
+ "quest.16E3BEF4CD462079.title": "Imperium Crystal",
+ "quest.16E3BEF4CD462079.quest_desc": [
+  "Two &6Stratite Ingots&r go into this one. It opens red, and with it diamonds and emeralds."
+ ],
+ "quest.2F5ADE0BE6210F4D.title": "Supremium Essence",
+ "quest.2F5ADE0BE6210F4D.quest_desc": [
+  "Red, and worth 256 inferium apiece. Four of them are a seed for diamonds or emeralds.",
+  "",
+  "Still planting by hand? One field of inferium on good ground feeds all of this."
+ ],
+ "quest.1DAC47F1EA1BA113.title": "Diamond Seeds",
+ "quest.1DAC47F1EA1BA113.quest_desc": [
+  "You are now a diamond farmer. Say it out loud once, it feels good.",
+  "",
+  "Give this one supremium ground and a few growth accelerators, it is worth the bother."
+ ],
+ "quest.166D1D8F219E80B5.title": "Growth Accelerator",
+ "quest.166D1D8F219E80B5.quest_desc": [
+  "Put it under the farmland and it hurries the plant above. Stack several in one column, they all count.",
+  "",
+  "Better colours reach further, so they can sit deeper down."
+ ],
+ "quest.39A065CD19CED6DB.title": "Better Watering Can",
+ "quest.39A065CD19CED6DB.quest_desc": [
+  "It waters more ground, and it works alone. Fill it at any water first. Then sneak and right-click the air to switch it on, keep it in your hand and look at your field.",
+  "",
+  "Each new colour makes it wider and faster."
+ ],
+ "quest.226F7FC801E21FFA.title": "Master Infusion Crystal",
+ "quest.226F7FC801E21FFA.quest_desc": [
+  "One crystal for all colours. It never wears out and folds four blocks of essence into one block of the next.",
+  "",
+  "It grows out of a &6Supremium Crystal&r, and it wants four &6Insanium&r, the one essence above red."
+ ],
+ "quest.7F81A713F1C40325.title": "Soulium Dust",
+ "quest.7F81A713F1C40325.quest_desc": [
+  "Now for the crops that used to walk around. This dust comes from sieved soul sand.",
+  "",
+  "A barrel of water that stands on mycelium turns into &6Witch Water&r. Right-click it with sand and you have soul sand."
+ ],
+ "quest.6933839EA0A5E69C.title": "Soulium Dagger",
+ "quest.6933839EA0A5E69C.quest_desc": [
+  "What you kill with it leaves its soul in a &6Soul Jar&r in your bag. One jar holds one kind.",
+  "",
+  "Use the dagger only for the last hit. As a sword it is nothing special."
+ ],
+ "quest.0D94CCA1B131C91E.title": "Soul Jar",
+ "quest.0D94CCA1B131C91E.quest_desc": [
+  "Ten zombies or skeletons fill one jar, cows and endermen need only eight. A seed wants four full jars.",
+  "",
+  "Not a fighter? The &6Soul Extractor&r takes the souls out of drops like bones and pearls."
+ ],
+ "quest.033D50F432F0953A.title": "Zombie Seeds",
+ "quest.033D50F432F0953A.quest_desc": [
+  "These need the &6Soulium Seed Base&r, not the pale one. Then plant your zombies in a neat row.",
+  "",
+  "Every mob has its seed. Blazes and endermen are the ones you will thank yourself for."
+ ],
+ "quest.5FD2C07B9667AC72.title": "Harvester",
+ "quest.5FD2C07B9667AC72.quest_desc": [
+  "It cuts what is ripe, plants it again and keeps the harvest inside. It starts with three by three blocks and burns coal, which you can grow now.",
+  "",
+  "Upgrades make the field bigger. Pull the harvest out with a pipe."
+ ],
+ "quest.7D4865A690B9A48D.title": "Tinkering Table",
+ "quest.7D4865A690B9A48D.quest_desc": [
+  "Diamond gear grows with your essence, one colour at a time. This table puts &6Augments&r into it: speed, night vision, no fall damage, and at the very top, flight."
+ ]
+}

@@ -1,0 +1,387 @@
+{
+ "id": "55949EC774F7693B",
+ "group": "77721DC3CF235EF6",
+ "order_index": 28,
+ "icon": {
+  "id": "energizedpower:time_controller",
+  "count": 1
+ },
+ "filename": "energized_power",
+ "default_quest_shape": "",
+ "default_hide_dependency_lines": false,
+ "quests": [
+  {
+   "id": "390F57DC2AE6E6CA",
+   "x": 0.0,
+   "y": 0.0,
+   "shape": "gear",
+   "size": 2.0,
+   "dependencies": [
+    "26F5650F7E224272"
+   ],
+   "tasks": [
+    {
+     "id": "18527ACC2C2ECBED",
+     "type": "item",
+     "item": {
+      "id": "energizedpower:basic_machine_frame",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "0655D5C0596D1D05",
+     "type": "item",
+     "item": {
+      "id": "minecraft:quartz",
+      "count": 1
+     },
+     "count": 4
+    },
+    {
+     "id": "2C20F841AB80867D",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "6B4F5A11FE3B3F23",
+   "x": 2.25,
+   "y": 1.25,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "390F57DC2AE6E6CA"
+   ],
+   "tasks": [
+    {
+     "id": "6C28DBCA9031F646",
+     "type": "item",
+     "item": {
+      "id": "energizedpower:compressor",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7D3387CB0C13633F",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "70BC7B1F58870E72",
+   "x": 4.5,
+   "y": 1.25,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "6B4F5A11FE3B3F23",
+    "4A4CD16DFF2D2428"
+   ],
+   "tags": [
+    "after_6b4f5a11fe3b3f23",
+    "after_4a4cd16dff2d2428"
+   ],
+   "tasks": [
+    {
+     "id": "58FBCE83A9DC50E8",
+     "type": "item",
+     "item": {
+      "id": "energizedpower:metal_press",
+      "count": 1
+     }
+    },
+    {
+     "id": "622D427E16D9C8CB",
+     "type": "item",
+     "item": {
+      "id": "energizedpower:wire_press_mold",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7BB3D17833194657",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "04A8D96F2C287D78",
+   "x": 6.75,
+   "y": 2.75,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "70BC7B1F58870E72"
+   ],
+   "tags": [
+    "after_70bc7b1f58870e72"
+   ],
+   "tasks": [
+    {
+     "id": "3DDCCBA238E6DF44",
+     "type": "item",
+     "item": {
+      "id": "energizedpower:auto_crafter",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "4A5B658CB741DEDC",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "4A4CD16DFF2D2428",
+   "x": 2.25,
+   "y": -1.25,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "390F57DC2AE6E6CA"
+   ],
+   "tags": [
+    "after_390f57dc2ae6e6ca"
+   ],
+   "tasks": [
+    {
+     "id": "1F5ED614B6EB3406",
+     "type": "item",
+     "item": {
+      "id": "energizedpower:advanced_alloy_ingot",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "12C07238FFE7A90F",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "019118CA15C8432A",
+   "x": 6.75,
+   "y": 1.25,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "70BC7B1F58870E72"
+   ],
+   "tags": [
+    "after_70bc7b1f58870e72"
+   ],
+   "tasks": [
+    {
+     "id": "6A50C50E763F786B",
+     "type": "item",
+     "item": {
+      "id": "energizedpower:assembling_machine",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "29EEA4649E5C958A",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "65E5E09041EDBB21",
+   "x": 4.5,
+   "y": -1.25,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "4A4CD16DFF2D2428"
+   ],
+   "tags": [
+    "after_4a4cd16dff2d2428"
+   ],
+   "tasks": [
+    {
+     "id": "34ED5D247AD6B4E5",
+     "type": "item",
+     "item": {
+      "id": "energizedpower:energized_copper_ingot",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "145BD806C19807B9",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "79767C26C47E3BD7",
+   "x": 6.75,
+   "y": -1.25,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "65E5E09041EDBB21",
+    "019118CA15C8432A"
+   ],
+   "tags": [
+    "after_019118ca15c8432a"
+   ],
+   "tasks": [
+    {
+     "id": "6F13F1FD04A4EDA8",
+     "type": "item",
+     "item": {
+      "id": "energizedpower:energizer",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "6902BDDE87745EEB",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "11A8F967D09710A2",
+   "x": 9.0,
+   "y": -1.25,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "79767C26C47E3BD7"
+   ],
+   "tasks": [
+    {
+     "id": "3C1DFB5C9CD01675",
+     "type": "item",
+     "item": {
+      "id": "energizedpower:energized_crystal_matrix",
+      "count": 1
+     },
+     "count": 6
+    }
+   ],
+   "rewards": [
+    {
+     "id": "327C5388EAC41ED0",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "2E69CEE19B1E717F",
+   "x": 9.0,
+   "y": 1.25,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "79767C26C47E3BD7"
+   ],
+   "tasks": [
+    {
+     "id": "76499C6372A9C961",
+     "type": "item",
+     "item": {
+      "id": "energizedpower:processing_unit",
+      "count": 1
+     },
+     "count": 2
+    }
+   ],
+   "rewards": [
+    {
+     "id": "5BAA396A81F3064D",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "44BE232D04273541",
+   "x": 11.25,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "11A8F967D09710A2",
+    "2E69CEE19B1E717F"
+   ],
+   "tags": [
+    "after_11a8f967d09710a2",
+    "after_2e69cee19b1e717f"
+   ],
+   "tasks": [
+    {
+     "id": "579EAFFB9321CBB4",
+     "type": "item",
+     "item": {
+      "id": "energizedpower:time_controller",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "733AE74B3BAEDB23",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "6E2E697D9C74FA1F",
+   "x": 13.5,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "44BE232D04273541"
+   ],
+   "tags": [
+    "after_44be232d04273541"
+   ],
+   "tasks": [
+    {
+     "id": "3342B2127E23F128",
+     "type": "item",
+     "item": {
+      "id": "energizedpower:weather_controller",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "6CB9BAD2AFBE61EA",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  }
+ ],
+ "quest_links": []
+}

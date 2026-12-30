@@ -1,0 +1,70 @@
+{
+ "quest.354A3AB7D6DC6C53.title": "The Grass Knows Something",
+ "quest.354A3AB7D6DC6C53.quest_desc": [
+  "Magic for people with dirt under their nails. &6Roots Classic&r needs no machine and no power, only what grows around you.",
+  "",
+  "Bone meal on your green blocks makes grass. Break the short tufts: about one in forty has an &6Old Root&r under it. With three wheat seeds and a stone it becomes a &6Runic Tablet&r, and that is the book of all the spells here."
+ ],
+ "quest.1282023D37059C3A.title": "Grandmother's Kitchen",
+ "quest.1282023D37059C3A.quest_desc": [
+  "A &6Mortar&r of stone and a &6Pestle&r of diorite. Put the four things of a spell in, one after the other, then an Old Root, and strike with the pestle. You get a pinch of &6Spell Powder&r.",
+  "",
+  "[\"\", \"A good first one: a pink tulip, melon seeds, a raw porkchop and granite. The \", {\"text\": \"Market\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"7542BB63AEE6F91D\", \"page\": 0}}}, \" sells the tulip and the seeds, a pig comes to \", {\"text\": \"Pig Bait\", \"color\": \"gold\"}, \", and granite is four pebbles from a sieve with a flint mesh.\"]"
+ ],
+ "quest.3D6360958C706013.title": "Just a Stick, Until Now",
+ "quest.3D6360958C706013.quest_desc": [
+  "Give the &6Imbuer&r a stick and your powder, and two seconds later a &6Staff&r jumps out. Hold the right mouse button for about a second and let go: the tulip hurts what you aim at and heals you with it.",
+  "",
+  "A staff wears out, and the &6Terra&r that spells cost comes back by itself. Nether wart, blaze powder, coal and charcoal make one that burns. The tablet has twenty more."
+ ],
+ "quest.31B94D6E82592742.title": "One Stalk in Thirty",
+ "quest.31B94D6E82592742.quest_desc": [
+  "In a ripe field there is sometimes a stalk that does not want to die. Wheat, carrots, potatoes and beetroot all do it, about one plant in thirty.",
+  "",
+  "A &6Verdant Sprig&r can do more than an old root. In the mortar it takes one extra on top of the spell: glowstone dust for more force, redstone for more casts, gunpowder for a wider reach. And you need two for what comes next."
+ ],
+ "quest.58EAEA9D27F7F519.title": "Ask the Tree First",
+ "quest.58EAEA9D27F7F519.quest_desc": [
+  "Five saplings, a plank and a stick make a &6Bark Knife&r. Right-click a log and a strip of bark comes off. Sometimes the whole log is bare afterwards, about three times in ten.",
+  "",
+  "[\"\", \"Now take two strips from an oak. The nine trees of plain Minecraft each give a bark of their own, and rituals are choosy about that. The \", {\"text\": \"Market\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"7542BB63AEE6F91D\", \"page\": 0}}}, \" sells saplings of most of them.\"]"
+ ],
+ "quest.50D411B09B51FFC2.title": "A Table for Bigger Things",
+ "quest.50D411B09B51FFC2.quest_desc": [
+  "A gold block, two Verdant Sprigs, a poppy, two stone and one chiseled stone brick become a &6Casting Altar&r. Things lie on top of it, and incense burns around it: an &6Incense Brazier&r counts when it stands within four blocks, on the same floor.",
+  "",
+  "Right-click puts things in, on the altar and on the braziers. Flint and steel lights the incense."
+ ],
+ "quest.35D93195CAB524E2.title": "Wood That Heals",
+ "quest.35D93195CAB524E2.quest_desc": [
+  "Lay a wooden pickaxe, a Verdant Sprig and a gold nugget on the altar. Put oak bark into two braziers and light them. Now sneak and right-click the altar with an empty hand, and step back for ten seconds.",
+  "",
+  "The &6Living Pickaxe&r digs like iron and mends itself while you carry it. An axe, a shovel, a hoe or a sword works the same way."
+ ],
+ "quest.5CE4BEE8CECBA695.title": "Twelve Stones",
+ "quest.5CE4BEE8CECBA695.quest_desc": [
+  "The altar can do much more inside a ring. Eight &6Mundane Standing Stones&r stand on its own floor, three blocks away. The four &6Attuned&r ones stand five blocks away and one block higher, so give each of them a block to stand on.",
+  "",
+  "A dear ring: eight blocks of lapis and four diamonds. You build it once.",
+  "",
+  "The plan is on the next page.",
+  "{@pagebreak}",
+  "{image:jarworlds:textures/plan/roots_classic_stones.png width:88 height:88}",
+  "[\"\", {\"text\": \"■ \", \"color\": \"#d9a520\"}, \"Altar\"]",
+  "[\"\", {\"text\": \"■ \", \"color\": \"#8a8f98\"}, \"Mundane Standing Stone\"]",
+  "[\"\", {\"text\": \"■ \", \"color\": \"#5dade2\"}, \"Attuned Standing Stone, one block higher\"]",
+  "[\"\", {\"text\": \"■ \", \"color\": \"#c0602b\"}, \"Brazier\"]"
+ ],
+ "quest.6CC4A99DB616DE64.title": "Quick on Your Feet",
+ "quest.6CC4A99DB616DE64.quest_desc": [
+  "An &6Accelerating Standing Stone&r in your workshop, and everybody within ten blocks runs like the wind, for ever and for free. The &6Healing Standing Stone&r does the same for wounds. Monsters like them too, so light the place well.",
+  "",
+  "Both begin with one more Attuned Standing Stone. The tablet shows what goes with it. The &6Infernal Bulb&r they burn hides in ripe nether wart, about one plant in twenty."
+ ],
+ "quest.2BEF1AD630E4FA61.title": "Four Spells, One Staff",
+ "quest.2BEF1AD630E4FA61.quest_desc": [
+  "The &6Crystal Staff&r holds four spells and never wears out. A block of diamond, a stick and blaze powder lie on the altar, and acacia bark, birch bark, a Verdant Sprig and a block of coal burn around it.",
+  "",
+  "It comes empty. Lay the staff and one more sprig on the altar, put up to four Spell Powders into braziers and light them, and the spells move in. Sneak and right-click to choose one."
+ ]
+}

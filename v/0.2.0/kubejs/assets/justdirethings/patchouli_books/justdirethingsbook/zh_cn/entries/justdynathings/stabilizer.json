@@ -1,0 +1,16 @@
+{
+ "name": "\u7a33\u5b9a\u5668",
+ "icon": "justdynathings:stabilizer",
+ "category": "justdirethings:justdynathings",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "\u5b83\u7528\u80fd\u91cf\u8ba9\u4e0a\u65b9\u7684\u51dd\u80f6\u4fdd\u6301\u6d3b\u6027\uff0c\u65e0\u9700\u4f60\u5582\u517b\u3002"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "justdynathings:stabilizer"
+  }
+ ],
+ "sortnum": 10
+}

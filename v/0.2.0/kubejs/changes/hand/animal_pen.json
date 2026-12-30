@@ -1,0 +1,9 @@
+{
+ "animal_pen/recipe/guide_book.json": {
+  "was": "cc3dea7bb53c74ff",
+  "/ingredients/0": "minecraft:book",
+  "/ingredients/1/0": "animal_pen:animal_cage",
+  "/ingredients/1/1": "animal_pen:bird_catcher",
+  "/ingredients/1/2": "animal_pen:water_animal_container"
+ }
+}

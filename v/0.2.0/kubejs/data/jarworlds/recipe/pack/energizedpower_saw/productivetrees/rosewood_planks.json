@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:rosewood_logs",
+ "result": {
+  "id": "productivetrees:rosewood_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

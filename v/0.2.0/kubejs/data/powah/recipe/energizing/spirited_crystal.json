@@ -1,0 +1,11 @@
+{
+ "result": {
+  "id": "powah:crystal_spirited"
+ },
+ "energy": 1000000,
+ "ingredients": [
+  "#c:gems/emerald",
+  "#c:ingots/stratite"
+ ],
+ "type": "powah:energizing"
+}

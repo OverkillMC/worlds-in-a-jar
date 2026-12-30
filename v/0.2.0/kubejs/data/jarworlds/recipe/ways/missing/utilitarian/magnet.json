@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "I I",
+  "R R",
+  "III"
+ ],
+ "key": {
+  "I": "#c:ingots/iron",
+  "R": "minecraft:redstone"
+ },
+ "result": {
+  "id": "utilitarian:magnet",
+  "count": 1
+ }
+}

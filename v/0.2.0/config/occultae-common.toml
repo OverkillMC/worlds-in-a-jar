@@ -1,0 +1,8 @@
+[spiritMachines]
+	#One of its blocks does the work of 8 to 48 loose spirits; as it comes it does 120 to 7,500 (balance)
+	speedMultiplier = 2.0
+	itemsPerOperation = 4
+	celeritySpeedup = 2
+	epiphanySpeedup = 3
+	instantPerTick = 1
+	powerPerItem = 100.0

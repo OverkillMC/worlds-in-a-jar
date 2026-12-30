@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:cacao_logs",
+ "result": {
+  "id": "productivetrees:cacao_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

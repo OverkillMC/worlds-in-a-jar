@@ -1,0 +1,16 @@
+{
+ "category": "misc",
+ "result": {
+  "id": "colossal_reactors:unrefined_stainless_steel",
+  "count": 6
+ },
+ "ingredients": [
+  "#c:ingots/iron",
+  "#c:ingots/iron",
+  "#c:ingots/iron",
+  "#c:ingots/iron",
+  "#colossal_reactors:stainless_steel_comp0",
+  "#colossal_reactors:stainless_steel_comp0"
+ ],
+ "type": "minecraft:crafting_shapeless"
+}
