@@ -1,0 +1,17 @@
+{
+ "category": "misc",
+ "key": {
+  "1": "minecraft:pumpkin_seeds",
+  "2": "#c:salts",
+  "3": "croptopia:pepper",
+  "4": "#c:frying_pans"
+ },
+ "pattern": [
+  "123",
+  " 4 "
+ ],
+ "result": {
+  "id": "croptopia:roasted_pumpkin_seeds"
+ },
+ "type": "minecraft:crafting_shaped"
+}

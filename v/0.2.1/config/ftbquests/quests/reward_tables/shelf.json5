@@ -1,0 +1,31 @@
+{
+ "id": "732156B80E563476",
+ "order_index": 5,
+ "loot_size": 1,
+ "rewards": [
+  {
+   "id": "5040CBC93223C428",
+   "item": {
+    "id": "jarworlds:dim_spark",
+    "count": 1
+   },
+   "count": 4
+  },
+  {
+   "id": "272B4E984EC4ABE5",
+   "item": {
+    "id": "minecraft:gold_ingot",
+    "count": 1
+   },
+   "count": 16
+  },
+  {
+   "id": "689BC8917F66C68F",
+   "item": {
+    "id": "minecraft:iron_block",
+    "count": 1
+   },
+   "count": 4
+  }
+ ]
+}

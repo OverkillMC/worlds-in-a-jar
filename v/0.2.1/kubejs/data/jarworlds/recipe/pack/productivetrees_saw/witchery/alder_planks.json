@@ -1,0 +1,12 @@
+{
+ "type": "productivetrees:sawmill",
+ "input": "#witchery:alder_logs",
+ "output": {
+  "id": "witchery:alder_planks",
+  "count": 6
+ },
+ "secondary": {
+  "id": "energizedpower:sawdust",
+  "count": 2
+ }
+}

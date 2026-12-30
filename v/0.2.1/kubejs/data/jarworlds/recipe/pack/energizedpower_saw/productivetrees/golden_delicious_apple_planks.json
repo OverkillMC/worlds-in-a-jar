@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:golden_delicious_apple_logs",
+ "result": {
+  "id": "productivetrees:golden_delicious_apple_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

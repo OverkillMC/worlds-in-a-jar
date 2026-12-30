@@ -1,0 +1,71 @@
+{
+ "task.057BDADEBD9F2FED.title": "I'll do it",
+ "quest.1CD62EE364168102.title": "Wanted",
+ "quest.1CD62EE364168102.quest_desc": [
+  "Somebody has to deal with the neighbours. Each paper here pays once, in any order, and old kills count.",
+  "",
+  "Nothing spawns on World Soil. If you want visitors, lay a floor of stone, leave it dark and stay more than 24 blocks away for a while."
+ ],
+ "quest.5C512B403C54C1A5.title": "Ten Zombies",
+ "quest.5C512B403C54C1A5.quest_desc": [
+  "Slow, loud and always hungry. The easiest ten kills you will ever make.",
+  "",
+  "They bring carrots and potatoes now and then, which is polite of them."
+ ],
+ "quest.40D098315B43F88B.title": "Ten Skeletons",
+ "quest.40D098315B43F88B.quest_desc": [
+  "Come around a corner and they never get to shoot. Bones are good for your fields."
+ ],
+ "quest.5C544EF400D7C980.title": "Ten Spiders",
+ "quest.5C544EF400D7C980.quest_desc": [
+  "They need two blocks of width. A door one block wide keeps every one of them outside, and you can still hit them through it."
+ ],
+ "quest.5C6F680345C90461.title": "Five Creepers",
+ "quest.5C6F680345C90461.quest_desc": [
+  "Hit, step back, hit again. Or raise a shield, then the boom does nothing to you.",
+  "",
+  "Cats scare them away, if you would rather have peace."
+ ],
+ "quest.02E1092CF87A23FF.title": "Ten Slimes",
+ "quest.02E1092CF87A23FF.quest_desc": [
+  "The small ones count too, so one big slime can pay for half of this paper.",
+  "",
+  "They only come deep down, below height 40, and not everywhere. A &6Slime Gateway&r saves you the search."
+ ],
+ "quest.4AFD3253BA4DAE87.title": "Five Endermen",
+ "quest.4AFD3253BA4DAE87.quest_desc": [
+  "Tall ones cannot follow you under a ceiling two blocks high. Stand there and hit their feet."
+ ],
+ "quest.7015A88026899E0B.title": "One Witch",
+ "quest.7015A88026899E0B.quest_desc": [
+  "[\"\", \"None come by themselves here. The gate of \", {\"text\": \"Overworldian Nights\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"60858BC79C508ACB\", \"page\": 0}}}, \" brings one in its second wave and one more in each wave after that. Her bottles fly past any shield, and she stops ten blocks away to throw them. Wait round a corner, there she walks right up to you. Then be quick: she drinks potions while you hit her.\"]"
+ ],
+ "quest.2805F3F812D7DCF1.title": "Ten Zombified Piglins",
+ "quest.2805F3F812D7DCF1.quest_desc": [
+  "Calm until you touch one. Then all of them come at once, so stand in a tunnel one block wide.",
+  "",
+  "Too far to walk? Shut a pig into a small pen at home and empty a bucket of &6Witch Water&r on its floor. The pig that stands in it turns into one, too. Stay out of that water yourself, it makes you blind and ill."
+ ],
+ "quest.1DA95347281197E8.title": "Ten Magma Cubes",
+ "quest.1DA95347281197E8.quest_desc": [
+  "Like slimes, only hot and with a harder landing.",
+  "",
+  "You can call them. Put the &6Summoning Block&r on basalt, keep the space above it free and lay in &6Magma Blocks&r, one for each small cube. Only the big ones, which you may meet in the Nether, drop the cream for fire resistance."
+ ],
+ "quest.5589B387AD98CAEF.title": "One Ghast",
+ "quest.5589B387AD98CAEF.quest_desc": [
+  "The Nether is solid, there is no sky in it for a ghast. So call one at home, in a room eight blocks wide and eight high that you do not mind losing.",
+  "",
+  "Put the &6Summoning Block&r on &6Soul Sand&r in the middle of the floor and lay a &6Fire Charge&r in. Five seconds later the room is very full.",
+  "",
+  "Hit its fireball at the right moment and it goes straight back."
+ ],
+ "quest.4CC704F389D3007F.title": "Five Hoglins",
+ "quest.4CC704F389D3007F.quest_desc": [
+  "No need to look for their forest, you can call them. &6Crimson Nylium Spores&r from sieved crushed netherrack turn netherrack into nylium. Bone meal on that grows roots, and one time in ten a &6Crimson Fungus&r.",
+  "",
+  "In the Nether, some steps away from your portal, put the &6Summoning Block&r on the nylium. Keep two blocks above it and some room around it free, and lay in one fungus for each hoglin. At home they fall ill after fifteen seconds and no longer count.",
+  "",
+  "They throw you into the air, so fight with a wall behind you."
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "irons_jewelry/recipe/jewelcrafting_guide.json": {
+  "was": "29de6f8449daa8fd",
+  "/result": {
+   "id": "irons_jewelry:jewelcrafting_guide",
+   "count": 1
+  }
+ },
+ "irons_jewelry/recipe/jewelcrafting_station.json": {
+  "was": "ac59a8ae1164bd13",
+  "/result": {
+   "id": "irons_jewelry:jewelcrafting_station",
+   "count": 1
+  }
+ }
+}

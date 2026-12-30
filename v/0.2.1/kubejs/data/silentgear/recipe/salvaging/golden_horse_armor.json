@@ -1,0 +1,13 @@
+{
+ "ingredient": "minecraft:golden_horse_armor",
+ "results": [
+  {
+   "id": "minecraft:gold_ingot",
+   "count": 4
+  },
+  {
+   "id": "minecraft:leather"
+  }
+ ],
+ "type": "silentgear:salvaging"
+}

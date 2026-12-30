@@ -1,0 +1,17 @@
+{
+ "category": "misc",
+ "group": "utility",
+ "key": {
+  "A": "#jarworlds:logs_for_sheets"
+ },
+ "pattern": [
+  " A ",
+  "A A",
+  " A "
+ ],
+ "result": {
+  "id": "utility:log_sheet",
+  "count": 6
+ },
+ "type": "minecraft:crafting_shaped"
+}

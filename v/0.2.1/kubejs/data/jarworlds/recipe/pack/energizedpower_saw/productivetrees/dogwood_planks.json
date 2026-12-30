@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:dogwood_logs",
+ "result": {
+  "id": "productivetrees:dogwood_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

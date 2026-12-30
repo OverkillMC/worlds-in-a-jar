@@ -1,0 +1,62 @@
+{
+ "quest.1CDF3668421E6ED1.title": "Haft, Head and Band",
+ "quest.1CDF3668421E6ED1.quest_desc": [
+  "The tools of &6Hephaestus&r level up while you work, and you never have to throw one away. The first is made of wood.",
+  "",
+  "Two sticks and two planks make a &6Pattern&r. Put it into a &6Stonecutter&r and choose the &6Pickaxe Head&r. A second pattern becomes the &6Haft&r, a third the &6Clamp Band&r."
+ ],
+ "quest.73CE40AFA3AC8DA4.title": "Forge Table",
+ "quest.73CE40AFA3AC8DA4.quest_desc": [
+  "An anvil on a smithing table, that is thirty-three iron, and the most expensive thing on this page. You need only one, forever.",
+  "",
+  "It is two blocks wide, so leave room beside it."
+ ],
+ "quest.63CCD39F9FD75622.title": "A Pickaxe That Learns",
+ "quest.63CCD39F9FD75622.quest_desc": [
+  "Open the table, choose the &6Pickaxe&r under &6Crafting Tools&r, press &bG&r to put your parts in, then &6Craft&r and &6Take&r.",
+  "",
+  "Every block it is made for gives it experience, ores the most. At level 10 it gets one more upgrade slot, and you choose a &6Mastery&r that stays for good. With no durability left it only breaks: put it back into the table with some planks and press &6Repair&r."
+ ],
+ "quest.17D381237EA628B2.title": "Faster, Please",
+ "quest.17D381237EA628B2.quest_desc": [
+  "On the page &6Modify&r you spend things on upgrades. Lay the pickaxe there, choose &6Haste&r, press &bG&r for the four redstone blocks, then &6Install&r. &6Fortune&r begins with three diamonds, &6Reinforced&r with six obsidian. Each level costs twice the one before, and from the sixth on some rare things too.",
+  "",
+  "A new tool has room for two kinds, and you can not take one off again. The levels of a kind all share its place."
+ ],
+ "quest.2A044B259C6864FD.title": "Bricks for the Heat",
+ "quest.2A044B259C6864FD.quest_desc": [
+  "Wood is soft, metal wants a mould. Coal, gravel, sand and a ball of clay make sixteen &6Forge Bricks&r, and four of those make four &6Seared Bricks&r.",
+  "",
+  "Craft forge bricks three times. Twenty-eight of them become seared bricks, enough for everything here, and the melter wants six as they are."
+ ],
+ "quest.0614E4EA58E117AB.title": "Hot Below, Hotter Above",
+ "quest.0614E4EA58E117AB.quest_desc": [
+  "The &6Seared Fuel Tank&r goes on the floor, the &6Seared Melter&r right on top of it. The melter needs a &6Seared Ingot Tank&r and a blast furnace.",
+  "",
+  "The lava from the recipe is used up, so right-click the tank with another bucket of it. That one lasts for a long time."
+ ],
+ "quest.20E9AF668A9AB213.title": "Tap and Table",
+ "quest.20E9AF668A9AB213.quest_desc": [
+  "Sneak and right-click a side of the melter with the &6Seared Faucet&r, and put the &6Seared Casting Table&r right below it, beside the tank.",
+  "",
+  "Whatever is in the melter flows onto the table when you click the faucet. It stops by itself."
+ ],
+ "quest.12E263240D76DF79.title": "Three Moulds",
+ "quest.12E263240D76DF79.quest_desc": [
+  "Cut a second set of wooden parts, the moulds eat them. Melt three copper ingots, lay a part on the table with a right-click and open the faucet. Wait until it is cold, take the &6Cast&r off with an empty hand and lay down the next part.",
+  "",
+  "A cast lasts forever. Use up all the copper, the melter holds only one metal at a time."
+ ],
+ "quest.5AD440BF867E2D69.title": "New Head, Old Friend",
+ "quest.5AD440BF867E2D69.quest_desc": [
+  "Lay the head cast on the table and pour two iron over it. Haft and band take one iron each.",
+  "",
+  "Do not build a new pickaxe. Put the old one back into the Forge Table, lay the iron part on it and press &6Swap part&r. It keeps its level and its upgrades. An iron head even pulls things towards you while you hold it."
+ ],
+ "quest.12CAE38F3964AD9B.title": "Nine Blocks a Swing",
+ "quest.12CAE38F3964AD9B.quest_desc": [
+  "A &6Maul&r, a &6Great Haft&r and two &6Forge Slabs&r. First three wooden ones for the casts, then nineteen iron for the real parts.",
+  "",
+  "It breaks three by three, or just one block while you sneak. It has its own levels, and later you can swap in steel or something stronger."
+ ]
+}

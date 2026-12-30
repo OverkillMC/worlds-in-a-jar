@@ -1,0 +1,16 @@
+{
+ "name": "Blazegold Ingot",
+ "icon": "justdirethings:blazegold_ingot",
+ "category": "justdirethings:resources",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Smelt the raw metal that you break off the block the goo has changed."
+  },
+  {
+   "type": "patchouli:smelting",
+   "recipe": "minecraft:blazegold_ingot_smelted"
+  }
+ ],
+ "sortnum": 3
+}

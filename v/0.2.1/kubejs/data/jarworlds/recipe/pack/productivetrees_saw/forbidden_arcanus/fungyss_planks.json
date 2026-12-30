@@ -1,0 +1,12 @@
+{
+ "type": "productivetrees:sawmill",
+ "input": "#forbidden_arcanus:fungyss_stems",
+ "output": {
+  "id": "forbidden_arcanus:fungyss_planks",
+  "count": 6
+ },
+ "secondary": {
+  "id": "energizedpower:sawdust",
+  "count": 2
+ }
+}

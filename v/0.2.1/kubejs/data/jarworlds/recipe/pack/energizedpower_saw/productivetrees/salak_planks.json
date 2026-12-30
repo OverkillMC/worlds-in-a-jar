@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:salak_logs",
+ "result": {
+  "id": "productivetrees:salak_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

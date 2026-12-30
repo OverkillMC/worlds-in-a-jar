@@ -1,0 +1,16 @@
+{
+ "values": [
+  {
+   "id": "pantryforblockheads:corn",
+   "required": false
+  },
+  {
+   "id": "productivefarming:barley",
+   "required": false
+  },
+  {
+   "id": "productivefarming:oats",
+   "required": false
+  }
+ ]
+}

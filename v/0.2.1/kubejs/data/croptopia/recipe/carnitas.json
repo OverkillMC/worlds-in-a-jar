@@ -1,0 +1,14 @@
+{
+ "category": "misc",
+ "result": {
+  "id": "croptopia:carnitas"
+ },
+ "ingredients": [
+  "minecraft:porkchop",
+  "#c:tortillas",
+  "#c:cabbage",
+  "#c:onions",
+  "#c:frying_pans"
+ ],
+ "type": "minecraft:crafting_shapeless"
+}

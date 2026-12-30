@@ -1,0 +1,19 @@
+{
+ "category": "misc",
+ "key": {
+  "A": "energizedpower:advanced_solar_cell",
+  "E": "#c:ingots/energized_gold",
+  "G": "#c:glass_panes/colorless",
+  "S": "energizedpower:solar_panel_4",
+  "V": "#c:ingots/vitrium"
+ },
+ "pattern": [
+  "GGG",
+  "SVS",
+  "AEA"
+ ],
+ "result": {
+  "id": "energizedpower:solar_panel_5"
+ },
+ "type": "minecraft:crafting_shaped"
+}

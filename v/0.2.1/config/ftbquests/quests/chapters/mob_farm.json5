@@ -1,0 +1,575 @@
+{
+ "id": "1FE6304EE978286B",
+ "group": "37C7AB05B18BB3C9",
+ "order_index": 52,
+ "icon": {
+  "id": "mobflowutilities:flow_pad_fast",
+  "count": 1
+ },
+ "filename": "mob_farm",
+ "default_quest_shape": "",
+ "default_hide_dependency_lines": false,
+ "quests": [
+  {
+   "id": "306FE07A7A254E3A",
+   "x": 0.0,
+   "y": 0.0,
+   "shape": "gear",
+   "size": 2.0,
+   "dependencies": [
+    "779AC311367845CF"
+   ],
+   "icon": {
+    "id": "minecraft:mossy_cobblestone",
+    "count": 1
+   },
+   "tags": [
+    "after_779ac311367845cf"
+   ],
+   "tasks": [
+    {
+     "id": "0574DE2BCD715BF7",
+     "type": "checkmark"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7A93FE5DD0468F2B",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "23ADB4B8C2EC67EB",
+   "x": 2.25,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "306FE07A7A254E3A"
+   ],
+   "tasks": [
+    {
+     "id": "10437DB7421315B6",
+     "type": "item",
+     "item": {
+      "id": "mobflowutilities:flow_pad_fast",
+      "count": 1
+     },
+     "count": 10
+    }
+   ],
+   "rewards": [
+    {
+     "id": "4C6E76E8FFB08559",
+     "type": "item",
+     "item": {
+      "id": "minecraft:sugar",
+      "count": 1
+     },
+     "count": 4
+    },
+    {
+     "id": "4A180A47905356DE",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "2D49948A231D14D1",
+   "x": 4.5,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "23ADB4B8C2EC67EB"
+   ],
+   "tags": [
+    "after_23adb4b8c2ec67eb"
+   ],
+   "tasks": [
+    {
+     "id": "05AA0E42C17C483A",
+     "type": "item",
+     "item": {
+      "id": "mobflowutilities:damage_pad",
+      "count": 1
+     },
+     "count": 5
+    }
+   ],
+   "rewards": [
+    {
+     "id": "5B64AD249CDE3E8C",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "7C64ED53CA609A62",
+   "x": 6.75,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "2D49948A231D14D1"
+   ],
+   "tags": [
+    "after_2d49948a231d14d1"
+   ],
+   "tasks": [
+    {
+     "id": "22C549A2D030FCD5",
+     "type": "item",
+     "item": {
+      "id": "mobflowutilities:controller",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "70666FC4D8B04A96",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "4C6158E82DB62EAF",
+   "x": 6.75,
+   "y": 1.75,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "2D49948A231D14D1"
+   ],
+   "hide_dependency_lines": true,
+   "tags": [
+    "after_2d49948a231d14d1"
+   ],
+   "tasks": [
+    {
+     "id": "0C91F61385FBB9E4",
+     "type": "item",
+     "item": {
+      "id": "mobflowutilities:pad_wrench",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "1C7E7C35B241A3C7",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "4090C797A11C27EF",
+   "x": 9.0,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "7C64ED53CA609A62",
+    "4C6158E82DB62EAF",
+    "040BA0DB1B5C17A9"
+   ],
+   "tags": [
+    "after_7c64ed53ca609a62",
+    "after_4c6158e82db62eaf"
+   ],
+   "tasks": [
+    {
+     "id": "4970B68FF0061E07",
+     "type": "item",
+     "item": {
+      "id": "mobflowutilities:collector",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "0DCBECBBEC6B23E2",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "7F083C4D3F20DBF7",
+   "x": 11.25,
+   "y": 1.75,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "4090C797A11C27EF"
+   ],
+   "tags": [
+    "after_4090c797a11c27ef"
+   ],
+   "tasks": [
+    {
+     "id": "66820596881EC99D",
+     "type": "item",
+     "item": {
+      "id": "mobflowutilities:looting_module",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "0548CE2981F11D84",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "637145DBE434FE10",
+   "x": 9.0,
+   "y": -2.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "4090C797A11C27EF"
+   ],
+   "tasks": [
+    {
+     "id": "469E6D36CF9B3BFA",
+     "type": "item",
+     "item": {
+      "id": "mobflowutilities:liquid_xp_bucket",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "1B777A2BDBA9C221",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "0C7AAA9544DD59C0",
+   "x": 6.75,
+   "y": -2.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "637145DBE434FE10"
+   ],
+   "tasks": [
+    {
+     "id": "1FD191D88C9EB849",
+     "type": "item",
+     "item": {
+      "id": "mobflowutilities:gloom_spore",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "22AC2130B09C698C",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "66DAA233B2A7F5B9",
+   "x": 4.5,
+   "y": 1.75,
+   "shape": "diamond",
+   "size": 1.0,
+   "dependencies": [
+    "23ADB4B8C2EC67EB"
+   ],
+   "optional": true,
+   "tags": [
+    "after_23adb4b8c2ec67eb"
+   ],
+   "tasks": [
+    {
+     "id": "3E42135E417C0FA6",
+     "type": "item",
+     "item": {
+      "id": "mobflowutilities:fan",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "4B31FFA5BAD2D92C",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "7A252EF4C89EFA1F",
+   "x": 11.25,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "4090C797A11C27EF",
+    "0BAFE738BF427708"
+   ],
+   "tags": [
+    "after_4090c797a11c27ef"
+   ],
+   "tasks": [
+    {
+     "id": "379A56BBE301CDF1",
+     "type": "item",
+     "item": {
+      "id": "mobflowutilities:genesis_chamber",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "53BE6D0B5376F5BD",
+     "type": "choice",
+     "exclude_from_claim_all": true,
+     "table_id": 1319187499834695748
+    },
+    {
+     "id": "39C1F3C6DA969D4F",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "0433CD66BBBB86A5",
+   "x": 0.0,
+   "y": 3.5,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "306FE07A7A254E3A"
+   ],
+   "tasks": [
+    {
+     "id": "2013C5CDAF6D9632",
+     "type": "item",
+     "item": {
+      "id": "minecraft:splash_potion",
+      "count": 1,
+      "components": {
+       "minecraft:potion_contents": {
+        "potion": "minecraft:weakness"
+       }
+      }
+     },
+     "match_components": "fuzzy"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "5ECD4C39D7ABA1E1",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "638FB2C08CAF890C",
+   "x": 2.25,
+   "y": 3.5,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "0433CD66BBBB86A5"
+   ],
+   "tasks": [
+    {
+     "id": "62291EADE7277B85",
+     "type": "item",
+     "item": {
+      "id": "easy_villagers:villager",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "09EF58529B3510CB",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "299E3DB7DDACBB51",
+   "x": 4.5,
+   "y": 3.5,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "638FB2C08CAF890C"
+   ],
+   "tags": [
+    "after_638fb2c08caf890c"
+   ],
+   "tasks": [
+    {
+     "id": "4D57E7B6F0A552DF",
+     "type": "item",
+     "item": {
+      "id": "easy_villagers:breeder",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "55FFB4C7243C3BE3",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "0F596B3C3CB32424",
+   "x": 6.75,
+   "y": 3.5,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "299E3DB7DDACBB51"
+   ],
+   "tags": [
+    "after_299e3db7ddacbb51"
+   ],
+   "tasks": [
+    {
+     "id": "3E9CF8D4FEF154EB",
+     "type": "item",
+     "item": {
+      "id": "easy_villagers:trader",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "6ECD94EE1B335594",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "1825F101C1A3C48F",
+   "x": 4.5,
+   "y": 5.25,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "299E3DB7DDACBB51"
+   ],
+   "tags": [
+    "after_299e3db7ddacbb51"
+   ],
+   "tasks": [
+    {
+     "id": "78B9E973EC85B4C3",
+     "type": "item",
+     "item": {
+      "id": "easy_villagers:iron_farm",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "475DF1245DC30798",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "161ED6EFF3BA697A",
+   "x": 0.0,
+   "y": -2.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "306FE07A7A254E3A"
+   ],
+   "tasks": [
+    {
+     "id": "71774F690C012576",
+     "type": "item",
+     "item": {
+      "id": "utility:summoning_block",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "48A5CC0A1B9C01BA",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "7A1B5A57A90C9260",
+   "x": 2.25,
+   "y": -2.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "161ED6EFF3BA697A"
+   ],
+   "tags": [
+    "after_161ed6eff3ba697a"
+   ],
+   "tasks": [
+    {
+     "id": "367856B89666D814",
+     "type": "item",
+     "item": {
+      "id": "easy_piglins:barterer",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "374BA8E9F986B9D8",
+     "type": "item",
+     "item": {
+      "id": "minecraft:gold_ingot",
+      "count": 1
+     },
+     "count": 4
+    },
+    {
+     "id": "5DA000AF24B385CD",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  }
+ ],
+ "quest_links": []
+}

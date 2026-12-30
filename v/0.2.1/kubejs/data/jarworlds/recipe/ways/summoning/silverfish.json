@@ -1,0 +1,11 @@
+{
+ "type": "utility:summoning",
+ "input": {
+  "ingredient": "minecraft:stone",
+  "count": 1
+ },
+ "below_block": {
+  "Name": "minecraft:stone_bricks"
+ },
+ "entity": "minecraft:silverfish"
+}

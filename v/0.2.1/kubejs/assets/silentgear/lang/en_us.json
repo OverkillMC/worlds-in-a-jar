@@ -1,0 +1,15 @@
+{
+ "jei.silentgear.trident.desc": "Works like a vanilla trident.",
+ "jei.silentgear.mace.desc": "Works like a vanilla mace.",
+ "item.silentgear.axe.noRod": "Axe",
+ "item.silentgear.dagger.noRod": "Dagger",
+ "item.silentgear.knife.noRod": "Knife",
+ "item.silentgear.pickaxe.noRod": "Pickaxe",
+ "item.silentgear.shovel.noRod": "Shovel",
+ "item.silentgear.sword.noRod": "Sword",
+ "block.silentgear.material_grader.desc": "Finds out how good a material is",
+ "block.silentgear.metal_press.desc": "Presses metal into sheets",
+ "block.silentgear.paint_mixer.desc": "Mixes paint for your gear",
+ "block.silentgear.starlight_charger.desc": "Charges materials with the light of the stars",
+ "block.silentgear.stone_anvil.desc": "For the first tools, made by hand"
+}

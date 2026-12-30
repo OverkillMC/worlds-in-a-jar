@@ -1,0 +1,31 @@
+{
+ "id": "0199D839FD5D08D5",
+ "order_index": 2,
+ "loot_size": 1,
+ "rewards": [
+  {
+   "id": "5E58AFF28FF7B15B",
+   "item": {
+    "id": "jarworlds:dim_spark",
+    "count": 1
+   },
+   "count": 2
+  },
+  {
+   "id": "2981EB1646BF6002",
+   "item": {
+    "id": "minecraft:copper_ingot",
+    "count": 1
+   },
+   "count": 12
+  },
+  {
+   "id": "03404A25F40DD458",
+   "item": {
+    "id": "minecraft:redstone",
+    "count": 1
+   },
+   "count": 16
+  }
+ ]
+}

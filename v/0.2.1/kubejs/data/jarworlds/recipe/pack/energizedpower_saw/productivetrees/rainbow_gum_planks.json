@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:rainbow_gum_logs",
+ "result": {
+  "id": "productivetrees:rainbow_gum_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

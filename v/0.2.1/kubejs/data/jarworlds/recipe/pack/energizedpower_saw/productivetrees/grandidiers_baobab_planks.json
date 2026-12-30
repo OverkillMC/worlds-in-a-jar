@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:grandidiers_baobab_logs",
+ "result": {
+  "id": "productivetrees:grandidiers_baobab_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

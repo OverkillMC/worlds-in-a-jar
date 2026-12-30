@@ -1,0 +1,41 @@
+{
+ "task.177E68F090AB4E3D.title": "Show me",
+ "quest.2460E2AE10C1DA6B.title": "More, More, More",
+ "quest.2460E2AE10C1DA6B.quest_desc": [
+  "Nearly every speed upgrade has the same small print: it wants more power. Sooner or later one kind of generator is not enough.",
+  "",
+  "Here is who is good at what. All of them make the same FE, so mix them as you like."
+ ],
+ "quest.61BE87DF76D6D2CA.title": "Furnator",
+ "quest.61BE87DF76D6D2CA.quest_desc": [
+  "&6Powah&r has the smoothest ladder: the same generators in seven sizes, each much stronger than the one before.",
+  "",
+  "This one burns coal. Your Hearth Generator is as good as the basic size, so it gets interesting one step later."
+ ],
+ "quest.7780887E0C1E57C2.title": "Thermo Generator",
+ "quest.7780887E0C1E57C2.quest_desc": [
+  "No fuel at all. Put it on top of something hot, like lava or a magma block, and give it water to cool itself with.",
+  "",
+  "It is not much, but it never asks for anything, and you can build a whole row."
+ ],
+ "quest.1645E9F03CF54B2F.title": "Burn the Leftovers",
+ "quest.1645E9F03CF54B2F.quest_desc": [
+  "&6Generator Galore&r is best at eating things nobody wants: old food, potions, enchanted books, slime. There is a generator for almost every kind of leftover.",
+  "",
+  "Start with the copper one, then look what fills up your chests."
+ ],
+ "quest.71E63D42DBE1D305.title": "Energy Cell",
+ "quest.71E63D42DBE1D305.quest_desc": [
+  "Machines eat in gulps, generators work all night. An &6Energy Cell&r between them saves what is left over for the busy hours.",
+  "",
+  "Set its sides: one takes power in, the others give it out."
+ ],
+ "quest.593C5C1894520A84.title": "Charging Station",
+ "quest.593C5C1894520A84.quest_desc": [
+  "Gadgets, wireless grids and laser tools have batteries. Put them in here and they are full again before you have found your shoes."
+ ],
+ "quest.02561B8A36B9A4F4.title": "Energy Meter",
+ "quest.02561B8A36B9A4F4.quest_desc": [
+  "Put it into a power line and it shows how much really flows. Usually the answer to \"why is everything so slow\" is standing right there in numbers."
+ ]
+}

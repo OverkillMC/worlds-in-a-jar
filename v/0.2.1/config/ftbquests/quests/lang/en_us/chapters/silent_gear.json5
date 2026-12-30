@@ -1,0 +1,56 @@
+{
+ "quest.7684EEA312C95083.title": "Nine at Once",
+ "quest.7684EEA312C95083.quest_desc": [
+  "A &6Hammer&r breaks three by three blocks, and there is a lot of soil to break. The plan is six &6Blueprint Paper&r and a stick. The tool is that plan, six of one material and a stick.",
+  "",
+  "Need only one block? Sneak."
+ ],
+ "quest.51786D412F251BA9.title": "A Better Point",
+ "quest.51786D412F251BA9.quest_desc": [
+  "A tool is made of parts, and you can add one later. A &6Tip Upgrade&r is a plan and one thing: redstone makes it faster, lapis brings luck with chests and fishing, a diamond makes it last.",
+  "",
+  "Put tip and tool together into the crafting grid. If the tool had one already, the new one takes its place."
+ ],
+ "quest.4946D406B672E408.title": "Good as New",
+ "quest.4946D406B672E408.quest_desc": [
+  "Silent Gear never vanishes when it breaks. It only stops working, and you keep it until it is mended.",
+  "",
+  "Craft the kit with some of the material your tool is made of, and the kit fills up. Then craft it with the tool. You can do both anywhere, no anvil and no levels."
+ ],
+ "quest.1EFDFE6B497CE49F.title": "Wear It",
+ "quest.1EFDFE6B497CE49F.quest_desc": [
+  "Armour works the same way. The plan and eight of one material make &6Chestplate Plates&r, and those go into the grid once more, all alone.",
+  "",
+  "[\"\", \"Many materials bring \", {\"text\": \"traits\", \"color\": \"gold\"}, \", little powers of their own. Point at a piece and hold \", {\"keybind\": \"key.silentgear.displayItemProperties\", \"color\": \"aqua\"}, \" to see them, and \", {\"keybind\": \"key.silentgear.displayTraitDescriptions\", \"color\": \"aqua\"}, \" as well to read what they do. A weak metal with the right trait can beat a strong one.\"]"
+ ],
+ "quest.777456D619E6E2E9.title": "Red Iron",
+ "quest.777456D619E6E2E9.quest_desc": [
+  "The Nether has a metal that only this mod knows. Sieve crushed netherrack until &6Raw Crimson Iron&r falls out, and smelt it.",
+  "",
+  "It mines faster than diamond, though it does not last as long. And it is only the first step."
+ ],
+ "quest.01806A416EFD01DF.title": "Take It Apart",
+ "quest.01806A416EFD01DF.quest_desc": [
+  "Old gear goes in, parts and materials come out. The more worn it is, the less you get back.",
+  "",
+  "No power needed, and it takes the armour that monsters drop, too."
+ ],
+ "quest.659EF6EA05635FB4.title": "Only the Best",
+ "quest.659EF6EA05635FB4.quest_desc": [
+  "Not every diamond is equally good. The &6Material Grader&r finds out, from E up to MAX, and a high grade makes everything built from it stronger. S is worth ten percent, MAX thirty.",
+  "",
+  "Each try eats one &6Glowing Dust&r, and &6Blazing Dust&r gives better odds. Grade first, then craft."
+ ],
+ "quest.673E53C5319934A9.title": "Crimson Steel",
+ "quest.673E53C5319934A9.quest_desc": [
+  "Four crimson iron, two blaze rods and a magma cream. This one can stand beside netherite.",
+  "",
+  "The forge at the end of this page wants four of these, so do not put all of it into a sword."
+ ],
+ "quest.0C9A7931D3725485.title": "A Metal of Your Own",
+ "quest.0C9A7931D3725485.quest_desc": [
+  "The &6Alloy Forge&r melts different metals into one that has something of each. It needs no fuel, just put them in.",
+  "",
+  "The forge forgets every grade, so save your dust and grade the finished metal. Now build the pickaxe you have been thinking of all this time. Nobody else has it."
+ ]
+}

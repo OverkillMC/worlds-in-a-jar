@@ -1,0 +1,13 @@
+{
+ "malisisdoorsreborn/recipe/garage_door.json": {
+  "was": "9265349200ffdae7",
+  "/pattern/0": "III",
+  "/pattern/1": "IGI"
+ },
+ "malisisdoorsreborn/recipe/jail_door.json": {
+  "was": "ba2ecc701e18cb47",
+  "/pattern/0": "AAA",
+  "/pattern/1": "AAA",
+  "/pattern/2": null
+ }
+}

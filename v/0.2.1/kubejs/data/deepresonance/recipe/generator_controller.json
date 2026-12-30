@@ -1,0 +1,20 @@
+{
+ "category": "misc",
+ "key": {
+  "C": "minecraft:comparator",
+  "P": "deepresonance:resonating_plate",
+  "R": "minecraft:redstone_block",
+  "i": "#c:ingots/iron",
+  "m": "deepresonance:machine_frame",
+  "V": "#c:ingots/vitrium"
+ },
+ "pattern": [
+  "RCR",
+  "imi",
+  "PVP"
+ ],
+ "result": {
+  "id": "deepresonance:generator_controller"
+ },
+ "type": "minecraft:crafting_shaped"
+}

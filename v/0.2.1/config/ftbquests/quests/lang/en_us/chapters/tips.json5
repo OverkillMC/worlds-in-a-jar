@@ -1,0 +1,112 @@
+{
+ "task.1BD86A61E8CCD2F2.title": "Good to know",
+ "quest.251E879D87528402.title": "Little Helpers",
+ "quest.251E879D87528402.quest_desc": [
+  "Small things that save you a lot of running and clicking. On the right are keys and tricks, on the left things worth making."
+ ],
+ "task.4690F483A4AF95D4.title": "Good to know",
+ "quest.248AE59E471E22FC.title": "Finding an Item",
+ "quest.248AE59E471E22FC.quest_desc": [
+  "Type into the box at the bottom to search every item in the pack. &b@ae2&r shows only the items of one mod, and a minus sign hides a word.",
+  "",
+  "[\"\", \"Press \", {\"keybind\": \"key.jei.bookmark\", \"color\": \"aqua\"}, \" over an item to pin it to the left side, so you do not lose it while you gather the parts. Press \", {\"keybind\": \"key.findme.search\", \"color\": \"aqua\"}, \" over it, and every chest nearby that has one lights up.\"]"
+ ],
+ "task.025FB010AF80D128.title": "Good to know",
+ "quest.36C48161F5825F8D.title": "Which Key Was It?",
+ "quest.36C48161F5825F8D.quest_desc": [
+  "Hundreds of mods, one keyboard. Open Options, then Controls, and type into the search box to find any key. Red ones are used twice.",
+  "",
+  "&6Key Bundles&r puts many of them on a single wheel: hold one key, move the mouse, done.",
+  "",
+  "[\"\", \"One key is worth knowing: \", {\"keybind\": \"key.buildinggadgets2.range\", \"color\": \"aqua\"}, \" starts the special job of the tool in your hand, for example the reach of a Building Gadget. \", {\"keybind\": \"key.logisticsnetworks.wrench_modes\", \"color\": \"aqua\"}, \" does the same for the Logistics Networks wrench.\"]"
+ ],
+ "task.548F982DA746A3D4.title": "Good to know",
+ "quest.3E8C224E8AAD6BB6.title": "The Whole Vein",
+ "quest.3E8C224E8AAD6BB6.quest_desc": [
+  "[\"\", \"Hold \", {\"keybind\": \"key.ftbultimine.default.ftbultimine\", \"color\": \"aqua\"}, \", usually left of \", {\"text\": \"1\", \"color\": \"aqua\"}, \", while you break a block and everything of the same kind around it goes too. It works on trees, ores and crops. World Soil is the exception: digging out your world is your own job.\"]",
+  "",
+  "[\"\", \"With that key held, \", {\"keybind\": \"key.ftbultimine.default.change_shape.prev\", \"color\": \"aqua\"}, \" and \", {\"keybind\": \"key.ftbultimine.default.change_shape.next\", \"color\": \"aqua\"}, \" change the shape, for example to a tunnel. It makes you hungry, so bring a snack.\"]"
+ ],
+ "task.6D4E69FBBAF77C43.title": "Good to know",
+ "quest.49AA69BAED0A747E.title": "Away With It",
+ "quest.49AA69BAED0A747E.quest_desc": [
+  "There is a trash slot beside your inventory. Whatever you drop in is gone as soon as the next thing goes in, so you can still take the last one back.",
+  "",
+  "[\"\", \"Press \", {\"keybind\": \"key.trashslot.toggle\", \"color\": \"aqua\"}, \" in your inventory to show or hide it.\"]"
+ ],
+ "task.73F29B9B0E5AAF8A.title": "Much better",
+ "quest.643A9AC4664B682D.title": "Tidy in One Click",
+ "quest.643A9AC4664B682D.quest_desc": [
+  "Point at your bag and press the middle mouse button. Everything is sorted, and your hotbar stays exactly as it was.",
+  "",
+  "[\"\", \"Hold \", {\"keybind\": \"key.inventoryessentials.drag_transfer\", \"color\": \"aqua\"}, \" and drag over things to send them all to the chest you have open.\"]"
+ ],
+ "task.16E32CD02A0AE6C9.title": "Good to know",
+ "quest.5D5CB1D75A176BC7.title": "Pick It Up",
+ "quest.5D5CB1D75A176BC7.quest_desc": [
+  "Sneak and right-click a chest with two empty hands and you carry it away, with everything still inside. It works on many machines and on animals as well.",
+  "",
+  "[\"\", \"You walk slowly with a full chest in your arms. That is fair. A single thing can lie on a table or a shelf: hold it, look there and press \", {\"keybind\": \"key.plonk.place\", \"color\": \"aqua\"}, \".\"]"
+ ],
+ "quest.555BFBCAC9BDF298.title": "Through the Gap",
+ "quest.555BFBCAC9BDF298.quest_desc": [
+  "Something fell behind the machines? &6Crawl&r has no key yet, choose one in Controls, and a gap one block high is enough for you.",
+  "",
+  "For smaller gaps there is the &6Personal Shrinking Device&r of iron, glass, a stone button and two pearls. Charge it like a battery, right-click it and click the down arrow until it says -0.80. Then sneak and right-click, and you are small. The same brings you back, if it still has a little power."
+ ],
+ "task.6BEDCEE3B8C74457.title": "Good to know",
+ "quest.76246732BFE47CD3.title": "Lazy Harvest",
+ "quest.76246732BFE47CD3.quest_desc": [
+  "Right-click a ripe plant to harvest it. It is planted again by itself, so there is no need to break anything or to look for the seeds.",
+  "",
+  "Not ripe yet? Twerking works on a whole field at once: every crop within three blocks of you gets its chance. Only the crops of Mystical Agriculture do not care."
+ ],
+ "quest.138438AA0F8CBAF2.title": "Tool Belt",
+ "quest.138438AA0F8CBAF2.quest_desc": [
+  "[\"\", \"A \", {\"text\": \"Tool Belt\", \"color\": \"gold\"}, \" keeps tools out of your way. Wear it, then hold \", {\"keybind\": \"key.toolbelt.open\", \"color\": \"aqua\"}, \" to choose from a wheel, and the tool swaps with the one in your hand.\"]",
+  "",
+  "It starts with two places. &6Belt Pouches&r add more."
+ ],
+ "quest.0DBAD06955BFBA82.title": "Basic Magnet",
+ "quest.0DBAD06955BFBA82.quest_desc": [
+  "Things on the ground fly into your pocket while you carry this. Right-click to switch it off when you would rather leave something lying around.",
+  "",
+  "A better one with more reach comes later."
+ ],
+ "quest.0818BD44446E5859.title": "Sleeping Bag",
+ "quest.0818BD44446E5859.quest_desc": [
+  "Three wool make a &6Sleeping Bag&r. Sleep in it anywhere and your respawn point stays where it was.",
+  "",
+  "No sheep yet? The farm world gives a bit of wool too."
+ ],
+ "quest.662F118BC373E0EA.title": "Elevator",
+ "quest.662F118BC373E0EA.quest_desc": [
+  "Put one &6Elevator&r on each floor, exactly above each other. Jump to go up, sneak to go down.",
+  "",
+  "Best thing you can do with a pearl once your base has more than one level."
+ ],
+ "quest.3930F0A0A90AFF98.title": "Waystone",
+ "quest.3930F0A0A90AFF98.quest_desc": [
+  "&b/home&r knows only one place. &6Waystones&r know all of them: put one wherever you often go, give it a name and travel from stone to stone."
+ ],
+ "task.6455DC5F791CD3EB.title": "Good to know",
+ "quest.30797A7C61A08284.title": "Saving an Enchantment",
+ "quest.30797A7C61A08284.quest_desc": [
+  "Good enchantment on a bad sword? Put the sword and a &6Tome of Scrapping&r into an anvil and half of the enchantments move into a book. The sword is gone after that.",
+  "",
+  "Better tomes save all of them, and the best one even leaves you the sword."
+ ],
+ "task.70BD718D97CA6FE4.title": "Shhh",
+ "quest.52065D1C0EC62D85.title": "Peace and Quiet",
+ "quest.52065D1C0EC62D85.quest_desc": [
+  "Something in your base will not shut up? The little speaker button in your inventory opens the &6Muffler&r. &6Recent&r lists what you have just heard, and you turn down exactly that one sound.",
+  "",
+  "With an &6anchor&r it stays quiet only around one place. Our own machines have a volume of their own, in the settings of &6Worlds in a Jar&r."
+ ],
+ "quest.6D70F2763E912D7B.title": "So That Is Where the Light Was",
+ "quest.6D70F2763E912D7B.quest_desc": [
+  "A pane of glass, and a sky behind it. Somebody has put &6this&r world in a jar, too.",
+  "",
+  "A shaft from here down to your base brings real daylight with it. Solar panels and beacons work below it. And it never rains."
+ ]
+}

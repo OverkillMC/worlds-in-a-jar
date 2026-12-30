@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "SXS",
+  "XCX",
+  "SXS"
+ ],
+ "key": {
+  "S": "forbidden_arcanus:soul",
+  "X": "forbidden_arcanus:soul_binding_crystal",
+  "C": "forbidden_arcanus:crimson_stone"
+ },
+ "result": {
+  "id": "forbidden_arcanus:soul_crimson_stone",
+  "count": 1
+ }
+}

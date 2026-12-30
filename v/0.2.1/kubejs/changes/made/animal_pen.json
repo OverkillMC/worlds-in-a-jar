@@ -1,0 +1,7 @@
+{
+ "animal_pen/loot_table/grant_book_on_first_join.json": {
+  "was": "6227cd3a574aa920",
+  "/type": "minecraft:advancement_reward",
+  "/pools/0": null
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "FLF",
+  "L L",
+  "FLF"
+ ],
+ "key": {
+  "F": "#c:ingots/force",
+  "L": "#c:leathers"
+ },
+ "result": {
+  "id": "forcecraft:force_belt",
+  "count": 1
+ }
+}

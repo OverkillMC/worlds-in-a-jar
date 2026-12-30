@@ -1,0 +1,14 @@
+[projection."power consolidation"]
+	#Ours. Caliburn can be enchanted and thrown into its lake again and again and keeps 40 % of the damage each time. The mod's own
+	#limits (100, with nether stars thousands) let it kill every boss with one hit. Here: 16, up to 40 with four nether stars.
+	POWER_CONSOLIDATION_ATTACK_CAP = 40
+	POWER_CONSOLIDATION_TIERS = [16.0, 20.0, 25.0, 32.0, 40.0]
+
+[projection.projection]
+	#Ours. A copy of a tool costs 1,000 mana, and other mods take tools apart or melt them (Silent Gear, Oritech, Hephaestus, Apotheosis):
+	#metal out of mana. So no copies of netherite tools, of those of our own metals, and of
+	#tools with something in them that comes out again (Silent Gear, Hephaestus, Mystical Agriculture's augments, Starcatcher's hooks;
+	#tools/balance/copies.py finds them); diamond may be copied (balance).
+	#A name is a whole mod or one item. An anvil no longer takes the enchantments off a copy.
+	PROJECTION_BLACKLIST = ["silentgear", "hephaestus_tools", "mysticalagriculture", "mysticalagradditions", "starcatcher", "overkill_addons", "minecraft:netherite_sword", "minecraft:netherite_pickaxe", "minecraft:netherite_axe", "minecraft:netherite_shovel", "minecraft:netherite_hoe", "minecraft:netherite_spear"]
+	PROJECTION_ANVIL_CANCEL = true

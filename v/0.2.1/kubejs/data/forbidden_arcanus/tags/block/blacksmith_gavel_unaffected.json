@@ -1,0 +1,36 @@
+{
+ "values": [
+  {
+   "id": "minecraft:ancient_debris",
+   "required": false
+  },
+  {
+   "id": "railcraft:firestone_ore",
+   "required": false
+  },
+  {
+   "id": "deepresonance:resonating_ore_deepslate",
+   "required": false
+  },
+  {
+   "id": "deepresonance:resonating_ore_end",
+   "required": false
+  },
+  {
+   "id": "deepresonance:resonating_ore_nether",
+   "required": false
+  },
+  {
+   "id": "deepresonance:resonating_ore_stone",
+   "required": false
+  },
+  {
+   "id": "overkill_metals:deepslate_vitrium_ore",
+   "required": false
+  },
+  {
+   "id": "overkill_metals:nether_stratite_ore",
+   "required": false
+  }
+ ]
+}

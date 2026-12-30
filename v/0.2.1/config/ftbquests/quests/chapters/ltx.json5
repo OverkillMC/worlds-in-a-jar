@@ -1,0 +1,445 @@
+{
+ "id": "09B18DA8FF30C639",
+ "group": "77721DC3CF235EF6",
+ "order_index": 30,
+ "icon": {
+  "id": "ltxi:fabricator",
+  "count": 1
+ },
+ "filename": "ltx",
+ "default_quest_shape": "",
+ "default_hide_dependency_lines": false,
+ "quests": [
+  {
+   "id": "3D550246BDAB2272",
+   "x": 0.0,
+   "y": 0.0,
+   "shape": "gear",
+   "size": 2.0,
+   "tasks": [
+    {
+     "id": "0E51B98A67CC7144",
+     "type": "item",
+     "item": {
+      "id": "ltxi:titanium_ingot",
+      "count": 1
+     },
+     "count": 16
+    }
+   ],
+   "rewards": [
+    {
+     "id": "2A99E731BDDB2251",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "786D2112E32D911B",
+   "x": 2.25,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "3D550246BDAB2272"
+   ],
+   "tags": [
+    "after_3d550246bdab2272"
+   ],
+   "tasks": [
+    {
+     "id": "14B19A24A1744ACB",
+     "type": "item",
+     "item": {
+      "id": "ltxi:t1_circuit",
+      "count": 1
+     },
+     "count": 2
+    },
+    {
+     "id": "3A710FA975EEB91F",
+     "type": "item",
+     "item": {
+      "id": "ltxi:machine_housing",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "607BB4C550C29BAB",
+     "type": "item",
+     "item": {
+      "id": "ltxi:guide_tablet",
+      "count": 1
+     }
+    },
+    {
+     "id": "5CCE4960D3E855CE",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "6E4F525CEB49713F",
+   "x": 2.25,
+   "y": 1.75,
+   "shape": "diamond",
+   "size": 1.0,
+   "dependencies": [
+    "786D2112E32D911B"
+   ],
+   "optional": true,
+   "tags": [
+    "after_786d2112e32d911b"
+   ],
+   "tasks": [
+    {
+     "id": "30805D3B5A146995",
+     "type": "item",
+     "item": {
+      "id": "ltxi:portable_generator",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "44600FDDFD2FC633",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "515F9CC6F3097E9B",
+   "x": 4.5,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "786D2112E32D911B"
+   ],
+   "tags": [
+    "after_786d2112e32d911b"
+   ],
+   "tasks": [
+    {
+     "id": "7C1E408424E031CF",
+     "type": "item",
+     "item": {
+      "id": "ltxi:grinder",
+      "count": 1
+     }
+    },
+    {
+     "id": "4A2E9857C4E6C61C",
+     "type": "item",
+     "item": {
+      "id": "ltxi:carbon_dust",
+      "count": 1
+     },
+     "count": 4
+    },
+    {
+     "id": "799F56D0540B28FC",
+     "type": "item",
+     "item": {
+      "id": "overkill_materials:sulfur_dust",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "01A4345D2925A382",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "464BE4D4EC6E9677",
+   "x": 6.75,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "515F9CC6F3097E9B"
+   ],
+   "tags": [
+    "after_515f9cc6f3097e9b"
+   ],
+   "tasks": [
+    {
+     "id": "241EB378441D84C8",
+     "type": "item",
+     "item": {
+      "id": "ltxi:arc_furnace",
+      "count": 1
+     }
+    },
+    {
+     "id": "4276568C29BFA345",
+     "type": "item",
+     "item": {
+      "id": "ltxi:titanium_glass",
+      "count": 1
+     },
+     "count": 4
+    }
+   ],
+   "rewards": [
+    {
+     "id": "0FC3DE627C666387",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "200C1CEB09DCE12D",
+   "x": 9.0,
+   "y": -1.25,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "464BE4D4EC6E9677"
+   ],
+   "tags": [
+    "after_464be4d4ec6e9677"
+   ],
+   "tasks": [
+    {
+     "id": "403F0BCA09A78E6D",
+     "type": "item",
+     "item": {
+      "id": "ltxi:electrocentrifuge",
+      "count": 1
+     }
+    },
+    {
+     "id": "12A069EDBC4910F3",
+     "type": "item",
+     "item": {
+      "id": "ltxi:silicon_dust",
+      "count": 1
+     },
+     "count": 4
+    }
+   ],
+   "rewards": [
+    {
+     "id": "2DE5A3D7CF7F95C0",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "0EFC7A6DAA15C971",
+   "x": 9.0,
+   "y": 1.25,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "464BE4D4EC6E9677",
+    "200C1CEB09DCE12D"
+   ],
+   "tags": [
+    "after_464be4d4ec6e9677",
+    "after_200c1ceb09dce12d"
+   ],
+   "tasks": [
+    {
+     "id": "0E7530BA9D1C2277",
+     "type": "item",
+     "item": {
+      "id": "ltxi:slatesteel_ingot",
+      "count": 1
+     },
+     "count": 8
+    }
+   ],
+   "rewards": [
+    {
+     "id": "53628942B54D36E3",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "2EC2A18869ACC54B",
+   "x": 11.25,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "0EFC7A6DAA15C971"
+   ],
+   "tags": [
+    "after_0efc7a6daa15c971"
+   ],
+   "tasks": [
+    {
+     "id": "05073432DB1A9939",
+     "type": "item",
+     "item": {
+      "id": "ltxi:chem_lab",
+      "count": 1
+     }
+    },
+    {
+     "id": "7DBA75E6870A8032",
+     "type": "item",
+     "item": {
+      "id": "ltxi:mixer",
+      "count": 1
+     }
+    },
+    {
+     "id": "1B805CBE466D4C40",
+     "type": "item",
+     "item": {
+      "id": "ltxi:polymer",
+      "count": 1
+     },
+     "count": 8
+    }
+   ],
+   "rewards": [
+    {
+     "id": "3ED566793C9D99C4",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "6D8F007D94A7684E",
+   "x": 13.5,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "2EC2A18869ACC54B"
+   ],
+   "tags": [
+    "after_2ec2a18869acc54b"
+   ],
+   "tasks": [
+    {
+     "id": "0101BA105046FCB7",
+     "type": "item",
+     "item": {
+      "id": "ltxi:assembler",
+      "count": 1
+     }
+    },
+    {
+     "id": "335FBAABDFD65CA1",
+     "type": "item",
+     "item": {
+      "id": "ltxi:material_press",
+      "count": 1
+     }
+    },
+    {
+     "id": "6E96CAA21A0C2253",
+     "type": "item",
+     "item": {
+      "id": "ltxi:t2_circuit",
+      "count": 1
+     },
+     "count": 2
+    },
+    {
+     "id": "5D965ADF2B2AF43E",
+     "type": "item",
+     "item": {
+      "id": "ltxi:medium_voltaic_cell",
+      "count": 1
+     },
+     "count": 2
+    }
+   ],
+   "rewards": [
+    {
+     "id": "4C10A19608D7F79F",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "662FE0134A9D5645",
+   "x": 15.75,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "6D8F007D94A7684E"
+   ],
+   "tags": [
+    "after_6d8f007d94a7684e"
+   ],
+   "tasks": [
+    {
+     "id": "6FB35522F77BD49F",
+     "type": "item",
+     "item": {
+      "id": "ltxi:fabricator",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "1E394720CA77AF8D",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "5747E2677D0F199D",
+   "x": 18.0,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.75,
+   "dependencies": [
+    "662FE0134A9D5645"
+   ],
+   "tasks": [
+    {
+     "id": "078998DD75571409",
+     "type": "item",
+     "item": {
+      "id": "ltxi:serenity",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "06717D049D3ADEFB",
+     "type": "item",
+     "item": {
+      "id": "ltxi:t2_circuit",
+      "count": 1
+     },
+     "count": 2
+    },
+    {
+     "id": "0AE5C0984DBD0E4A",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  }
+ ],
+ "quest_links": []
+}

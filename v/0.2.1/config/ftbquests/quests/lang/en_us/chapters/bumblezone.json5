@@ -1,0 +1,104 @@
+{
+ "quest.0679D3C0D185BBF0.title": "A Very Small Door",
+ "quest.0679D3C0D185BBF0.quest_desc": [
+  "Ever wondered what it looks like &6inside&r a beehive? You can go and see.",
+  "",
+  "Three honeycombs and six planks make a hive. Put it down where you have some room around you. This is also where you come back to."
+ ],
+ "quest.36B85B35DACF78D5.title": "Throw a Pearl at It",
+ "quest.36B85B35DACF78D5.quest_desc": [
+  "Hit the hive with an &6Ender Pearl&r and you are in The Bumblezone. A whole world of honeycomb, and some of the bees in it are bigger than you.",
+  "",
+  "Do not hit them, and leave the honey blocks alone for now. To go home, dig down through the wax at the very bottom and drop out."
+ ],
+ "quest.23838FB4B9BC1076.title": "Bring a Present",
+ "quest.23838FB4B9BC1076.quest_desc": [
+  "Feed honey bottles to a bee. Not every bottle works, but after a few you get &6Protection of the Hive&r: the bees are your friends for a while, and whoever hits you has to deal with them.",
+  "",
+  "A bucket of honey works most of the time."
+ ],
+ "quest.7AB24A1082D549F7.title": "Help Yourself",
+ "quest.7AB24A1082D549F7.quest_desc": [
+  "Some of the honeycomb around you is full to the brim. While the bees protect you, hold an empty bottle to it and it is yours.",
+  "",
+  "Without that protection every bee in sight comes after you. So look at your effects first."
+ ],
+ "quest.2101314D9F15800C.title": "Your Own Beehemoth",
+ "quest.2101314D9F15800C.quest_desc": [
+  "The really big, fluffy ones are &6Beehemoths&r. Keep feeding one honey until hearts come up, and it is yours.",
+  "",
+  "Put a saddle on it and fly. The more it likes you, the faster it gets."
+ ],
+ "quest.4759AF3C690A7A11.title": "Achoo",
+ "quest.4759AF3C690A7A11.quest_desc": [
+  "The yellow heaps on the ground are pollen. Dig them away and you get &6Pollen Puffs&r. Stand deep inside a heap and nothing can find you.",
+  "",
+  "Throw a puff at a flower, and with some luck more of them grow around it."
+ ],
+ "quest.0A3CE0D649378B20.title": "Bee Bread",
+ "quest.0A3CE0D649378B20.quest_desc": [
+  "A pollen puff and a bottle of honey. It is good food for you, and a bee that eats it flies much faster.",
+  "",
+  "Give some to your Beehemoth and hold on tight."
+ ],
+ "quest.1FE612E04FAC19E3.title": "Honey Crystals",
+ "quest.1FE612E04FAC19E3.quest_desc": [
+  "They grow in the caves and under the sugar water, on floors, walls and ceilings. Break one and it falls into &6Shards&r.",
+  "",
+  "Take a good handful, two of the next things are made of them."
+ ],
+ "quest.34B59D9110CD52B7.title": "A Shield of Honey",
+ "quest.34B59D9110CD52B7.quest_desc": [
+  "Whoever hits this shield sticks to it and walks slowly for a moment. It starts weak, but it gets &6stronger&r every time you repair it with shards in an anvil.",
+  "",
+  "Fire and explosions are bad for it."
+ ],
+ "quest.2A29DCC4B837D93D.title": "Dressed as a Flower",
+ "quest.2A29DCC4B837D93D.quest_desc": [
+  "A leather cap with eight flowers around it. You look silly, and every bee thinks you are lovely.",
+  "",
+  "Wear it in the next place. The bees there are strict with visitors, but they let a flower pass."
+ ],
+ "quest.2A3CF82CBCC5AB96.title": "It Smells of Honey",
+ "quest.2A3CF82CBCC5AB96.quest_desc": [
+  "A compass, a honey bucket, a crystal shard and a pollen puff. Right-click the air with it in The Bumblezone, and after a moment it points to a &6Cell Maze&r.",
+  "",
+  "You can also click a hive with it, then it shows you the way back to that one."
+ ],
+ "quest.5CCB427DFF8A831F.title": "The Cell Maze",
+ "quest.5CCB427DFF8A831F.quest_desc": [
+  "Hundreds of little rooms, and many ways that lead nowhere. Put a torch down at every corner.",
+  "",
+  "Look into the &6Honey Cocoons&r, there is treasure in them. One thing in here is worth more than all the rest."
+ ],
+ "quest.1B1C8A962B4F46F3.title": "Follow the Queen",
+ "quest.1B1C8A962B4F46F3.quest_desc": [
+  "Somewhere in the maze lies a second honey compass that points to a &6Throne Pillar&r. Take your time and open every cocoon.",
+  "",
+  "It is a long way. A Beehemoth makes it a short one."
+ ],
+ "quest.081283A00C51FDFD.title": "Her Majesty",
+ "quest.081283A00C51FDFD.quest_desc": [
+  "The &6Bee Queen&r sits in the pillar, as big as a house, and she does not bite. Hold out a &6honeycomb&r to her and she trades.",
+  "",
+  "Now and then she wishes for one special thing. Bring it in time and she pays many times over."
+ ],
+ "quest.66038993BC206C26.title": "Up the Wall",
+ "quest.66038993BC206C26.quest_desc": [
+  "For honey blocks, beehives or diamond blocks the Queen sometimes gives you &6bee clothes&r. They also lie in the cocoons of her pillar.",
+  "",
+  "With the boots you run along walls of wood and leaves. There are a helmet, a chestplate and leggings too, and every piece makes the others better."
+ ],
+ "quest.762F55BE5DA0DF79.title": "Everything She Ever Wanted",
+ "quest.762F55BE5DA0DF79.quest_desc": [
+  "[\"\", \"After your first trade the Queen has a list for you: \", {\"text\": \"Queen's Desire\", \"color\": \"gold\"}, \". Press \", {\"keybind\": \"key.advancements\", \"color\": \"aqua\"}, \" and look at the tab of The Bumblezone. It has everything from drinking honey to a dragon, and for that one she wants to see you in all four pieces of her clothes.\"]",
+  "",
+  "Every line brings a bottle of royal jelly. When all are done, go back to her for a gift that stays with you forever."
+ ],
+ "quest.281B0A0A5247173C.title": "Six Hidden Halls",
+ "quest.281B0A0A5247173C.quest_desc": [
+  "Eat the Queen's gift, and the &6Sempiternal Sanctums&r far out in this world let you in. There are six, each in its own colour and with its own trial.",
+  "",
+  "They begin 4,000 blocks from the middle of this world, about one every thousand blocks. Fly, or follow a honey compass out of a chest here. Any of the six will do. Each hall gives you an essence to hold in your other hand. One makes crops race, one makes the sun your armour, and one says no to death."
+ ]
+}

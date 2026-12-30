@@ -1,0 +1,21 @@
+{
+ "input": [
+  "#c:plastics",
+  "#industrialforegoing:machine_frame/advanced",
+  "#c:plastics",
+  "minecraft:netherite_ingot",
+  "minecraft:netherite_ingot",
+  "#c:gems/diamond",
+  "#c:ingots/vitrium",
+  "#c:gems/diamond"
+ ],
+ "inputFluid": {
+  "ingredient": "industrialforegoing:ether_gas",
+  "amount": 135
+ },
+ "output": {
+  "id": "industrialforegoing:machine_frame_supreme"
+ },
+ "processingTime": 300,
+ "type": "industrialforegoing:dissolution_chamber"
+}

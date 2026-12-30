@@ -1,0 +1,54 @@
+{
+ "quest.4404E2961144F56C.title": "Stone With a Heartbeat",
+ "quest.4404E2961144F56C.quest_desc": [
+  "There is a stone that hums when you hold it to your ear. &6Deep Resonance&r grows crystals from it, and one crystal runs half your base for the better part of an hour.",
+  "",
+  "&6Resonating Ore&r hides in sieved crushed deepslate. You can also build it: eight crushed deepslate around an amethyst shard. Smelt one and you have eight &6Resonating Plates&r."
+ ],
+ "quest.043B08E14E326099.title": "Half Full Is Just Right",
+ "quest.043B08E14E326099.quest_desc": [
+  "A tank, the &6Smelter&r on it, a second tank on top. Pour six buckets of lava into the lower one, give the Smelter power and ore, and &6Liquid Crystal&r collects above.",
+  "",
+  "It likes the lava about half full. Two more buckets after every ten ores keep it happy. With eight buckets or more in there it burns your ore for nothing.",
+  "",
+  "Thirty ores make one crystal."
+ ],
+ "quest.32C99932242DF965.title": "Three Times Through",
+ "quest.32C99932242DF965.quest_desc": [
+  "Fresh from the Smelter, the liquid is ninety percent dirt. A dirty crystal gives next to nothing and makes you ill.",
+  "",
+  "A tank keeps its liquid when you pick it up, and the one with the lava stays where it is. So put the full one on top of the &6Purifier&r, your third one below it, and filters inside. When all of it has run through, swap the two. After the third time it is as clean as it gets. One crystal eats ninety filters.",
+  "",
+  "Right-click a tank with an empty hand to read its purity."
+ ],
+ "quest.51C736E707C29BBE.title": "Now Hold Still",
+ "quest.51C736E707C29BBE.quest_desc": [
+  "Put the &6Crystallizer&r on top of the clean tank and give it a little power. It takes five minutes for one crystal and wants six buckets of liquid for it.",
+  "",
+  "Take the &6Resonating Crystal&r out and look at it: strength ten, efficiency ten, purity 85. The first two you can still change, much later."
+ ],
+ "quest.39185601F44DA69D.title": "Let It Sing",
+ "quest.39185601F44DA69D.quest_desc": [
+  "Put the &6Energy Collector&r on top of a &6Generator Part&r and the &6Generator Controller&r against its side. The crystal stands on the floor up to ten blocks away, as high as the collector or one block lower. A lever on the controller, and it begins to sing. One generator takes one collector, never two.",
+  "",
+  "One clean crystal gives 1,700 FE a tick for 43 minutes. Cables take the power from the Generator Part, and each part carries two crystals."
+ ],
+ "quest.04EA1E67B7D9888C.title": "Gunpowder and Light",
+ "quest.04EA1E67B7D9888C.quest_desc": [
+  "Work on the liquid before it becomes a crystal: &6Laser&r, one free block, &6Lens&r, tank, all in one line. The laser looks at you when you place it. Keep it in your back when you place the lens. It wants power, two used-up crystals, and gunpowder to shoot with.",
+  "",
+  "Each shot makes the liquid stronger and a little dirtier. So shoot fifty, run it through the Purifier, and do that three times. The crystal then gives 10,200 FE a tick. That is too much for one Generator Part, build two side by side."
+ ],
+ "quest.7F56CAF2378127FA.title": "Dressed for It",
+ "quest.7F56CAF2378127FA.quest_desc": [
+  "A strong crystal shines through you while it runs. Close to it you get hungry fast, and with several of them it does not stay at hunger.",
+  "",
+  "Three ores are enough for a whole &6Radiation Suit&r, and with all four pieces on you hardly feel a thing. It is not much of an armour, so keep it on a stand by the door."
+ ],
+ "quest.5B61D90B2402A711.title": "A Room of Its Own",
+ "quest.5B61D90B2402A711.quest_desc": [
+  "The Purifier spits out its used filters. Do not throw them away: four of them and five obsidian make a block of &6Dense Obsidian&r, and that swallows nearly all radiation.",
+  "",
+  "Build the crystal room out of it and leave one way in. No creeper may ever get near: a crystal that is blown up takes the house with it, even an empty one."
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "cakesticklib/recipe/blank_mold.json": {
+  "was": "5a218699e9959a4a",
+  "/pattern/0": "# #",
+  "/pattern/1": "# #"
+ },
+ "cakesticklib/recipe/durability_use/ghast_tear.json": {
+  "was": "10de4d409af93b5a",
+  "/result/count": 3
+ },
+ "cakesticklib/recipe/end_stone_from_endstone_pebble.json": {
+  "was": "a888fb106e80dd71",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "cakesticklib/recipe/silicon_gem_from_raw_silicon_smelting.json": {
+  "was": "9a5023e7f7890227",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ }
+}

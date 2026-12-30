@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "SIS",
+  "IXI",
+  "SIS"
+ ],
+ "key": {
+  "S": "ae2:sky_stone_block",
+  "I": "minecraft:iron_ingot",
+  "X": "#c:gems/certus_quartz"
+ },
+ "result": {
+  "id": "ae2:calculation_processor_press",
+  "count": 1
+ }
+}

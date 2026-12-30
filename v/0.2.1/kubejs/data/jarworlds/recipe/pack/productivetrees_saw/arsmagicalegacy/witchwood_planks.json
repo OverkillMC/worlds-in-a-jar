@@ -1,0 +1,12 @@
+{
+ "type": "productivetrees:sawmill",
+ "input": "#arsmagicalegacy:witchwood_logs",
+ "output": {
+  "id": "arsmagicalegacy:witchwood_planks",
+  "count": 6
+ },
+ "secondary": {
+  "id": "energizedpower:sawdust",
+  "count": 2
+ }
+}

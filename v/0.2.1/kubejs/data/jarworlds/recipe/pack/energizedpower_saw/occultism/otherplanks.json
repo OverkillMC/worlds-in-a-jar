@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#occultism:otherworld_logs",
+ "result": {
+  "id": "occultism:otherplanks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

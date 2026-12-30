@@ -1,0 +1,20 @@
+{
+ "category": "misc",
+ "key": {
+  "B": "minecraft:iron_bars",
+  "C": "minecraft:clock",
+  "P": "modularbees:modular_beehive_part",
+  "R": "minecraft:repeater",
+  "X": "minecraft:comparator",
+  "V": "#c:ingots/vitrium"
+ },
+ "pattern": [
+  "BCB",
+  "RPR",
+  "VXV"
+ ],
+ "result": {
+  "id": "modularbees:modular_beehive_overclocker"
+ },
+ "type": "minecraft:crafting_shaped"
+}

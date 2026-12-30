@@ -1,0 +1,1748 @@
+{
+ "values": [
+  {
+   "id": "agritechevolved:advanced_planter",
+   "required": false
+  },
+  {
+   "id": "agritechevolved:basic_acacia_planter",
+   "required": false
+  },
+  {
+   "id": "agritechevolved:basic_bamboo_planter",
+   "required": false
+  },
+  {
+   "id": "agritechevolved:basic_birch_planter",
+   "required": false
+  },
+  {
+   "id": "agritechevolved:basic_cherry_planter",
+   "required": false
+  },
+  {
+   "id": "agritechevolved:basic_crimson_planter",
+   "required": false
+  },
+  {
+   "id": "agritechevolved:basic_dark_oak_planter",
+   "required": false
+  },
+  {
+   "id": "agritechevolved:basic_jungle_planter",
+   "required": false
+  },
+  {
+   "id": "agritechevolved:basic_mangrove_planter",
+   "required": false
+  },
+  {
+   "id": "agritechevolved:basic_pale_oak_planter",
+   "required": false
+  },
+  {
+   "id": "agritechevolved:basic_planter",
+   "required": false
+  },
+  {
+   "id": "agritechevolved:basic_spruce_planter",
+   "required": false
+  },
+  {
+   "id": "agritechevolved:basic_warped_planter",
+   "required": false
+  },
+  {
+   "id": "agritechevolved:black_terracotta_planter",
+   "required": false
+  },
+  {
+   "id": "agritechevolved:blue_terracotta_planter",
+   "required": false
+  },
+  {
+   "id": "agritechevolved:brown_terracotta_planter",
+   "required": false
+  },
+  {
+   "id": "agritechevolved:cyan_terracotta_planter",
+   "required": false
+  },
+  {
+   "id": "agritechevolved:gray_terracotta_planter",
+   "required": false
+  },
+  {
+   "id": "agritechevolved:green_terracotta_planter",
+   "required": false
+  },
+  {
+   "id": "agritechevolved:light_blue_terracotta_planter",
+   "required": false
+  },
+  {
+   "id": "agritechevolved:light_gray_terracotta_planter",
+   "required": false
+  },
+  {
+   "id": "agritechevolved:lime_terracotta_planter",
+   "required": false
+  },
+  {
+   "id": "agritechevolved:magenta_terracotta_planter",
+   "required": false
+  },
+  {
+   "id": "agritechevolved:orange_terracotta_planter",
+   "required": false
+  },
+  {
+   "id": "agritechevolved:pink_terracotta_planter",
+   "required": false
+  },
+  {
+   "id": "agritechevolved:purple_terracotta_planter",
+   "required": false
+  },
+  {
+   "id": "agritechevolved:red_terracotta_planter",
+   "required": false
+  },
+  {
+   "id": "agritechevolved:terracotta_planter",
+   "required": false
+  },
+  {
+   "id": "agritechevolved:white_terracotta_planter",
+   "required": false
+  },
+  {
+   "id": "agritechevolved:yellow_terracotta_planter",
+   "required": false
+  },
+  {
+   "id": "animal_pen:animal_pen_acacia",
+   "required": false
+  },
+  {
+   "id": "animal_pen:animal_pen_bamboo",
+   "required": false
+  },
+  {
+   "id": "animal_pen:animal_pen_birch",
+   "required": false
+  },
+  {
+   "id": "animal_pen:animal_pen_cherry",
+   "required": false
+  },
+  {
+   "id": "animal_pen:animal_pen_crimson",
+   "required": false
+  },
+  {
+   "id": "animal_pen:animal_pen_dark_oak",
+   "required": false
+  },
+  {
+   "id": "animal_pen:animal_pen_jungle",
+   "required": false
+  },
+  {
+   "id": "animal_pen:animal_pen_mangrove",
+   "required": false
+  },
+  {
+   "id": "animal_pen:animal_pen_oak",
+   "required": false
+  },
+  {
+   "id": "animal_pen:animal_pen_pale_oak",
+   "required": false
+  },
+  {
+   "id": "animal_pen:animal_pen_spruce",
+   "required": false
+  },
+  {
+   "id": "animal_pen:animal_pen_warped",
+   "required": false
+  },
+  {
+   "id": "animal_pen:aquarium_block",
+   "required": false
+  },
+  {
+   "id": "animal_pen:aviary",
+   "required": false
+  },
+  {
+   "id": "animal_pen:copper_aviary",
+   "required": false
+  },
+  {
+   "id": "animal_pen:exposed_copper_aviary",
+   "required": false
+  },
+  {
+   "id": "animal_pen:gold_aviary",
+   "required": false
+  },
+  {
+   "id": "animal_pen:oxidized_copper_aviary",
+   "required": false
+  },
+  {
+   "id": "animal_pen:waxed_copper_aviary",
+   "required": false
+  },
+  {
+   "id": "animal_pen:waxed_exposed_copper_aviary",
+   "required": false
+  },
+  {
+   "id": "animal_pen:waxed_oxidized_copper_aviary",
+   "required": false
+  },
+  {
+   "id": "animal_pen:waxed_weathered_copper_aviary",
+   "required": false
+  },
+  {
+   "id": "animal_pen:weathered_copper_aviary",
+   "required": false
+  },
+  {
+   "id": "animusnv:sanguine_dynamo",
+   "required": false
+  },
+  {
+   "id": "chisel:builders_guide",
+   "required": false
+  },
+  {
+   "id": "classicpipes:matching_pipe",
+   "required": false
+  },
+  {
+   "id": "classicpipes:provider_pipe",
+   "required": false
+  },
+  {
+   "id": "classicpipes:stocking_pipe",
+   "required": false
+  },
+  {
+   "id": "classicpipes:storage_pipe",
+   "required": false
+  },
+  {
+   "id": "compactmachines:machine",
+   "required": false
+  },
+  {
+   "id": "compactmachines:new_machine",
+   "required": false
+  },
+  {
+   "id": "computercraft:lectern",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:black_cabinet",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:black_cooking_table",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:black_counter",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:black_fridge",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:black_oven",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:blue_cabinet",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:blue_cooking_table",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:blue_counter",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:blue_fridge",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:blue_oven",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:brown_cabinet",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:brown_cooking_table",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:brown_counter",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:brown_fridge",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:brown_oven",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:cabinet",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:cooking_table",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:counter",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:cyan_cabinet",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:cyan_cooking_table",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:cyan_counter",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:cyan_fridge",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:cyan_oven",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:gray_cabinet",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:gray_cooking_table",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:gray_counter",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:gray_fridge",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:gray_oven",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:green_cabinet",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:green_cooking_table",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:green_counter",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:green_fridge",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:green_oven",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:light_blue_cabinet",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:light_blue_cooking_table",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:light_blue_counter",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:light_blue_fridge",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:light_blue_oven",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:light_gray_cabinet",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:light_gray_cooking_table",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:light_gray_counter",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:light_gray_fridge",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:light_gray_oven",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:lime_cabinet",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:lime_cooking_table",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:lime_counter",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:lime_fridge",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:lime_oven",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:magenta_cabinet",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:magenta_cooking_table",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:magenta_counter",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:magenta_fridge",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:magenta_oven",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:orange_cabinet",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:orange_cooking_table",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:orange_counter",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:orange_fridge",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:orange_oven",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:pink_cabinet",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:pink_cooking_table",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:pink_counter",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:pink_fridge",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:pink_oven",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:purple_cabinet",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:purple_cooking_table",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:purple_counter",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:purple_fridge",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:purple_oven",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:red_cabinet",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:red_cooking_table",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:red_counter",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:red_fridge",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:red_oven",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:white_cabinet",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:white_cooking_table",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:white_counter",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:white_fridge",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:white_oven",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:yellow_cabinet",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:yellow_cooking_table",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:yellow_counter",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:yellow_fridge",
+   "required": false
+  },
+  {
+   "id": "cookingforblockheads:yellow_oven",
+   "required": false
+  },
+  {
+   "id": "dankstorage:dock",
+   "required": false
+  },
+  {
+   "id": "easy_piglins:barterer",
+   "required": false
+  },
+  {
+   "id": "easy_villagers:auto_trader",
+   "required": false
+  },
+  {
+   "id": "easy_villagers:breeder",
+   "required": false
+  },
+  {
+   "id": "easy_villagers:converter",
+   "required": false
+  },
+  {
+   "id": "easy_villagers:farmer",
+   "required": false
+  },
+  {
+   "id": "easy_villagers:incubator",
+   "required": false
+  },
+  {
+   "id": "easy_villagers:inventory_viewer",
+   "required": false
+  },
+  {
+   "id": "easy_villagers:iron_farm",
+   "required": false
+  },
+  {
+   "id": "easy_villagers:trader",
+   "required": false
+  },
+  {
+   "id": "elevatorid:elevator_black",
+   "required": false
+  },
+  {
+   "id": "elevatorid:elevator_blue",
+   "required": false
+  },
+  {
+   "id": "elevatorid:elevator_brown",
+   "required": false
+  },
+  {
+   "id": "elevatorid:elevator_cyan",
+   "required": false
+  },
+  {
+   "id": "elevatorid:elevator_gray",
+   "required": false
+  },
+  {
+   "id": "elevatorid:elevator_green",
+   "required": false
+  },
+  {
+   "id": "elevatorid:elevator_light_blue",
+   "required": false
+  },
+  {
+   "id": "elevatorid:elevator_light_gray",
+   "required": false
+  },
+  {
+   "id": "elevatorid:elevator_lime",
+   "required": false
+  },
+  {
+   "id": "elevatorid:elevator_magenta",
+   "required": false
+  },
+  {
+   "id": "elevatorid:elevator_orange",
+   "required": false
+  },
+  {
+   "id": "elevatorid:elevator_pink",
+   "required": false
+  },
+  {
+   "id": "elevatorid:elevator_purple",
+   "required": false
+  },
+  {
+   "id": "elevatorid:elevator_red",
+   "required": false
+  },
+  {
+   "id": "elevatorid:elevator_white",
+   "required": false
+  },
+  {
+   "id": "elevatorid:elevator_yellow",
+   "required": false
+  },
+  {
+   "id": "enderio:advanced_capacitor_bank",
+   "required": false
+  },
+  {
+   "id": "enderio:basic_capacitor_bank",
+   "required": false
+  },
+  {
+   "id": "enderio:vibrant_capacitor_bank",
+   "required": false
+  },
+  {
+   "id": "enderthing:key_chest",
+   "required": false
+  },
+  {
+   "id": "entangled:block",
+   "required": false
+  },
+  {
+   "id": "excompressum:acacia_heavy_sieve",
+   "required": false
+  },
+  {
+   "id": "excompressum:birch_heavy_sieve",
+   "required": false
+  },
+  {
+   "id": "excompressum:cherry_heavy_sieve",
+   "required": false
+  },
+  {
+   "id": "excompressum:crimson_heavy_sieve",
+   "required": false
+  },
+  {
+   "id": "excompressum:dark_oak_heavy_sieve",
+   "required": false
+  },
+  {
+   "id": "excompressum:jungle_heavy_sieve",
+   "required": false
+  },
+  {
+   "id": "excompressum:mangrove_heavy_sieve",
+   "required": false
+  },
+  {
+   "id": "excompressum:oak_heavy_sieve",
+   "required": false
+  },
+  {
+   "id": "excompressum:spruce_heavy_sieve",
+   "required": false
+  },
+  {
+   "id": "excompressum:warped_heavy_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:acacia_compressed_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:acacia_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:archwood_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:bamboo_compressed_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:bamboo_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:birch_compressed_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:birch_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:blue_archwood_compressed_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:bluebright_compressed_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:bluebright_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:cherry_compressed_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:cherry_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:comet_compressed_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:comet_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:crimson_compressed_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:crimson_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:crystallized_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:dark_oak_compressed_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:dark_oak_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:dead_compressed_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:dead_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:dusk_compressed_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:dusk_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:fir_compressed_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:fir_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:frostbright_compressed_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:frostbright_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:golden_oak_compressed_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:green_archwood_compressed_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:hellbark_compressed_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:hellbark_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:jacaranda_compressed_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:jacaranda_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:jungle_compressed_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:jungle_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:lunar_compressed_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:lunar_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:magic_compressed_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:magic_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:mahogany_compressed_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:mahogany_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:mangrove_compressed_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:mangrove_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:maple_compressed_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:maple_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:oak_compressed_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:oak_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:pale_oak_compressed_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:pale_oak_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:palm_compressed_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:palm_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:purple_archwood_compressed_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:red_archwood_compressed_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:redwood_compressed_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:redwood_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:skyroot_compressed_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:skyroot_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:spruce_compressed_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:spruce_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:starlit_compressed_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:starlit_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:umbran_compressed_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:umbran_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:warped_compressed_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:warped_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:willow_compressed_sieve",
+   "required": false
+  },
+  {
+   "id": "exdeorum:willow_sieve",
+   "required": false
+  },
+  {
+   "id": "farmingforblockheads:feeding_trough",
+   "required": false
+  },
+  {
+   "id": "ftbic:industrial_bank_cell",
+   "required": false
+  },
+  {
+   "id": "ftbic:industrial_bank_port",
+   "required": false
+  },
+  {
+   "id": "ftbic:pump",
+   "required": false
+  },
+  {
+   "id": "ftbic:quarry",
+   "required": false
+  },
+  {
+   "id": "functionalstorage:framed_storage_controller",
+   "required": false
+  },
+  {
+   "id": "functionalstorage:storage_controller",
+   "required": false
+  },
+  {
+   "id": "hostilenetworks:data_center_io_port",
+   "required": false
+  },
+  {
+   "id": "industrialforegoing:conveyor",
+   "required": false
+  },
+  {
+   "id": "industrialforegoing:mycelial_reactor",
+   "required": false
+  },
+  {
+   "id": "industrialforegoing:transporter",
+   "required": false
+  },
+  {
+   "id": "irons_lib:player_statue",
+   "required": false
+  },
+  {
+   "id": "justdynathings:ferricore_clock",
+   "required": false
+  },
+  {
+   "id": "laserio:laser_node",
+   "required": false
+  },
+  {
+   "id": "malisisdoorsreborn:camo_door",
+   "required": false
+  },
+  {
+   "id": "malisisdoorsreborn:camo_fence_gate",
+   "required": false
+  },
+  {
+   "id": "malisisdoorsreborn:camo_trapdoor",
+   "required": false
+  },
+  {
+   "id": "minecraft:lectern",
+   "required": false
+  },
+  {
+   "id": "mobflowutilities:fan",
+   "required": false
+  },
+  {
+   "id": "neovitae:inverted_master_ritual_stone",
+   "required": false
+  },
+  {
+   "id": "neovitae:master_ritual_stone",
+   "required": false
+  },
+  {
+   "id": "neovitae:spirit_accumulator",
+   "required": false
+  },
+  {
+   "id": "neovitae:vitae_link",
+   "required": false
+  },
+  {
+   "id": "occultism:entity_wormhole",
+   "required": false
+  },
+  {
+   "id": "occultism:entity_wormhole_dark",
+   "required": false
+  },
+  {
+   "id": "oritech:smart_splitter",
+   "required": false
+  },
+  {
+   "id": "plonk:placed_items",
+   "required": false
+  },
+  {
+   "id": "refurbished_furniture:dark_toaster",
+   "required": false
+  },
+  {
+   "id": "refurbished_furniture:light_toaster",
+   "required": false
+  },
+  {
+   "id": "reliquary:apothecary_mortar",
+   "required": false
+  },
+  {
+   "id": "reliquary:pedestals/black_pedestal",
+   "required": false
+  },
+  {
+   "id": "reliquary:pedestals/blue_pedestal",
+   "required": false
+  },
+  {
+   "id": "reliquary:pedestals/brown_pedestal",
+   "required": false
+  },
+  {
+   "id": "reliquary:pedestals/cyan_pedestal",
+   "required": false
+  },
+  {
+   "id": "reliquary:pedestals/gray_pedestal",
+   "required": false
+  },
+  {
+   "id": "reliquary:pedestals/green_pedestal",
+   "required": false
+  },
+  {
+   "id": "reliquary:pedestals/light_blue_pedestal",
+   "required": false
+  },
+  {
+   "id": "reliquary:pedestals/light_gray_pedestal",
+   "required": false
+  },
+  {
+   "id": "reliquary:pedestals/lime_pedestal",
+   "required": false
+  },
+  {
+   "id": "reliquary:pedestals/magenta_pedestal",
+   "required": false
+  },
+  {
+   "id": "reliquary:pedestals/orange_pedestal",
+   "required": false
+  },
+  {
+   "id": "reliquary:pedestals/passive/black_passive_pedestal",
+   "required": false
+  },
+  {
+   "id": "reliquary:pedestals/passive/blue_passive_pedestal",
+   "required": false
+  },
+  {
+   "id": "reliquary:pedestals/passive/brown_passive_pedestal",
+   "required": false
+  },
+  {
+   "id": "reliquary:pedestals/passive/cyan_passive_pedestal",
+   "required": false
+  },
+  {
+   "id": "reliquary:pedestals/passive/gray_passive_pedestal",
+   "required": false
+  },
+  {
+   "id": "reliquary:pedestals/passive/green_passive_pedestal",
+   "required": false
+  },
+  {
+   "id": "reliquary:pedestals/passive/light_blue_passive_pedestal",
+   "required": false
+  },
+  {
+   "id": "reliquary:pedestals/passive/light_gray_passive_pedestal",
+   "required": false
+  },
+  {
+   "id": "reliquary:pedestals/passive/lime_passive_pedestal",
+   "required": false
+  },
+  {
+   "id": "reliquary:pedestals/passive/magenta_passive_pedestal",
+   "required": false
+  },
+  {
+   "id": "reliquary:pedestals/passive/orange_passive_pedestal",
+   "required": false
+  },
+  {
+   "id": "reliquary:pedestals/passive/pink_passive_pedestal",
+   "required": false
+  },
+  {
+   "id": "reliquary:pedestals/passive/purple_passive_pedestal",
+   "required": false
+  },
+  {
+   "id": "reliquary:pedestals/passive/red_passive_pedestal",
+   "required": false
+  },
+  {
+   "id": "reliquary:pedestals/passive/white_passive_pedestal",
+   "required": false
+  },
+  {
+   "id": "reliquary:pedestals/passive/yellow_passive_pedestal",
+   "required": false
+  },
+  {
+   "id": "reliquary:pedestals/pink_pedestal",
+   "required": false
+  },
+  {
+   "id": "reliquary:pedestals/purple_pedestal",
+   "required": false
+  },
+  {
+   "id": "reliquary:pedestals/red_pedestal",
+   "required": false
+  },
+  {
+   "id": "reliquary:pedestals/white_pedestal",
+   "required": false
+  },
+  {
+   "id": "reliquary:pedestals/yellow_pedestal",
+   "required": false
+  },
+  {
+   "id": "rftoolsbuilder:projector",
+   "required": false
+  },
+  {
+   "id": "rftoolsutility:creative_screen",
+   "required": false
+  },
+  {
+   "id": "rftoolsutility:screen",
+   "required": false
+  },
+  {
+   "id": "rootsclassic:altar",
+   "required": false
+  },
+  {
+   "id": "rootsclassic:brazier",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:backpack",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:copper_backpack",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:diamond_backpack",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:gold_backpack",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:iron_backpack",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:netherite_backpack",
+   "required": false
+  },
+  {
+   "id": "starcatcher:aquarium",
+   "required": false
+  },
+  {
+   "id": "starcatcher:display",
+   "required": false
+  },
+  {
+   "id": "starcatcher:tackle_box",
+   "required": false
+  },
+  {
+   "id": "starcatcher:tackle_box_black",
+   "required": false
+  },
+  {
+   "id": "starcatcher:tackle_box_blue",
+   "required": false
+  },
+  {
+   "id": "starcatcher:tackle_box_brown",
+   "required": false
+  },
+  {
+   "id": "starcatcher:tackle_box_cyan",
+   "required": false
+  },
+  {
+   "id": "starcatcher:tackle_box_gray",
+   "required": false
+  },
+  {
+   "id": "starcatcher:tackle_box_green",
+   "required": false
+  },
+  {
+   "id": "starcatcher:tackle_box_light_blue",
+   "required": false
+  },
+  {
+   "id": "starcatcher:tackle_box_light_gray",
+   "required": false
+  },
+  {
+   "id": "starcatcher:tackle_box_lime",
+   "required": false
+  },
+  {
+   "id": "starcatcher:tackle_box_magenta",
+   "required": false
+  },
+  {
+   "id": "starcatcher:tackle_box_orange",
+   "required": false
+  },
+  {
+   "id": "starcatcher:tackle_box_pink",
+   "required": false
+  },
+  {
+   "id": "starcatcher:tackle_box_purple",
+   "required": false
+  },
+  {
+   "id": "starcatcher:tackle_box_red",
+   "required": false
+  },
+  {
+   "id": "starcatcher:tackle_box_white",
+   "required": false
+  },
+  {
+   "id": "starcatcher:tackle_box_yellow",
+   "required": false
+  },
+  {
+   "id": "stowage:storage_exporter",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:alembic",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:arcane_bore",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:banner_black",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:banner_blue",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:banner_brown",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:banner_crimson_cult",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:banner_cyan",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:banner_gray",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:banner_green",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:banner_light_blue",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:banner_light_gray",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:banner_lime",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:banner_magenta",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:banner_orange",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:banner_pink",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:banner_purple",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:banner_red",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:banner_white",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:banner_yellow",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:crucible",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:eldritch_altar",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:jar_creative",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:jar_normal",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:jar_void",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:tube",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:tube_buffer",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:tube_filter",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:tube_oneway",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:tube_restrict",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:tube_valve",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:wall_banner_black",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:wall_banner_blue",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:wall_banner_brown",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:wall_banner_crimson_cult",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:wall_banner_cyan",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:wall_banner_gray",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:wall_banner_green",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:wall_banner_light_blue",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:wall_banner_light_gray",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:wall_banner_lime",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:wall_banner_magenta",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:wall_banner_orange",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:wall_banner_pink",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:wall_banner_purple",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:wall_banner_red",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:wall_banner_white",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:wall_banner_yellow",
+   "required": false
+  },
+  {
+   "id": "theurgy:digestion_vat",
+   "required": false
+  },
+  {
+   "id": "theurgy:fermentation_vat",
+   "required": false
+  },
+  {
+   "id": "theurgy:liquefaction_cauldron",
+   "required": false
+  },
+  {
+   "id": "theurgy:logistics_fluid_extractor",
+   "required": false
+  },
+  {
+   "id": "theurgy:logistics_fluid_inserter",
+   "required": false
+  },
+  {
+   "id": "theurgy:logistics_item_extractor",
+   "required": false
+  },
+  {
+   "id": "theurgy:logistics_item_inserter",
+   "required": false
+  },
+  {
+   "id": "theurgy:logistics_mercury_flux_connector",
+   "required": false
+  },
+  {
+   "id": "theurgy:sal_ammoniac_accumulator",
+   "required": false
+  },
+  {
+   "id": "theurgy:sal_ammoniac_tank",
+   "required": false
+  },
+  {
+   "id": "utilitarian:redstone_clock",
+   "required": false
+  },
+  {
+   "id": "utility:item_collector",
+   "required": false
+  },
+  {
+   "id": "waystones:amethyst_portstone",
+   "required": false
+  },
+  {
+   "id": "waystones:amethyst_sharestone",
+   "required": false
+  },
+  {
+   "id": "waystones:andesite_waystone",
+   "required": false
+  },
+  {
+   "id": "waystones:blackstone_waystone",
+   "required": false
+  },
+  {
+   "id": "waystones:copper_portstone",
+   "required": false
+  },
+  {
+   "id": "waystones:copper_sharestone",
+   "required": false
+  },
+  {
+   "id": "waystones:deepslate_waystone",
+   "required": false
+  },
+  {
+   "id": "waystones:diamond_portstone",
+   "required": false
+  },
+  {
+   "id": "waystones:diamond_sharestone",
+   "required": false
+  },
+  {
+   "id": "waystones:emerald_portstone",
+   "required": false
+  },
+  {
+   "id": "waystones:emerald_sharestone",
+   "required": false
+  },
+  {
+   "id": "waystones:end_stone_waystone",
+   "required": false
+  },
+  {
+   "id": "waystones:fleeting_memorial",
+   "required": false
+  },
+  {
+   "id": "waystones:gold_portstone",
+   "required": false
+  },
+  {
+   "id": "waystones:gold_sharestone",
+   "required": false
+  },
+  {
+   "id": "waystones:lapis_portstone",
+   "required": false
+  },
+  {
+   "id": "waystones:lapis_sharestone",
+   "required": false
+  },
+  {
+   "id": "waystones:mossy_andesite_waystone",
+   "required": false
+  },
+  {
+   "id": "waystones:mud_bricks_waystone",
+   "required": false
+  },
+  {
+   "id": "waystones:portstone",
+   "required": false
+  },
+  {
+   "id": "waystones:prismarine_portstone",
+   "required": false
+  },
+  {
+   "id": "waystones:prismarine_sharestone",
+   "required": false
+  },
+  {
+   "id": "waystones:prismarine_waystone",
+   "required": false
+  },
+  {
+   "id": "waystones:purpur_waystone",
+   "required": false
+  },
+  {
+   "id": "waystones:red_nether_bricks_waystone",
+   "required": false
+  },
+  {
+   "id": "waystones:redstone_portstone",
+   "required": false
+  },
+  {
+   "id": "waystones:redstone_sharestone",
+   "required": false
+  },
+  {
+   "id": "waystones:ruined_sharestone",
+   "required": false
+  },
+  {
+   "id": "waystones:sandstone_waystone",
+   "required": false
+  },
+  {
+   "id": "waystones:warp_plate",
+   "required": false
+  },
+  {
+   "id": "xycraft_machines:stake",
+   "required": false
+  }
+ ]
+}

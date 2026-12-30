@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "neoforge:ingredient_type": "neoforge:difference",
+  "base": {
+   "neoforge:ingredient_type": "neoforge:intersection",
+   "children": [
+    "#xycraft:crafting_groups/cloud/aluminum",
+    "#xycraft:colors/green"
+   ]
+  },
+  "subtracted": "xycraft_world:aluminum_trim_panel_green"
+ },
+ "result": {
+  "id": "xycraft_world:aluminum_trim_panel_green"
+ }
+}

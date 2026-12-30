@@ -1,0 +1,71 @@
+{
+ "task.73F6118A7590F032.title": "Got it",
+ "quest.74ACD525968AE0F9.title": "Which One Do I Want?",
+ "quest.74ACD525968AE0F9.quest_desc": [
+  "You do not need all of this. One good tool and one good set of armour is enough, and every road here goes all the way up.",
+  "",
+  "[\"\", \"Like mixing materials? \", {\"text\": \"Silent Gear\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"7684EEA312C95083\", \"page\": 0}}}, \". One tool that levels up with you? \", {\"text\": \"Hephaestus\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"1CDF3668421E6ED1\", \"page\": 0}}}, \". Digging halls? Mining Gadgets. Wild numbers from lucky drops? Apotheosis.\"]"
+ ],
+ "quest.032409F3A556D846.title": "Pickaxe Blueprint",
+ "quest.032409F3A556D846.quest_desc": [
+  "&6Silent Gear&r is best at freedom: any metal, gem or wood can be the head, and another one the handle.",
+  "",
+  "The blueprint is a plan you keep. It stays with you after every craft, so one is enough for all your pickaxes."
+ ],
+ "quest.0C2B7471D2DDB28E.title": "Your Own Pickaxe",
+ "quest.0C2B7471D2DDB28E.quest_desc": [
+  "[\"\", \"The blueprint, three of one material and a stick. Point at the pickaxe in your bag and hold \", {\"keybind\": \"key.silentgear.displayItemProperties\", \"color\": \"aqua\"}, \" to see what the material did to it.\"]",
+  "",
+  "All three have to be the same. The handle may be something else: a &6Rod Blueprint&r makes rods of iron, gold or whatever you like."
+ ],
+ "quest.1DD777AF0CE1E440.title": "Mining Gadget",
+ "quest.1DD777AF0CE1E440.quest_desc": [
+  "A laser instead of a pickaxe. It needs power and melts whatever you look at, and nothing clears a big room faster.",
+  "",
+  "For one vein or one tree your normal pickaxe is quicker."
+ ],
+ "quest.713869DD9AFAA30E.title": "Modification Table",
+ "quest.713869DD9AFAA30E.quest_desc": [
+  "This is where the gadget gets its upgrades: three by three, silk touch, fortune, a magnet. They click in and out again, so try them all."
+ ],
+ "quest.55E368174B1B1B34.title": "Simple Reforging Table",
+ "quest.55E368174B1B1B34.quest_desc": [
+  "&6Apotheosis&r is best at big numbers. Monsters now and then drop gear with a coloured name and extra powers, and gems to put into it.",
+  "",
+  "This table rolls new powers onto gear you already like. Need the dust for it? Let an anvil fall on a gem you do not want."
+ ],
+ "quest.6B36CA3E9C863337.title": "Salvaging Table",
+ "quest.6B36CA3E9C863337.quest_desc": [
+  "Most of the coloured gear is not for you. Break it here and you get the material for your next roll back.",
+  "",
+  "The two gem dust from the last page are just enough to build this table."
+ ],
+ "quest.5B2244D188D7C226.title": "World Tier: Frontier",
+ "quest.5B2244D188D7C226.quest_desc": [
+  "Wear Apotheosis gear in every slot, with such a weapon in your hand, and you unlock the next world tier. The lowest rarity, common, is enough.",
+  "",
+  "Do not wait for lucky drops: break what you do not want, then roll &6common&r onto your own iron. The first choice costs one &6Mysterious Scrap Metal&r and a little experience.",
+  "",
+  "[\"\", \"All on? Press \", {\"keybind\": \"key.apotheosis.open_world_tier_select\", \"color\": \"aqua\"}, \" and switch the tier on. What changes then is on the next page.\"]",
+  "{@pagebreak}",
+  "You find better things there, but the monsters get stronger as well, and now and then a boss with a name turns up in your own dark rooms. Too much? Switch back to &6Haven&r on the same screen, and they stay away."
+ ],
+ "quest.7B651440D1702413.title": "World Tier: Ascent",
+ "quest.7B651440D1702413.quest_desc": [
+  "This one asks for a full uncommon set and one &6Invader&r you killed yourself. They hardly ever come to a quiet home, so call them: the &6Gateway of the First Frontier&r brings two in its last wave.",
+  "",
+  "Bring enchanted diamond armour. The kill counts even if you lose the gateway after that."
+ ],
+ "quest.434817EA1525EFE3.title": "Enchanting Table",
+ "quest.434817EA1525EFE3.quest_desc": [
+  "Fifteen bookshelves are only the start here. Special shelves lift the table far past the old limit, and enchantments go up to levels that do not look right.",
+  "",
+  "Search for &bshelf&r to see them all."
+ ],
+ "quest.1E8032C1B303A4A9.title": "Jetpack",
+ "quest.1E8032C1B303A4A9.quest_desc": [
+  "Even the wooden one flies. It is slow and runs dry soon, so stay close to your charger at first.",
+  "",
+  "[\"\", \"Better metal means faster and longer. At home a \", {\"text\": \"Flight Block\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"7A57559F5D7CAC8C\", \"page\": 0}}}, \" is easier, a jetpack is for everywhere else.\"]"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "category": "misc",
+ "key": {
+  "1": "minecraft:sunflower",
+  "2": "#c:salts",
+  "3": "croptopia:pepper",
+  "4": "#c:frying_pans"
+ },
+ "pattern": [
+  "123",
+  " 4 "
+ ],
+ "result": {
+  "id": "croptopia:roasted_sunflower_seeds"
+ },
+ "type": "minecraft:crafting_shaped"
+}

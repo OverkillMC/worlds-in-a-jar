@@ -1,0 +1,51 @@
+{
+ "quest.5ECC0148ED68EB6E.title": "It Hums",
+ "quest.5ECC0148ED68EB6E.quest_desc": [
+  "Sieve gravel with an &6Iron Mesh&r or a better one. Now and then something is left that hums in your hand. That is a &6Force Gem&r.",
+  "",
+  "It turns ordinary metal into something that is strong on the first evening already. Put every one aside, you need more of them later."
+ ],
+ "quest.382E2BC220A6DE18.title": "More Than You Put In",
+ "quest.382E2BC220A6DE18.quest_desc": [
+  "One gem and two gold ingots make &6three&r Force Ingots. With iron instead of gold you get two.",
+  "",
+  "Six are enough for the furnace and your first rod. One of them breaks into nuggets."
+ ],
+ "quest.1CFB4D922E31E0A3.title": "Twice as Fast",
+ "quest.1CFB4D922E31E0A3.quest_desc": [
+  "Three Force Ingots, two iron and your old furnace. The &6Force Furnace&r smelts twice as fast, and its fuel goes twice as fast too, so every coal does as much as before.",
+  "",
+  "It has a place for one core. A &6Speed Core&r makes it five times faster still. The infuser makes one, once your tome has learned a little."
+ ],
+ "quest.51E004167E17732F.title": "A Very Useful Stick",
+ "quest.51E004167E17732F.quest_desc": [
+  "Lay a slope into the grid: a Force Nugget at the bottom left, a stick in the middle, a Force Ingot at the top right. In the crafting grid this &6Force Rod&r turns things into others: iron tools back into ingots, a red mushroom into a brown one, a sapling into a &6Force Sapling&r.",
+  "",
+  "With a plain stick the rod has only two turns in it, so spend the first on a sapling. Its logs make planks, two planks on a slope make &6Force Sticks&r, and a rod built with one of those lasts for 75."
+ ],
+ "quest.7817E572F6F9A81A.title": "Diamond, Without Diamonds",
+ "quest.7817E572F6F9A81A.quest_desc": [
+  "Three Force Ingots on two &6Force Sticks&r from your Force Tree. It digs as fast as diamond and lasts as long, without a single diamond in it.",
+  "",
+  "The &6Force Sword&r hits like a diamond sword. Two ingots on a whole Force Rod, that is all."
+ ],
+ "quest.05CCC5A897EBA718.title": "One Glove for Everything",
+ "quest.05CCC5A897EBA718.quest_desc": [
+  "Pickaxe, shovel, axe and hoe in one, and you never have to swap again. The &6Force Mitt&r wants three cobblestone, two leather, two iron and one Force Ingot.",
+  "",
+  "It is the best thing to have in your hand when you clear a room."
+ ],
+ "quest.4082FE6F553FDA51.title": "The Infuser",
+ "quest.4082FE6F553FDA51.quest_desc": [
+  "The rod does this too: together with an enchanting table it becomes a &6Force Infuser&r, together with a book an &6Upgrade Tome&r.",
+  "",
+  "The Infuser wants a little power from a cable, and Force Gems in their slot. It melts them down, four for one upgrade. The tome belongs in the slot for the book, without it nothing happens."
+ ],
+ "task.241EDD8981709C1B.title": "It is faster now",
+ "quest.543388F6010FD553.title": "Sugar on a Pickaxe",
+ "quest.543388F6010FD553.quest_desc": [
+  "Tool in the middle, tome in its slot, &6sugar&r in the open places around it, and press the arrow. Ten seconds later your pickaxe digs faster. A Force Log on an axe fells whole trees.",
+  "",
+  "A new tome opens two places, and every level opens one more. A tool can go through the infuser only &6once&r, so fill every open place, and keep your best tools for a wiser tome. Each upgrade that is new to the tome teaches it a lot."
+ ]
+}

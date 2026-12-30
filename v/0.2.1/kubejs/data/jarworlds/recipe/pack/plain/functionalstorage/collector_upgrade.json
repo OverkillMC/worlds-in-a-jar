@@ -1,0 +1,11 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "functionalstorage:collector_upgrade"
+ ],
+ "result": {
+  "id": "functionalstorage:collector_upgrade",
+  "count": 1
+ }
+}

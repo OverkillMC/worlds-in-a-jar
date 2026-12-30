@@ -1,0 +1,15 @@
+{
+ "category": "misc",
+ "result": {
+  "id": "croptopia:banana_cream_pie"
+ },
+ "ingredients": [
+  "#c:bananas",
+  "#c:vanilla",
+  "minecraft:sugar",
+  "minecraft:egg",
+  "#c:milks",
+  "#c:frying_pans"
+ ],
+ "type": "minecraft:crafting_shapeless"
+}

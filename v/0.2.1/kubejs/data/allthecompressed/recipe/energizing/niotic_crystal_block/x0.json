@@ -1,0 +1,11 @@
+{
+ "result": {
+  "id": "powah:niotic_crystal_block"
+ },
+ "energy": 2700000,
+ "ingredients": [
+  "minecraft:diamond_block",
+  "#c:storage_blocks/vitrium"
+ ],
+ "type": "powah:energizing"
+}

@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:myrtle_ebony_logs",
+ "result": {
+  "id": "productivetrees:myrtle_ebony_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

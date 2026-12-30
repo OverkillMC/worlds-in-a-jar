@@ -1,0 +1,13 @@
+{
+ "category": "misc",
+ "result": {
+  "id": "croptopia:kale_chips"
+ },
+ "ingredients": [
+  "#c:kale",
+  "#c:frying_pans",
+  "#c:salts",
+  "#c:olive_oils"
+ ],
+ "type": "minecraft:crafting_shapeless"
+}

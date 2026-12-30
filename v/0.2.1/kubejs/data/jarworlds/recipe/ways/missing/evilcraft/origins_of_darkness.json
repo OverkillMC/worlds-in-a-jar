@@ -1,0 +1,11 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "minecraft:book",
+  "evilcraft:dark_gem"
+ ],
+ "result": {
+  "id": "evilcraft:origins_of_darkness"
+ }
+}

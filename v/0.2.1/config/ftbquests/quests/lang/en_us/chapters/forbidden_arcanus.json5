@@ -1,0 +1,83 @@
+{
+ "quest.1006D5B46DD119B9.title": "A Red Glow in the Sieve",
+ "quest.1006D5B46DD119B9.quest_desc": [
+  "&6Forbidden \\& Arcanus&r is old, heavy magic: dark stone floors, a furnace as big as a room, and a forge that is paid in blood.",
+  "",
+  "It starts with &6Arcane Crystals&r from sieved crushed deepslate, about one block in twenty. The &6Stratite Jar&r gives the deepslate, a hammer crushes it. The way to the end of this guide takes about fifty of them, so let a sieve run while you do other things."
+ ],
+ "quest.2E21EE0C33A9105C.title": "Darker Than Black",
+ "quest.2E21EE0C33A9105C.quest_desc": [
+  "Smelt a crystal and you get &6Arcane Crystal Dust&r. Eight blackstone around one dust are eight &6Darkstone&r.",
+  "",
+  "[\"\", \"All the buildings in here together take about a hundred and thirty. A \", {\"text\": \"Block Generator\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"79C3C586710C0CB2\", \"page\": 0}}}, \" with a blackstone under it and lava on both sides makes the stone while you wait.\"]"
+ ],
+ "quest.31529E099BEF6193.title": "One Pinch Is Enough",
+ "quest.31529E099BEF6193.quest_desc": [
+  "Arcane dust, redstone, blaze powder, bone meal, gunpowder and a &6Phantom Membrane&r make four &6Mundabitur Dust&r. This is what brings finished buildings to life, and the way to the end takes exactly four, so do not play with it.",
+  "",
+  "No phantoms at home? A &6Phantom Gateway&r brings them."
+ ],
+ "quest.4DC77C3AA34D9E8B.title": "The Clibano",
+ "quest.4DC77C3AA34D9E8B.quest_desc": [
+  "The &6Clibano Core&r is a blast furnace with four darkstone and four &6Asterite Chunks&r around it, and those hide in sieved crushed end stone.",
+  "",
+  "Now build a cube, three by three by three: polished darkstone on the eight corners, polished darkstone &6bricks&r everywhere else, seventeen of them. The middle stays empty, and the core sits in the middle of the front. Click the core with the dust, and it is a furnace."
+ ],
+ "quest.37A3A5B37F5C7F87.title": "Gold That Remembers",
+ "quest.37A3A5B37F5C7F87.quest_desc": [
+  "The Clibano melts things first and pours them later. Fuel goes in like in any furnace, then raw gold on one side and Arcane Crystals on the other. The melt shows up in the list.",
+  "",
+  "Click &6Deorum&r in that list, or nothing comes out. Two raw gold and four crystals are one ingot. You need four."
+ ],
+ "quest.7A5C0402D75883D4.title": "A Hammer of Clay",
+ "quest.7A5C0402D75883D4.quest_desc": [
+  "Six clay balls make the &6Gavel Head&r, four iron and two sticks the rest.",
+  "",
+  "It has two jobs. Most ores that you break with it drop everything twice, about one time in three, but not with &6Silk Touch&r. And later it starts the rituals, at fifty uses a piece, so an iron one is good for five."
+ ],
+ "quest.3D74140AFB09F46E.title": "Sixty-One Stones",
+ "quest.3D74140AFB09F46E.quest_desc": [
+  "The Forge wants a floor of its own: forty-eight polished darkstone, nine &6gilded&r stones and four &6arcane&r ones.",
+  "",
+  "Polished darkstone slabs make the chiseled kind, and a Deorum nugget gilds it. For the other, lay eight polished darkstone around a Deorum ingot, and make slabs of the &6arcane&r stone you get. Two of those slabs are one chiseled stone.",
+  "",
+  "Keep the space above it free.",
+  "",
+  "The plan is on the next page.",
+  "{@pagebreak}",
+  "{image:jarworlds:textures/plan/forbidden_arcanus_floor.png width:72 height:72}",
+  "[\"\", {\"text\": \"■ \", \"color\": \"#d9a520\"}, \"gilded\"]",
+  "[\"\", {\"text\": \"■ \", \"color\": \"#8a4fbf\"}, \"arcane\"]",
+  "[\"\", {\"text\": \"■ \", \"color\": \"#3a3f4a\"}, \"polished darkstone\"]"
+ ],
+ "quest.5ADF311FDB9B5946.title": "The Hephaestus Forge",
+ "quest.5ADF311FDB9B5946.quest_desc": [
+  "A &6Smithing Table&r on the gilded stone in the middle, and nothing else on the floor but &6Darkstone Pedestals&r on the other gilded ones. Click the table with Mundabitur Dust. The lightning is only for show.",
+  "",
+  "Four pedestals are enough for now. A pedestal holds one thing, right-click puts it on."
+ ],
+ "quest.13BD0DAE219C90E7.title": "It Hums",
+ "quest.13BD0DAE219C90E7.quest_desc": [
+  "The Forge drinks four things, and the first is &6Aureal&r. An &6Obelisk&r gives it one every five seconds, for nothing.",
+  "",
+  "It has to stand on a &6gilded&r stone of the floor that has no pedestal, or it does not work. Put arcane polished darkstone there, two crystal blocks on top, and click it with the dust. Two hundred Aureal take a good quarter of an hour."
+ ],
+ "quest.66802A61F298B603.title": "Blood and Souls",
+ "quest.66802A61F298B603.quest_desc": [
+  "Glass bottle and &6Rune&r, from the same sieve as the crystals, make a &6Test Tube&r. Hold it in your other hand and fight, and it fills with blood. Sixty points of damage are enough.",
+  "",
+  "For &6Ectoplasm&r, put &6Soul Looting&r on your sword. At level two, one zombie or skeleton in ten leaves a small ghost behind. Hit that too, and it drops a &6Corrupt Soul&r, which does just as well. You need five."
+ ],
+ "quest.40488720747CEBA0.title": "Anybody in Your Pocket",
+ "quest.40488720747CEBA0.quest_desc": [
+  "Rune, flint and your last Mundabitur Dust make the &6Quantum Core&r for the Forge. Four &6Spawner Scraps&r go on the pedestals. Break a &6Spawner&r you made, without &6Silk Touch&r, and it leaves one. Tube, souls and eleven &6Bottles o' Enchanting&r go into the slots of the Forge. Then right-click it with the gavel, and touch nothing until it is done: if it fails, everything but the core is lost.",
+  "",
+  "The &6Quantum Catcher&r carries any creature but a boss, and it costs you Aureal: a cow five, a zombie twenty-two. Drink an &6Aureal Bottle&r first."
+ ],
+ "quest.1206B5053454285F.title": "A Breastplate That Glides",
+ "quest.1206B5053454285F.quest_desc": [
+  "Eight darkstone around a &6Netherite Upgrade&r make this template. It gives one tool or one piece of armour a new gift, once.",
+  "",
+  "At a smithing table, lay in the template, any chestplate and a &6Block of Vitrium&r. It keeps its armour and glides like an elytra from now on."
+ ]
+}

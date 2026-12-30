@@ -1,0 +1,20 @@
+{
+ "category": "misc",
+ "key": {
+  "A": "advanced_ae:quantum_accelerator",
+  "E": "advanced_ae:shattered_singularity",
+  "S": "ae2:singularity",
+  "T": "advanced_ae:quantum_storage_256",
+  "U": "advanced_ae:quantum_unit",
+  "X": "#c:ingots/stratite"
+ },
+ "pattern": [
+  "SES",
+  "AUT",
+  "SXS"
+ ],
+ "result": {
+  "id": "advanced_ae:quantum_core"
+ },
+ "type": "minecraft:crafting_shaped"
+}

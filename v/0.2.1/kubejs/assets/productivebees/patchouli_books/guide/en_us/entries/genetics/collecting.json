@@ -1,0 +1,37 @@
+{
+ "name": "How to collect genes",
+ "category": "productivebees:genetics",
+ "icon": "productivebees:gene_bottle",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "anchor": "crystalline",
+   "text": "Keep a spare bee. This uses one up.$(br2)Put glass bottles in a $(l:blocks/bottler)Bottler$(/l). Place a bee in the gap and power the piston.$(br2)Spin the filled bottle in a $(l:blocks/centrifuge)Centrifuge$(/l) for genes."
+  },
+  {
+   "type": "patchouli:multiblock",
+   "name": "Side view",
+   "enable_visualize": false,
+   "multiblock": {
+    "pattern": [
+     [
+      "D"
+     ],
+     [
+      " "
+     ],
+     [
+      "G"
+     ],
+     [
+      "0"
+     ]
+    ],
+    "mapping": {
+     "D": "minecraft:piston[facing=down]",
+     "G": "productivebees:bottler[has_bottle=true]"
+    }
+   }
+  }
+ ]
+}

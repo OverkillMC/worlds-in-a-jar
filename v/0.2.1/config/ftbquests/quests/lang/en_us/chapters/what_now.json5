@@ -1,0 +1,88 @@
+{
+ "task.4DF5D08987D6192D.title": "Let's go",
+ "quest.190D3DEAC0A1F86E.title": "Any Way You Like",
+ "quest.190D3DEAC0A1F86E.quest_desc": [
+  "The shelf runs, and from now on metal is no longer the problem. What do you want to do with it?",
+  "",
+  "There is no right order here. Every tile in this circle is the big goal at the end of one direction, and its text tells you which chapter leads there. Take the one that makes you curious."
+ ],
+ "quest.4527C3CAE58A24A1.title": "Never Full Again",
+ "quest.4527C3CAE58A24A1.quest_desc": [
+  "The biggest cell of &6AE2&r or the biggest block of &6Refined Storage&r. After that you stop counting.",
+  "",
+  "[\"\", \"Both networks also craft for you: you ask for a machine, and all its parts make themselves. \", {\"text\": \"Applied Energistics 2\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"0E6BEC41125FF93E\", \"page\": 0}}}, \" is the clever one, \", {\"text\": \"Refined Storage\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"4028DCBE53ED1CC5\", \"page\": 0}}}, \" the easy one. Pick one.\"]"
+ ],
+ "quest.1ECCBA631BB1BE36.title": "As Big as You Like",
+ "quest.1ECCBA631BB1BE36.quest_desc": [
+  "[\"\", \"The reactor of \", {\"text\": \"Colossal Reactors\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"3ED0D2B3D751FE8A\", \"page\": 0}}}, \" has no fixed size. You build the box, up to 32 blocks along each side, and a bigger one has room for more rods and better cooling.\"]",
+  "",
+  "[\"\", \"Start with a small one. \", {\"text\": \"Powah\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"3036F96422BFE0A3\", \"page\": 0}}}, \" has a reactor that builds itself, if you want to learn on something easy first.\"]"
+ ],
+ "quest.07FFF15F7A7A0910.title": "A Suit With a Plug",
+ "quest.07FFF15F7A7A0910.quest_desc": [
+  "Armour that runs on power. The boots even take the fall damage away.",
+  "",
+  "[\"\", \"It sits at the far end of \", {\"text\": \"Oritech\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"14998B620C229403\", \"page\": 0}}}, \", the mod with the longest and prettiest chain of machines. \", {\"text\": \"Ender IO\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"2A066943D56337A1\", \"page\": 0}}}, \" and \", {\"text\": \"Industrial Foregoing\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"20CBE046F23BFC03\", \"page\": 0}}}, \" do the everyday work beside it.\"]"
+ ],
+ "quest.38348C18A959210D.title": "Grown, Not Forged",
+ "quest.38348C18A959210D.quest_desc": [
+  "A chestplate made of plants. It has slots for &6Augments&r, and those make you stronger, faster or safe from a fall.",
+  "",
+  "[\"\", {\"text\": \"Mystical Agriculture\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"5BB385A3BC3B9A63\", \"page\": 0}}}, \" turns nearly every material into a crop. On the way there you end up with a field that grows diamonds.\"]"
+ ],
+ "quest.48DF51EBA0CDE50F.title": "Somebody Big",
+ "quest.48DF51EBA0CDE50F.quest_desc": [
+  "[\"\", \"There is a dragon behind \", {\"text\": \"the other portal\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"4C965083A6FE93F4\", \"page\": 0}}}, \", and she does not come to you.\"]",
+  "",
+  "[\"\", \"Better gear first: \", {\"text\": \"Apotheosis\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"55E368174B1B1B34\", \"page\": 0}}}, \" gives it powers, and the world tiers there bring stronger monsters with better loot. For the small ones there is a \", {\"text\": \"Bounty Board\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"1CD62EE364168102\", \"page\": 0}}}, \".\"]"
+ ],
+ "quest.1613975E5FEE41E9.title": "Build It Once",
+ "quest.1613975E5FEE41E9.quest_desc": [
+  "Build one beautiful corner, copy it and set it down as often as you want. The gadget takes the blocks out of your pockets.",
+  "",
+  "[\"\", \"You still live in a hole, after all. \", {\"text\": \"Make It Yours\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"206EB49E9E6414F0\", \"page\": 0}}}, \" has the tools and the pretty blocks to change that.\"]"
+ ],
+ "quest.2B8E116405AC62AE.title": "Turn It Into Gold",
+ "quest.2B8E116405AC62AE.quest_desc": [
+  "[\"\", \"Iron into gold, and gold into netherite. No wires and no power, only glass, salt and patience. \", {\"text\": \"Theurgy\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"42054E2ACC4AD61B\", \"page\": 0}}}, \" leads you there step by step.\"]",
+  "",
+  "[\"\", \"More of the kind: \", {\"text\": \"Occultism\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"5A53B5883F461BA8\", \"page\": 0}}}, \" hires spirits, \", {\"text\": \"Neo Vitae\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"50B8B8B14D8895FE\", \"page\": 0}}}, \" pays with blood, and \", {\"text\": \"Thaumaturge\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"47AD9EC90EC7E2AC\", \"page\": 0}}}, \" turns everything you scan into knowledge. In \", {\"text\": \"Ars Magica\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"27ADE72393127C03\", \"page\": 0}}}, \" you build your own spells, and \", {\"text\": \"Forbidden & Arcanus\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"1006D5B46DD119B9\", \"page\": 0}}}, \" has a forge that wants your blood.\"]"
+ ],
+ "quest.53757421F75A5EEC.title": "All of It, for Ever",
+ "quest.53757421F75A5EEC.quest_desc": [
+  "Just because you can: the &664M MEGA Item Storage Cell&r for AE2, or the &665536k Storage Disk&r for Refined Storage. It eats up to 80,000 iron.",
+  "",
+  "You only have to ask for it. The shelf brings the metal and your network does the crafting, while you do something nicer. After that you never throw anything away again."
+ ],
+ "quest.5B70B8E1E026D879.title": "More Than You Can Use",
+ "quest.5B70B8E1E026D879.quest_desc": [
+  "[\"\", \"The biggest reactor of \", {\"text\": \"Powah\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"3036F96422BFE0A3\", \"page\": 0}}}, \", all thirty-six blocks of it. That is 10,000 iron, and your network will not even complain.\"]",
+  "",
+  "Give it water and ice, and it makes 480,000 FE a tick. Your whole ore line could run on that three times over."
+ ],
+ "quest.3248741BA3FA174B.title": "Dressed by Your Network",
+ "quest.3248741BA3FA174B.quest_desc": [
+  "[\"\", \"Thirty-five thousand iron, and you can wear it. The \", {\"text\": \"Quantum\", \"color\": \"gold\"}, \" armour of Advanced AE is work for a whole crafting network, so \", {\"text\": \"AE2\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"0E6BEC41125FF93E\", \"page\": 0}}}, \" and its \", {\"text\": \"addons\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"5DB3D667D58D2136\", \"page\": 0}}}, \" come first.\"]",
+  "",
+  "It takes cards like a machine: run faster, see in the dark, breathe under water. You decide what kind of hero you are."
+ ],
+ "quest.79D7BDEF466F6CF8.title": "Where You Walk, It Grows",
+ "quest.79D7BDEF466F6CF8.quest_desc": [
+  "[\"\", \"The last chestplate \", {\"text\": \"Mystical Agriculture\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"5BB385A3BC3B9A63\", \"page\": 0}}}, \" has, and the dearest thing in this circle: as much work as 330,000 iron. Let the fields and the shelf run for an evening. The dust that wakes it up comes from the Wither or the dragon, if your blade has \", {\"text\": \"Mystical Enlightenment\", \"color\": \"gold\"}, \" on it.\"]",
+  "",
+  "Wear all four pieces, and the plants around you grow faster wherever you go."
+ ],
+ "quest.61DD1E8440A776C3.title": "Higher Than the Dragon",
+ "quest.61DD1E8440A776C3.quest_desc": [
+  "[\"\", \"The dragon was one. In the \", {\"text\": \"Gateway of the Summit\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"3DFE63B27E8DE54C\", \"page\": 0}}}, \" they come in waves, and it wants a hall forty blocks each way.\"]",
+  "",
+  "This one costs no metal, only courage. Wear a rare set of armour, hold a rare weapon and beat the Wither, that unlocks the tier. Switch it on before you open the gate. Take a friend along if you know somebody brave."
+ ],
+ "task.397FAA4544D79854.title": "It stands",
+ "quest.76E3FC1CD41F56A6.title": "A Hall Worth Your Name",
+ "quest.76E3FC1CD41F56A6.quest_desc": [
+  "Copy your beautiful corner until a whole hall stands around you. A thousand blocks is a good size for a first one, and the shelf pays for all of them.",
+  "",
+  "There is no prize for it. But everybody who comes to visit will stand in the door and look up."
+ ]
+}

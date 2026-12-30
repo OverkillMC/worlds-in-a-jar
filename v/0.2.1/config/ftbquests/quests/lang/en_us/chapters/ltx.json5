@@ -1,0 +1,72 @@
+{
+ "quest.3D550246BDAB2272.title": "Light and Hard",
+ "quest.3D550246BDAB2272.quest_desc": [
+  "&6LTX Industries&r builds clean white machines, and at the end of the line rifles that run on power. Everything in it wants titanium.",
+  "",
+  "&6Raw Titanium&r hides in crushed deepslate. The &6Stratite Jar&r gives the deepslate, a hammer crushes it, and a sieve with an iron mesh finds the titanium. Smelt it, and keep the sieve running, you need a lot."
+ ],
+ "quest.786D2112E32D911B.title": "Parts on a Board",
+ "quest.786D2112E32D911B.quest_desc": [
+  "A &6Basic Circuit&r is a circuit board between two &6Basic Voltaic Cells&r, with copper and titanium around it. The cells want silver, and &6Grit&r hides that.",
+  "",
+  "A &6Machine Housing&r eats eight titanium, four of them in the gear in its middle. Every machine here is a housing with one or two circuits, so make a few more of both."
+ ],
+ "quest.6E4F525CEB49713F.title": "Eighty a Tick",
+ "quest.6E4F525CEB49713F.quest_desc": [
+  "No power line here yet? The &6Portable Generator&r burns anything a furnace burns, makes 80 FE a tick and pushes it into every machine that touches it. That is enough for two.",
+  "",
+  "If you have power already, let your pipe touch the machines."
+ ],
+ "quest.515F9CC6F3097E9B.title": "Tell It What to Do",
+ "quest.515F9CC6F3097E9B.quest_desc": [
+  "Machines of this mod have &6Recipe Modes&r, and none is chosen at the start. The button is at the lower left of the screen.",
+  "",
+  "Choose &6Element Extraction&r in the &6Grinder&r and put coal in. Every piece gives one &6Carbon Dust&r, and one in four gives &6Sulfur Dust&r too. Without the mode it does nothing with coal, and that is where most people get stuck."
+ ],
+ "quest.464BE4D4EC6E9677.title": "Lightning in a Box",
+ "quest.464BE4D4EC6E9677.quest_desc": [
+  "A blast furnace, three carbon dust and two obsidian go into the &6Arc Furnace&r.",
+  "",
+  "Its first job needs no mode at all: one titanium and three quartz become two &6Titanium Glass&r. Nearly every machine from here on has a window made of it."
+ ],
+ "quest.200C1CEB09DCE12D.title": "Air From a Stone",
+ "quest.200C1CEB09DCE12D.quest_desc": [
+  "The &6ElectroCentrifuge&r spins things apart. Choose &6Element Extraction&r again and put quartz in. Every piece becomes two silicon dust and a bucket of &6Oxygen&r.",
+  "",
+  "Water gives oxygen too, but hydrogen with it, and that gets into the next machine and blocks it. Stay with quartz.",
+  "",
+  "Two silicon dust in the Arc Furnace, on &6Unshielded Smelting&r, are one &6Silicon Ingot&r. You need those for better circuits."
+ ],
+ "quest.0EFC7A6DAA15C971.title": "Slatesteel",
+ "quest.0EFC7A6DAA15C971.quest_desc": [
+  "Iron, one carbon dust and two deepslate dust, with oxygen, on &6Unshielded Smelting&r. The Grinder makes the dust from whole deepslate, not from the crushed kind, and needs no mode for it.",
+  "",
+  "The oxygen has to get there. Set the centrifuge right beside the Arc Furnace. Open &6Configure Fluids IO&r at the right of the centrifuge, click the side that faces the furnace until it is an output, and switch &6Auto Output&r on. One quartz lasts for four ingots, and the &6Sulphurine&r of the next step wants oxygen too."
+ ],
+ "quest.2EC2A18869ACC54B.title": "Plastic Out of Sugar Cane",
+ "quest.2EC2A18869ACC54B.quest_desc": [
+  "Three machines, four steps. Grind sugar cane or bamboo to &6Resinous Biomass&r. In the &6Chem Lab&r, four sulfur dust and oxygen become &6Sulphurine&r. Sulphurine and water become &6Sulfuric Acid&r. In the &6Mixer&r, four biomass, water and acid become two &6Polymer Bars&r.",
+  "",
+  "Eight bars eat sixteen sulfur dust, and at one in four that is about sixty coal. Once the machines stand side by side with their outputs set, it runs alone."
+ ],
+ "quest.6D8F007D94A7684E.title": "Steadier Than Your Hands",
+ "quest.6D8F007D94A7684E.quest_desc": [
+  "The &6Material Press&r makes plates or gears, whichever mode you choose. The &6Assembler&r turns plates, cells and Basic Circuits into &6Enhanced Circuits&r.",
+  "",
+  "[\"\", \"The larger \", {\"text\": \"Voltaic Cell\", \"color\": \"gold\"}, \" wants sodium, and sodium grows. The \", {\"text\": \"Market\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"7542BB63AEE6F91D\", \"page\": 0}}}, \" sells \", {\"text\": \"Spark Fruit\", \"color\": \"gold\"}, \". It hangs under jungle or mangrove leaves, so grow a jungle tree first. About one sieved moss block in nine hides the sapling. Pick the fruit when it is big, and grind it with \", {\"text\": \"Element Extraction\", \"color\": \"gold\"}, \".\"]"
+ ],
+ "quest.662FE0134A9D5645.title": "Click Twice",
+ "quest.662FE0134A9D5645.quest_desc": [
+  "The &6Fabricator&r is where the good things are made. Keep the parts in your own pockets, click a picture to choose it, and click it again to start.",
+  "",
+  "It pays with power, and not a little: half a million FE for a small tool, a million for a drill. It takes 2,500 FE a tick, so give it a strong line or some patience, and not from the top or the right: it takes no power there."
+ ],
+ "quest.5747E2677D0F199D.title": "Serenity",
+ "quest.5747E2677D0F199D.quest_desc": [
+  "[\"\", \"A rifle with forty-five shots and no bullets. \", {\"keybind\": \"key.ltxi.reload_weapon\", \"color\": \"aqua\"}, \" fills it again from its own battery, and it fires as long as you hold the button. Hold right-click to aim, then the shots fly almost straight.\"]",
+  "",
+  "[\"\", \"It is not cheap: twenty-four olivine out of gravel with a \", {\"text\": \"Golden Mesh\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"73E35428A3008DEA\", \"page\": 0}}}, \", sixteen titanium, sixteen polymer bars, two Enhanced Circuits and a million FE. It comes empty. Lay it into an \", {\"text\": \"Energy Cell Array\", \"color\": \"gold\"}, \", a housing with a Basic Circuit and four Basic Voltaic Cells, with power. A full charge fills it ten times.\"]",
+  "",
+  "The Fabricator knows bigger ones, drills and turrets too."
+ ]
+}

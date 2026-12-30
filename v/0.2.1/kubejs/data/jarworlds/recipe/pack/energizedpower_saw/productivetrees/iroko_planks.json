@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:iroko_logs",
+ "result": {
+  "id": "productivetrees:iroko_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

@@ -1,0 +1,58 @@
+{
+ "apotheosis/apotheosis/affix_loot_entries/golden_axe.json": {
+  "was": "3027fbc40e42d477",
+  "/weights/haven/weight": 0
+ },
+ "apotheosis/apotheosis/affix_loot_entries/stone_axe.json": {
+  "was": "c99190e6ac98f065",
+  "/weights/haven/weight": 0
+ },
+ "apotheosis/apotheosis/affixes/melee/attribute/glacial.json": {
+  "was": "f067ff94348e84d1",
+  "/definition/weights": {
+   "haven": {
+    "weight": 0
+   },
+   "frontier": {
+    "weight": 25,
+    "quality": 0.1
+   },
+   "ascent": {
+    "weight": 25,
+    "quality": 0.1
+   },
+   "summit": {
+    "weight": 25,
+    "quality": 0.1
+   },
+   "pinnacle": {
+    "weight": 25,
+    "quality": 0.1
+   }
+  }
+ },
+ "apotheosis/apotheosis/affixes/melee/attribute/infernal.json": {
+  "was": "75fadcbc14398a58",
+  "/definition/weights": {
+   "haven": {
+    "weight": 0
+   },
+   "frontier": {
+    "weight": 25,
+    "quality": 0.1
+   },
+   "ascent": {
+    "weight": 25,
+    "quality": 0.1
+   },
+   "summit": {
+    "weight": 25,
+    "quality": 0.1
+   },
+   "pinnacle": {
+    "weight": 25,
+    "quality": 0.1
+   }
+  }
+ }
+}

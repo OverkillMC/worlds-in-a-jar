@@ -1,0 +1,1282 @@
+{
+ "exdeorum/recipe/compressed_hammer/crushed_deepslate.json": {
+  "was": "4fcb9608b4c09536",
+  "/ingredient": "#jarworlds:hammered_to_crushed_deepslate"
+ },
+ "exdeorum/recipe/compressed_hammer/gravel.json": {
+  "was": "5f15ffe3871f02c6",
+  "/ingredient": "#jarworlds:hammered_to_gravel"
+ },
+ "exdeorum/recipe/compressed_sieve/crushed_deepslate/flint/amethyst_shard.json": {
+  "was": "c67afceceba4d2d6",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/crushed_deepslate/flint/boron_ore_chunk.json": {
+  "was": "f38a9afaa4dbf6b9",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/crushed_deepslate/flint/diamond.json": {
+  "was": "89407bf0b9a82aad",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/crushed_deepslate/flint/emerald.json": {
+  "was": "b8a418b2cd567b01",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/crushed_deepslate/flint/iridium_ore_chunk.json": {
+  "was": "1a3fbd01f694de49",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/crushed_deepslate/flint/platinum_ore_chunk.json": {
+  "was": "3a35f36ac8eddd33",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/crushed_deepslate/flint/uranium_ore_chunk.json": {
+  "was": "73fe6ca1d88a63b9",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/crushed_deepslate/golden/boron_ore_chunk.json": {
+  "was": "00389fc906add2a0",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/crushed_deepslate/golden/iridium_ore_chunk.json": {
+  "was": "a895ddfdf565dae1",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/crushed_deepslate/golden/platinum_ore_chunk.json": {
+  "was": "ac3fa071d9479d4f",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/crushed_deepslate/golden/uranium_ore_chunk.json": {
+  "was": "3c0877fdc5438741",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/crushed_deepslate/iron/boron_ore_chunk.json": {
+  "was": "77a2113d7597d282",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/crushed_deepslate/iron/iridium_ore_chunk.json": {
+  "was": "06c8479b9fc8b780",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/crushed_deepslate/iron/platinum_ore_chunk.json": {
+  "was": "64aa32680f45f873",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/crushed_deepslate/iron/uranium_ore_chunk.json": {
+  "was": "efff1a49ea0a804a",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/crushed_deepslate/string/amethyst_shard.json": {
+  "was": "8371c240d425587e",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/crushed_deepslate/string/boron_ore_chunk.json": {
+  "was": "5718c5fc8defd876",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/crushed_deepslate/string/diamond.json": {
+  "was": "2103e985daa0fd76",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/crushed_deepslate/string/emerald.json": {
+  "was": "183059f02111db1c",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/crushed_deepslate/string/iridium_ore_chunk.json": {
+  "was": "2282bcd00cd00f40",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/crushed_deepslate/string/platinum_ore_chunk.json": {
+  "was": "0539ec1c6662b288",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/crushed_deepslate/string/uranium_ore_chunk.json": {
+  "was": "27953b50b602e26c",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/dirt/diamond/deepslate_pebble.json": {
+  "was": "9c9fd9a26488d70a",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/dirt/diamond/flint.json": {
+  "was": "044115fc12d91f28",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/dirt/diamond/grass_seeds.json": {
+  "was": "eec4c365fa0d9122",
+  "/result_amount/p": 0.2
+ },
+ "exdeorum/recipe/compressed_sieve/dirt/diamond/stone_pebble.json": {
+  "was": "5adc07b7801138b3",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/dirt/flint/andesite_pebble.json": {
+  "was": "0cc1130ed885b486",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/dirt/flint/diorite_pebble.json": {
+  "was": "0d655a75e2e70779",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/dirt/flint/flint.json": {
+  "was": "1804e39143a52f3a",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/dirt/flint/granite_pebble.json": {
+  "was": "9f240add3a464222",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/dirt/flint/stone_pebble.json": {
+  "was": "72355908cd1e9f6b",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/dirt/golden/deepslate_pebble.json": {
+  "was": "036e9db18fad56f7",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/dirt/golden/flint.json": {
+  "was": "f9d791576944a34f",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/dirt/golden/stone_pebble.json": {
+  "was": "8cb8b13cd112aaa9",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/dirt/iron/deepslate_pebble.json": {
+  "was": "31b1c2aae81a01bd",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/dirt/iron/flint.json": {
+  "was": "9df4d8271dc9bc4f",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/dirt/iron/stone_pebble.json": {
+  "was": "5ed12dac0365a8f9",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/dirt/netherite/deepslate_pebble.json": {
+  "was": "2bd142e7397c3e17",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/dirt/netherite/flint.json": {
+  "was": "c758735079f388d0",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/dirt/netherite/stone_pebble.json": {
+  "was": "b9cee7889bf3a0a0",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/dirt/string/flint.json": {
+  "was": "0f92d45024c93a6a",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/dirt/string/stone_pebble.json": {
+  "was": "8d3b3ee4d5c3c983",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/gravel/diamond/deepslate_pebble.json": {
+  "was": "0f9b565ff2c9973c",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/gravel/flint/aluminum_ore_chunk.json": {
+  "was": "6dc314c2478c187c",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/gravel/flint/amethyst_shard.json": {
+  "was": "f017d6f997741302",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/gravel/flint/andesite_pebble.json": {
+  "was": "8158d752d825737d",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/gravel/flint/boron_ore_chunk.json": {
+  "was": "0c2cd64f7cb31c46",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/gravel/flint/diamond.json": {
+  "was": "94f94a3c4cd770d2",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/gravel/flint/diorite_pebble.json": {
+  "was": "1d0ad9a5bbf4df6d",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/gravel/flint/emerald.json": {
+  "was": "e563148b4fa8e89d",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/gravel/flint/granite_pebble.json": {
+  "was": "93d3b92a0ff00faa",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/gravel/flint/iridium_ore_chunk.json": {
+  "was": "ddb5994ce72b0e11",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/gravel/flint/lead_ore_chunk.json": {
+  "was": "4b1194adc8edc0da",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/gravel/flint/nickel_ore_chunk.json": {
+  "was": "da493aa21ea2e8dd",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/gravel/flint/pointed_dripstone.json": {
+  "was": "795721b11d022af8",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/gravel/flint/silver_ore_chunk.json": {
+  "was": "d25f160c94ba81d4",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/gravel/flint/stone_pebble.json": {
+  "was": "30a2b8bac2943a5e",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/gravel/flint/zinc_ore_chunk.json": {
+  "was": "a4704b707d387a3e",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/gravel/golden/boron_ore_chunk.json": {
+  "was": "fdf40891c39ada70",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/gravel/golden/deepslate_pebble.json": {
+  "was": "06372ba98fda2a4f",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/gravel/golden/iridium_ore_chunk.json": {
+  "was": "126981816679b2dc",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/gravel/golden/stone_pebble.json": {
+  "was": "88cb184c3daec65a",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/gravel/iron/boron_ore_chunk.json": {
+  "was": "1b07425c3c0690d6",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/gravel/iron/deepslate_pebble.json": {
+  "was": "8210f8b8543039e3",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/gravel/iron/iridium_ore_chunk.json": {
+  "was": "68d69ff720e48c20",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/gravel/iron/stone_pebble.json": {
+  "was": "5be40795898d91c4",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/gravel/netherite/deepslate_pebble.json": {
+  "was": "94a81395367a62ff",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/gravel/string/aluminum_ore_chunk.json": {
+  "was": "cf48440416046673",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/gravel/string/amethyst_shard.json": {
+  "was": "b2f20aa32c143203",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/gravel/string/boron_ore_chunk.json": {
+  "was": "d95cd19dec170ed1",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/gravel/string/diamond.json": {
+  "was": "884f424bbe3c26eb",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/gravel/string/emerald.json": {
+  "was": "7fdfcbacd087fc72",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/gravel/string/gold_ore_chunk.json": {
+  "was": "a561613b1f9784b2",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/gravel/string/iridium_ore_chunk.json": {
+  "was": "141e9483623ee2e9",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/gravel/string/lapis_lazuli.json": {
+  "was": "4a4b19cdc6ff48c5",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/gravel/string/lead_ore_chunk.json": {
+  "was": "260717443b9f51ce",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/gravel/string/nickel_ore_chunk.json": {
+  "was": "7817df6de46ca38e",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/gravel/string/silver_ore_chunk.json": {
+  "was": "58410218a6846a45",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/gravel/string/stone_pebble.json": {
+  "was": "9bc0debbef930b17",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/compressed_sieve/gravel/string/zinc_ore_chunk.json": {
+  "was": "fbebb5b49706c3f4",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/crushed_deepslate/flint/amethyst_shard.json": {
+  "was": "b1d9b8665806fb5c",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/crushed_deepslate/flint/boron_ore_chunk.json": {
+  "was": "bbdf52ebc0a59546",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/crushed_deepslate/flint/diamond.json": {
+  "was": "3b8c6c824dd775d8",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/crushed_deepslate/flint/emerald.json": {
+  "was": "628ae3bb20b4ceff",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/crushed_deepslate/flint/iridium_ore_chunk.json": {
+  "was": "88b5f8cf059c677a",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/crushed_deepslate/flint/platinum_ore_chunk.json": {
+  "was": "421a10a0f6fdb764",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/crushed_deepslate/flint/uranium_ore_chunk.json": {
+  "was": "d0df246539a5158c",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/crushed_deepslate/golden/boron_ore_chunk.json": {
+  "was": "604880d650edace4",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/crushed_deepslate/golden/iridium_ore_chunk.json": {
+  "was": "457f4af49c937b46",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/crushed_deepslate/golden/platinum_ore_chunk.json": {
+  "was": "7a85f1bb48d89a29",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/crushed_deepslate/golden/uranium_ore_chunk.json": {
+  "was": "6bf3c09c4c6d34f3",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/crushed_deepslate/iron/boron_ore_chunk.json": {
+  "was": "bbe9cc786f1949ef",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/crushed_deepslate/iron/iridium_ore_chunk.json": {
+  "was": "c45c02a6bde69052",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/crushed_deepslate/iron/platinum_ore_chunk.json": {
+  "was": "e9889b51505d8305",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/crushed_deepslate/iron/uranium_ore_chunk.json": {
+  "was": "39fe75653e51edc5",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/crushed_deepslate/string/amethyst_shard.json": {
+  "was": "965b11065dc91525",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/crushed_deepslate/string/boron_ore_chunk.json": {
+  "was": "4af5253712d41ba4",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/crushed_deepslate/string/diamond.json": {
+  "was": "f927361d1bfea250",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/crushed_deepslate/string/emerald.json": {
+  "was": "deadeec7025dbdbf",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/crushed_deepslate/string/iridium_ore_chunk.json": {
+  "was": "3e346b11afd0df23",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/crushed_deepslate/string/platinum_ore_chunk.json": {
+  "was": "80a504f36bce2bae",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/crushed_deepslate/string/uranium_ore_chunk.json": {
+  "was": "109aa30afcf69da9",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/dirt/diamond/deepslate_pebble.json": {
+  "was": "d2a5b5625c3a0f34",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/dirt/diamond/flint.json": {
+  "was": "45b94df7756ae8ca",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/dirt/diamond/grass_seeds.json": {
+  "was": "46b9f089af502e64",
+  "/result_amount/p": 0.2
+ },
+ "exdeorum/recipe/sieve/dirt/diamond/stone_pebble.json": {
+  "was": "83f33892557bc9b8",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/dirt/flint/andesite_pebble.json": {
+  "was": "52a0b74248e0d974",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/dirt/flint/diorite_pebble.json": {
+  "was": "6d8e82ae22bac4b5",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/dirt/flint/flint.json": {
+  "was": "2eecb24034294c18",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/dirt/flint/granite_pebble.json": {
+  "was": "c2120fdab0381ac2",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/dirt/flint/stone_pebble.json": {
+  "was": "8cc3594c0bf3eaae",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/dirt/golden/deepslate_pebble.json": {
+  "was": "c1774e34be452a54",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/dirt/golden/flint.json": {
+  "was": "1f293e19d3bd2244",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/dirt/golden/stone_pebble.json": {
+  "was": "e75dbf9b56993199",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/dirt/iron/deepslate_pebble.json": {
+  "was": "fb1ea26d60653433",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/dirt/iron/flint.json": {
+  "was": "bd9f7794265a1242",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/dirt/iron/stone_pebble.json": {
+  "was": "2703e64ee776b99e",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/dirt/netherite/deepslate_pebble.json": {
+  "was": "6ef185878762e06f",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/dirt/netherite/flint.json": {
+  "was": "5feb1280fbfda606",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/dirt/netherite/stone_pebble.json": {
+  "was": "d3e32f387fbafcde",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/dirt/string/flint.json": {
+  "was": "d45b3c88a61a5d6f",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/dirt/string/stone_pebble.json": {
+  "was": "58bec84c76fdf3c1",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/gravel/diamond/deepslate_pebble.json": {
+  "was": "4771bb71693286ee",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/gravel/flint/aluminum_ore_chunk.json": {
+  "was": "2ea03d93a14ab1b1",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/gravel/flint/amethyst_shard.json": {
+  "was": "4bb9ad70fb6caa62",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/gravel/flint/andesite_pebble.json": {
+  "was": "826bea08ffcc7a1b",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/gravel/flint/boron_ore_chunk.json": {
+  "was": "bd35fe90514b3cdf",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/gravel/flint/diamond.json": {
+  "was": "097fbebb152862eb",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/gravel/flint/diorite_pebble.json": {
+  "was": "2606ac412aced529",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/gravel/flint/emerald.json": {
+  "was": "bd51b6109c1eaad0",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/gravel/flint/granite_pebble.json": {
+  "was": "77351351c59b6021",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/gravel/flint/iridium_ore_chunk.json": {
+  "was": "bca058d733d4708e",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/gravel/flint/lead_ore_chunk.json": {
+  "was": "d2b781c9f3e42a83",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/gravel/flint/nickel_ore_chunk.json": {
+  "was": "8a1a0829d2174a83",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/gravel/flint/pointed_dripstone.json": {
+  "was": "cbeb54297f18072b",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/gravel/flint/silver_ore_chunk.json": {
+  "was": "78027db5a4d0fd40",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/gravel/flint/stone_pebble.json": {
+  "was": "8bf9137becd29240",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/gravel/flint/zinc_ore_chunk.json": {
+  "was": "765d8919c769e7bd",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/gravel/golden/boron_ore_chunk.json": {
+  "was": "2852eda234c91d8a",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/gravel/golden/deepslate_pebble.json": {
+  "was": "56f2f4d3a66c47ab",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/gravel/golden/iridium_ore_chunk.json": {
+  "was": "b4236b5a89513315",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/gravel/golden/stone_pebble.json": {
+  "was": "0668db0a89c413a7",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/gravel/iron/boron_ore_chunk.json": {
+  "was": "959112f241d44efa",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/gravel/iron/deepslate_pebble.json": {
+  "was": "ed75270079450572",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/gravel/iron/iridium_ore_chunk.json": {
+  "was": "d3fbaa689f1b3d2f",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/gravel/iron/stone_pebble.json": {
+  "was": "eda4ae096fa6a855",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/gravel/netherite/deepslate_pebble.json": {
+  "was": "aea8b463e2b165c3",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/gravel/string/aluminum_ore_chunk.json": {
+  "was": "160764aa324c24ea",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/gravel/string/amethyst_shard.json": {
+  "was": "e95d22cc6b193741",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/gravel/string/boron_ore_chunk.json": {
+  "was": "ed25b18adc5d4da0",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/gravel/string/diamond.json": {
+  "was": "2746bf5342ae0d81",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/gravel/string/emerald.json": {
+  "was": "5483c0ed840b9ee1",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/gravel/string/gold_ore_chunk.json": {
+  "was": "6241f11450fa2d33",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/gravel/string/iridium_ore_chunk.json": {
+  "was": "e7f3147be31426c2",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/gravel/string/lapis_lazuli.json": {
+  "was": "317ff3b8ed381a90",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/gravel/string/lead_ore_chunk.json": {
+  "was": "baef28772471531e",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/gravel/string/nickel_ore_chunk.json": {
+  "was": "38bb5b79fb60a34f",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/gravel/string/silver_ore_chunk.json": {
+  "was": "19411de593079982",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/gravel/string/stone_pebble.json": {
+  "was": "17638d834ba093ad",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "exdeorum/recipe/sieve/gravel/string/zinc_ore_chunk.json": {
+  "was": "645a62fcd56ede7f",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ }
+}

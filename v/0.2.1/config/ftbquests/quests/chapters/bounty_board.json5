@@ -1,0 +1,501 @@
+{
+ "id": "32F534A8096F3CDC",
+ "group": "37C7AB05B18BB3C9",
+ "order_index": 50,
+ "icon": {
+  "id": "minecraft:iron_sword",
+  "count": 1
+ },
+ "filename": "bounty_board",
+ "default_quest_shape": "",
+ "default_hide_dependency_lines": false,
+ "quests": [
+  {
+   "id": "1CD62EE364168102",
+   "x": 0.0,
+   "y": 0.0,
+   "shape": "gear",
+   "size": 2.0,
+   "dependencies": [
+    "779AC311367845CF"
+   ],
+   "icon": {
+    "id": "minecraft:iron_sword",
+    "count": 1
+   },
+   "tags": [
+    "after_779ac311367845cf"
+   ],
+   "tasks": [
+    {
+     "id": "057BDADEBD9F2FED",
+     "type": "checkmark"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "3E322E929ADC4D44",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "5C512B403C54C1A5",
+   "x": -3.6,
+   "y": 0.0,
+   "shape": "diamond",
+   "size": 1.0,
+   "dependencies": [
+    "1CD62EE364168102"
+   ],
+   "optional": true,
+   "tags": [
+    "after_1cd62ee364168102"
+   ],
+   "tasks": [
+    {
+     "id": "3B4C51952907B64E",
+     "type": "kill",
+     "entity": "minecraft:zombie",
+     "value": 10
+    }
+   ],
+   "rewards": [
+    {
+     "id": "4966A75865DC4BE0",
+     "type": "item",
+     "item": {
+      "id": "minecraft:golden_carrot",
+      "count": 1
+     },
+     "count": 4
+    },
+    {
+     "id": "7958EC3049AF8CF2",
+     "type": "item",
+     "item": {
+      "id": "minecraft:iron_ingot",
+      "count": 1
+     },
+     "count": 4
+    },
+    {
+     "id": "750842306A06ED26",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "40D098315B43F88B",
+   "x": -3.12,
+   "y": -1.8,
+   "shape": "diamond",
+   "size": 1.0,
+   "dependencies": [
+    "1CD62EE364168102"
+   ],
+   "optional": true,
+   "tags": [
+    "after_1cd62ee364168102"
+   ],
+   "tasks": [
+    {
+     "id": "71E4F3A42D985507",
+     "type": "kill",
+     "entity": "minecraft:skeleton",
+     "value": 10
+    }
+   ],
+   "rewards": [
+    {
+     "id": "593AA196F8744BB7",
+     "type": "item",
+     "item": {
+      "id": "minecraft:arrow",
+      "count": 1
+     },
+     "count": 32
+    },
+    {
+     "id": "6CCAEB01B764B81D",
+     "type": "item",
+     "item": {
+      "id": "minecraft:bone_meal",
+      "count": 1
+     },
+     "count": 16
+    },
+    {
+     "id": "52AD66A43696E642",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "5C544EF400D7C980",
+   "x": -1.8,
+   "y": -3.12,
+   "shape": "diamond",
+   "size": 1.0,
+   "dependencies": [
+    "1CD62EE364168102"
+   ],
+   "optional": true,
+   "tags": [
+    "after_1cd62ee364168102"
+   ],
+   "tasks": [
+    {
+     "id": "28361DF0A0878F3C",
+     "type": "kill",
+     "entity": "minecraft:spider",
+     "value": 10
+    }
+   ],
+   "rewards": [
+    {
+     "id": "44C889B65E7381FC",
+     "type": "item",
+     "item": {
+      "id": "minecraft:string",
+      "count": 1
+     },
+     "count": 16
+    },
+    {
+     "id": "47C27A7FE25723BB",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "5C6F680345C90461",
+   "x": -0.0,
+   "y": -3.6,
+   "shape": "diamond",
+   "size": 1.0,
+   "dependencies": [
+    "1CD62EE364168102"
+   ],
+   "optional": true,
+   "tags": [
+    "after_1cd62ee364168102"
+   ],
+   "tasks": [
+    {
+     "id": "1CF79431EC9E371A",
+     "type": "kill",
+     "entity": "minecraft:creeper",
+     "value": 5
+    }
+   ],
+   "rewards": [
+    {
+     "id": "0046B53C8AA5B479",
+     "type": "item",
+     "item": {
+      "id": "minecraft:gunpowder",
+      "count": 1
+     },
+     "count": 8
+    },
+    {
+     "id": "3AEF9570CBCA90EE",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "02E1092CF87A23FF",
+   "x": 1.8,
+   "y": -3.12,
+   "shape": "diamond",
+   "size": 1.0,
+   "dependencies": [
+    "1CD62EE364168102"
+   ],
+   "optional": true,
+   "tags": [
+    "after_1cd62ee364168102"
+   ],
+   "tasks": [
+    {
+     "id": "3B6102012B0B1156",
+     "type": "kill",
+     "entity": "minecraft:slime",
+     "value": 10
+    }
+   ],
+   "rewards": [
+    {
+     "id": "21A186D632AB90CA",
+     "type": "item",
+     "item": {
+      "id": "minecraft:slime_ball",
+      "count": 1
+     },
+     "count": 8
+    },
+    {
+     "id": "17D472ADAB7AF87C",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "4AFD3253BA4DAE87",
+   "x": 3.12,
+   "y": -1.8,
+   "shape": "diamond",
+   "size": 1.0,
+   "dependencies": [
+    "1CD62EE364168102"
+   ],
+   "optional": true,
+   "tags": [
+    "after_1cd62ee364168102"
+   ],
+   "tasks": [
+    {
+     "id": "445F9BA6F003D85E",
+     "type": "kill",
+     "entity": "minecraft:enderman",
+     "value": 5
+    }
+   ],
+   "rewards": [
+    {
+     "id": "1879843DCC0449D1",
+     "type": "item",
+     "item": {
+      "id": "minecraft:end_stone",
+      "count": 1
+     },
+     "count": 8
+    },
+    {
+     "id": "3BCEC689C9343482",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "7015A88026899E0B",
+   "x": 3.6,
+   "y": -0.0,
+   "shape": "diamond",
+   "size": 1.0,
+   "dependencies": [
+    "1CD62EE364168102",
+    "040BA0DB1B5C17A9"
+   ],
+   "optional": true,
+   "tags": [
+    "after_1cd62ee364168102",
+    "after_040ba0db1b5c17a9"
+   ],
+   "tasks": [
+    {
+     "id": "6922A901AECBB2D2",
+     "type": "kill",
+     "entity": "minecraft:witch",
+     "value": 1
+    }
+   ],
+   "rewards": [
+    {
+     "id": "6469740FE7C9DB59",
+     "type": "item",
+     "item": {
+      "id": "minecraft:glowstone_dust",
+      "count": 1
+     },
+     "count": 8
+    },
+    {
+     "id": "675AB0779549E8E4",
+     "type": "item",
+     "item": {
+      "id": "minecraft:redstone",
+      "count": 1
+     },
+     "count": 16
+    },
+    {
+     "id": "235D22F56BCD7198",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "2805F3F812D7DCF1",
+   "x": -3.02,
+   "y": 1.96,
+   "shape": "diamond",
+   "size": 1.0,
+   "dependencies": [
+    "1CD62EE364168102"
+   ],
+   "optional": true,
+   "tags": [
+    "after_1cd62ee364168102"
+   ],
+   "tasks": [
+    {
+     "id": "0D455FFF3F354507",
+     "type": "kill",
+     "entity": "minecraft:zombified_piglin",
+     "value": 10
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7B6559158E5897F3",
+     "type": "item",
+     "item": {
+      "id": "minecraft:gold_ingot",
+      "count": 1
+     },
+     "count": 8
+    },
+    {
+     "id": "41C31548F0C2166C",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "1DA95347281197E8",
+   "x": -1.17,
+   "y": 3.4,
+   "shape": "diamond",
+   "size": 1.0,
+   "dependencies": [
+    "1CD62EE364168102"
+   ],
+   "optional": true,
+   "tags": [
+    "after_1cd62ee364168102"
+   ],
+   "tasks": [
+    {
+     "id": "278F7CAF5DF77B88",
+     "type": "kill",
+     "entity": "minecraft:magma_cube",
+     "value": 10
+    }
+   ],
+   "rewards": [
+    {
+     "id": "424028D3B11AC777",
+     "type": "item",
+     "item": {
+      "id": "minecraft:magma_cream",
+      "count": 1
+     },
+     "count": 4
+    },
+    {
+     "id": "31637C8EFABDF5D7",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "5589B387AD98CAEF",
+   "x": 1.17,
+   "y": 3.4,
+   "shape": "diamond",
+   "size": 1.0,
+   "dependencies": [
+    "1CD62EE364168102"
+   ],
+   "optional": true,
+   "tags": [
+    "after_1cd62ee364168102"
+   ],
+   "tasks": [
+    {
+     "id": "4C6186C209908A0C",
+     "type": "kill",
+     "entity": "minecraft:ghast",
+     "value": 1
+    }
+   ],
+   "rewards": [
+    {
+     "id": "28E80D98EF21B9AD",
+     "type": "item",
+     "item": {
+      "id": "minecraft:quartz",
+      "count": 1
+     },
+     "count": 32
+    },
+    {
+     "id": "6BAD05B3EE75AA44",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "4CC704F389D3007F",
+   "x": 3.02,
+   "y": 1.96,
+   "shape": "diamond",
+   "size": 1.0,
+   "dependencies": [
+    "1CD62EE364168102"
+   ],
+   "optional": true,
+   "tags": [
+    "after_1cd62ee364168102"
+   ],
+   "tasks": [
+    {
+     "id": "1DFBED6954BF30C6",
+     "type": "kill",
+     "entity": "minecraft:hoglin",
+     "value": 5
+    }
+   ],
+   "rewards": [
+    {
+     "id": "393A86F9522F3355",
+     "type": "item",
+     "item": {
+      "id": "minecraft:cooked_porkchop",
+      "count": 1
+     },
+     "count": 16
+    },
+    {
+     "id": "6B135391A5D61AE0",
+     "type": "item",
+     "item": {
+      "id": "minecraft:leather",
+      "count": 1
+     },
+     "count": 8
+    },
+    {
+     "id": "135879958C7C6E6A",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  }
+ ],
+ "quest_links": []
+}

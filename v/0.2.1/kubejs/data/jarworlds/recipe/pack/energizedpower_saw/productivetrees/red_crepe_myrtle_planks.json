@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:red_crepe_myrtle_logs",
+ "result": {
+  "id": "productivetrees:red_crepe_myrtle_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

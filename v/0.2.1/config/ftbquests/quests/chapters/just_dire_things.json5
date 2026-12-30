@@ -1,0 +1,338 @@
+{
+ "id": "382A02FE52E82DE9",
+ "group": "77721DC3CF235EF6",
+ "order_index": 29,
+ "icon": {
+  "id": "justdirethings:gooblock_tier1",
+  "count": 1
+ },
+ "filename": "just_dire_things",
+ "default_quest_shape": "",
+ "default_hide_dependency_lines": false,
+ "quests": [
+  {
+   "id": "42BB8B72377BB9A0",
+   "x": 0.0,
+   "y": 0.0,
+   "shape": "gear",
+   "size": 2.0,
+   "dependencies": [
+    "26F5650F7E224272"
+   ],
+   "tasks": [
+    {
+     "id": "3CE7BE22456CEF8D",
+     "type": "item",
+     "item": {
+      "id": "justdirethings:gooblock_tier1",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "6A6BE3C0A97335A6",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "218ED82A1A93C96B",
+   "x": 2.25,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "42BB8B72377BB9A0"
+   ],
+   "tasks": [
+    {
+     "id": "390D96455159FD0F",
+     "type": "item",
+     "item": {
+      "id": "justdirethings:ferricore_ingot",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "574B145BA7F70646",
+     "type": "item",
+     "item": {
+      "id": "minecraft:sugar",
+      "count": 1
+     },
+     "count": 8
+    },
+    {
+     "id": "359E85A02BFB9FF1",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "258635D18C20E858",
+   "x": 4.5,
+   "y": -2.25,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "218ED82A1A93C96B"
+   ],
+   "tasks": [
+    {
+     "id": "0ED98FB2E12EA3EB",
+     "type": "item",
+     "item": {
+      "id": "justdirethings:clickert1",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "6E2DC4DDCD5C23B8",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "2E867AEA4AE44E95",
+   "x": 6.75,
+   "y": -2.25,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "258635D18C20E858"
+   ],
+   "tags": [
+    "after_258635d18c20e858"
+   ],
+   "tasks": [
+    {
+     "id": "40D352170F79ECBB",
+     "type": "item",
+     "item": {
+      "id": "justdirethings:blockbreakert1",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "52E0713ECD82A4FC",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "276432B85827FACF",
+   "x": 9.0,
+   "y": -2.25,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "2E867AEA4AE44E95"
+   ],
+   "tags": [
+    "after_2e867aea4ae44e95"
+   ],
+   "tasks": [
+    {
+     "id": "2792A8AA5ADAC098",
+     "type": "item",
+     "item": {
+      "id": "justdirethings:blockplacert1",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "77345A4F3DAB20ED",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "4F7E4C7421B0FBBD",
+   "x": 2.25,
+   "y": -2.25,
+   "shape": "diamond",
+   "size": 1.0,
+   "dependencies": [
+    "218ED82A1A93C96B"
+   ],
+   "optional": true,
+   "tasks": [
+    {
+     "id": "4EA43A844E31EBCE",
+     "type": "item",
+     "item": {
+      "id": "justdirethings:generatort1",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "3E0B1C87DD414AAD",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "62603ADC64182091",
+   "x": 4.5,
+   "y": 2.25,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "218ED82A1A93C96B"
+   ],
+   "tasks": [
+    {
+     "id": "0117BA33F9C6C83F",
+     "type": "item",
+     "item": {
+      "id": "justdirethings:upgrade_blank",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "68975226793FFE5F",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "09B7A7969EB87CB6",
+   "x": 2.25,
+   "y": 2.25,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "218ED82A1A93C96B"
+   ],
+   "tasks": [
+    {
+     "id": "4757228D144A4357",
+     "type": "item",
+     "item": {
+      "id": "justdirethings:ferricore_pickaxe",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "68C26010AB68F0AD",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "308E9DF1F5BE3934",
+   "x": 4.5,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "218ED82A1A93C96B"
+   ],
+   "tags": [
+    "after_218ed82a1a93c96b"
+   ],
+   "tasks": [
+    {
+     "id": "299F7DEF4EBF92DC",
+     "type": "item",
+     "item": {
+      "id": "justdirethings:gooblock_tier2",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "30982422B8832919",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "3A364AC9C1D9E021",
+   "x": 6.75,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "308E9DF1F5BE3934"
+   ],
+   "tasks": [
+    {
+     "id": "2EA417445C74A861",
+     "type": "item",
+     "item": {
+      "id": "justdirethings:blazegold_ingot",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "45964AE255C1EE9A",
+     "type": "choice",
+     "exclude_from_claim_all": true,
+     "table_id": 115361009050126549
+    },
+    {
+     "id": "1E9BFB9325306A4D",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "516F162EB8334075",
+   "x": 9.0,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "3A364AC9C1D9E021",
+    "040BA0DB1B5C17A9"
+   ],
+   "tasks": [
+    {
+     "id": "73EA917187A38A6C",
+     "type": "item",
+     "item": {
+      "id": "justdirethings:experienceholder",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "59087D946ED7D86B",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  }
+ ],
+ "quest_links": []
+}

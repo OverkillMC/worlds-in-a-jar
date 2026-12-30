@@ -1,0 +1,122 @@
+{
+ "quest.47AD9EC90EC7E2AC.title": "A Strange Tingle",
+ "quest.47AD9EC90EC7E2AC.quest_desc": [
+  "Dust in a sieve with an iron mesh sometimes leaves a coloured crystal behind: air, fire, water, earth, order or entropy.",
+  "",
+  "Put one on the floor, break it again and pick up what falls out. Your fingers tingle. Now go to bed. No, really: sleep, and see what you dream."
+ ],
+ "quest.432728AC924D0AD6.title": "Dust from a Dream",
+ "quest.432728AC924D0AD6.quest_desc": [
+  "You woke up with a book in your bag. It is in your own handwriting.",
+  "",
+  "Three crystals of &6three different&r colours, one flint, one bowl and one redstone make &6Salis Mundus&r. Flint and bowl come back. Make five, because this dust starts nearly everything here."
+ ],
+ "quest.005DC97FCF0FDEB9.title": "The Thaumonomicon",
+ "quest.005DC97FCF0FDEB9.quest_desc": [
+  "Right-click a &6Bookshelf&r with the dust and wait a moment. The shelf becomes a book, and the book knows more than this guide does.",
+  "",
+  "Open it and click the entry &6First Steps&r. That is how all research begins here: an entry you have not clicked does not work yet. When everything on its list is there, click &6Complete&r at the bottom of the page."
+ ],
+ "quest.74B37A7FD6AF4F93.title": "Arcane Workbench",
+ "quest.74B37A7FD6AF4F93.quest_desc": [
+  "The same dust on a crafting table. &6Sneak&r and right-click, wait, done. Without sneaking you only open the table. Break it once and pick it up, so that this book sees it, too.",
+  "",
+  "It has six places for crystals around the grid, one for each kind. The rest of the price is &6vis&r, magic it takes out of the air around it. The air fills up again by itself, only slowly."
+ ],
+ "quest.69A6D977427029FC.title": "Something to Point With",
+ "quest.69A6D977427029FC.quest_desc": [
+  "Two &6Iron Caps&r and a stick between them, corner to corner. That is all, and it is a wand.",
+  "",
+  "Hold right-click and it drinks vis from the air. In the slot of the arcane workbench it can pay in place of crystals. Keep it: something much bigger will want a tap from it later."
+ ],
+ "quest.66E64AD86C6244EF.title": "Look Closer",
+ "quest.66E64AD86C6244EF.quest_desc": [
+  "Complete the first page of &6First Steps&r, then make the &6Thaumometer&r from four gold, a pane of glass and one crystal of each kind.",
+  "",
+  "Hold right-click on blocks and animals to scan them. For the things in your bag, pick the lens up with the mouse and hover over them, without a click. Every new thing gives you points in its &6aspects&r, the things it is made of, and research costs those points."
+ ],
+ "quest.0AC29BD9C3314B17.title": "Two and Two",
+ "quest.0AC29BD9C3314B17.quest_desc": [
+  "Now and then the lens says you must study something else first. Then you make that aspect yourself: put two &6Wood Tables&r side by side and right-click one with the &6Scribing Tools&r. On this research table you click one aspect, then another, and then &6Combine&r between them.",
+  "",
+  "Earth and water make &6Victus&r, life. Life and entropy make &6Mortuus&r, both together &6Spiritus&r. Now a sheet of paper can be scanned, then coal, then Salis Mundus, and you can finish &6First Steps&r."
+ ],
+ "quest.080EECBCA5ABCA78.title": "Not a Cooking Pot",
+ "quest.080EECBCA5ABCA78.quest_desc": [
+  "Click &6Discovering Alchemy&r and pay its first page. If an aspect is missing, &6Permutatio&r is order and entropy, &6Alkimia&r is Praecantatio and water. Then sprinkle dust on an empty &6Cauldron&r, and break it once to take it with you.",
+  "",
+  "Put it over lava, a campfire or a block of magma and pour in a bucket of water. When it boils, things you throw in melt into their aspects. Sneak and right-click with an empty hand to pour it out."
+ ],
+ "quest.4B1F0A81998BE9BF.title": "A Light That Floats",
+ "quest.4B1F0A81998BE9BF.quest_desc": [
+  "Complete the crucible page in the book first, or the pot only eats what you give it. Then one coal and two torches into the boiling water, and last one &6Glowstone Dust&r. Out comes a flame that needs no wall and never burns down.",
+  "",
+  "Hold Shift over a thing you have scanned to see its aspects. Leftovers in the pot rise into the air as &6flux&r, and a room full of flux gets unpleasant, so only throw in what you need."
+ ],
+ "quest.437F6F94B89A1692.title": "Two New Metals",
+ "quest.437F6F94B89A1692.quest_desc": [
+  "Complete the page of the light, click &6Basic Alchemy&r, then &6Alchemical Metallurgy&r. A flint in the pot turns one copper ingot into &6Brass&r. Pay the page, and the next metal opens.",
+  "",
+  "For that one, a pinch of Salis Mundus and a block of dirt go in, then an iron ingot, and you have &6Thaumium&r. It is tougher than iron and takes enchantments better."
+ ],
+ "quest.203F1EDEDC89A1A2.title": "Goggles of Revealing",
+ "quest.203F1EDEDC89A1A2.quest_desc": [
+  "&6Discovering Artifice&r asks you to scan something with senses in it and something with a machine in it. Glowstone dust and a wooden button will do, once the lens knows their parts.",
+  "",
+  "With the goggles on you see what is in every jar and pot by looking at it, and your vis lasts longer. And you look the part."
+ ],
+ "quest.7DB4D061EDD7899C.title": "A Theory",
+ "quest.7DB4D061EDD7899C.quest_desc": [
+  "The last page about metals wants a theory. With paper and scribing tools in your bag, click the note on that page and look for it in your bag. Your tools are in the research table? Take them out for a moment, or make a second set.",
+  "",
+  "Put tools and note into the table and lay a path of aspects from one given sign to the next. Two neighbours fit if one of them is made from the other. When the note is complete, take it out and right-click it."
+ ],
+ "quest.71269F295005C125.title": "Greatwood and Silverwood",
+ "quest.71269F295005C125.quest_desc": [
+  "[\"\", \"The \", {\"text\": \"Market\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"7542BB63AEE6F91D\", \"page\": 0}}}, \" sells both saplings for emeralds. Greatwood only grows from \", {\"text\": \"four\", \"color\": \"gold\"}, \" saplings in a square, Silverwood from a single one. Give them room, for both get wide and tall.\"]",
+  "",
+  "You need a few planks of each for the next machine. Greatwood also makes chests that eat."
+ ],
+ "quest.7D1163AEB7B69F50.title": "A Chest That Eats",
+ "quest.7D1163AEB7B69F50.quest_desc": [
+  "Everything that falls on this chest disappears inside. The entry is behind &6Basic Artifice&r, and it keeps a chest and a hopper of yours. Put this one under a mob farm, or under yourself when your bag is full."
+ ],
+ "quest.2D76A3C4F4A9D7C1.title": "Sixteen Crystals",
+ "quest.2D76A3C4F4A9D7C1.quest_desc": [
+  "Complete &6Alumentum&r, then click &6Essentia Smelting&r. It keeps one crystal of each of the first six kinds and then asks for ten new ones. You make those: something with the right aspect into the pot, then a &6Quartz Sliver&r. One quartz gives nine.",
+  "",
+  "Bowl, torch, trapdoor, glass, iron, wheat, bone, redstone and copper have what you need, and your snowballs, all at once, are the cold one. If another crystal comes out first, throw in more slivers until it is the right one."
+ ],
+ "quest.5FBB16697B6B58F0.title": "Essentia",
+ "quest.5FBB16697B6B58F0.quest_desc": [
+  "The &6Essentia Smeltery&r burns coal and melts things into liquid aspects. Show it to the book, solve one more theory, and the &6Arcane Alembic&r opens, too.",
+  "",
+  "An alembic stands on top of the smeltery and catches one kind. Stack a second one on it for the next kind, or the smeltery gets stuck with what is left."
+ ],
+ "quest.76CA4DB29665CE1B.title": "A Jar, Finally",
+ "quest.76CA4DB29665CE1B.quest_desc": [
+  "You know a thing or two about jars. This one keeps essentia, one kind in each, for ever. Right-click the alembic with the jar in your hand to fill it, then put it down where you need it.",
+  "",
+  "Fill one with &6Aer&r, that is air: six air crystals that you have &6not&r broken, straight into the smeltery. You will need sixty of it, so smelt one more if it is short. An empty &6Glass Phial&r takes ten out of a jar."
+ ],
+ "quest.60D21DD73BB65C6E.title": "Bigger Than a Table",
+ "quest.60D21DD73BB65C6E.quest_desc": [
+  "Three entries, one after the other. &6Discovering Infusion&r wants a scan of amethyst and of Salis Mundus. &6Basic Infusion&r costs nothing. &6Infusion&r keeps a stone, a feather and a phial of Aer, and it wants a theory.",
+  "",
+  "Then the workbench makes the &6Runic Matrix&r: a light, four arcane stone bricks and one crystal of each kind. Show it to the book before you go on.",
+  "",
+  "It costs more vis than anything so far, about 190. If the workbench shows no result, the air around it is used up. Carry it at least sixteen blocks away and try again there."
+ ],
+ "quest.0DDBD64FF3CFB9E1.title": "The Infusion Altar",
+ "quest.0DDBD64FF3CFB9E1.quest_desc": [
+  "[\"\", \"A pedestal on the floor. At its four corners, columns of \", {\"text\": \"Arcane Stone\", \"color\": \"gold\"}, \", two blocks high. The matrix belongs two blocks above the pedestal and floats there; hold it up with a block of dirt until it is placed, then take the dirt away. Now sprinkle dust on it and tap it with your \", {\"text\": \"wand\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"69A6D977427029FC\", \"page\": 0}}}, \".\"]",
+  "",
+  "The other pedestals stand around it, a few blocks away and in pairs, opposite each other. An even circle is a calm circle."
+ ],
+ "quest.1992F419127802BD.title": "Step on a Cloud",
+ "quest.1992F419127802BD.quest_desc": [
+  "Complete the entry &6Cloudstepper Ring&r. A &6Mundane Ring&r of brass nuggets on the middle pedestal, a feather and an &6Aer Vis Crystal&r on two others, a jar with fifty Aer close by. Tap the matrix and take a step back.",
+  "",
+  "Wear it in a ring slot and jump. Then jump again, in the air. A second jump just above the ground also saves you from a long fall. There are dozens more infusions in the book."
+ ]
+}

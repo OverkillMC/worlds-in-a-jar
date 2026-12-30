@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:yellow_meranti_logs",
+ "result": {
+  "id": "productivetrees:yellow_meranti_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

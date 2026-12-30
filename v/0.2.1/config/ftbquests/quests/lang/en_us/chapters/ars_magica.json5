@@ -1,0 +1,105 @@
+{
+ "quest.27ADE72393127C03.title": "Blue Dust",
+ "quest.27ADE72393127C03.quest_desc": [
+  "In &6Ars Magica&r you build your own spells out of small parts, and there are thousands of them.",
+  "",
+  "It begins with &6Vinteum Dust&r, which about one sieved gravel in seventeen hides. Nine dust make a block. The block, a water bucket and an empty bucket in one row give &6Liquid Etherium&r."
+ ],
+ "quest.133FC293EE556491.title": "The Book That Writes Itself",
+ "quest.133FC293EE556491.quest_desc": [
+  "Put an &6Item Frame&r on a wall, with one empty block between it and the floor, and a normal book in it. Pour the etherium on the floor two steps in front of it. Three seconds later the book is the &6Arcane Compendium&r.",
+  "",
+  "Scoop the etherium up again, you will burn it later. Then take the book: from now on you can do magic. Every building in here has a page, and the eye on that page draws it into your world."
+ ],
+ "quest.29DCD29986389D09.title": "Three Wishes",
+ "quest.29DCD29986389D09.quest_desc": [
+  "Three stone bricks, glass, two coal and one &6Topaz&r make the &6Occulus&r. Topaz hides in crushed deepslate, and one piece in about fifty has it.",
+  "",
+  "You have three blue points. Spend the first on &6Touch&r and the second on &6Dig&r, because together they make your first spell. The third is yours, and every new level brings another."
+ ],
+ "quest.5B3B342D39EDBD40.title": "Written, Not Cast",
+ "quest.5B3B342D39EDBD40.quest_desc": [
+  "Lay a &6Book and Quill&r into the &6Inscription Table&r. Your skills stand at the top.",
+  "",
+  "Drag &6Touch&r into the first brown square and &6Dig&r into the row at the bottom, then take the book out. That is only the recipe. The spell itself is made at an altar."
+ ],
+ "quest.370E84CFBF29CD40.title": "A Gate for Spells",
+ "quest.370E84CFBF29CD40.quest_desc": [
+  "Let the &6Compendium&r draw the &6Crafting Altar&r and fill it in: thirty-eight stone bricks, twelve stone brick stairs, six &6Magic Wall&r, core, lectern and lever, and five blocks of lapis as caps. Keep the room inside empty.",
+  "",
+  "What you build with counts. With stone bricks and lapis the altar takes spells of up to eleven different ingredients, and your first one has ten. Blocks of &6Vitrium&r as caps bring it to twenty-three."
+ ],
+ "quest.1D22870BB9F2C3C0.title": "Your First Spell",
+ "quest.1D22870BB9F2C3C0.quest_desc": [
+  "Lay the recipe on the lectern. Above it floats what the altar wants next. Throw it under the arch, one thing after the other, from &6Blank Rune&r to &6Spell Parchment&r. The four iron tools have to be new.",
+  "",
+  "The first right-click asks for a name and a picture. After that the spell breaks blocks as well as an iron pickaxe does, and nothing wears out."
+ ],
+ "quest.22C7FA2BAC18122C.title": "All in One Hand",
+ "quest.22C7FA2BAC18122C.quest_desc": [
+  "A &6Spell Book&r holds all your spells in one slot. Sneak and right-click to put them in, sneak and turn the wheel to choose.",
+  "",
+  "Only the left page is within reach of the wheel, so the good ones belong there."
+ ],
+ "quest.3050B62981BDFE29.title": "Bottled Lightning",
+ "quest.3050B62981BDFE29.quest_desc": [
+  "Some parts want &6Etherium&r. An &6Obelisk&r makes it: right-click it with vinteum dust, or with that bucket of yours. Then right-click it with the &6Crystal Wrench&r, and after it the core of the altar. When the altar asks for etherium, flip its lever.",
+  "",
+  "&6Area of Effect&r wants some, and a block of TNT. Behind Touch in the brown square it lets Dig take nine blocks at once. That makes twelve ingredients, one too many for caps of lapis, so give the altar better ones first."
+ ],
+ "quest.304CDA49E9A7860B.title": "Practice",
+ "quest.304CDA49E9A7860B.quest_desc": [
+  "Every spell that works makes you better at it. About thirty-five casts of &6Dig&r are enough for level ten, and each level gives you more mana too.",
+  "",
+  "Each level also brings a blue point. The way to &6Area of Effect&r costs seven of them: Projectile, Physical Damage, then Fire, Frost, Lightning and Magic Damage, then the thing itself. &6Frost&r alone is another skill, take &6Frost Damage&r. From here on every second level adds a &6green&r one, for the stronger parts."
+ ],
+ "quest.2FFA93E21F72ECAC.title": "Walls Are for Others",
+ "quest.2FFA93E21F72ECAC.quest_desc": [
+  "&6Self&r and &6Blink&r carry you up to sixteen blocks the way you look, right through a wall when there is room behind it. Mind the fall, it does not look for a floor.",
+  "",
+  "[\"\", \"Self costs a blue point, and so do Light, Night Vision, True Sight and Invisibility on the way. Random Teleport and Blink then take your first two green points, so you have it at level twelve. Together with Area of Effect that leaves no blue point to spare. Blink wants an ender pearl, Self wants \", {\"text\": \"Aum\", \"color\": \"gold\"}, \", a flower from the \", {\"text\": \"Market\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"7542BB63AEE6F91D\", \"page\": 0}}}, \".\"]"
+ ],
+ "quest.4E610A1D529DB8E1.title": "Ash From Two Worlds",
+ "quest.4E610A1D529DB8E1.quest_desc": [
+  "Glowstone, redstone, netherrack and stone, two of each, make &6Arcane Compound&r. Burn it in a furnace and it is &6Arcane Ash&r.",
+  "",
+  "One ash and eight iron ingots make an &6Iron Inlay&r, a rail that no cart needs. Eight of them in a ring call something, and that is a whole stack of iron."
+ ],
+ "quest.246C87D38859173E.title": "A Ring in the Floor",
+ "quest.246C87D38859173E.quest_desc": [
+  "Dig a hall at home, at least nine wide and five high, with no machine near its walls. The middle of the floor is obsidian around one block of chiseled stone bricks. The inlays lie on the obsidian, the torches stand two blocks from the middle.",
+  "",
+  "Keep three things in your bag: an emerald, a topaz, and a &6Chimerite&r from sieved gravel.",
+  "",
+  "The plan is on the next page.",
+  "{@pagebreak}",
+  "{image:jarworlds:textures/plan/ars_magica_ring.png width:40 height:40}",
+  "[\"\", {\"text\": \"■ \", \"color\": \"#5dade2\"}, \"Vinteum Torch\"]",
+  "[\"\", {\"text\": \"■ \", \"color\": \"#b8b8c0\"}, \"Iron Inlay, obsidian below\"]",
+  "[\"\", {\"text\": \"■ \", \"color\": \"#c0392b\"}, \"stays empty, Chiseled Stone Bricks below\"]"
+ ],
+ "quest.37142F2B418249C6.title": "The Earth Guardian",
+ "quest.37142F2B418249C6.quest_desc": [
+  "Stand in the middle of the ring, look straight down and drop the emerald, the topaz and the Chimerite, quickly one after the other. They are gone each time you call him.",
+  "",
+  "He throws rocks. &6Frost Damage&r and &6Drowning Damage&r hurt him twice as much, fire and lightning not at all. When he gets stuck he breaks the walls. He leaves a strong chestplate."
+ ],
+ "quest.0D9A162E54D3DB95.title": "A Duel of Mages",
+ "quest.0D9A162E54D3DB95.quest_desc": [
+  "Eight iron inlays in a ring, and beside it an empty lectern that looks at them, with three bookshelves on top of each other on both sides. Your Compendium draws it. Make a second &6Compendium&r, drop it into the middle, and a mage of old times wants to see what you can do. He keeps the book.",
+  "",
+  "His &6Arcane Spell Book&r makes every spell in it stronger and cheaper."
+ ],
+ "quest.354F4B6ED8ECFD7F.title": "Purified",
+ "quest.354F4B6ED8ECFD7F.quest_desc": [
+  "[\"\", \"The \", {\"text\": \"Market\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"7542BB63AEE6F91D\", \"page\": 0}}}, \" sells \", {\"text\": \"Cerublossom\", \"color\": \"gold\"}, \" and \", {\"text\": \"Desert Nova\", \"color\": \"gold\"}, \". One of each with Arcane Ash and Vinteum Dust is \", {\"text\": \"Purified Vinteum Dust\", \"color\": \"gold\"}, \".\"]",
+  "",
+  "With eight gold ingots around it, it is a &6Gold Inlay&r. You need eight of those for the next ring, and a &6Tarma Root&r from the same Market."
+ ],
+ "quest.00B64E0DEA0F2D40.title": "The Air Guardian",
+ "quest.00B64E0DEA0F2D40.quest_desc": [
+  "He only comes high up: &bF3&r has to show a height of 128 or more. Dig a wide hall there, ten high, lay the eight gold inlays in a ring and drop a &6Tarma Root&r into the middle. He breaks the roof above him and blows you up and away, so wear your best armour. Arrows do nothing to him, take a sword.",
+  "",
+  "His &6Air Sled&r is the prize. Put it down, climb on and fly through your halls. To take it along, sneak and right-click it with an empty hand."
+ ]
+}

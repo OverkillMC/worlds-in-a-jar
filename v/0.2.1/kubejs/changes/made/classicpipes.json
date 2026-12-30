@@ -1,0 +1,20 @@
+{
+ "classicpipes/recipe/copper_pipe.json": {
+  "was": "a3ae4c337904d6de",
+  "/pattern/0": "O",
+  "/pattern/1": "W",
+  "/pattern/2": "O"
+ },
+ "classicpipes/recipe/golden_pipe.json": {
+  "was": "166b3d2367325d31",
+  "/pattern/0": "O",
+  "/pattern/1": "W",
+  "/pattern/2": "O"
+ },
+ "classicpipes/recipe/iron_pipe.json": {
+  "was": "c351fcf6a02a101d",
+  "/pattern/0": "O",
+  "/pattern/1": "W",
+  "/pattern/2": "O"
+ }
+}

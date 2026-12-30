@@ -1,0 +1,19 @@
+{
+ "category": "misc",
+ "key": {
+  "1": "#c:tomatoes",
+  "2": "#c:anchovies",
+  "3": "#c:cheeses",
+  "4": "#c:doughs",
+  "7": "#c:frying_pans"
+ },
+ "pattern": [
+  "123",
+  " 4 ",
+  " 7 "
+ ],
+ "result": {
+  "id": "croptopia:anchovy_pizza"
+ },
+ "type": "minecraft:crafting_shaped"
+}

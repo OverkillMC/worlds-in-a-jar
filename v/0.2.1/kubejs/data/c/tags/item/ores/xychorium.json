@@ -1,0 +1,20 @@
+{
+ "values": [],
+ "remove": [
+  "xycraft_world:xychorium_ore_deepslate_blue",
+  "xycraft_world:xychorium_ore_deepslate_dark",
+  "xycraft_world:xychorium_ore_deepslate_green",
+  "xycraft_world:xychorium_ore_deepslate_light",
+  "xycraft_world:xychorium_ore_deepslate_red",
+  "xycraft_world:xychorium_ore_kivi_blue",
+  "xycraft_world:xychorium_ore_kivi_dark",
+  "xycraft_world:xychorium_ore_kivi_green",
+  "xycraft_world:xychorium_ore_kivi_light",
+  "xycraft_world:xychorium_ore_kivi_red",
+  "xycraft_world:xychorium_ore_stone_blue",
+  "xycraft_world:xychorium_ore_stone_dark",
+  "xycraft_world:xychorium_ore_stone_green",
+  "xycraft_world:xychorium_ore_stone_light",
+  "xycraft_world:xychorium_ore_stone_red"
+ ]
+}

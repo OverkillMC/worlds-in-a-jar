@@ -1,0 +1,88 @@
+{
+ "quest.5A53B5883F461BA8.title": "Demon's Dream",
+ "quest.5A53B5883F461BA8.quest_desc": [
+  "&6Occultism&r is about spirits that work for you. They crush, smelt, carry and dig, and none of them ever asks for power.",
+  "",
+  "It starts in the grass. Use bone meal on a grass block and break what grows, and one in fifty drops these seeds. Plant them like wheat. Eat the fruit only if you like seeing things."
+ ],
+ "quest.2043C61C0463507F.title": "Dictionary of Spirits",
+ "quest.2043C61C0463507F.quest_desc": [
+  "A book and one seed. Keep it close, because it holds every ritual and every drawing you will need.",
+  "",
+  "The best part: click the name of a drawing on a ritual page and it can show it to you right there on your floor. Then you only paint over it."
+ ],
+ "quest.59E116BFEC941DF1.title": "Fire That Burns Nobody",
+ "quest.59E116BFEC941DF1.quest_desc": [
+  "Throw a fruit on the floor and light it with flint and steel. This fire does not hurt you, but it changes what you throw in.",
+  "",
+  "&6Andesite&r comes out as &6Otherstone&r, a diamond as a &6Spirit Attuned Gem&r. Look for Spirit Fire in the recipe view to see the rest."
+ ],
+ "quest.6251FDA587CB26D6.title": "White Chalk",
+ "quest.6251FDA587CB26D6.quest_desc": [
+  "Drop an oak sapling into the fire and plant what comes out. It looks like any oak, until you eat a fruit of the Dream and see what it really is. One fruit may not be enough. Cut the tree while you can see it.",
+  "",
+  "Burn those logs to ash, smelt otherstone &6twice&r in a furnace, mix three of each, and burn the chalk once more to clean it. Make a few extra and leave them dirty: every coloured chalk starts with a dirty white one."
+ ],
+ "quest.686E4B282C4386F0.title": "Golden Sacrificial Bowl",
+ "quest.686E4B282C4386F0.quest_desc": [
+  "The golden bowl goes into the middle of the drawing. Around it you need at least four plain ones, no more than eight blocks away. Where exactly does not matter.",
+  "",
+  "What a ritual asks for goes into the plain bowls, one thing in each. You will want candles too: a cow killed with a &6Butcher Knife&r leaves tallow for them."
+ ],
+ "quest.399958EB8595AD4C.title": "A Name in the Book",
+ "quest.399958EB8595AD4C.quest_desc": [
+  "Three things from the fire: a feather, black dye and a book. With four blue dyes they make a &6Book of Binding&r for a Foliot, the smallest kind of spirit.",
+  "",
+  "Craft it together with your dictionary and it gets a name. You keep the dictionary."
+ ],
+ "quest.294D41F87AE05FFB.title": "The First Ritual",
+ "quest.294D41F87AE05FFB.quest_desc": [
+  "Draw &6Aviar's Circle&r with white chalk and four candles. Put an ingot of iron, gold, copper and silver into the bowls, then right-click the golden one with the book.",
+  "",
+  "That is your &6Foliot Crusher&r. Drop raw ore near him and he gives two dusts for each. He crushes stones for your next chalks too."
+ ],
+ "quest.77B7E66382CB7877.title": "Yellow Chalk",
+ "quest.77B7E66382CB7877.quest_desc": [
+  "&6Impure&r white chalk, glowstone and two gold dusts, then clean it in the fire. With yellow in the circle a spirit does not come to work, it comes to possess something.",
+  "",
+  "Try it with two dirt and two stone in the bowls. Start the ritual, throw an egg, and an &6Endermite&r appears. It usually leaves end stone behind, long before you ever go to the End."
+ ],
+ "quest.07E6FA87C54F2A42.title": "Eight Skulls",
+ "quest.07E6FA87C54F2A42.quest_desc": [
+  "Four bones in the bowls, start the ritual, then kill a chicken right beside the circle. The &6Skeleton&r that comes always drops its skull, and daylight does not bother it.",
+  "",
+  "No chicken? &6Chicken Bait&r on grass with water close by brings one. You need eight skulls. They stand in a bigger drawing later and are not used up."
+ ],
+ "quest.58C381C47CDAE9CE.title": "Purple Chalk",
+ "quest.58C381C47CDAE9CE.quest_desc": [
+  "One dust of end stone and two of obsidian, both crushed by your Foliot, on an impure white chalk. Then into the fire with it.",
+  "",
+  "Purple is for tying a spirit to a thing. From here on your tools can have somebody living in them."
+ ],
+ "quest.76980A5B24D27323.title": "Iesnium",
+ "quest.76980A5B24D27323.quest_desc": [
+  "A metal that spirits like. Hammer netherrack until it is &6crushed&r, press nine of it into one block and drop that into the spirit fire. What you pick up is &6Raw Iesnium&r, and a furnace does the rest.",
+  "",
+  "Nine ingots go into a door for your miner and three into his pickaxe."
+ ],
+ "quest.287CCB178CB743AC.title": "Lime Chalk",
+ "quest.287CCB178CB743AC.quest_desc": [
+  "Now it gets serious. Lime wants &6Research Fragment Dust&r, emerald dust and a slime ball. The first one is a Foliot ritual with two &6Bottles o' Enchanting&r, an enchanted book and any dust.",
+  "",
+  "[\"\", \"Short on bottles? A possessed \", {\"text\": \"Witch\", \"color\": \"gold\"}, \" often carries some. Her ritual wants two mushrooms, and those grow out of \", {\"text\": \"Nature Essence\", \"color\": \"gold\"}, \" and \", {\"text\": \"Dirt Essence\", \"color\": \"gold\"}, \" from \", {\"text\": \"Mystical Agriculture\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"5BB385A3BC3B9A63\", \"page\": 0}}}, \".\"]"
+ ],
+ "quest.6D69B0E622FB31B6.title": "Dimensional Mineshaft",
+ "quest.6D69B0E622FB31B6.quest_desc": [
+  "A small door into a world nobody lives in. You do not fit through, but a spirit does.",
+  "",
+  "A &6Djinni&r builds it: purple dye instead of blue for his book, then bind it. The dictionary shows the big circle with purple, lime and &6light gray&r chalk, eight candles and your eight skulls. Into the bowls go four otherstone, gold, a block of iesnium and a &6Spirit Attuned Crystal&r.",
+  "",
+  "What does not fit into the door is lost later, so put a hopper under it."
+ ],
+ "quest.30570CF1EA1A015C.title": "Somebody Else Digs",
+ "quest.30570CF1EA1A015C.quest_desc": [
+  "A spirit in a &6Magic Lamp&r, with an iesnium pickaxe of his own. Put the lamp into the mineshaft and he brings ore after ore: iron, copper, coal, lapis and more.",
+  "",
+  "He is slow, but he needs no power and no soil. The lamp wears down with time. A Djinni in a lamp works faster and finds gold and diamonds too."
+ ]
+}

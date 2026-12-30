@@ -1,0 +1,377 @@
+{
+ "id": "0D0B19D86328567A",
+ "group": "7CDECC5561526912",
+ "order_index": 19,
+ "icon": {
+  "id": "logisticsnetworks:logistics_node",
+  "count": 1
+ },
+ "filename": "logistics_networks",
+ "default_quest_shape": "",
+ "default_hide_dependency_lines": false,
+ "quests": [
+  {
+   "id": "26EDFDD27D10C491",
+   "x": 0.0,
+   "y": 0.0,
+   "shape": "gear",
+   "size": 2.0,
+   "tasks": [
+    {
+     "id": "183CD2BEAB17609A",
+     "type": "item",
+     "item": {
+      "id": "logisticsnetworks:wrench",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "602D742461089CF3",
+     "type": "item",
+     "item": {
+      "id": "minecraft:iron_ingot",
+      "count": 1
+     },
+     "count": 4
+    },
+    {
+     "id": "2258BE48B4844848",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "59E4A5D4DE54A9E2",
+   "x": 2.5,
+   "y": 0.0,
+   "shape": "circle",
+   "size": 1.0,
+   "dependencies": [
+    "26EDFDD27D10C491"
+   ],
+   "icon": {
+    "id": "minecraft:chest",
+    "count": 1
+   },
+   "tags": [
+    "after_26edfdd27d10c491"
+   ],
+   "tasks": [
+    {
+     "id": "5082C38F12C258C7",
+     "type": "checkmark"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "32D849E6993904C6",
+     "type": "item",
+     "item": {
+      "id": "logisticsnetworks:logistics_node",
+      "count": 1
+     }
+    },
+    {
+     "id": "6B392415ECA7E527",
+     "type": "xp",
+     "xp": 5
+    }
+   ]
+  },
+  {
+   "id": "35E645180BCB17EF",
+   "x": 4.75,
+   "y": -1.5,
+   "shape": "circle",
+   "size": 1.0,
+   "dependencies": [
+    "59E4A5D4DE54A9E2"
+   ],
+   "icon": {
+    "id": "minecraft:hopper",
+    "count": 1
+   },
+   "tags": [
+    "after_59e4a5d4de54a9e2"
+   ],
+   "tasks": [
+    {
+     "id": "3CB02796460C3852",
+     "type": "checkmark"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "0F5281B33083A79A",
+     "type": "xp",
+     "xp": 5
+    }
+   ]
+  },
+  {
+   "id": "3C955FEF102E5BE3",
+   "x": 7.0,
+   "y": -1.5,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "35E645180BCB17EF"
+   ],
+   "tasks": [
+    {
+     "id": "14E6E794BD1BA64C",
+     "type": "item",
+     "item": {
+      "id": "logisticsnetworks:recipe_card",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "0872D49B4EB0C09F",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "15D880E292D16939",
+   "x": 4.75,
+   "y": 1.5,
+   "shape": "circle",
+   "size": 1.0,
+   "dependencies": [
+    "59E4A5D4DE54A9E2"
+   ],
+   "icon": {
+    "id": "logisticsnetworks:wrench",
+    "count": 1
+   },
+   "tags": [
+    "after_59e4a5d4de54a9e2"
+   ],
+   "tasks": [
+    {
+     "id": "4CD31FDC71B39BD7",
+     "type": "checkmark"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "4BC119EB28D9A5E2",
+     "type": "xp",
+     "xp": 5
+    }
+   ]
+  },
+  {
+   "id": "07FCC9E6577BB717",
+   "x": 7.0,
+   "y": 1.5,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "15D880E292D16939"
+   ],
+   "tasks": [
+    {
+     "id": "5B3B4416E5754068",
+     "type": "item",
+     "item": {
+      "id": "logisticsnetworks:computer",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "6C12CCC2FB48CF9A",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "1220F00A5F80DA52",
+   "x": 4.75,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "59E4A5D4DE54A9E2"
+   ],
+   "tasks": [
+    {
+     "id": "243F8CD07850D550",
+     "type": "item",
+     "item": {
+      "id": "logisticsnetworks:iron_upgrade",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "1A29D67E0172D9B9",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "08649FA5CF596831",
+   "x": 6.75,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "1220F00A5F80DA52"
+   ],
+   "tags": [
+    "after_1220f00a5f80da52"
+   ],
+   "tasks": [
+    {
+     "id": "096DC3604AF46542",
+     "type": "item",
+     "item": {
+      "id": "logisticsnetworks:gold_upgrade",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "15AEECA78D587761",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "3D02E89D9D4A4CED",
+   "x": 8.75,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "08649FA5CF596831"
+   ],
+   "tags": [
+    "after_08649fa5cf596831"
+   ],
+   "tasks": [
+    {
+     "id": "2058B9B288A209A2",
+     "type": "item",
+     "item": {
+      "id": "logisticsnetworks:diamond_upgrade",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7386E2D8AD860F4C",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "227B3494E8D9EE62",
+   "x": 11.0,
+   "y": -1.75,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "3D02E89D9D4A4CED"
+   ],
+   "tags": [
+    "after_3d02e89d9d4a4ced"
+   ],
+   "tasks": [
+    {
+     "id": "0B30A2B6A362F18F",
+     "type": "item",
+     "item": {
+      "id": "logisticsnetworks:network_upgrade",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "5BE432E4DC90A7F6",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "5FD86A9F6D046B9F",
+   "x": 11.0,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "3D02E89D9D4A4CED"
+   ],
+   "tags": [
+    "after_3d02e89d9d4a4ced"
+   ],
+   "tasks": [
+    {
+     "id": "018419CFA2B45B8D",
+     "type": "item",
+     "item": {
+      "id": "logisticsnetworks:netherite_upgrade",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "10B7BAFB9F5433BD",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "2468D797FD3264CB",
+   "x": 11.0,
+   "y": 1.75,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "3D02E89D9D4A4CED"
+   ],
+   "tags": [
+    "after_3d02e89d9d4a4ced"
+   ],
+   "tasks": [
+    {
+     "id": "4A58416E52A4A340",
+     "type": "item",
+     "item": {
+      "id": "logisticsnetworks:dimensional_upgrade",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7389AEA772D0C34B",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  }
+ ],
+ "quest_links": []
+}

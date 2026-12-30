@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:date_palm_logs",
+ "result": {
+  "id": "productivetrees:date_palm_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

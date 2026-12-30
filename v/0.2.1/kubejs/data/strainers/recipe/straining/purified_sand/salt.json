@@ -1,0 +1,22 @@
+{
+ "input": {
+  "ingredient": "strainers:purified_sand",
+  "count": 1
+ },
+ "fluid": {
+  "ingredient": "strainers:salty_water",
+  "amount": 1
+ },
+ "result": {
+  "item": {
+   "id": "strainers:ore_piece",
+   "components": {
+    "strainers:ore_type": "salt"
+   }
+  },
+  "chance": 0.03
+ },
+ "min_mesh_tier": 3,
+ "additional_chance_per_tier": 0.005,
+ "type": "strainers:strainer"
+}

@@ -1,0 +1,54 @@
+{
+ "ftbic/recipe/compressing/blaze_powder_to_blaze_rod.json": {
+  "was": "068ea2ad8579eaf4",
+  "/inputs/0/count": 5
+ },
+ "ftbic/recipe/shaped/carbon_fibers.json": {
+  "was": "61c3c5434ed7e97f",
+  "/pattern/0": "D D",
+  "/pattern/1": "D D"
+ },
+ "ftbic/recipe/shaped/ev_cable.json": {
+  "was": "cb190200cdb90e88",
+  "/key/R": "#c:rubber"
+ },
+ "ftbic/recipe/shaped/ev_solar_panel.json": {
+  "was": "2bfae67bb20bbdf6",
+  "/key/N": null,
+  "/key/V": "#c:ingots/vitrium",
+  "/pattern/2": "SVS"
+ },
+ "ftbic/recipe/shaped/fluid_cell.json": {
+  "was": "cf0cbeaef89b3bf2",
+  "/pattern/0": "T T",
+  "/pattern/2": null
+ },
+ "ftbic/recipe/shaped/hv_cable.json": {
+  "was": "0cf9c32a0243f663",
+  "/key/R": "#c:rubber"
+ },
+ "ftbic/recipe/shaped/lv_cable.json": {
+  "was": "44b717ccc953955c",
+  "/key/R": "#c:rubber"
+ },
+ "ftbic/recipe/shaped/rubber_sheet.json": {
+  "was": "f0cb688cf3582bf2",
+  "/key/I": "#c:rubber"
+ },
+ "ftbic/recipe/shapeless/ev_cable.json": {
+  "was": "bb4ee06972102a98",
+  "/ingredients/1": "#c:rubber"
+ },
+ "ftbic/recipe/shapeless/hv_cable.json": {
+  "was": "4401c08b96312c52",
+  "/ingredients/1": "#c:rubber"
+ },
+ "ftbic/recipe/shapeless/lv_cable.json": {
+  "was": "887c4fafee223de8",
+  "/ingredients/1": "#c:rubber"
+ },
+ "ftbic/recipe/shapeless/mv_cable.json": {
+  "was": "3bf8a7f4760bce2b",
+  "/ingredients/1": "#c:rubber"
+ }
+}

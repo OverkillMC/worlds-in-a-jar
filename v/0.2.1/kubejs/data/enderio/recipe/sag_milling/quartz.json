@@ -1,0 +1,13 @@
+{
+ "input": "#c:gems/quartz",
+ "outputs": [
+  {
+   "item": {
+    "id": "enderio:powdered_quartz"
+   }
+  }
+ ],
+ "energy": 2400,
+ "bonus": "none",
+ "type": "enderio:sag_milling"
+}

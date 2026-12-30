@@ -1,0 +1,20 @@
+{
+ "category": "misc",
+ "key": {
+  "1": "#c:flour",
+  "2": "minecraft:egg",
+  "3": "#c:milks",
+  "4": "#c:jams",
+  "5": "minecraft:sugar",
+  "6": "#c:frying_pans"
+ },
+ "pattern": [
+  "123",
+  "4 5",
+  " 6 "
+ ],
+ "result": {
+  "id": "croptopia:sweet_crepes"
+ },
+ "type": "minecraft:crafting_shaped"
+}

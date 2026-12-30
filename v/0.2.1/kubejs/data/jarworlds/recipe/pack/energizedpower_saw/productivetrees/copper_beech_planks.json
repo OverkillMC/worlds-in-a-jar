@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:copper_beech_logs",
+ "result": {
+  "id": "productivetrees:copper_beech_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

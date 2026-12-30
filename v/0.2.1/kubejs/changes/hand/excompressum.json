@@ -1,0 +1,26 @@
+{
+ "excompressum/recipe/compressed_crushed_andesite.json": {
+  "was": "5c4e97764cb9b671",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "excompressum/recipe/compressed_crushed_diorite.json": {
+  "was": "5727978ef2528f6f",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "excompressum/recipe/compressed_crushed_granite.json": {
+  "was": "d82f0f22dace84b0",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ }
+}

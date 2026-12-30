@@ -1,0 +1,86 @@
+{
+ "quest.7542BB63AEE6F91D.title": "The Market",
+ "quest.7542BB63AEE6F91D.quest_desc": [
+  "A stall for seeds, saplings and flowers of every kind. Put it down and a merchant moves in, and most things cost one &6Emerald&r.",
+  "",
+  "Emeralds hide in gravel. An iron mesh finds one in twenty-five, a golden mesh one in eleven. The stall wants red wool: sieve &6Dirt&r for beetroot, it makes a good red. Any mesh from string to gold finds the seeds."
+ ],
+ "quest.31FA4849D1E8D014.title": "Try Everything",
+ "quest.31FA4849D1E8D014.quest_desc": [
+  "Every &6new&r food you eat counts, and every fifth one gives you two more hearts, up to twenty-five foods. You keep them for good.",
+  "",
+  "This book lists what you have tasted and what is still out there. One bite of each is enough, so there is no need to live on bread."
+ ],
+ "quest.34D55574F770BB67.title": "Two More Hearts",
+ "quest.34D55574F770BB67.quest_desc": [
+  "Eat five different things. Bread, a carrot, a beetroot, an apple and a piece of beef will do, and a raw potato is not the same food as a baked one.",
+  "",
+  "You have to be a little hungry to eat, so take your time."
+ ],
+ "quest.535658663F0E77AB.title": "What Can I Cook?",
+ "quest.535658663F0E77AB.quest_desc": [
+  "Put a normal book into a furnace. No, really.",
+  "",
+  "Open what comes out and it shows every meal you can make from the things in your bag. With hundreds of foods around, that saves a lot of searching."
+ ],
+ "quest.677EB0838C610EB7.title": "Cooking Table",
+ "quest.677EB0838C610EB7.quest_desc": [
+  "The heart of a kitchen. Two diamonds and two crafting tables turn your book into one that cooks for you, and that one goes into the &6Cooking Table&r.",
+  "",
+  "Now click a meal in the list twice and it is made. Everything that touches the table belongs to the kitchen, one block to the next."
+ ],
+ "quest.71997A9DF385D516.title": "Fridge",
+ "quest.71997A9DF385D516.quest_desc": [
+  "A chest and an iron door. Set it beside the table and fill it: the table takes from it what a meal needs, so your bag stays free.",
+  "",
+  "&6Kitchen Counters&r and cabinets do the same. A plain chest does not belong to the kitchen. Is there a gap between two of them? A &6Kitchen Connector&r fills it."
+ ],
+ "quest.2C78E7591158303D.title": "Oven",
+ "quest.2C78E7591158303D.quest_desc": [
+  "With an oven in the row the table can fry, bake and smelt food too. It is hungry: fuel lasts only a third as long as in a furnace.",
+  "",
+  "A &6Heating Unit&r fixes that. Right-click the oven with it, and the oven runs on power instead."
+ ],
+ "quest.7A3CCCD46F0BFDB2.title": "Kitchen Sink",
+ "quest.7A3CCCD46F0BFDB2.quest_desc": [
+  "Water for every recipe, and it never runs dry. Right-click it with a bucket whenever you need some, no pipes at all.",
+  "",
+  "Three hay bales and two planks turn a plain one into a &6Chicken Sink&r. Give it an egg and twenty wheat seeds, wait until the chick is grown, and it lays eggs for your cakes."
+ ],
+ "quest.27A426695C947448.title": "A Cow in a Jar",
+ "quest.27A426695C947448.quest_desc": [
+  "You put worlds into jars. Why not a cow?",
+  "",
+  "Place a &6Milk Jar&r, get a cow to stand right beside it and let an anvil fall on her. She is fine, and she fits. From now on the jar fills itself, a bucket of milk every fifty seconds."
+ ],
+ "quest.575A5A630AC8C676.title": "Artisan Press",
+ "quest.575A5A630AC8C676.quest_desc": [
+  "It squeezes things until they are something else. Bread becomes flatbread, a bucket of milk becomes &6Cheese&r, and a ripe vegetable gives back its seeds.",
+  "",
+  "It asks for mud bricks. Pour a water bottle on dirt for mud, and mix that with wheat."
+ ],
+ "quest.74544677086932AE.title": "Pizza",
+ "quest.74544677086932AE.quest_desc": [
+  "Flatbread, tomato, cheese. Three things, and a new tick in your food book.",
+  "",
+  "The tomatoes are yours to grow. With the emeralds you can go shopping for the next ones: corn, rice, strawberries, or a peach tree."
+ ],
+ "quest.66767DC6D812B078.title": "Twenty Hearts",
+ "quest.66767DC6D812B078.quest_desc": [
+  "Twenty-five different foods and you have ten hearts more than anybody was born with. The book is your shopping list.",
+  "",
+  "Easy ones: cook every kind of meat, bake cookies and pumpkin pie, and buy a new seed whenever you have an emerald to spare."
+ ],
+ "quest.42100CB31F899643.title": "Cook from Your Network",
+ "quest.42100CB31F899643.quest_desc": [
+  "With &6Applied Energistics&r the kitchen can use everything you own. Open a powered &6ME Wireless Access Point&r, put this station into the slot and take it out again. Now it knows your network.",
+  "",
+  "Set it beside the kitchen. Its screen glows purple when it works."
+ ],
+ "quest.484ED21A3AB52FCB.title": "Cook from Your Grid",
+ "quest.484ED21A3AB52FCB.quest_desc": [
+  "The same for &6Refined Storage&r, in three parts. The &6Kitchen Station&r stands in the kitchen. Right-click it with a &6Kitchen Network Card&r.",
+  "",
+  "Then put the card into this access point, which sits on your network. The screen turns green, and dinner comes out of your disks."
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "type": "utility:summoning",
+ "input": {
+  "ingredient": "minecraft:emerald_block",
+  "count": 1
+ },
+ "below_block": {
+  "Name": "minecraft:dark_oak_planks"
+ },
+ "entity": "minecraft:evoker"
+}

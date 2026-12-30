@@ -1,0 +1,62 @@
+{
+ "quest.7D30D273CD2E9CFE.title": "The First Honey",
+ "quest.7D30D273CD2E9CFE.quest_desc": [
+  "Bees make honey. &6Productive Bees&r make iron, redstone and diamonds as well.",
+  "",
+  "[\"\", \"You need normal ones first. The sure way is the \", {\"text\": \"Market\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"7542BB63AEE6F91D\", \"page\": 0}}}, \": one nest with two bees inside for eight emeralds. The lucky way is an oak sapling planted right beside a flower, for one such tree in twenty grows a nest.\"]",
+  "",
+  "Bees want a flower close by, and the Market sells four poppies for an emerald. Light a campfire under the nest, then shears give you comb and a bottle gives you honey, and nobody gets stung."
+ ],
+ "quest.17EF1FF40603C486.title": "Bee Cage",
+ "quest.17EF1FF40603C486.quest_desc": [
+  "Right-click a bee and she is in the cage, right-click the ground and she is out again. Sneak and release her on a hive, and that is her home from now on.",
+  "",
+  "There is a guide by the same mod: one book and one cage."
+ ],
+ "quest.0E7BF99AF089E6F2.title": "Somebody Moves In",
+ "quest.0E7BF99AF089E6F2.quest_desc": [
+  "A wooden sword cuts a nest out of &6Coarse Dirt&r. Put it down and right-click it with a &6Honey Treat&r, comb and honey in one, and wait.",
+  "",
+  "You want the &6Ashy Mining Bee&r. Somebody else may move in first. Then let her go and offer another treat."
+ ],
+ "quest.3CEC67E8FA989550.title": "Advanced Hive",
+ "quest.3CEC67E8FA989550.quest_desc": [
+  "A hive with a window: you see who is at home and what they made, and you take it out without smoke.",
+  "",
+  "Three bees fit in. Each kind wants her own flower near the door, and for special bees that is not always a flower."
+ ],
+ "quest.7DDCA65EB1CB3E80.title": "Expansion Box",
+ "quest.7DDCA65EB1CB3E80.quest_desc": [
+  "On top of the hive or beside it. Five bees instead of three, and room for upgrades.",
+  "",
+  "The best first one is the &6Simulator Upgrade&r. Your bees stay inside and only pretend to fly out. Put their flower right in front of the hive, one block lower than the door."
+ ],
+ "quest.20C025343E74214A.title": "Centrifuge",
+ "quest.20C025343E74214A.quest_desc": [
+  "Spins the combs until honey, wax and the good stuff come apart. No power needed, only patience. A &6Powered Centrifuge&r is quicker."
+ ],
+ "quest.0EE308B4E184D0B2.title": "A Bee From Down There",
+ "quest.0EE308B4E184D0B2.quest_desc": [
+  "Eight quartz around one netherrack, then cut a nest out of that with an iron sword. Take it through the portal, because the &6Crystalline Bee&r only comes in the Nether, and she wants a piece of quartz instead of a treat.",
+  "",
+  "Catch her and bring her home. Half of all metals have her for a mother."
+ ],
+ "quest.24A914A4DBAF32E8.title": "The Iron Bee",
+ "quest.24A914A4DBAF32E8.quest_desc": [
+  "Feed a flower to the Crystalline Bee and one to the Ashy Mining Bee. Their child makes iron or copper, so try until it is iron.",
+  "",
+  "Put her in a hive with a block of iron in front of the door. Her comb is raw iron four times out of ten, for as long as she lives."
+ ],
+ "quest.10C2C4CEA45D51FA.title": "Breeding Chamber",
+ "quest.10C2C4CEA45D51FA.quest_desc": [
+  "Two cages in, two flowers, some power, and out comes a caged child. Nobody flies off and nobody gets lost. The &6Market&r sells the rose bush it asks for.",
+  "",
+  "Look at any comb in the recipe view to see who its parents are. There are more kinds of bee in here than you can count."
+ ],
+ "quest.4D57C0141DD7D560.title": "The Diamond Bee",
+ "quest.4D57C0141DD7D560.quest_desc": [
+  "A family tree with work in it. The &6Glowing Bee&r moves into a glowstone nest in the Nether if you offer glowstone dust. With a Chocolate Mining Bee she has a child for redstone, and that one with a Blue Banded Bee from a dark oak nest has one for lapis.",
+  "",
+  "The last parent is the &6Ender Bee&r. She lives in end stone, comes only in the End and wants &6Popped Chorus Fruit&r. Their daughter eats at a diamond block and brings one diamond in five combs."
+ ]
+}

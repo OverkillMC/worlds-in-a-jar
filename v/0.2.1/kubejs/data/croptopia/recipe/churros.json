@@ -1,0 +1,14 @@
+{
+ "category": "misc",
+ "result": {
+  "id": "croptopia:churros",
+  "count": 3
+ },
+ "ingredients": [
+  "#c:milks",
+  "minecraft:sugar",
+  "#c:flour",
+  "#c:crops/cinnamon"
+ ],
+ "type": "minecraft:crafting_shapeless"
+}

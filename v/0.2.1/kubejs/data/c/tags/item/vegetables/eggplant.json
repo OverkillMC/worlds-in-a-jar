@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "pantryforblockheads:eggplant",
+   "required": false
+  },
+  {
+   "id": "productivefarming:eggplant",
+   "required": false
+  }
+ ]
+}

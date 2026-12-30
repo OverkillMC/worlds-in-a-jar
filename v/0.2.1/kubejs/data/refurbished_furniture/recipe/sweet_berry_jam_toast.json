@@ -1,0 +1,11 @@
+{
+ "category": "misc",
+ "result": {
+  "id": "refurbished_furniture:sweet_berry_jam_toast"
+ },
+ "ingredients": [
+  "refurbished_furniture:sweet_berry_jam",
+  "#c:toasts"
+ ],
+ "type": "minecraft:crafting_shapeless"
+}

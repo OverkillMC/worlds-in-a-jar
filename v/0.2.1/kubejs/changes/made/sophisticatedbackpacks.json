@@ -1,0 +1,39 @@
+{
+ "sophisticatedbackpacks/recipe/netherite_backpack.json": {
+  "was": "98444383c626881e",
+  "/template": "#c:ingots/vitrium"
+ },
+ "sophisticatedbackpacks/recipe/stack_upgrade_omega_tier.json": {
+  "was": "d7712913d8ea58de",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "sophisticatedbackpacks/recipe/stack_upgrade_starter_tier_to_tier_4_conversion.json": {
+  "was": "18b649c20fe2ae94",
+  "/key/V": "#c:ingots/vitrium",
+  "/pattern/2": "NVN"
+ },
+ "sophisticatedbackpacks/recipe/stack_upgrade_tier_1_to_tier_4_conversion.json": {
+  "was": "2e42649e6d29e29a",
+  "/key/V": "#c:ingots/vitrium",
+  "/pattern/2": "NVN"
+ },
+ "sophisticatedbackpacks/recipe/stack_upgrade_tier_2_to_tier_4_conversion.json": {
+  "was": "8e727b5a7d56ad0b",
+  "/key/V": "#c:ingots/vitrium",
+  "/pattern/2": "NVN"
+ },
+ "sophisticatedbackpacks/recipe/stack_upgrade_tier_3_to_tier_4_conversion.json": {
+  "was": "e33d66a59001d8ee",
+  "/key/V": "#c:ingots/vitrium",
+  "/pattern/2": "NVN"
+ },
+ "sophisticatedbackpacks/recipe/stack_upgrade_tier_4.json": {
+  "was": "e46a700fe3bc6889",
+  "/key/V": "#c:ingots/vitrium",
+  "/pattern/2": "NVN"
+ }
+}

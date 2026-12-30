@@ -1,0 +1,13 @@
+{
+ "category": "misc",
+ "result": {
+  "id": "croptopia:cheeseburger"
+ },
+ "ingredients": [
+  "minecraft:bread",
+  "#c:cheeses",
+  "#c:frying_pans",
+  "#croptopia:beef_replacements"
+ ],
+ "type": "minecraft:crafting_shapeless"
+}

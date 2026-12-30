@@ -1,0 +1,92 @@
+{
+ "quest.42054E2ACC4AD61B.title": "The Hermetica",
+ "quest.42054E2ACC4AD61B.quest_desc": [
+  "&6Theurgy&r is alchemy. Everything is made of three parts: sulfur says what a thing is, salt gives it a body, mercury gives it life. Pull them apart, change one, put them together again.",
+  "",
+  "First it makes three ingots of one raw iron. Later it makes iron into gold. A book and two sand get you started."
+ ],
+ "quest.3A372B81D8F54112.title": "Something to Stand On",
+ "quest.3A372B81D8F54112.quest_desc": [
+  "The first machines want heat from below, so each of them stands on a &6Pyromantic Brazier&r. Feed it coal, wood or anything else that burns in a furnace.",
+  "",
+  "One click puts the whole stack in. Sneak and click if you only want to spend one."
+ ],
+ "quest.11297DE13564D3BB.title": "Mercury",
+ "quest.11297DE13564D3BB.quest_desc": [
+  "Put a &6Mercury Distiller&r on a brazier and drop in something you have too much of. Ten cobblestone make one shard, and so does a single loaf of bread.",
+  "",
+  "Take the shards out with an empty hand. A hopper on top can do the feeding for you."
+ ],
+ "quest.77159C589DECF493.title": "Mineral Salt",
+ "quest.77159C589DECF493.quest_desc": [
+  "Metals and gems want &6mineral&r salt. The &6Calcination Oven&r burns an ingot down to two of it. A raw ore gives only one.",
+  "",
+  "Cobblestone works too and costs nothing: first it becomes salt of the strata, and five of those burn down to one mineral salt."
+ ],
+ "quest.783AC8E5F1BBDC51.title": "Sal Ammoniac",
+ "quest.783AC8E5F1BBDC51.quest_desc": [
+  "Sulfur only lets go in a strong solvent. Place the tank, set the accumulator on top and pour in water. No fire needed here.",
+  "",
+  "A bucket of water leaves just a little solvent behind. Add a &6Sal Ammoniac Crystal&r and it becomes a full bucket. The crystals fall out when you sift sand."
+ ],
+ "quest.3C65BD64D0B314AB.title": "Sulfur of Iron",
+ "quest.3C65BD64D0B314AB.quest_desc": [
+  "Set a &6Liquefaction Cauldron&r on a brazier, fill it with a bucket of the solvent and add &6raw iron&r.",
+  "",
+  "An ingot gives one sulfur back. Raw iron gives three. That is the whole trick, and it works for copper, gold and most other metals as well."
+ ],
+ "quest.715BFDBF3061A2A2.title": "Three for One",
+ "quest.715BFDBF3061A2A2.quest_desc": [
+  "Set the &6Incubator&r on a brazier and place its three vessels right beside it, one for each part. Put in sulfur, salt and mercury, one of each, and an iron ingot comes out.",
+  "",
+  "Three ingots from one raw iron, without a single wire."
+ ],
+ "quest.378BE120FF760619.title": "Mercury Catalyst",
+ "quest.378BE120FF760619.quest_desc": [
+  "From here on the machines want &6Mercury Flux&r. That is what a catalyst makes out of mercury shards, slowly and without any fire.",
+  "",
+  "Its sides turn bluer the fuller it gets."
+ ],
+ "quest.41B5C282D38FA08D.title": "No More Coal",
+ "quest.41B5C282D38FA08D.quest_desc": [
+  "Tired of feeding braziers? Click a machine with this emitter in your hand, then place the emitter on the catalyst. It sends the heat over, up to eight blocks away.",
+  "",
+  "One emitter keeps one machine warm."
+ ],
+ "quest.2547B86BB6DD1909.title": "Three Pedestals",
+ "quest.2547B86BB6DD1909.quest_desc": [
+  "One sulfur can become another. The &6source&r pedestal holds what you give away, the &6target&r pedestal shows what you want, and the new sulfur appears on the &6result&r pedestal.",
+  "",
+  "What lies on the target is never used up. Place the three close together, in any shape you like."
+ ],
+ "quest.34FC6195F3A90B17.title": "Lapis Into Quartz",
+ "quest.34FC6195F3A90B17.quest_desc": [
+  "Click all three pedestals with the &6Sulfuric Flux Emitter&r, then place it on the catalyst.",
+  "",
+  "Now try it: lapis sulfur on the source, quartz sulfur on the target. Lapis turns into quartz, one for one. Things of the same kind and worth swap like this, iron and tin too."
+ ],
+ "quest.43E6E90256C9ED79.title": "Fermentation Vat",
+ "quest.43E6E90256C9ED79.quest_desc": [
+  "Iron and gold are not worth the same, so they do not simply swap. First the sulfur has to forget what it was.",
+  "",
+  "Put it in this vat with some water and a crop, and sneak and click with an empty hand to close the lid. It comes out as &6Niter&r, which only knows that it was a common metal."
+ ],
+ "quest.03714872CC0BE31B.title": "Purified Gold",
+ "quest.03714872CC0BE31B.quest_desc": [
+  "The &6Digestion Vat&r has a lid as well. One gold ingot, one salt of any kind and a bucket of water make twenty &6Purified Gold&r.",
+  "",
+  "You need one piece every time you lift a metal to a better kind, so this lasts a while."
+ ],
+ "quest.07DADD06FBB9952E.title": "Iron Into Gold",
+ "quest.07DADD06FBB9952E.quest_desc": [
+  "Four niter of common metals, one purified gold and a little solvent, closed up in the digestion vat, make one niter of a &6rare&r metal.",
+  "",
+  "Put it on the source pedestal with gold sulfur on the target, and take the result to the incubator. People looked for this for two thousand years. You did it with a pot."
+ ],
+ "quest.69334DD33307968F.title": "Gold Into Netherite",
+ "quest.69334DD33307968F.quest_desc": [
+  "The same step once more. Four rare metals become one &6precious&r metal, and netherite is one of those.",
+  "",
+  "Dissolve a single netherite ingot and leave its sulfur on the target pedestal. From now on every four gold are another netherite, and the first one stays where it is."
+ ]
+}

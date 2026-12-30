@@ -1,0 +1,92 @@
+{
+ "values": [
+  {
+   "id": "ae2:silicon",
+   "required": false
+  },
+  {
+   "id": "arsmagicalegacy:moonstone",
+   "required": false
+  },
+  {
+   "id": "colossal_reactors:chromium_block",
+   "required": false
+  },
+  {
+   "id": "colossal_reactors:chromium_dust",
+   "required": false
+  },
+  {
+   "id": "colossal_reactors:chromium_ingot",
+   "required": false
+  },
+  {
+   "id": "colossal_reactors:chromium_raw",
+   "required": false
+  },
+  {
+   "id": "energizedpower:sawdust",
+   "required": false
+  },
+  {
+   "id": "energizedpower:silicon_block",
+   "required": false
+  },
+  {
+   "id": "ltxi:raw_fluorite",
+   "required": false
+  },
+  {
+   "id": "ltxi:raw_titanium",
+   "required": false
+  },
+  {
+   "id": "ltxi:titanium_block",
+   "required": false
+  },
+  {
+   "id": "ltxi:titanium_dust",
+   "required": false
+  },
+  {
+   "id": "ltxi:titanium_ingot",
+   "required": false
+  },
+  {
+   "id": "ltxi:titanium_plate",
+   "required": false
+  },
+  {
+   "id": "occultism:netherite_scrap_dust",
+   "required": false
+  },
+  {
+   "id": "oritech:plutonium_dust",
+   "required": false
+  },
+  {
+   "id": "silentgems:garnet",
+   "required": false
+  },
+  {
+   "id": "silentgems:peridot",
+   "required": false
+  },
+  {
+   "id": "silentgems:ruby",
+   "required": false
+  },
+  {
+   "id": "silentgems:sapphire",
+   "required": false
+  },
+  {
+   "id": "silentgems:topaz",
+   "required": false
+  },
+  {
+   "id": "silentgems:topaz_block",
+   "required": false
+  }
+ ]
+}

@@ -1,0 +1,653 @@
+{
+ "id": "43C8552127D46C7C",
+ "group": "080182E36F030B1C",
+ "order_index": 43,
+ "icon": {
+  "id": "arsmagicalegacy:arcane_spell_book",
+  "count": 1
+ },
+ "filename": "ars_magica",
+ "default_quest_shape": "",
+ "default_hide_dependency_lines": false,
+ "quests": [
+  {
+   "id": "27ADE72393127C03",
+   "x": 0.0,
+   "y": 0.0,
+   "shape": "gear",
+   "size": 2.0,
+   "tasks": [
+    {
+     "id": "12CCE337512EF442",
+     "type": "item",
+     "item": {
+      "id": "arsmagicalegacy:vinteum_dust",
+      "count": 1
+     }
+    },
+    {
+     "id": "0BE2F76C0811E732",
+     "type": "item",
+     "item": {
+      "id": "arsmagicalegacy:liquid_etherium_bucket",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "61A75D495E87E75D",
+     "type": "item",
+     "item": {
+      "id": "arsmagicalegacy:vinteum_dust",
+      "count": 1
+     },
+     "count": 2
+    },
+    {
+     "id": "0BAA29661363B963",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "133FC293EE556491",
+   "x": 2.25,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "27ADE72393127C03"
+   ],
+   "icon": {
+    "id": "minecraft:enchanted_book",
+    "count": 1
+   },
+   "tags": [
+    "after_27ade72393127c03"
+   ],
+   "tasks": [
+    {
+     "id": "7C4B58FB0AF5ADE6",
+     "type": "advancement",
+     "advancement": "arsmagicalegacy:root",
+     "criterion": "",
+     "icon": {
+      "id": "minecraft:enchanted_book",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7E0077ADAC8B656D",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "29DCD29986389D09",
+   "x": 4.5,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "133FC293EE556491"
+   ],
+   "icon": {
+    "id": "arsmagicalegacy:occulus",
+    "count": 1
+   },
+   "tags": [
+    "after_133fc293ee556491"
+   ],
+   "tasks": [
+    {
+     "id": "7FEADC4EEBC77FEC",
+     "type": "advancement",
+     "advancement": "arsmagicalegacy:book/dig",
+     "criterion": "",
+     "icon": {
+      "id": "arsmagicalegacy:occulus",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "22D3D7F3DD172F94",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "5B3B342D39EDBD40",
+   "x": 6.75,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "29DCD29986389D09"
+   ],
+   "tags": [
+    "after_29dcd29986389d09"
+   ],
+   "tasks": [
+    {
+     "id": "5A98F3707606D78F",
+     "type": "item",
+     "item": {
+      "id": "arsmagicalegacy:inscription_table",
+      "count": 1
+     }
+    },
+    {
+     "id": "37D7F9FBB29935B5",
+     "type": "item",
+     "item": {
+      "id": "arsmagicalegacy:spell_parchment",
+      "count": 1
+     }
+    },
+    {
+     "id": "32AEB3442183A7BA",
+     "type": "item",
+     "item": {
+      "id": "minecraft:writable_book",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "589118699C16479B",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "370E84CFBF29CD40",
+   "x": 9.0,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "5B3B342D39EDBD40"
+   ],
+   "tags": [
+    "after_5b3b342d39edbd40"
+   ],
+   "tasks": [
+    {
+     "id": "5217BC49BF7EC1A1",
+     "type": "item",
+     "item": {
+      "id": "arsmagicalegacy:altar_core",
+      "count": 1
+     }
+    },
+    {
+     "id": "3AC8DB9DD7F5A3C1",
+     "type": "item",
+     "item": {
+      "id": "arsmagicalegacy:magic_wall",
+      "count": 1
+     },
+     "count": 6
+    },
+    {
+     "id": "42F37CE05B62E453",
+     "type": "item",
+     "item": {
+      "id": "minecraft:lectern",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "053871CE0CF6D170",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "1D22870BB9F2C3C0",
+   "x": 11.25,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.75,
+   "dependencies": [
+    "370E84CFBF29CD40"
+   ],
+   "icon": {
+    "id": "arsmagicalegacy:spell_parchment",
+    "count": 1
+   },
+   "tags": [
+    "after_370e84cfbf29cd40"
+   ],
+   "tasks": [
+    {
+     "id": "6EA2090E228B665A",
+     "type": "advancement",
+     "advancement": "arsmagicalegacy:spell",
+     "criterion": "",
+     "icon": {
+      "id": "arsmagicalegacy:spell_parchment",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "400ABED36593C5AB",
+     "type": "item",
+     "item": {
+      "id": "arsmagicalegacy:blank_rune",
+      "count": 1
+     },
+     "count": 8
+    },
+    {
+     "id": "3B5BB8C503AC0EA9",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "22C7FA2BAC18122C",
+   "x": 13.5,
+   "y": 0.0,
+   "shape": "diamond",
+   "size": 1.0,
+   "dependencies": [
+    "1D22870BB9F2C3C0"
+   ],
+   "optional": true,
+   "tags": [
+    "after_1d22870bb9f2c3c0"
+   ],
+   "tasks": [
+    {
+     "id": "34E0C8F042357865",
+     "type": "item",
+     "item": {
+      "id": "arsmagicalegacy:spell_book",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "43CA18DEA4B0BAEE",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "3050B62981BDFE29",
+   "x": 13.5,
+   "y": 1.75,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "1D22870BB9F2C3C0"
+   ],
+   "tags": [
+    "after_1d22870bb9f2c3c0"
+   ],
+   "tasks": [
+    {
+     "id": "4C62804D4B596AF0",
+     "type": "item",
+     "item": {
+      "id": "arsmagicalegacy:obelisk",
+      "count": 1
+     }
+    },
+    {
+     "id": "7C7631CC6B7D8801",
+     "type": "item",
+     "item": {
+      "id": "arsmagicalegacy:crystal_wrench",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "592B2F0A25DABD24",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "304CDA49E9A7860B",
+   "x": 11.25,
+   "y": 3.5,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "1D22870BB9F2C3C0"
+   ],
+   "icon": {
+    "id": "arsmagicalegacy:vinteum_torch",
+    "count": 1
+   },
+   "tags": [
+    "after_1d22870bb9f2c3c0"
+   ],
+   "tasks": [
+    {
+     "id": "49800AAE8107847E",
+     "type": "advancement",
+     "advancement": "arsmagicalegacy:level_10",
+     "criterion": "",
+     "icon": {
+      "id": "arsmagicalegacy:vinteum_torch",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "5F60013201F5C253",
+     "type": "item",
+     "item": {
+      "id": "minecraft:golden_carrot",
+      "count": 1
+     },
+     "count": 8
+    },
+    {
+     "id": "114CA0D4B19698E0",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "2FFA93E21F72ECAC",
+   "x": 13.5,
+   "y": 3.5,
+   "shape": "diamond",
+   "size": 1.0,
+   "dependencies": [
+    "304CDA49E9A7860B"
+   ],
+   "icon": {
+    "id": "minecraft:ender_pearl",
+    "count": 1
+   },
+   "optional": true,
+   "tags": [
+    "after_304cda49e9a7860b"
+   ],
+   "tasks": [
+    {
+     "id": "42D582E1C98C5BEE",
+     "type": "advancement",
+     "advancement": "arsmagicalegacy:book/blink",
+     "criterion": "",
+     "icon": {
+      "id": "minecraft:ender_pearl",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "0007C7FFAB7D3230",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "4E610A1D529DB8E1",
+   "x": 9.0,
+   "y": 3.5,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "304CDA49E9A7860B"
+   ],
+   "tags": [
+    "after_304cda49e9a7860b"
+   ],
+   "tasks": [
+    {
+     "id": "4AABDB36E33386BF",
+     "type": "item",
+     "item": {
+      "id": "arsmagicalegacy:arcane_ash",
+      "count": 1
+     },
+     "count": 8
+    },
+    {
+     "id": "25158B55EE2FFD98",
+     "type": "item",
+     "item": {
+      "id": "arsmagicalegacy:iron_inlay",
+      "count": 1
+     },
+     "count": 8
+    }
+   ],
+   "rewards": [
+    {
+     "id": "5697EE954A36A450",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "246C87D38859173E",
+   "x": 6.75,
+   "y": 3.5,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "4E610A1D529DB8E1"
+   ],
+   "icon": {
+    "id": "arsmagicalegacy:iron_inlay",
+    "count": 1
+   },
+   "tags": [
+    "after_4e610a1d529db8e1"
+   ],
+   "tasks": [
+    {
+     "id": "3090E448389E9EE5",
+     "type": "item",
+     "item": {
+      "id": "arsmagicalegacy:vinteum_torch",
+      "count": 1
+     },
+     "count": 4
+    },
+    {
+     "id": "769344DB8C89821E",
+     "type": "item",
+     "item": {
+      "id": "minecraft:obsidian",
+      "count": 1
+     },
+     "count": 8
+    },
+    {
+     "id": "1AE3D2FD639952B8",
+     "type": "item",
+     "item": {
+      "id": "arsmagicalegacy:chimerite",
+      "count": 1
+     }
+    },
+    {
+     "id": "215DA0415C19D60A",
+     "type": "item",
+     "item": {
+      "id": "ftbfiltersystem:smart_filter",
+      "count": 1,
+      "components": {
+       "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:gems/topaz)"
+      }
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "401A6CEAD425E973",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "37142F2B418249C6",
+   "x": 4.5,
+   "y": 3.5,
+   "shape": "hexagon",
+   "size": 1.75,
+   "dependencies": [
+    "246C87D38859173E"
+   ],
+   "tags": [
+    "after_246c87d38859173e"
+   ],
+   "tasks": [
+    {
+     "id": "7C17A65CA1E9CD88",
+     "type": "item",
+     "item": {
+      "id": "arsmagicalegacy:earth_armor",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "13D654606F62270E",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "0D9A162E54D3DB95",
+   "x": 4.5,
+   "y": 5.25,
+   "shape": "diamond",
+   "size": 1.0,
+   "dependencies": [
+    "37142F2B418249C6"
+   ],
+   "optional": true,
+   "tags": [
+    "after_37142f2b418249c6"
+   ],
+   "tasks": [
+    {
+     "id": "2DECFA75B8DCDA9E",
+     "type": "item",
+     "item": {
+      "id": "arsmagicalegacy:arcane_spell_book",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "6A72AB1582F5C8A9",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "354F4B6ED8ECFD7F",
+   "x": 4.5,
+   "y": 1.75,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "4E610A1D529DB8E1"
+   ],
+   "tags": [
+    "after_4e610a1d529db8e1"
+   ],
+   "tasks": [
+    {
+     "id": "3194A2AB76F09032",
+     "type": "item",
+     "item": {
+      "id": "arsmagicalegacy:purified_vinteum_dust",
+      "count": 1
+     },
+     "count": 8
+    },
+    {
+     "id": "00B951993DE46080",
+     "type": "item",
+     "item": {
+      "id": "arsmagicalegacy:gold_inlay",
+      "count": 1
+     },
+     "count": 8
+    }
+   ],
+   "rewards": [
+    {
+     "id": "0147E13384AA12D3",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "00B64E0DEA0F2D40",
+   "x": 2.25,
+   "y": 3.5,
+   "shape": "hexagon",
+   "size": 1.75,
+   "dependencies": [
+    "37142F2B418249C6",
+    "354F4B6ED8ECFD7F"
+   ],
+   "tags": [
+    "after_37142f2b418249c6",
+    "after_354f4b6ed8ecfd7f"
+   ],
+   "tasks": [
+    {
+     "id": "4A241C93CAC92826",
+     "type": "item",
+     "item": {
+      "id": "arsmagicalegacy:air_sled",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7A3EE7D50BA0F8F4",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  }
+ ],
+ "quest_links": []
+}

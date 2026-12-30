@@ -1,0 +1,72 @@
+{
+ "values": [
+  {
+   "id": "#c:ingots/vitrium",
+   "required": false
+  },
+  {
+   "id": "#c:nuggets/vitrium",
+   "required": false
+  },
+  {
+   "id": "#c:dusts/vitrium",
+   "required": false
+  },
+  {
+   "id": "#c:plates/vitrium",
+   "required": false
+  },
+  {
+   "id": "#c:raw_materials/vitrium",
+   "required": false
+  },
+  {
+   "id": "#c:storage_blocks/vitrium",
+   "required": false
+  },
+  {
+   "id": "#c:storage_blocks/raw_vitrium",
+   "required": false
+  },
+  {
+   "id": "#c:ingots/stratite",
+   "required": false
+  },
+  {
+   "id": "#c:nuggets/stratite",
+   "required": false
+  },
+  {
+   "id": "#c:dusts/stratite",
+   "required": false
+  },
+  {
+   "id": "#c:plates/stratite",
+   "required": false
+  },
+  {
+   "id": "#c:raw_materials/stratite",
+   "required": false
+  },
+  {
+   "id": "#c:storage_blocks/stratite",
+   "required": false
+  },
+  {
+   "id": "#c:storage_blocks/raw_stratite",
+   "required": false
+  },
+  {
+   "id": "jarworlds:jar",
+   "required": false
+  },
+  {
+   "id": "jarworlds:jar_rack",
+   "required": false
+  },
+  {
+   "id": "jarworlds:jar_shelf_controller",
+   "required": false
+  }
+ ]
+}

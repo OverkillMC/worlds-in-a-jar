@@ -1,0 +1,18 @@
+{
+ "category": "misc",
+ "key": {
+  "A": "minecraft:dragon_head",
+  "I": "minecraft:netherite_block",
+  "M": "cabletiers:ultra_disk_interface",
+  "S": "#c:ingots/stratite"
+ },
+ "pattern": [
+  "IMI",
+  "SAS",
+  "IMI"
+ ],
+ "result": {
+  "id": "cabletiers:mega_disk_interface"
+ },
+ "type": "minecraft:crafting_shaped"
+}

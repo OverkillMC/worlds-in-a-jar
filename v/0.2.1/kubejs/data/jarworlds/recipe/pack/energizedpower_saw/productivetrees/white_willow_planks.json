@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:white_willow_logs",
+ "result": {
+  "id": "productivetrees:white_willow_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

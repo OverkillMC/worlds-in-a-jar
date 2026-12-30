@@ -1,0 +1,17 @@
+{
+ "advancements.occultae.soul_cell_64k.description": "Make a 64k ME Altar Soul Storage Cell.",
+ "block.occultae.spirit_furnace": "ME Spirit Furnace",
+ "book.occultae.dictionary_of_spirits.occultae.afrit.page0.text": "[#](AA00AA)Afrit[#]() essence is wrested in the Summoner's pre-ritual. With it:\n\n- **Summoning Anchor** and **Lamp Warden**.\n- 64k **Altar Soul Cells** and the **Celerity** card.\n\nThe [Afrit Seal](entry://occultae/ascension_seal_afrit) raises the machines one more step, and the [Reaping Blade](entry://occultae/reaping_blade) brings the souls of what you kill into the network.",
+ "book.occultae.dictionary_of_spirits.occultae.conclave.page0.text": "The endgame. A Throne in the middle of an altar of Conclave Stones and Pillars summons a demon of the Goetia in exchange for a sacrifice and a tribute of souls taken from the network.\n\nKings ask for the larger altar, and a network takes only one:\n\n- **Belial**: unlimited channels.\n- **Zagan**: raw ore turns into twice the ingots.",
+ "book.occultae.dictionary_of_spirits.occultae.conclave.page1.text": "Two per network, on the smaller altar:\n\n- **Glasya-Labolas**: Altars harvest for free, with double souls and a wider reach.\n- **Marbas**: every machine linked to a Pattern Provider on the network works at double speed.",
+ "book.occultae.dictionary_of_spirits.occultae.djinni.page0.text": "At [#](AA00AA)Djinni[#](), souls join the network:\n\n- **Soul Altar**: harvests the souls of mobs that die near it into the network.\n- **Soul Designator** and **Summoner**.\n- **Range Card** and 16k **Altar Soul Cells**.\n\nThe tier's material is [Anima Alloy](entry://occultae/anima_alloy), which becomes the Anima Processor in the Inscriber. It is also time for the [Djinni Seal](entry://occultae/ascension_seal_djinni) and the [Bound Tool](entry://occultae/bound_tool).",
+ "book.occultae.dictionary_of_spirits.occultae.foliot.page0.text": "[Spirit Quartz](entry://occultae/spirit_quartz) starts the ritual network:\n\n- **Ritual Chamber**: a compact pentacle that runs Occultism rituals as AE2 patterns. The Chamber's tier limits which rituals it can do.\n- **Altar Soul Cells** 1k and 4k: store souls as network items.\n- **Ritual Terminal**: watches Chambers and Summoners from afar and cancels rituals.\n\nThe Quartz also makes [Anima Chalk](entry://occultae/anima_chalk), which draws the infusion pentacles.",
+ "book.occultae.dictionary_of_spirits.occultae.sigils.page0.text": "Each demon answers to a sigil, made in a Marid ritual with the same sacrifice as the Brass. The sigil goes in the Throne and says who comes; the Kings (Belial and Zagan) ask for the larger altar.",
+ "book.occultae.dictionary_of_spirits.occultae.spirit_furnace.name": "ME Spirit Furnace",
+ "item.occultae.soul_storage_cell_16k": "16k ME Altar Soul Storage Cell",
+ "item.occultae.soul_storage_cell_1k": "1k ME Altar Soul Storage Cell",
+ "item.occultae.soul_storage_cell_4k": "4k ME Altar Soul Storage Cell",
+ "item.occultae.soul_storage_cell_64k": "64k ME Altar Soul Storage Cell",
+ "key_type.occultae.soul": "Altar Souls",
+ "message.occultae.furnace.title": "§6ME Spirit Furnace"
+}

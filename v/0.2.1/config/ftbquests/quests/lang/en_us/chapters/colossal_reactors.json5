@@ -1,0 +1,62 @@
+{
+ "quest.3ED0D2B3D751FE8A.title": "Pencils, Lots of Them",
+ "quest.3ED0D2B3D751FE8A.quest_desc": [
+  "Coal in a &6Smoker&r, the furnace for food, turns into &6Graphite&r. Nobody knows who tried that first.",
+  "",
+  "With it you build a reactor of any size you like, from a small box to a hall. No other generator in this world grows with you like that. The first one is only three blocks wide."
+ ],
+ "quest.57AF51C953BA7832.title": "Tough Alloy",
+ "quest.57AF51C953BA7832.quest_desc": [
+  "One iron and one &6Lead&r in your hands make two lumps of &6Unrefined Tough Alloy&r. A &6Blast Furnace&r finishes them, an ordinary furnace is not hot enough.",
+  "",
+  "Lead hides in &6Grit&r, for a sieve with a flint mesh or a better one. You will need about thirty of these ingots in the end."
+ ],
+ "quest.34721DB9A216879B.title": "The Walls",
+ "quest.34721DB9A216879B.quest_desc": [
+  "The smallest reactor is a cube of three by three by three with one block in the middle. That makes twenty-six for the outside, floor and roof too.",
+  "",
+  "Do you want to look inside? &6Reactor Glass&r may take the place of any casing."
+ ],
+ "quest.1F35E5BEE1959283.title": "In and Out",
+ "quest.1F35E5BEE1959283.quest_desc": [
+  "The &6Reactor Rod&r goes into the middle, and three pieces of the wall become doors. Iron makes a casing a &6Resource Port&r, one for fuel and one for waste. Redstone and then copper make a &6Power Port&r.",
+  "",
+  "The power port pushes its power into whatever touches it: a cable, a battery or a machine. Without that the reactor fills up and stops."
+ ],
+ "quest.15F030DB53EDC138.title": "It Does Not Glow",
+ "quest.15F030DB53EDC138.quest_desc": [
+  "[\"\", {\"text\": \"Uranium\", \"color\": \"gold\"}, \" comes out of \", {\"text\": \"Grit\", \"color\": \"gold\"}, \" as well, but only a \", {\"text\": \"Diamond Mesh\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"693901000F964028\", \"page\": 0}}}, \" catches it. Four pieces make an ore, and any furnace makes an ingot of it.\"]",
+  "",
+  "You can carry it in your pocket. In this reactor one ingot lasts about twenty-five minutes."
+ ],
+ "quest.197AA09C557F5B12.title": "Switch It On",
+ "quest.197AA09C557F5B12.quest_desc": [
+  "Put the &6Reactor Controller&r on the &6outside&r, against one of the four side walls, never on top or below. Right-click it. If something is wrong, it says so just above your hotbar, and often a red mark shows you the block.",
+  "",
+  "Right-click a resource port and lay the uranium in. That is all: 500 FE every tick, no switch, no water, and it can not blow up."
+ ],
+ "quest.250B10DBAB8615D1.title": "Waste Not",
+ "quest.250B10DBAB8615D1.quest_desc": [
+  "Burnt uranium leaves &6Nuclear Waste&r, and a reactor full of waste takes no more fuel. Open your second resource port and set it to &6Extract&r, with a chest and a pipe behind it.",
+  "",
+  "Two waste and one lapis make &6Azurite&r. Keep it for a bigger reactor, where it gives up to two and a half times the power of uranium. In this small box it gives no more and lasts a third as long. If the fuel runs out one waste short, feed it another ingot."
+ ],
+ "quest.7491C46695884408.title": "Not Just Air",
+ "quest.7491C46695884408.quest_desc": [
+  "From five blocks wide there is room between the rods, and what you put there matters. Blocks of gold or diamond beside a rod give more power, graphite makes the fuel last longer but costs you power.",
+  "",
+  "Stack the rods from the floor to the roof, and put a &6Reactor Rod Controller&r in the roof above every stack or above none. A rod right beside another rod or the wall gives less, so leave space between them."
+ ],
+ "quest.247B4489F0BBBB25.title": "Let It Build Itself",
+ "quest.247B4489F0BBBB25.quest_desc": [
+  "Set the &6Reactor Builder&r down with its face towards you, the reactor grows behind it. Choose how far it goes left, right, up and back, pick a pattern, click &6Simulation&r and scroll to &6Required for Build&r. &6Esc&r brings you back.",
+  "",
+  "Fill it and press &6Build&r. Doors and controller are still your job. A box of five full of rods gives about 1,460 FE a tick on uranium, space and gold between them give more, and the limit is thirty-two."
+ ],
+ "quest.5FD7F1C3EDC90162.title": "Cake for the Reactor",
+ "quest.5FD7F1C3EDC90162.quest_desc": [
+  "A big box deserves better fuel. &6Red Cake&r gives up to nearly four times the power of uranium and lasts just as long. It leaves two pieces of waste instead of one, so keep the way out clear.",
+  "",
+  "[\"\", \"It takes \", {\"text\": \"Californium Crystals\", \"color\": \"gold\"}, \", redstone and a phantom membrane, of which the \", {\"text\": \"Phantom Gateway\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"7F7311F695CF4AA3\", \"page\": 0}}}, \" leaves four. For the crystals, lay a uranium ingot between four popped chorus fruit and four glowstone dust. A diamond mesh also finds some in crushed end stone. Do not bite into it.\"]"
+ ]
+}

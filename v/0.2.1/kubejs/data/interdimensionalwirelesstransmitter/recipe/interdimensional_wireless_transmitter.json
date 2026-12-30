@@ -1,0 +1,18 @@
+{
+ "category": "misc",
+ "key": {
+  "E": "minecraft:elytra",
+  "N": "minecraft:nether_star",
+  "W": "refinedstorage:wireless_transmitter",
+  "X": "#c:ingots/stratite"
+ },
+ "pattern": [
+  "WNW",
+  "XEX",
+  "WNW"
+ ],
+ "result": {
+  "id": "interdimensionalwirelesstransmitter:interdimensional_wireless_transmitter"
+ },
+ "type": "minecraft:crafting_shaped"
+}

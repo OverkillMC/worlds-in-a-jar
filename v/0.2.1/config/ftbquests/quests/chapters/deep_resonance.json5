@@ -1,0 +1,342 @@
+{
+ "id": "25D00CF3B2258F55",
+ "group": "68BF6A9E22E502D4",
+ "order_index": 25,
+ "icon": {
+  "id": "deepresonance:resonating_plate",
+  "count": 1
+ },
+ "filename": "deep_resonance",
+ "default_quest_shape": "",
+ "default_hide_dependency_lines": false,
+ "quests": [
+  {
+   "id": "4404E2961144F56C",
+   "x": 0.0,
+   "y": 0.0,
+   "shape": "gear",
+   "size": 2.0,
+   "tasks": [
+    {
+     "id": "32497BCC29638A24",
+     "type": "item",
+     "item": {
+      "id": "deepresonance:resonating_plate",
+      "count": 1
+     },
+     "count": 16
+    }
+   ],
+   "rewards": [
+    {
+     "id": "0F8D16B0F49BE018",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "043B08E14E326099",
+   "x": 2.25,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "4404E2961144F56C"
+   ],
+   "tags": [
+    "after_4404e2961144f56c"
+   ],
+   "tasks": [
+    {
+     "id": "1DE490A6A8AB26A8",
+     "type": "item",
+     "item": {
+      "id": "deepresonance:smelter",
+      "count": 1
+     }
+    },
+    {
+     "id": "7DDC0D6987DD318E",
+     "type": "item",
+     "item": {
+      "id": "deepresonance:tank",
+      "count": 1
+     },
+     "count": 2
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7032BEE2A567F979",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "32C99932242DF965",
+   "x": 4.5,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "043B08E14E326099"
+   ],
+   "tags": [
+    "after_043b08e14e326099"
+   ],
+   "tasks": [
+    {
+     "id": "6E864A117AF7E4C2",
+     "type": "item",
+     "item": {
+      "id": "deepresonance:purifier",
+      "count": 1
+     }
+    },
+    {
+     "id": "24BF040BCCABFDE6",
+     "type": "item",
+     "item": {
+      "id": "deepresonance:tank",
+      "count": 1
+     },
+     "count": 3
+    },
+    {
+     "id": "1159E4A6E8E221D2",
+     "type": "item",
+     "item": {
+      "id": "deepresonance:filter_material",
+      "count": 1
+     },
+     "count": 32
+    }
+   ],
+   "rewards": [
+    {
+     "id": "575022465407311E",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "51C736E707C29BBE",
+   "x": 6.75,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "32C99932242DF965"
+   ],
+   "icon": {
+    "id": "deepresonance:resonating_crystal_generated",
+    "count": 1
+   },
+   "tags": [
+    "after_32c99932242df965"
+   ],
+   "tasks": [
+    {
+     "id": "5152F0B108158E56",
+     "type": "item",
+     "item": {
+      "id": "deepresonance:crystallizer",
+      "count": 1
+     }
+    },
+    {
+     "id": "7520C56FFE24778C",
+     "type": "item",
+     "item": {
+      "id": "deepresonance:resonating_crystal_generated",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "27548FA684A6F259",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "39185601F44DA69D",
+   "x": 9.0,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "51C736E707C29BBE"
+   ],
+   "tags": [
+    "after_51c736e707c29bbe"
+   ],
+   "tasks": [
+    {
+     "id": "38E1AF35EF5AF74E",
+     "type": "item",
+     "item": {
+      "id": "deepresonance:generator_part",
+      "count": 1
+     }
+    },
+    {
+     "id": "37D3C37538C2A01C",
+     "type": "item",
+     "item": {
+      "id": "deepresonance:energy_collector",
+      "count": 1
+     }
+    },
+    {
+     "id": "00DF3FDDAA5D09EA",
+     "type": "item",
+     "item": {
+      "id": "deepresonance:generator_controller",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "6D19E0242E632167",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "04EA1E67B7D9888C",
+   "x": 9.0,
+   "y": 2.25,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "39185601F44DA69D"
+   ],
+   "tags": [
+    "after_39185601f44da69d"
+   ],
+   "tasks": [
+    {
+     "id": "732D0632378BE1F2",
+     "type": "item",
+     "item": {
+      "id": "deepresonance:laser",
+      "count": 1
+     }
+    },
+    {
+     "id": "607C36B5A5CFAECD",
+     "type": "item",
+     "item": {
+      "id": "deepresonance:lens",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "2E4975389EB7FB32",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "7F56CAF2378127FA",
+   "x": 11.25,
+   "y": 2.25,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "04EA1E67B7D9888C"
+   ],
+   "icon": {
+    "id": "deepresonance:radiation_suit_chestplate",
+    "count": 1
+   },
+   "tags": [
+    "after_04ea1e67b7d9888c"
+   ],
+   "tasks": [
+    {
+     "id": "7052A1682520A09A",
+     "type": "item",
+     "item": {
+      "id": "deepresonance:radiation_suit_helmet",
+      "count": 1
+     }
+    },
+    {
+     "id": "2B96D98A6A1291D4",
+     "type": "item",
+     "item": {
+      "id": "deepresonance:radiation_suit_chestplate",
+      "count": 1
+     }
+    },
+    {
+     "id": "1EE682F191E19DC4",
+     "type": "item",
+     "item": {
+      "id": "deepresonance:radiation_suit_leggings",
+      "count": 1
+     }
+    },
+    {
+     "id": "6D97FEF3396ED713",
+     "type": "item",
+     "item": {
+      "id": "deepresonance:radiation_suit_boots",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "59BD99094E18F43A",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "5B61D90B2402A711",
+   "x": 6.75,
+   "y": 2.25,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "39185601F44DA69D"
+   ],
+   "tags": [
+    "after_39185601f44da69d"
+   ],
+   "tasks": [
+    {
+     "id": "3E90E923D946550E",
+     "type": "item",
+     "item": {
+      "id": "deepresonance:dense_obsidian",
+      "count": 1
+     },
+     "count": 16
+    }
+   ],
+   "rewards": [
+    {
+     "id": "40E8AF5983ECEB55",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  }
+ ],
+ "quest_links": []
+}

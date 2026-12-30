@@ -1,0 +1,48 @@
+{
+ "quest.3A2D6B2EEA8F90B1.title": "Model Framework",
+ "quest.3A2D6B2EEA8F90B1.quest_desc": [
+  "&6Hostile Neural Networks&r is best at mob loot without mobs: no dark room, no noise, no lag. A machine dreams the fight and prints what would have dropped.",
+  "",
+  "First it needs an example. Take this empty frame."
+ ],
+ "quest.0B659F61BB737AE8.title": "Data Model",
+ "quest.0B659F61BB737AE8.quest_desc": [
+  "Right-click a living mob with the frame and it remembers that kind. A zombie is a fine first choice, it gives iron, carrots and potatoes.",
+  "",
+  "Choose with care. Every model learns only one mob."
+ ],
+ "quest.6819725CAE3EDF0C.title": "Deep Learner",
+ "quest.6819725CAE3EDF0C.quest_desc": [
+  "Put up to four models inside and keep it with you. Now every kill of that mob teaches its model something.",
+  "",
+  "Six kills are enough to wake it up. The next step takes twelve more, and after that it learns faster and faster."
+ ],
+ "quest.356EE3A0A9B3D950.title": "Prediction Matrix",
+ "quest.356EE3A0A9B3D950.quest_desc": [
+  "Clay, glass, iron and gold make sixteen of these. Every dream uses one up, so this is the part you want to automate."
+ ],
+ "quest.0C6BF0577F4900F2.title": "Simulation Chamber",
+ "quest.0C6BF0577F4900F2.quest_desc": [
+  "Model in, matrices in, power on. You always get a &6Generalized Prediction&r, and with luck a prediction of the mob itself. A better model has better luck.",
+  "",
+  "It wants steady power, more for the dangerous ones. In training mode it teaches the model instead."
+ ],
+ "quest.7FDA669969C981E2.title": "Predictions",
+ "quest.7FDA669969C981E2.quest_desc": [
+  "The rare one, with the name of your mob on it. Keep it for the fabricator.",
+  "",
+  "[\"\", \"The general ones are not waste. Look at their uses with \", {\"keybind\": \"key.jei.showUses\", \"color\": \"aqua\"}, \": with something cheap beside them they become string, bones, pearls and more.\"]"
+ ],
+ "quest.039BCA08F8CBE8E0.title": "Loot Fabricator",
+ "quest.039BCA08F8CBE8E0.quest_desc": [
+  "Now you choose what the mob drops. One zombie prediction is 64 rotten flesh or 8 iron ingots, one enderman prediction is a small pile of pearls.",
+  "",
+  "The netherite ingot in it is the real price of this machine. After that the machine only asks for power."
+ ],
+ "quest.7F7D24B2888AA7BC.title": "Fabrication Directive",
+ "quest.7F7D24B2888AA7BC.quest_desc": [
+  "It copies the choices from one fabricator to the next. Right-click to copy, sneak and right-click to paste.",
+  "",
+  "With three or more fabricators you will be glad you have it."
+ ]
+}

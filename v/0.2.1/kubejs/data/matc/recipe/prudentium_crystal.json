@@ -1,0 +1,18 @@
+{
+ "category": "misc",
+ "key": {
+  "E": "mysticalagriculture:prosperity_shard",
+  "G": "matc:inferium_crystal",
+  "P": "mysticalagriculture:prudentium_essence",
+  "V": "#c:ingots/vitrium"
+ },
+ "pattern": [
+  "PEP",
+  "VGV",
+  "PEP"
+ ],
+ "result": {
+  "id": "matc:prudentium_crystal"
+ },
+ "type": "minecraft:crafting_shaped"
+}

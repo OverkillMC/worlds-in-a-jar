@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:slimy_delight_logs",
+ "result": {
+  "id": "productivetrees:slimy_delight_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

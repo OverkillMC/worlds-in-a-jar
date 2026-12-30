@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:mandarin_logs",
+ "result": {
+  "id": "productivetrees:mandarin_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}
