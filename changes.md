@@ -1,9 +1,8 @@
-- Tap Shift beside a sapling or crop to help it grow for free. New players start without a watering can. If you already have one, you keep it.
-- Cutting down a tree no longer fills your bag with berries. Sieve moss blocks for them instead.
-- Out of saplings? Click the broken heart on the right of the quest book. Stay on Emergency Items for a minute, then click Get Items. You no longer need to repeat a quest.
-- Getting Started remembers your place and zoom when you reopen the quest book.
-- Sieving by hand takes five pushes per block instead of ten. Automatic sieves keep their speed.
-- Sieve World Soil for stones, flint and grass seeds. For other seeds, make dirt by putting eight World Soil around one bone meal.
-- Grind World Soil into grit for more metal and redstone. Gravel gives gems with better meshes and no longer gives pebbles.
-- The Auto Hammer works about three times as fast.
-- The Maw now grinds cobblestone into gravel, gravel into sand and sand into dust. Check filters on pipes feeding it from mixed chests.
+- Sieving gravel no longer gives metal. You still get coal, flint and gems.
+- For metals and redstone, grind World Soil in the Maw Grinder and sieve the Grit. Compressed World Soil gives Compressed Grit.
+- Sieve crushed deepslate for titanium, chromium, niobium and tungsten.
+- Use a hoe on World Soil to make dirt. Sieve dirt for grass seeds.
+- A Compressed Hammer keeps the compression level from 1x to 9x. For example, 2x gravel becomes 2x sand. The Auto Compressed Hammer does the same in two seconds per block.
+- Fixed a bug that doubled drops from Compressed Hammers and Heavy Sieves.
+- The quest book gives shorter instructions.
+- The Block Generator makes World Soil when Compressed World Soil is below it. On other blocks it works as before.
