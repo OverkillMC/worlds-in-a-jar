@@ -1,12 +1,12 @@
-- You are new at building worlds, and yours is still full: soil in every direction, one tree and a torch. The rest is up to you.
-- Start with the tree. Then press J: the quest book takes it from there, one small step at a time.
-- Soil is not just soil. Sieve it and you find pebbles, seeds, the first metals and the first grass.
-- Soon you make little worlds and keep them in jars. Two of them hold metals nobody has dug up before, vitrium and stratite.
-- A Quake Crusher gets twice the metal out of raw ore, and a Hearth Generator gives your first machines their power.
-- Forty-eight chapters wait in the book, and most of the big technology and magic mods have their own. Pick the one that tempts you.
-- Lost? Point at any item and press R to see how it is made, or U to see what it is good for.
-- Little comforts are in too: whole ore veins and trees at once, chests that sort with a click, a map, backpacks. And you keep everything when you die.
-- Pipes no longer lose items at Dank Storage docks or in Classic Pipes, and no power at DimEnergy blocks.
-- Ender IO capacitor banks no longer lose power when a pipe asks how much fits in. Drawers and cupboards from Macaw's Furniture and the RFTools storage scanner keep what pipes put into them.
-- Compacting drawers and many other storage blocks and machines no longer lose what is in them when broken with the wrong tool. A capacitor bank keeps its power when you mine it with a pickaxe.
-- Wireless player chargers no longer stop the game. A stack of fluid cells from FTB Industrial Contraptions no longer shrinks to one under a switched-on Dark Tank of EvilCraft.
+- Six new roads in the quest book, which now has fifty-four chapters: three kinds of magic, two kinds of power, and a page each for small mods with one good idea. What you have ticked off stays ticked.
+- *What Now?* has a second ring: six really big projects for the day when metal is no problem any more. All of them are optional.
+- Vitrium reaches further into the other mods: point at one of our metals and press U to see where. And many things that had no way into a world of soil have one now: press R on them.
+- Applied Energistics 2 grows: its network now holds experience and souls, runs Occultism's rituals and crafts on the big tables of Extended Crafting. ME conduits no longer wake land you left.
+- The ME Placement Tool builds straight out of your network: blocks, cables and fluids. Its undo gives back what you placed, as long as you stand close to it.
+- A backpack can empty itself into AE2 or Refined Storage, with a new upgrade. ExtendedAE Plus brings bigger pattern providers, wireless links and labels.
+- Middle click a bookmark in the item list and the thing jumps out of your terminal. A crafting plan can also bookmark what it is missing: hold Shift when you leave it.
+- Power has a price again: lava in a Thermal Generator gives a quarter of before, an Endergenic Generator a fifth. A Mycelial Reactor makes 1,000,000 FE a tick and wants a block of Stratite.
+- The Shipping Bin buys about 128 of one crop a day, so a farm of several crops earns more than a big one of a single crop. A bottle of experience is worth 8 points in every machine.
+- Your worlds open some seconds sooner. Copies are still made every two hours, with a fresh full one each week and the last three kept: leave about 15 GB free per world, more for a big one.
+- Mended, these no longer stop the game: a hopper at ForceCraft's Force Engine or Just Dire Things' Simple Fuel Generator, a shift-click, two linked Entangled blocks, and looped Ender IO conduits.
+- Mended, these no longer lose things: broken Classic Pipes, Mining Gadgets' tables, the crafting squares of the Curios screen, moved Replication tanks, and Modular Bees' hives when you close the world.
