@@ -1,0 +1,19 @@
+{
+ "category": "misc",
+ "group": "ae2omnicells:components/complex",
+ "key": {
+  "P": "ae2omnicells:complex_link_processor",
+  "Q": "#c:ingots/vitrium",
+  "R": "minecraft:redstone",
+  "U": "ae2omnicells:complex_omni_cell_component_64k"
+ },
+ "pattern": [
+  "RPR",
+  "UQU",
+  "RUR"
+ ],
+ "result": {
+  "id": "ae2omnicells:complex_omni_cell_component_256k"
+ },
+ "type": "minecraft:crafting_shaped"
+}

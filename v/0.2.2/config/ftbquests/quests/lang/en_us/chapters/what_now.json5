@@ -1,0 +1,94 @@
+{
+ "task.4DF5D08987D6192D.title": "Continue",
+ "quest.190D3DEAC0A1F86E.title": "Big Goals",
+ "quest.190D3DEAC0A1F86E.quest_desc": [
+  "The Jar Shelf supplies iron, copper and gold. This chapter shows one big goal for each kind of mod, and each page names the chapters that lead to it.",
+  "",
+  "You can do them in any order and skip the ones you do not like."
+ ],
+ "quest.4527C3CAE58A24A1.title": "256k Storage Cell",
+ "quest.4527C3CAE58A24A1.quest_desc": [
+  "The 256k Storage Cell of AE2 or the 64k Storage Block of Refined Storage holds everything you own at this point.",
+  "",
+  "[\"\", \"Both networks can also craft for you: order a machine and they make all its parts. \", {\"text\": \"Refined Storage\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"4028DCBE53ED1CC5\", \"page\": 0}}}, \" is easier to set up, \", {\"text\": \"Applied Energistics 2\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"0E6BEC41125FF93E\", \"page\": 0}}}, \" is better at automatic crafting. You need only one of them.\"]"
+ ],
+ "quest.1ECCBA631BB1BE36.title": "Colossal Reactor",
+ "quest.1ECCBA631BB1BE36.quest_desc": [
+  "[\"\", \"The reactor of \", {\"text\": \"Colossal Reactors\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"3ED0D2B3D751FE8A\", \"page\": 0}}}, \" can be as large as you want, up to 32 blocks along each side. A bigger one has room for more rods and better cooling.\"]",
+  "",
+  "[\"\", \"Start with a small one. The reactor of \", {\"text\": \"Powah\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"3036F96422BFE0A3\", \"page\": 0}}}, \" is easier, because it builds itself.\"]"
+ ],
+ "quest.07FFF15F7A7A0910.title": "Exo Suit",
+ "quest.07FFF15F7A7A0910.quest_desc": [
+  "The Exo Suit is armour that runs on power. Its boots take away fall damage.",
+  "",
+  "[\"\", \"It is at the end of \", {\"text\": \"Oritech\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"14998B620C229403\", \"page\": 0}}}, \", the mod with the longest chain of machines. \", {\"text\": \"Ender IO\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"2A066943D56337A1\", \"page\": 0}}}, \" and \", {\"text\": \"Industrial Foregoing\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"20CBE046F23BFC03\", \"page\": 0}}}, \" have more machines for everyday work.\"]"
+ ],
+ "quest.38348C18A959210D.title": "Supremium Armour",
+ "quest.38348C18A959210D.quest_desc": [
+  "Supremium armour has slots for &6Augments&r, which make you stronger, faster or safe from falls.",
+  "",
+  "[\"\", \"You make it with \", {\"text\": \"Mystical Agriculture\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"5BB385A3BC3B9A63\", \"page\": 0}}}, \", where nearly every material can be grown as a crop, even diamonds.\"]"
+ ],
+ "quest.48DF51EBA0CDE50F.title": "Ender Dragon",
+ "quest.48DF51EBA0CDE50F.quest_desc": [
+  "[\"\", \"The Ender Dragon lives in the End, behind the \", {\"text\": \"End Portal\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"4C965083A6FE93F4\", \"page\": 0}}}, \".\"]",
+  "",
+  "[\"\", \"Get better gear first: \", {\"text\": \"Apotheosis\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"55E368174B1B1B34\", \"page\": 0}}}, \" adds powers to it, and its world tiers bring stronger monsters with better loot. The \", {\"text\": \"Bounty Board\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"1CD62EE364168102\", \"page\": 0}}}, \" has smaller hunts to start with.\"]"
+ ],
+ "quest.1613975E5FEE41E9.title": "Copy Paste Gadget",
+ "quest.1613975E5FEE41E9.quest_desc": [
+  "The Copy Paste Gadget copies a building and places it again wherever you want. It takes the blocks from your inventory.",
+  "",
+  "[\"\", \"The \", {\"text\": \"Building\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"206EB49E9E6414F0\", \"page\": 0}}}, \" chapter has more tools and decorative blocks.\"]"
+ ],
+ "quest.2B8E116405AC62AE.title": "Gold from Iron",
+ "quest.2B8E116405AC62AE.quest_desc": [
+  "[\"\", {\"text\": \"Theurgy\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"42054E2ACC4AD61B\", \"page\": 0}}}, \" turns iron into gold and gold into netherite, without any power.\"]",
+  "",
+  "There is more magic to choose from:",
+  "",
+  "[\"\", \"• \", {\"text\": \"Occultism\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"5A53B5883F461BA8\", \"page\": 0}}}, \": spirits that work for you\"]",
+  "[\"\", \"• \", {\"text\": \"Neo Vitae\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"50B8B8B14D8895FE\", \"page\": 0}}}, \": rituals paid with your health\"]",
+  "[\"\", \"• \", {\"text\": \"Thaumaturge\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"47AD9EC90EC7E2AC\", \"page\": 0}}}, \": scan things to learn new recipes\"]",
+  "[\"\", \"• \", {\"text\": \"Ars Magica\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"27ADE72393127C03\", \"page\": 0}}}, \": build your own spells\"]",
+  "[\"\", \"• \", {\"text\": \"Forbidden & Arcanus\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"1006D5B46DD119B9\", \"page\": 0}}}, \": a forge that runs on souls and blood\"]"
+ ],
+ "quest.53757421F75A5EEC.title": "64M Storage Cell",
+ "quest.53757421F75A5EEC.quest_desc": [
+  "The &664M MEGA Item Storage Cell&r for AE2 and the &665536k Storage Disk&r for Refined Storage are the biggest ones in the pack.",
+  "",
+  "They take up to 80,000 iron. Let your Jar Shelf make the metal and your network craft the parts."
+ ],
+ "quest.5B70B8E1E026D879.title": "Nitro Reactor",
+ "quest.5B70B8E1E026D879.quest_desc": [
+  "[\"\", \"The Nitro Reactor of \", {\"text\": \"Powah\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"3036F96422BFE0A3\", \"page\": 0}}}, \" makes 480,000 FE per tick. All 36 blocks together take about 10,000 iron.\"]",
+  "",
+  "It needs water and ice for cooling."
+ ],
+ "quest.3248741BA3FA174B.title": "Quantum Armour",
+ "quest.3248741BA3FA174B.quest_desc": [
+  "The Quantum Armour of Advanced AE lets you run faster, see in the dark or breathe under water, depending on the cards you put in.",
+  "",
+  "[\"\", \"It takes about 35,000 iron and a large crafting network, so finish \", {\"text\": \"AE2\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"0E6BEC41125FF93E\", \"page\": 0}}}, \" and its \", {\"text\": \"addons\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"5DB3D667D58D2136\", \"page\": 0}}}, \" first.\"]"
+ ],
+ "quest.79D7BDEF466F6CF8.title": "Awakened Supremium Armour",
+ "quest.79D7BDEF466F6CF8.quest_desc": [
+  "[\"\", \"Awakened Supremium is the best armour of \", {\"text\": \"Mystical Agriculture\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"5BB385A3BC3B9A63\", \"page\": 0}}}, \". Wear all four pieces and the plants around you grow faster.\"]",
+  "",
+  "It is the most expensive goal here, worth about 330,000 iron. The dust for it comes from the Wither or the Ender Dragon, if your sword has the enchantment &6Mystical Enlightenment&r."
+ ],
+ "quest.61DD1E8440A776C3.title": "Gateway of the Summit",
+ "quest.61DD1E8440A776C3.quest_desc": [
+  "[\"\", \"The \", {\"text\": \"Gateway of the Summit\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"3DFE63B27E8DE54C\", \"page\": 0}}}, \" is a hard fight in several waves. It needs a hall of 40 by 40 blocks.\"]",
+  "",
+  "To unlock its world tier, wear a rare set of armour, hold a rare weapon and defeat the Wither. Switch the tier on before you open the gate. It is easier with a second player."
+ ],
+ "task.397FAA4544D79854.title": "Done",
+ "quest.76E3FC1CD41F56A6.title": "Great Hall",
+ "quest.76E3FC1CD41F56A6.quest_desc": [
+  "Build a great hall for your machines and your Jar Shelf. Use the Copy Paste Gadget to repeat one part of it until the hall is as large as you want.",
+  "",
+  "There is no reward. Click the button when you are happy with it."
+ ]
+}

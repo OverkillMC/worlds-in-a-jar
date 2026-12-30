@@ -1,0 +1,104 @@
+{
+ "quest.6749259910675840.title": "Empty Jar",
+ "quest.6749259910675840.quest_desc": [
+  "A jar holds a small world that makes one common resource for you, such as iron, wood or redstone, without digging or sieving. Keep sieving Grit for the metals no jar makes: tin, lead, silver, nickel, zinc and aluminum.",
+  "",
+  "To fill it you need this empty jar, a block of World Soil and a spark. Dirt, sand, gravel, cobblestone and Grit work in place of the soil. The spark decides which world you get."
+ ],
+ "quest.1F89B3BA1507A310.title": "Dim Spark",
+ "quest.1F89B3BA1507A310.quest_desc": [
+  "The Dim Spark is the base of every other spark. Craft it with the resource you want a world for: with copper it becomes a Copper Spark, with cobblestone a Stone Spark.",
+  "",
+  "Place a jar, right-click it with World Soil and then with the finished spark. To harvest, right-click the jar with an empty hand. Eight clicks make one harvest.",
+  "",
+  "The worlds around this quest can be made in any order."
+ ],
+ "quest.4869A67E65D363B8.title": "Iron Spark",
+ "quest.4869A67E65D363B8.quest_desc": [
+  "Craft the Iron Spark from a Dim Spark, iron ingots and cobblestone.",
+  "",
+  "[\"\", \"Point at any spark and press \", {\"keybind\": \"key.jei.showUses\", \"color\": \"aqua\"}, \" to see what its world makes per minute.\"]"
+ ],
+ "quest.607B4F6EACE7BAE7.title": "Iron Jar",
+ "quest.607B4F6EACE7BAE7.quest_desc": [
+  "Right-click a placed jar with World Soil and then with the Iron Spark. You can also do this in the crafting grid.",
+  "",
+  "Right-click the finished jar with an empty hand to harvest &6Raw Iron&r and cobblestone. Then break the jar and pick it up to complete this quest. It keeps its world."
+ ],
+ "quest.7727F1F433C144CD.title": "Jar Shaker",
+ "quest.7727F1F433C144CD.quest_desc": [
+  "The Jar Shaker harvests one jar for you. It works slowly without power and twice as fast with it.",
+  "",
+  "Use a hopper or pipe to take the items out. Every world needs its own shaker for now."
+ ],
+ "quest.68513EA66909268F.title": "Vitrium Jar",
+ "quest.68513EA66909268F.quest_desc": [
+  "The Vitrium Jar makes &6Raw Vitrium&r, the metal for upgrades and the Jar Shelf.",
+  "",
+  "Its spark takes four blocks of copper and some glass around a Dim Spark. A Copper Jar in a shaker is the easiest way to get that much copper."
+ ],
+ "quest.164175E98B938AD0.title": "Vitrium Ingot",
+ "quest.164175E98B938AD0.quest_desc": [
+  "Smelt Raw Vitrium into Vitrium Ingots. You need a lot of them for upgrades, better machines and the Jar Shelf, so keep the shaker running."
+ ],
+ "quest.1154FB5C8208B5A4.title": "Crystal Jar",
+ "quest.1154FB5C8208B5A4.quest_desc": [
+  "The Crystal Jar makes amethyst, calcite and &6Nether Quartz&r. You need quartz for comparators and for many machines.",
+  "",
+  "[\"\", \"Its spark takes lapis lazuli and vitrium. Lapis comes from the \", {\"text\": \"Ocean Jar\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"55C87B1E35A863A1\", \"page\": 0}}}, \".\"]"
+ ],
+ "quest.6555D1E7025BDECE.title": "Wood Jar",
+ "quest.6555D1E7025BDECE.quest_desc": [
+  "The Wood Jar makes logs, dirt, seeds, bone meal, saplings and apples.",
+  "",
+  "Its spark takes World Soil and any four green things, such as saplings, leaves or seeds."
+ ],
+ "quest.446CF85D328E2360.title": "Coal Jar",
+ "quest.446CF85D328E2360.quest_desc": [
+  "The Coal Jar makes coal. One of them in a powered shaker is enough for several Hearth Generators."
+ ],
+ "quest.652E6E55F3EC90AC.title": "Copper Jar",
+ "quest.652E6E55F3EC90AC.quest_desc": [
+  "The Copper Jar makes &6Raw Copper&r, twice as much as the Iron Jar makes iron. Build it early, because you need a lot of copper for the Vitrium Spark."
+ ],
+ "quest.2D451A622ECDDF95.title": "Redstone Jar",
+ "quest.2D451A622ECDDF95.quest_desc": [
+  "The Redstone Jar makes redstone and glowstone dust."
+ ],
+ "quest.1FE67CB6C94607AA.title": "Gold Jar",
+ "quest.1FE67CB6C94607AA.quest_desc": [
+  "The Gold Jar makes &6Raw Gold&r, red sand and terracotta.",
+  "",
+  "You need four gold ingots for its spark. Sieve Grit with an Iron Mesh to get your first gold."
+ ],
+ "quest.2B0D633C6AED3970.title": "Stone Jar",
+ "quest.2B0D633C6AED3970.quest_desc": [
+  "The Stone Jar makes cobblestone, gravel and flint. Send the gravel into an Auto Sieve for coal and gems."
+ ],
+ "quest.55C87B1E35A863A1.title": "Ocean Jar",
+ "quest.55C87B1E35A863A1.quest_desc": [
+  "The Ocean Jar makes sand, clay, kelp and &6Lapis Lazuli&r.",
+  "",
+  "Its spark takes four water buckets. You get the empty buckets back."
+ ],
+ "quest.65DCB365AB3EA538.title": "Farm Jar",
+ "quest.65DCB365AB3EA538.quest_desc": [
+  "The Farm Jar makes wheat, carrots, potatoes and sugar cane, and also some leather, wool and eggs."
+ ],
+ "quest.76F8992A6DF1A18E.title": "Slime Jar",
+ "quest.76F8992A6DF1A18E.quest_desc": [
+  "The Slime Jar makes &6Slimeballs&r and moss. You need slime for sticky pistons, leads and several machines."
+ ],
+ "quest.2932030A1F14FE19.title": "Monster Jar",
+ "quest.2932030A1F14FE19.quest_desc": [
+  "The Monster Jar makes bones, string, gunpowder and rotten flesh, without any fighting."
+ ],
+ "task.038327ADB4ED85C4.title": "Continue",
+ "quest.6C971F4E1062A710.title": "Two Chapters to Follow",
+ "quest.6C971F4E1062A710.quest_desc": [
+  "With vitrium you can go on in two chapters at the same time.",
+  "",
+  "[\"\", \"• \", {\"text\": \"Ores and More Power\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"3C86CE983AFEA155\", \"page\": 0}}}, \": more ingots from every ore, upgrades and better generators\"]",
+  "[\"\", \"• \", {\"text\": \"The Jar Shelf\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"07A48527A243C615\", \"page\": 0}}}, \": one machine that harvests all your jars together\"]"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "category": "misc",
+ "key": {
+  "A": "refinedstorage:advanced_processor",
+  "D": "minecraft:diamond_block",
+  "M": "cabletiers:elite_exporter",
+  "V": "#c:ingots/vitrium"
+ },
+ "pattern": [
+  "DMD",
+  "VAV",
+  "DMD"
+ ],
+ "result": {
+  "id": "cabletiers:ultra_exporter"
+ },
+ "type": "minecraft:crafting_shaped"
+}

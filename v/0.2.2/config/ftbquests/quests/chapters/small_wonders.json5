@@ -1,0 +1,464 @@
+{
+ "id": "503D3D6A1FB7820B",
+ "group": "79BE8D1CC3C00440",
+ "order_index": 13,
+ "icon": {
+  "id": "magnumtorch:diamond_magnum_torch",
+  "count": 1
+ },
+ "filename": "small_wonders",
+ "default_quest_shape": "",
+ "default_hide_dependency_lines": false,
+ "quests": [
+  {
+   "id": "69A56B650BE148D2",
+   "x": 0.0,
+   "y": 0.0,
+   "shape": "gear",
+   "size": 2.0,
+   "icon": {
+    "id": "minecraft:lead",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "id": "46BA76FEC35F5329",
+     "type": "checkmark"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "2194D63C6CA43369",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "255032A00469058D",
+   "x": 2.5,
+   "y": -2.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "69A56B650BE148D2"
+   ],
+   "icon": {
+    "id": "agritechevolved:basic_planter",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "id": "3B922C090B9553EB",
+     "type": "item",
+     "item": {
+      "id": "ftbfiltersystem:smart_filter",
+      "count": 1,
+      "components": {
+       "ftbfiltersystem:filter": "or(item(agritechevolved:basic_planter)item(agritechevolved:basic_spruce_planter)item(agritechevolved:basic_birch_planter)item(agritechevolved:basic_jungle_planter)item(agritechevolved:basic_acacia_planter)item(agritechevolved:basic_dark_oak_planter)item(agritechevolved:basic_mangrove_planter)item(agritechevolved:basic_cherry_planter)item(agritechevolved:basic_pale_oak_planter)item(agritechevolved:basic_bamboo_planter)item(agritechevolved:basic_crimson_planter)item(agritechevolved:basic_warped_planter))"
+      }
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "76DA959CDBAC5CF7",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "42A02A20BE6251F1",
+   "x": 2.5,
+   "y": 2.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "69A56B650BE148D2"
+   ],
+   "icon": {
+    "id": "animal_pen:animal_cage",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "id": "699DE048D6A99AB6",
+     "type": "item",
+     "item": {
+      "id": "animal_pen:animal_cage",
+      "count": 1
+     }
+    },
+    {
+     "id": "77948E3936EE7430",
+     "type": "item",
+     "item": {
+      "id": "ftbfiltersystem:smart_filter",
+      "count": 1,
+      "components": {
+       "ftbfiltersystem:filter": "or(item(animal_pen:animal_pen_oak)item(animal_pen:animal_pen_spruce)item(animal_pen:animal_pen_birch)item(animal_pen:animal_pen_jungle)item(animal_pen:animal_pen_acacia)item(animal_pen:animal_pen_dark_oak)item(animal_pen:animal_pen_mangrove)item(animal_pen:animal_pen_cherry)item(animal_pen:animal_pen_pale_oak)item(animal_pen:animal_pen_bamboo)item(animal_pen:animal_pen_crimson)item(animal_pen:animal_pen_warped))"
+      }
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "1D4069CA26FE5861",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "0C5A0A967ADD0BDB",
+   "x": 5.0,
+   "y": -2.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "255032A00469058D"
+   ],
+   "tags": [
+    "after_255032a00469058d"
+   ],
+   "tasks": [
+    {
+     "id": "4B356D3E085CA1EC",
+     "type": "item",
+     "item": {
+      "id": "pylons:harvester_pylon",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "170409CDB6B23F59",
+     "type": "item",
+     "item": {
+      "id": "minecraft:iron_hoe",
+      "count": 1
+     }
+    },
+    {
+     "id": "1F964B3F329596B6",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "7A9E64018F93E3DD",
+   "x": 5.0,
+   "y": 2.0,
+   "shape": "diamond",
+   "size": 1.0,
+   "dependencies": [
+    "42A02A20BE6251F1"
+   ],
+   "optional": true,
+   "tags": [
+    "after_42a02a20be6251f1"
+   ],
+   "tasks": [
+    {
+     "id": "53E2AB5D7EF8CD35",
+     "type": "item",
+     "item": {
+      "id": "trainingdummy:dummy_spawner",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "1EE6384DBB6AA693",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "4220782CF21F8C72",
+   "x": 7.5,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "69A56B650BE148D2"
+   ],
+   "tasks": [
+    {
+     "id": "402010D6B8DA1B28",
+     "type": "item",
+     "item": {
+      "id": "magnumtorch:diamond_magnum_torch",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "658390FD9BBF2061",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "076B005EE0A2DC19",
+   "x": 2.5,
+   "y": 4.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "69A56B650BE148D2"
+   ],
+   "icon": {
+    "id": "irons_jewelry:jewelcrafting_station",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "id": "0A85C2A83CDB64A1",
+     "type": "item",
+     "item": {
+      "id": "irons_jewelry:jewelcrafting_station",
+      "count": 1
+     }
+    },
+    {
+     "id": "45FAF606DA4CFA8D",
+     "type": "item",
+     "item": {
+      "id": "irons_jewelry:ring",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "02090566067D3656",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "7A0C87DC1DA09A18",
+   "x": 10.0,
+   "y": -2.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "4220782CF21F8C72"
+   ],
+   "tags": [
+    "after_4220782cf21f8c72"
+   ],
+   "tasks": [
+    {
+     "id": "5BF62DDF500160C7",
+     "type": "item",
+     "item": {
+      "id": "reliquary:void_tear",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "47B09041FE147AE8",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "5C7C4A45286139C9",
+   "x": 10.0,
+   "y": 2.0,
+   "shape": "hexagon",
+   "size": 1.75,
+   "dependencies": [
+    "4220782CF21F8C72"
+   ],
+   "tags": [
+    "after_4220782cf21f8c72"
+   ],
+   "tasks": [
+    {
+     "id": "73C9D13C3CE48F34",
+     "type": "item",
+     "item": {
+      "id": "bhc:heart_amulet",
+      "count": 1
+     }
+    },
+    {
+     "id": "45E336E1A77BE2A6",
+     "type": "item",
+     "item": {
+      "id": "bhc:red_heart_canister",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "6AA3A1B79CF71786",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "173A3E4AD574F7C2",
+   "x": 0.0,
+   "y": -2.5,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "69A56B650BE148D2"
+   ],
+   "tasks": [
+    {
+     "id": "24BC35769AAC84F2",
+     "type": "item",
+     "item": {
+      "id": "crafting_on_a_stick:crafting_table",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "657413E021F04502",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "3D57A52AC0BBC49A",
+   "x": 0.0,
+   "y": 2.5,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "69A56B650BE148D2"
+   ],
+   "tasks": [
+    {
+     "id": "6A4CCDFA934BB655",
+     "type": "item",
+     "item": {
+      "id": "strainers:strainer",
+      "count": 1
+     }
+    },
+    {
+     "id": "061BAB9FB6F4FA94",
+     "type": "item",
+     "item": {
+      "id": "strainers:flint_mesh",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7F107EC70037CB67",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "2E72473F1BF273CB",
+   "x": 0.0,
+   "y": 4.5,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "3D57A52AC0BBC49A"
+   ],
+   "tasks": [
+    {
+     "id": "64915A082C709256",
+     "type": "item",
+     "item": {
+      "id": "strainers:purified_gravel",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "39E5479CEF3C5598",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "35124DEB3A48E97F",
+   "x": -2.5,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "69A56B650BE148D2"
+   ],
+   "tasks": [
+    {
+     "id": "4F9A790E02E504BD",
+     "type": "item",
+     "item": {
+      "id": "xycraft_machines:extractor",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "6511AB5D5F855B04",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "4F84FA089769CDA7",
+   "x": 10.0,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "4220782CF21F8C72"
+   ],
+   "tags": [
+    "after_4220782cf21f8c72"
+   ],
+   "tasks": [
+    {
+     "id": "2F0E509E88BB4AE4",
+     "type": "item",
+     "item": {
+      "id": "tiab:time_in_a_bottle",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "390EF7F9A04076EA",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  }
+ ],
+ "quest_links": []
+}

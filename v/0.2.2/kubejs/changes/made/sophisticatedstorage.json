@@ -1,0 +1,92 @@
+{
+ "sophisticatedstorage/recipe/basic_to_netherite_tier_upgrade.json": {
+  "was": "527d8b56a67287bd",
+  "/ingredients/2": "#c:ingots/vitrium"
+ },
+ "sophisticatedstorage/recipe/copper_to_netherite_tier_upgrade.json": {
+  "was": "cbb8233c4a500f55",
+  "/ingredients/2": "#c:ingots/vitrium"
+ },
+ "sophisticatedstorage/recipe/diamond_to_netherite_tier_upgrade.json": {
+  "was": "b968954965da8635",
+  "/ingredients/2": "#c:ingots/vitrium"
+ },
+ "sophisticatedstorage/recipe/double_netherite_chest.json": {
+  "was": "54b1781985a08d0d",
+  "/ingredients/3": "#c:ingots/vitrium"
+ },
+ "sophisticatedstorage/recipe/gold_to_netherite_tier_upgrade.json": {
+  "was": "f98c91b30c3315e9",
+  "/ingredients/2": "#c:ingots/vitrium"
+ },
+ "sophisticatedstorage/recipe/iron_to_netherite_tier_upgrade.json": {
+  "was": "a41f75368e4d25e0",
+  "/ingredients/2": "#c:ingots/vitrium"
+ },
+ "sophisticatedstorage/recipe/limited_netherite_barrel_1.json": {
+  "was": "00b846b92a696962",
+  "/ingredients/2": "#c:ingots/vitrium"
+ },
+ "sophisticatedstorage/recipe/limited_netherite_barrel_2.json": {
+  "was": "ca7845702b60d0c3",
+  "/ingredients/2": "#c:ingots/vitrium"
+ },
+ "sophisticatedstorage/recipe/limited_netherite_barrel_3.json": {
+  "was": "53acf61423f35ac1",
+  "/ingredients/2": "#c:ingots/vitrium"
+ },
+ "sophisticatedstorage/recipe/limited_netherite_barrel_4.json": {
+  "was": "1642b2b869ea7c27",
+  "/ingredients/2": "#c:ingots/vitrium"
+ },
+ "sophisticatedstorage/recipe/netherite_barrel.json": {
+  "was": "d22dd053c224dbca",
+  "/ingredients/2": "#c:ingots/vitrium"
+ },
+ "sophisticatedstorage/recipe/netherite_chest.json": {
+  "was": "259be34aadec4d20",
+  "/ingredients/2": "#c:ingots/vitrium"
+ },
+ "sophisticatedstorage/recipe/netherite_shulker_box.json": {
+  "was": "625e94de2332513e",
+  "/ingredients/2": "#c:ingots/vitrium"
+ },
+ "sophisticatedstorage/recipe/netherite_tank.json": {
+  "was": "c81be559512dbc68",
+  "/ingredients/2": "#c:ingots/vitrium"
+ },
+ "sophisticatedstorage/recipe/stack_upgrade_omega_tier.json": {
+  "was": "3691792bc5445b19",
+  "/key/S": "overkill_addons:stratite_stack_upgrade"
+ },
+ "sophisticatedstorage/recipe/stack_upgrade_tier_1_plus_to_tier_4_conversion.json": {
+  "was": "6e90ead8cdfdd350",
+  "/key/V": "#c:ingots/vitrium",
+  "/pattern/2": "BVB"
+ },
+ "sophisticatedstorage/recipe/stack_upgrade_tier_1_to_tier_4_conversion.json": {
+  "was": "d0375694e4cbaf15",
+  "/key/V": "#c:ingots/vitrium",
+  "/pattern/2": "BVB"
+ },
+ "sophisticatedstorage/recipe/stack_upgrade_tier_2_to_tier_4_conversion.json": {
+  "was": "149395047ae1ac71",
+  "/key/V": "#c:ingots/vitrium",
+  "/pattern/2": "BVB"
+ },
+ "sophisticatedstorage/recipe/stack_upgrade_tier_3_to_tier_4_conversion.json": {
+  "was": "d328a66351def417",
+  "/key/V": "#c:ingots/vitrium",
+  "/pattern/2": "BVB"
+ },
+ "sophisticatedstorage/recipe/stack_upgrade_tier_4.json": {
+  "was": "e0afd639e042de4f",
+  "/key/V": "#c:ingots/vitrium",
+  "/pattern/2": "BVB"
+ },
+ "sophisticatedstorage/recipe/stack_upgrade_tier_4_to_tier_5_conversion.json": {
+  "was": "ec9ab2acbe17a9f7",
+  "/key/V": "#c:ingots/vitrium",
+  "/pattern/2": "BVB"
+ }
+}

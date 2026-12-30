@@ -1,0 +1,13 @@
+{
+ "ingredients": [
+  "#c:doughs",
+  "minecraft:carrot",
+  "minecraft:beetroot",
+  "minecraft:potato",
+  "#c:cheeses"
+ ],
+ "result": {
+  "id": "refurbished_furniture:raw_vegetable_pizza"
+ },
+ "type": "refurbished_furniture:cutting_board_combining"
+}

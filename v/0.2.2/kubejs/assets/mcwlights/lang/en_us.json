@@ -1,0 +1,17 @@
+{
+ "block.mcwlights.bell_lantern": "Bell Lantern",
+ "block.mcwlights.bell_wall_lantern": "Bell Wall Lantern",
+ "block.mcwlights.chain_lantern": "Chain Lantern",
+ "block.mcwlights.chain_wall_lantern": "Chain Wall Lantern",
+ "block.mcwlights.covered_lantern": "Covered Lantern",
+ "block.mcwlights.covered_wall_lantern": "Covered Wall Lantern",
+ "block.mcwlights.cross_lantern": "Cross Lantern",
+ "block.mcwlights.cross_wall_lantern": "Cross Wall Lantern",
+ "block.mcwlights.festive_lantern": "Festive Lantern",
+ "block.mcwlights.festive_wall_lantern": "Festive Wall Lantern",
+ "block.mcwlights.striped_lantern": "Striped Lantern",
+ "block.mcwlights.striped_wall_lantern": "Striped Wall Lantern",
+ "block.mcwlights.tavern_lantern": "Tavern Lantern",
+ "block.mcwlights.tavern_wall_lantern": "Tavern Wall Lantern",
+ "block.mcwlights.wall_lantern": "Wall Lantern"
+}

@@ -1,0 +1,17 @@
+{
+ "category": "misc",
+ "group": "utility",
+ "key": {
+  "A": "minecraft:iron_bars",
+  "B": "#c:storage_blocks/vitrium",
+  "C": "#c:ingots/iron"
+ },
+ "pattern": [
+  "ABA",
+  "CCC"
+ ],
+ "result": {
+  "id": "flightblocks:flight_block"
+ },
+ "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,69 @@
+{
+ "quest.26EDFDD27D10C491.title": "Logistics Wrench",
+ "quest.26EDFDD27D10C491.quest_desc": [
+  "The Wrench places and opens Logistics Nodes. A node on a chest, tank or machine moves items, fluids and power to every other node of its network in the same dimension, without pipes.",
+  "",
+  "Craft the Wrench with paper to get the handbook of the mod."
+ ],
+ "task.5082C38F12C258C7.title": "Done",
+ "quest.59E4A5D4DE54A9E2.title": "Sender and Receiver",
+ "quest.59E4A5D4DE54A9E2.quest_desc": [
+  "Put one node on a full chest and one on an empty chest, both in the same network. Set channel 1 to &6Sender&r on the first and to &6Receiver&r on the second. Set &6Status&r to &6Enabled&r on both.",
+  "",
+  "Every node has nine channels, so it can move different things at the same time. A channel only works with the same number on other nodes."
+ ],
+ "task.3CB02796460C3852.title": "Done",
+ "quest.35E645180BCB17EF.title": "Filter",
+ "quest.35E645180BCB17EF.quest_desc": [
+  "Filters set which items a channel moves. Click one of the six buttons beside the channel, choose &6Normal&r and put the item in. It costs nothing.",
+  "",
+  "On a sender the filter controls what goes out, on a receiver what comes in. To sort a chest, use one sender without a filter and several receivers with filters."
+ ],
+ "quest.3C955FEF102E5BE3.title": "Recipe Card",
+ "quest.3C955FEF102E5BE3.quest_desc": [
+  "With a Recipe Card a channel sends only complete sets of ingredients, so a machine never fills up with half a recipe.",
+  "",
+  "Open the card, find the recipe and press &6+&r. Then click a filter button of the &6sending&r node with it. Turn on &6Blocking&r if the machine makes different things."
+ ],
+ "task.4CD31FDC71B39BD7.title": "Done",
+ "quest.15D880E292D16939.title": "Copy and Paste",
+ "quest.15D880E292D16939.quest_desc": [
+  "[\"\", \"You can copy the settings of a node to others. Hold \", {\"keybind\": \"key.logisticsnetworks.wrench_modes\", \"color\": \"aqua\"}, \" and choose \", {\"text\": \"Copy/Paste\", \"color\": \"gold\"}, \". Right-click a node to copy it, then sneak and right-click another to paste.\"]",
+  "",
+  "&6Mass Placement&r puts a node on every block of one kind between two corners."
+ ],
+ "quest.07FCC9E6577BB717.title": "Computer",
+ "quest.07FCC9E6577BB717.quest_desc": [
+  "The Computer shows all your networks, their nodes and what moves on each channel. You can open every node from here."
+ ],
+ "quest.1220F00A5F80DA52.title": "Iron Upgrade",
+ "quest.1220F00A5F80DA52.quest_desc": [
+  "The Iron Upgrade makes a node move 32 items twice a second instead of 16 once a second. Lower the &6Delay&r of the channel yourself, or it stays slow.",
+  "",
+  "It works for all nine channels. Put it into the sender."
+ ],
+ "quest.08649FA5CF596831.title": "Gold Upgrade",
+ "quest.08649FA5CF596831.quest_desc": [
+  "The Gold Upgrade moves 64 items four times a second. Only the best upgrade in a node counts, so take the iron one out."
+ ],
+ "quest.3D02E89D9D4A4CED.title": "Diamond Upgrade",
+ "quest.3D02E89D9D4A4CED.quest_desc": [
+  "The Diamond Upgrade moves 128 items every tick."
+ ],
+ "quest.227B3494E8D9EE62.title": "Network Upgrade",
+ "quest.227B3494E8D9EE62.quest_desc": [
+  "The Network Upgrade connects a node to AE2 or Refined Storage. Put the node on an &6Interface&r.",
+  "",
+  "With AE2 it can take everything out of your storage. With Refined Storage it takes out only what you set in the interface. Putting items in works with both."
+ ],
+ "quest.5FD86A9F6D046B9F.title": "Netherite Upgrade",
+ "quest.5FD86A9F6D046B9F.quest_desc": [
+  "The Netherite Upgrade moves 1,000 items, 1,000 buckets or 10 million FE every tick. It takes four Netherite Ingots."
+ ],
+ "quest.2468D797FD3264CB.title": "Dimensional Upgrade",
+ "quest.2468D797FD3264CB.quest_desc": [
+  "The Dimensional Upgrade lets nodes work between dimensions. Both nodes need one.",
+  "",
+  "Each takes a &6Nether Star&r, two bottles of dragon breath, two end crystals and four crying obsidian."
+ ]
+}

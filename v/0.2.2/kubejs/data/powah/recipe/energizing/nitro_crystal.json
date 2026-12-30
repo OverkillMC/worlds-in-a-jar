@@ -1,0 +1,15 @@
+{
+ "result": {
+  "id": "powah:crystal_nitro",
+  "count": 16
+ },
+ "energy": 20000000,
+ "ingredients": [
+  "#c:nether_stars",
+  "#c:storage_blocks/redstone",
+  "#c:storage_blocks/redstone",
+  "powah:blazing_crystal_block",
+  "#c:ingots/stratite"
+ ],
+ "type": "powah:energizing"
+}

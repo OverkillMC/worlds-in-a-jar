@@ -1,0 +1,59 @@
+{
+ "sources": [
+  {
+   "type": "minecraft:single",
+   "resource": "forbidden_arcanus:mob_effect/frozen",
+   "sprite": "forcecraft:mob_effect/frozen"
+  },
+  {
+   "type": "minecraft:single",
+   "resource": "minecraft:item/clock_00",
+   "sprite": "forcecraft:mob_effect/time_speedup"
+  },
+  {
+   "type": "minecraft:single",
+   "resource": "minecraft:item/clock_32",
+   "sprite": "forcecraft:mob_effect/time_slowdown"
+  },
+  {
+   "type": "minecraft:single",
+   "resource": "ltxi:item/corrosive_weapon_chemical",
+   "sprite": "ltxi:mob_effect/corrosive"
+  },
+  {
+   "type": "minecraft:single",
+   "resource": "ltxi:item/gloom_weapon_chemical",
+   "sprite": "ltxi:mob_effect/gloom"
+  },
+  {
+   "type": "minecraft:single",
+   "resource": "minecraft:gui/sprites/hud/heart/frozen_full",
+   "sprite": "ltxi:mob_effect/frostbite"
+  },
+  {
+   "type": "minecraft:single",
+   "resource": "witchery:mob_effect/growth",
+   "sprite": "witchery:mob_effect/grow"
+  },
+  {
+   "type": "minecraft:single",
+   "resource": "witchery:item/brew_of_last_stand",
+   "sprite": "witchery:mob_effect/last_stand"
+  },
+  {
+   "type": "minecraft:single",
+   "resource": "witchery:item/demon_heart",
+   "sprite": "witchery:mob_effect/demon_bane"
+  },
+  {
+   "type": "minecraft:single",
+   "resource": "witchery:gui/affliction_abilities/werewolf_form",
+   "sprite": "witchery:mob_effect/lycanthropy"
+  },
+  {
+   "type": "minecraft:single",
+   "resource": "minecraft:item/glass_bottle",
+   "sprite": "witchery:mob_effect/empty"
+  }
+ ]
+}

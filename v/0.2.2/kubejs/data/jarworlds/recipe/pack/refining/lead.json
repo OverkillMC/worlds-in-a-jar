@@ -1,0 +1,12 @@
+{
+ "type": "ftbic:refining_material",
+ "definition": {
+  "material": "c:lead",
+  "yields": {
+   "ore_to_raw": 2,
+   "refine_output": 4
+  },
+  "ingot": "overkill_materials:lead_ingot",
+  "raw_output": "overkill_materials:raw_lead"
+ }
+}

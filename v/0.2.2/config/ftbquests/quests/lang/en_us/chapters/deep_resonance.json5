@@ -1,0 +1,57 @@
+{
+ "quest.4404E2961144F56C.title": "Resonating Plate",
+ "quest.4404E2961144F56C.quest_desc": [
+  "Smelt &6Resonating Ore&r to get eight Resonating Plates. The ore comes from sieved crushed deepslate, or you craft it from eight crushed deepslate and an amethyst shard.",
+  "",
+  "In Deep Resonance you make crystals that give a lot of power."
+ ],
+ "quest.043B08E14E326099.title": "Resonating Smelter",
+ "quest.043B08E14E326099.quest_desc": [
+  "The Smelter turns Resonating Ore into &6Liquid Crystal&r. You need about 30 ores for one crystal.",
+  "",
+  "1. Stack a tank, the Smelter and a second tank.",
+  "2. Pour six buckets of lava into the lower tank. Add two after every ten ores. With eight or more it burns the ore for nothing.",
+  "3. Give it power and ore. The liquid collects in the upper tank."
+ ],
+ "quest.32C99932242DF965.title": "Purifier",
+ "quest.32C99932242DF965.quest_desc": [
+  "The Purifier cleans the liquid, because a dirty crystal gives almost no power. Tanks keep their liquid when you pick them up.",
+  "",
+  "1. Place the full tank on top of the Purifier and an empty one below it, and put filters inside.",
+  "2. When the liquid has run through, swap the tanks. Do this three times in total.",
+  "",
+  "One crystal takes 90 filters. Right-click a tank with an empty hand to see its purity."
+ ],
+ "quest.51C736E707C29BBE.title": "Resonating Crystal",
+ "quest.51C736E707C29BBE.quest_desc": [
+  "Place the &6Crystallizer&r on top of the clean tank and give it power. It takes six buckets and five minutes for a Resonating Crystal."
+ ],
+ "quest.39185601F44DA69D.title": "Crystal Generator",
+ "quest.39185601F44DA69D.quest_desc": [
+  "The crystal gives 1,700 FE per tick for 43 minutes.",
+  "",
+  "1. Put the &6Energy Collector&r on top of a &6Generator Part&r and the &6Generator Controller&r against its side.",
+  "2. Place the crystal on the floor up to ten blocks away, at the height of the collector or one block lower.",
+  "3. Turn it on with a lever on the controller and connect a cable to the Generator Part.",
+  "",
+  "Use only one collector for each generator. One part can use two crystals."
+ ],
+ "quest.04EA1E67B7D9888C.title": "Laser and Lens",
+ "quest.04EA1E67B7D9888C.quest_desc": [
+  "With the laser one crystal gives 10,200 FE per tick. You need two Generator Parts for that.",
+  "",
+  "1. Place the &6Laser&r, one free block, the &6Lens&r and the tank in one line. The laser faces you when you place it. Place the lens with the laser behind you.",
+  "2. Give the laser power, two used-up crystals and gunpowder.",
+  "3. Let it shoot 50 times, then clean the liquid in the Purifier. Do both three times."
+ ],
+ "quest.7F56CAF2378127FA.title": "Radiation Suit",
+ "quest.7F56CAF2378127FA.quest_desc": [
+  "A running crystal gives off radiation. Near it you get hungry fast, and with several crystals it gets worse. The full Radiation Suit protects you from it."
+ ],
+ "quest.5B61D90B2402A711.title": "Dense Obsidian",
+ "quest.5B61D90B2402A711.quest_desc": [
+  "Dense Obsidian stops nearly all radiation. Craft it from five obsidian and four used filters of the Purifier, and build a room for your crystals with it.",
+  "",
+  "Keep creepers out: a crystal that is blown up causes a large explosion, even an empty one."
+ ]
+}

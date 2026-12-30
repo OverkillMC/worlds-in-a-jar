@@ -1,0 +1,14 @@
+{
+ "values": {
+  "overkill_materials:brass_ingot": [
+   {
+    "aspect": "thaumaturge:metallum",
+    "amount": 10
+   },
+   {
+    "aspect": "thaumaturge:instrumentum",
+    "amount": 5
+   }
+  ]
+ }
+}

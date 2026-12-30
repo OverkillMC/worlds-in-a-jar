@@ -1,0 +1,68 @@
+{
+ "quest.5DB3D667D58D2136.title": "ME Requester",
+ "quest.5DB3D667D58D2136.quest_desc": [
+  "The ME Requester keeps items in stock. Set an item and an amount, for example 64 torches, and it orders more when you have less.",
+  "",
+  "It needs a channel, a pattern for the item and a free crafting CPU."
+ ],
+ "quest.3CEBE207388BC915.title": "Entro Crystal",
+ "quest.3CEBE207388BC915.quest_desc": [
+  "Entro Crystals grow on a block of fluix. Right-click the block with an &6Entro Seed&r to start.",
+  "",
+  "The block wears out over time and turns into normal Certus Quartz, so keep a few seeds and fluix blocks."
+ ],
+ "quest.3125B90E50FE4B52.title": "Crystal Assembler",
+ "quest.3125B90E50FE4B52.quest_desc": [
+  "The Crystal Assembler makes most parts of &6ExtendedAE&r, and also processors, four at a time. It takes power from a cable of your network.",
+  "",
+  "Its frame needs &6Entro Infused Ingots&r: throw entro dust, a gold ingot and lapis lazuli into water together."
+ ],
+ "quest.4ECD80E7EFF4A75E.title": "Extended Pattern Provider",
+ "quest.4ECD80E7EFF4A75E.quest_desc": [
+  "The Extended Pattern Provider holds 36 patterns instead of 9 and still needs only one channel.",
+  "",
+  "To upgrade a provider that is already placed, craft this one with an ingot into an &6upgrade&r and right-click it. The patterns stay inside."
+ ],
+ "quest.47E8F69FD0FE7422.title": "Assembler Matrix",
+ "quest.47E8F69FD0FE7422.quest_desc": [
+  "The Assembler Matrix replaces many Molecular Assemblers and needs only one channel.",
+  "",
+  "The smallest one is 3 by 3 by 4 blocks: frames on the edges, walls or glass on the sides, and one &6Pattern Core&r and one &6Craft Core&r inside. Make it bigger for more cores. Every Craft Core crafts eight things at once."
+ ],
+ "quest.5B91D824F999334F.title": "Quantum Computer",
+ "quest.5B91D824F999334F.quest_desc": [
+  "The Quantum Core is a crafting CPU with 256M of storage. It takes several orders at once until the storage is full. One block is enough, with a cable above or below it.",
+  "",
+  "You need the &6Reaction Chamber&r, Stratite and many singularities for it. Make those from your spare cobblestone."
+ ],
+ "quest.0159AA041788E343.title": "Wireless Crafting Terminal",
+ "quest.0159AA041788E343.quest_desc": [
+  "The Wireless Crafting Terminal opens your network from anywhere in range of a &6Wireless Access Point&r. Charge it in a &6Charger&r, then link it in the access point.",
+  "",
+  "Turn on &6Restock&r in its settings to refill the stack in your hand from the network while you build."
+ ],
+ "quest.0C3AC9818470249A.title": "Magnet Card",
+ "quest.0C3AC9818470249A.quest_desc": [
+  "The Magnet Card makes your wireless terminal pull in items within 16 blocks. Put it into the terminal and turn on &6Magnet&r in the settings.",
+  "",
+  "&6Pickup to ME System&r sends the items into your network instead of your inventory. You can also set a filter."
+ ],
+ "quest.2405F82821FB3CEA.title": "Infinity Range Booster",
+ "quest.2405F82821FB3CEA.quest_desc": [
+  "The Infinity Range Booster gives an access point unlimited range in its dimension.",
+  "",
+  "The &6Dimension Card&r also works from every other dimension. It takes four Infinity Range Boosters, four &6Nether Stars&r and an eye."
+ ],
+ "quest.24D9C65F5A01A0E6.title": "Applied Flux",
+ "quest.24D9C65F5A01A0E6.quest_desc": [
+  "Applied Flux stores power in your network. The smallest cell already holds a billion FE.",
+  "",
+  "A &6Flux Accessor&r on the cable gives this power to the machines next to it, so they need no other power cable."
+ ],
+ "quest.6B3A6B51C8339D01.title": "Bulk Item Cell",
+ "quest.6B3A6B51C8339D01.quest_desc": [
+  "The Bulk Item Cell holds an unlimited amount of one item, for example cobblestone or iron.",
+  "",
+  "Set the item in the &6Cell Workbench&r first, or the cell takes nothing."
+ ]
+}

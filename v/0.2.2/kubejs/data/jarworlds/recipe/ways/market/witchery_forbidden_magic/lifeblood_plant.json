@@ -1,0 +1,15 @@
+{
+ "type": "farmingforblockheads:market",
+ "defaults": "selling.flowers",
+ "category": "farmingforblockheads:flowers",
+ "result": {
+  "item": "witchery_forbidden_magic:lifeblood_plant",
+  "count": 1
+ },
+ "payment": {
+  "ingredient": [
+   "minecraft:emerald"
+  ],
+  "count": 1
+ }
+}

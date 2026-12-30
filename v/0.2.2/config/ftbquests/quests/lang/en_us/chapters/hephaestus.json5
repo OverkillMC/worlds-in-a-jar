@@ -1,0 +1,68 @@
+{
+ "quest.1CDF3668421E6ED1.title": "Pickaxe Parts",
+ "quest.1CDF3668421E6ED1.quest_desc": [
+  "Craft a &6Pattern&r from sticks and planks and cut it in a &6Stonecutter&r. You need three: a &6Pickaxe Head&r, a &6Haft&r and a &6Clamp Band&r.",
+  "",
+  "The tools of Hephaestus gain levels while you use them, and you can replace every part later."
+ ],
+ "quest.73CE40AFA3AC8DA4.title": "Forge Table",
+ "quest.73CE40AFA3AC8DA4.quest_desc": [
+  "The Forge Table builds, upgrades and repairs all Hephaestus tools. It takes an anvil and a smithing table, and it is two blocks wide."
+ ],
+ "quest.63CCD39F9FD75622.title": "Hephaestus Pickaxe",
+ "quest.63CCD39F9FD75622.quest_desc": [
+  "Open the Forge Table and choose the &6Pickaxe&r under &6Crafting Tools&r. Press &bG&r to put your parts in, then click &6Craft&r and &6Take&r.",
+  "",
+  "The pickaxe gains experience for every block, most for ores. At level 10 it gets another upgrade slot and a &6Mastery&r that you cannot change later.",
+  "",
+  "When it breaks, put it into the table with some planks and press &6Repair&r."
+ ],
+ "quest.17D381237EA628B2.title": "Haste Upgrade",
+ "quest.17D381237EA628B2.quest_desc": [
+  "Haste makes the pickaxe faster. Put the pickaxe into the page &6Modify&r of the Forge Table, choose &6Haste&r, press &bG&r to add four redstone blocks and click &6Install&r.",
+  "",
+  "&6Fortune&r starts at three diamonds and &6Reinforced&r at six obsidian. Each level costs twice as much as the one before.",
+  "",
+  "A new tool has room for two different upgrades, and you cannot remove them."
+ ],
+ "quest.2A044B259C6864FD.title": "Seared Bricks",
+ "quest.2A044B259C6864FD.quest_desc": [
+  "You need 28 Seared Bricks to melt and cast metal.",
+  "",
+  "Craft &6Forge Bricks&r from coal, gravel, sand and clay three times. Turn 28 of them into Seared Bricks and keep at least six for the melter."
+ ],
+ "quest.0614E4EA58E117AB.title": "Seared Melter",
+ "quest.0614E4EA58E117AB.quest_desc": [
+  "The Seared Melter melts metal. It has to stand directly on top of a &6Seared Fuel Tank&r.",
+  "",
+  "Right-click the tank with a bucket of lava as fuel. The lava in the recipe is used up, so you need a second bucket."
+ ],
+ "quest.20E9AF668A9AB213.title": "Faucet and Casting Table",
+ "quest.20E9AF668A9AB213.quest_desc": [
+  "Sneak and right-click a side of the melter with the &6Seared Faucet&r. Place the &6Seared Casting Table&r directly below it.",
+  "",
+  "Click the faucet to pour the metal onto the table. It stops by itself."
+ ],
+ "quest.12E263240D76DF79.title": "Casts",
+ "quest.12E263240D76DF79.quest_desc": [
+  "A cast is a mould for metal parts and is never used up. The wooden parts are destroyed when you make one, so cut a second set.",
+  "",
+  "1. Melt three copper ingots.",
+  "2. Right-click the table with a wooden part and click the faucet.",
+  "3. Wait until it is cold, take the &6Cast&r with an empty hand and repeat with the next part.",
+  "",
+  "Use up all copper before you melt another metal."
+ ],
+ "quest.5AD440BF867E2D69.title": "Iron Pickaxe Head",
+ "quest.5AD440BF867E2D69.quest_desc": [
+  "Put the head cast on the table and pour two iron over it. The Haft and the Clamp Band take one iron each.",
+  "",
+  "Do not build a new pickaxe. Put the old one into the Forge Table, add the iron part and press &6Swap part&r. It keeps its level and its upgrades."
+ ],
+ "quest.12CAE38F3964AD9B.title": "Sledge Hammer",
+ "quest.12CAE38F3964AD9B.quest_desc": [
+  "The Sledge Hammer breaks 3 by 3 blocks, or one while you sneak.",
+  "",
+  "It needs a &6Maul&r, a &6Great Haft&r and two &6Forge Slabs&r. Make wooden ones for the casts first, then use 19 iron for the real parts."
+ ]
+}

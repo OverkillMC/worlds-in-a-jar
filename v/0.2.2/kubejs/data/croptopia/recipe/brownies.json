@@ -1,0 +1,15 @@
+{
+ "category": "misc",
+ "result": {
+  "id": "croptopia:brownies"
+ },
+ "ingredients": [
+  "minecraft:sugar",
+  "minecraft:egg",
+  "#c:frying_pans",
+  "#c:flour",
+  "#c:milks",
+  "#c:chocolates"
+ ],
+ "type": "minecraft:crafting_shapeless"
+}

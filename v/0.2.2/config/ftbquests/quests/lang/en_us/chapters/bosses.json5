@@ -1,0 +1,85 @@
+{
+ "task.6FC8C217F8D80BE2.title": "Continue",
+ "quest.1F12D3940DE0D991.title": "Gateways",
+ "quest.1F12D3940DE0D991.quest_desc": [
+  "Big monsters only come through gateways. Craft a &6Gate Pearl&r and right-click the floor with it. Defeat all waves before the time runs out to get the reward.",
+  "",
+  "Build a hall of 20 by 20 blocks, six high, away from your base. Stay near the gateway, because only players close to it at the end win. When you die you lose only the pearl."
+ ],
+ "quest.4A58196084F03B35.title": "Emerald Grove",
+ "quest.4A58196084F03B35.quest_desc": [
+  "The Emerald Grove is the easiest gateway, with zombies and spiders.",
+  "",
+  "You win six cows, chickens, sheep and pigs. They come out at the end, so do not hit them."
+ ],
+ "quest.60858BC79C508ACB.title": "Overworldian Nights",
+ "quest.60858BC79C508ACB.quest_desc": [
+  "Overworldian Nights has four waves of zombies, skeletons, spiders, creepers and witches.",
+  "",
+  "You win bones, gunpowder, string, glowstone dust and a lot of dungeon loot."
+ ],
+ "quest.18EF02F04930A4E4.title": "Iron Automaton",
+ "quest.18EF02F04930A4E4.quest_desc": [
+  "You fight Iron Golems in this gateway. They hit hard but are slow, so keep moving, use a bow or stand on a pillar three blocks high.",
+  "",
+  "You win blocks of iron."
+ ],
+ "quest.3AE4791215F4C4D8.title": "Hellish Fortress",
+ "quest.3AE4791215F4C4D8.quest_desc": [
+  "The Hellish Fortress has Blazes and &6Wither Skeletons&r, and only 30 seconds for the first wave. Drink a Potion of Fire Resistance and bring a good sword.",
+  "",
+  "You get Wither Skeleton Skulls here, and a Wither Skeleton spawner at the end."
+ ],
+ "quest.13660FA12E251358.title": "Breeze",
+ "quest.13660FA12E251358.quest_desc": [
+  "The Breeze throws arrows back, so fight it with a sword.",
+  "",
+  "Its rods make &6Wind Charges&r, which throw you high into the air. For the pearl you need chiseled tuff and an Eye of Ender."
+ ],
+ "quest.0F749DF636892A5A.title": "Wither",
+ "quest.0F749DF636892A5A.quest_desc": [
+  "Place soul sand in the shape of a T and three Wither Skeleton Skulls on top to call the Wither. It starts with an explosion, then flies and shoots.",
+  "",
+  "Fight it in a tunnel far from your base, where it cannot fly away. Below half its health arrows do nothing, so use a sword. It drops a &6Nether Star&r."
+ ],
+ "quest.70EA9530B1D702D8.title": "Shulkers",
+ "quest.70EA9530B1D702D8.quest_desc": [
+  "Shulkers drop the shells for a &6Shulker Box&r, a chest that keeps its items when you break it. You need two shells and a chest.",
+  "",
+  "Their shots make you float, so fight under a low ceiling. The pearl takes a bottle of dragon breath."
+ ],
+ "quest.54B5596934A83AD3.title": "Gateway of the First Frontier",
+ "quest.54B5596934A83AD3.quest_desc": [
+  "This gateway has armoured &6Apotheosis&r monsters with special powers and two &6Invaders&r in the last wave. You have three lives.",
+  "",
+  "[\"\", \"It opens only in the \", {\"text\": \"world tier\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"5B2244D188D7C226\", \"page\": 0}}}, \" Frontier. Bring enchanted diamond armour and rare gear. Iron is not enough.\"]"
+ ],
+ "quest.27D47334C8673212.title": "Gateway of Ascent",
+ "quest.27D47334C8673212.quest_desc": [
+  "The Gateway of Ascent has three Invaders at once, wolves, an armoured bear and phantoms. It opens only in the world tier &6Ascent&r.",
+  "",
+  "You win rare gear or better and material for reforging."
+ ],
+ "quest.3DFE63B27E8DE54C.title": "Gateway of the Summit",
+ "quest.3DFE63B27E8DE54C.quest_desc": [
+  "The Gateway of the Summit has Ghasts and monsters that ride on them. It needs a hall of 40 by 40 blocks with a high ceiling.",
+  "",
+  "[\"\", \"To unlock its tier, wear a rare set, hold a rare weapon and defeat the Wither. Then press \", {\"keybind\": \"key.apotheosis.open_world_tier_select\", \"color\": \"aqua\"}, \" and switch the tier on.\"]"
+ ],
+ "quest.4CA48A35E9A3CE26.title": "Gateway of the Pinnacle",
+ "quest.4CA48A35E9A3CE26.quest_desc": [
+  "The Pinnacle is the hardest gateway and gives the best gear. The tier opens when you have killed the Ender Dragon and wear five epic pieces.",
+  "",
+  "Its pearl needs:",
+  "",
+  "• a &6Godforged Pearl&r, &6Gem Dust&r and two &6Sigils of Malice&r from Invaders",
+  "[\"\", \"• a \", {\"text\": \"Warden Tendril\", \"color\": \"gold\"}, \": call a possessed Warden with \", {\"text\": \"Occultism\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"5A53B5883F461BA8\", \"page\": 0}}}]",
+  "• two &6Infused Breath&r: enchant dragon breath with the bottom offer at level 80. Use five &6Heart-Forged Seashelves&r, two &6Echoing Sculkshelves&r and a &6Melonshelf&r."
+ ],
+ "quest.7F7311F695CF4AA3.title": "Phantom Gateway",
+ "quest.7F7311F695CF4AA3.quest_desc": [
+  "The Phantom Gateway gives four &6Phantom Membranes&r. Open it in a high hall and use a bow.",
+  "",
+  "Membranes repair an elytra, make Potions of Slow Falling and are used by several magic mods. The pearl takes eight feathers and an Eye of Ender."
+ ]
+}

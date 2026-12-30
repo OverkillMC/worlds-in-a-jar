@@ -1,0 +1,104 @@
+{
+ "quest.4028DCBE53ED1CC5.title": "Quartz Enriched Iron",
+ "quest.4028DCBE53ED1CC5.quest_desc": [
+  "Quartz Enriched Iron is the basic material of Refined Storage, a storage network that crafts items for you and reaches your whole base.",
+  "",
+  "[\"\", \"You need about 40 for the first network. The \", {\"text\": \"Crystal Jar\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"1154FB5C8208B5A4\", \"page\": 0}}}, \" makes the quartz.\"]"
+ ],
+ "quest.57A14DCFE29C414C.title": "Silicon",
+ "quest.57A14DCFE29C414C.quest_desc": [
+  "Smelt Nether Quartz to get Silicon. You need about 15 for the first network."
+ ],
+ "quest.5B680895E911053C.title": "Processor Binding",
+ "quest.5B680895E911053C.quest_desc": [
+  "Every processor needs a Processor Binding. The Slime Jar makes the slimeballs for it and the Monster Jar the string."
+ ],
+ "quest.4B8CCABEFFE7A511.title": "Basic Processor",
+ "quest.4B8CCABEFFE7A511.quest_desc": [
+  "Craft a &6Raw Basic Processor&r and smelt it to get a Basic Processor. The other two processors work the same way with a better metal."
+ ],
+ "quest.7A26B4FBB4ACC113.title": "Improved Processor",
+ "quest.7A26B4FBB4ACC113.quest_desc": [
+  "The Improved Processor uses gold. The Grid needs two of them, and so do importers and exporters."
+ ],
+ "quest.566DEA62B1527FB7.title": "Advanced Processor",
+ "quest.566DEA62B1527FB7.quest_desc": [
+  "The Advanced Processor uses a diamond. You need three for the first network: one each for the Controller, the Disk Drive and the Crafting Grid."
+ ],
+ "quest.087D26417A8930CF.title": "Controller",
+ "quest.087D26417A8930CF.quest_desc": [
+  "The Controller runs the network and needs power. Every Refined Storage block that touches it, or is connected with cables, belongs to the network.",
+  "",
+  "You need only one."
+ ],
+ "quest.0BFD4EAB17AA93F5.title": "Disk Drive",
+ "quest.0BFD4EAB17AA93F5.quest_desc": [
+  "The Disk Drive holds eight storage disks. Place it next to the Controller.",
+  "",
+  "If you have several drives, the network fills the one with the highest priority first."
+ ],
+ "quest.5DAA0919D50D0070.title": "Grid",
+ "quest.5DAA0919D50D0070.quest_desc": [
+  "The Grid shows everything in your network. Shift-click puts items in, and a click takes them out."
+ ],
+ "quest.53953887353D918C.title": "1k Storage Disk",
+ "quest.53953887353D918C.quest_desc": [
+  "The 1k Storage Disk holds 1,024 items of any kind. Put it into the Disk Drive."
+ ],
+ "quest.6B45A455C70275E9.title": "Crafting Grid",
+ "quest.6B45A455C70275E9.quest_desc": [
+  "The Crafting Grid is a Grid with a crafting table that uses the items in your network. Click the plus in JEI to fill in a recipe.",
+  "",
+  "Controller, Disk Drive with a disk and Crafting Grid side by side are a complete network."
+ ],
+ "quest.29C9F2C52E8D572B.title": "Cable",
+ "quest.29C9F2C52E8D572B.quest_desc": [
+  "Cables connect network blocks that do not touch. They have no length limit.",
+  "",
+  "They need Quartz Enriched &6Copper&r."
+ ],
+ "quest.003CF67885A4D686.title": "External Storage",
+ "quest.003CF67885A4D686.quest_desc": [
+  "External Storage connects a chest, a drawer or the Jar Shelf Controller to your network. The items stay where they are, but you see them in the Grid.",
+  "",
+  "It is a good way to use drawers for large amounts and disks for everything else."
+ ],
+ "quest.093DFC2E19E74CB2.title": "Importer",
+ "quest.093DFC2E19E74CB2.quest_desc": [
+  "The Importer takes everything out of the block it faces and puts it into the network. Use it to empty machines."
+ ],
+ "quest.40A7FB29C1A95CB7.title": "Exporter",
+ "quest.40A7FB29C1A95CB7.quest_desc": [
+  "The Exporter puts the items you choose from the network into the block it faces, for example raw iron into the Quake Crusher.",
+  "",
+  "Add an Importer at the output, and the machine runs by itself."
+ ],
+ "quest.5741607AB1359945.title": "4k Storage Disk",
+ "quest.5741607AB1359945.quest_desc": [
+  "The 4k Storage Disk holds four times as much as the first one.",
+  "",
+  "To upgrade a disk, craft it with a bigger storage part. Its items are not lost."
+ ],
+ "quest.445CC855B0E27C62.title": "64k Storage Disk",
+ "quest.445CC855B0E27C62.quest_desc": [
+  "The 64k Storage Disk holds 64 times as much as the first one. Its storage part needs a Vitrium Ingot."
+ ],
+ "quest.58EDE788BC60ED67.title": "Pattern",
+ "quest.58EDE788BC60ED67.quest_desc": [
+  "A Pattern saves a recipe for autocrafting. Put the recipe into a &6Pattern Grid&r and press the button.",
+  "",
+  "For a machine recipe you set what goes in and what comes out."
+ ],
+ "quest.1B592F84A46F36CC.title": "Autocrafter",
+ "quest.1B592F84A46F36CC.quest_desc": [
+  "The Autocrafter crafts the patterns you put into it when you order an item in the Grid. It also crafts the missing parts, if it has patterns for them.",
+  "",
+  "For machine recipes, place it facing the machine and bring the result back with an Importer."
+ ],
+ "quest.3CFBCA1F423CB24B.title": "Wireless Grid",
+ "quest.3CFBCA1F423CB24B.quest_desc": [
+  "The Wireless Grid opens your network from anywhere near a &6Wireless Transmitter&r. Place the transmitter on the network, then right-click the network with the grid to link it.",
+  "",
+  "It has a battery, so charge it. Range Upgrades in the transmitter make it reach further."
+ ]
+}

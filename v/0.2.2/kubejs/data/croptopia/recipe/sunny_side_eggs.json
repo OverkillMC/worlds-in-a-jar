@@ -1,0 +1,15 @@
+{
+ "category": "misc",
+ "key": {
+  "1": "minecraft:egg",
+  "2": "#c:frying_pans"
+ },
+ "pattern": [
+  "121"
+ ],
+ "result": {
+  "id": "croptopia:sunny_side_eggs",
+  "count": 2
+ },
+ "type": "minecraft:crafting_shaped"
+}

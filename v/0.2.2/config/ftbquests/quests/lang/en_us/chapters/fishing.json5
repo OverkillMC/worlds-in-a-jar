@@ -1,0 +1,64 @@
+{
+ "quest.3BAE868FDB2AFF36.title": "Starcatcher's Rod",
+ "quest.3BAE868FDB2AFF36.quest_desc": [
+  "You need Starcatcher's Rod to fish, because normal fishing rods do not work here. It takes an &6Iron Hook&r and a &6Bobber&r. For the wool you can use four string.",
+  "",
+  "Then dig a small pond. You can catch fish even if you see none."
+ ],
+ "quest.3A27BE421F00828D.title": "First Fish",
+ "quest.3A27BE421F00828D.quest_desc": [
+  "Right-click to cast and right-click again when the bobber goes under.",
+  "",
+  "[\"\", \"To land the fish, press \", {\"keybind\": \"key.starcatcher.minigame_hit\", \"color\": \"aqua\"}, \" or click when the pointer crosses a green spot. Do not hit the frozen ones. Fill the bar before the fish escapes.\"]",
+  "",
+  "There are more than a hundred kinds. Which ones bite depends on the time, the height and the biome."
+ ],
+ "quest.74104D2DE0F161DB.title": "Selling Bin",
+ "quest.74104D2DE0F161DB.quest_desc": [
+  "The Selling Bin buys fish for emeralds. Put them in and press &6Sell All&r. Rare, big and golden fish pay more. It does not buy cod, salmon and the other normal Minecraft fish.",
+  "",
+  "[\"\", \"You can spend the emeralds at the \", {\"text\": \"Market\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"7542BB63AEE6F91D\", \"page\": 0}}}, \".\"]"
+ ],
+ "quest.3684AA3ED301E54B.title": "Worm",
+ "quest.3684AA3ED301E54B.quest_desc": [
+  "Worms make fish bite sooner. Use bone meal on &6farmland&r to get some. Every bite uses one, even if the fish escapes.",
+  "",
+  "An &6Almighty Worm&r is better: many fish come out alive. You can craft one from four Worms."
+ ],
+ "quest.202B22966AD9D753.title": "Tackle Box",
+ "quest.202B22966AD9D753.quest_desc": [
+  "The Tackle Box changes the hook, bobber and bait of your rod. Place it, open it, put the rod in and set the three slots beside it. Then take the rod out again.",
+  "",
+  "It also stores hooks and lots of fish, and keeps everything when you break it."
+ ],
+ "quest.465841A1F748F15B.title": "Shiny Hook",
+ "quest.465841A1F748F15B.quest_desc": [
+  "With the Shiny Hook you get treasure chests more easily: one appears after three hits in a row. It hides which fish is on the hook.",
+  "",
+  "Hit the golden spots to fill the bar of the chest, and land the fish as well to get both. Chests hold enchanted books, name tags and other loot."
+ ],
+ "quest.07B426B842BD9460.title": "Vanilla-flavoured Bobber",
+ "quest.07B426B842BD9460.quest_desc": [
+  "With this bobber you catch normal cod and salmon without the minigame. Put a normal fishing rod alone into the crafting grid to get it. A second one with an iron nugget above it makes the hook. Put both on your rod in a &6Tackle Box&r.",
+  "",
+  "Cod, salmon and squid also appear by themselves in a pool of 16 by 16 blocks, six deep, at height 54. &bF3&r shows your height."
+ ],
+ "quest.7BCCB14352944177.title": "Marine Fisher",
+ "quest.7BCCB14352944177.quest_desc": [
+  "The Marine Fisher catches normal fish and treasure with power. Place it directly above the middle of a pool of still water, three by three blocks and one deep.",
+  "",
+  "It uses 5,000 FE every five seconds. It also finds fish and shells of &6Croptopia&r for your kitchen. The Selling Bin does not buy these fish."
+ ],
+ "quest.27AA7D1942A5B83C.title": "Starcatcher's Guide",
+ "quest.27AA7D1942A5B83C.quest_desc": [
+  "Starcatcher's Guide shows every fish you have caught and where to find the others. It also names the fish of the day, which bites more often and sells for ten times the price.",
+  "",
+  "It takes a book and a whole rod, so craft a second rod."
+ ],
+ "quest.621D8108850A98CF.title": "Amethyst Hook",
+ "quest.621D8108850A98CF.quest_desc": [
+  "With the Amethyst Hook you can fish in lava. A small pool of lava at home is enough, and other fish live in it.",
+  "",
+  "Put the hook on your rod in the Tackle Box."
+ ]
+}

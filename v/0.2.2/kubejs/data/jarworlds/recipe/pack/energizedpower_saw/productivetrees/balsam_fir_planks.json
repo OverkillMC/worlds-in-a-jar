@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:balsam_fir_logs",
+ "result": {
+  "id": "productivetrees:balsam_fir_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

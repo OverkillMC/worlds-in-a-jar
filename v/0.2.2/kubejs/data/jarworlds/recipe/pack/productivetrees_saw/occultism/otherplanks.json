@@ -1,0 +1,12 @@
+{
+ "type": "productivetrees:sawmill",
+ "input": "#occultism:otherworld_logs",
+ "output": {
+  "id": "occultism:otherplanks",
+  "count": 6
+ },
+ "secondary": {
+  "id": "energizedpower:sawdust",
+  "count": 2
+ }
+}

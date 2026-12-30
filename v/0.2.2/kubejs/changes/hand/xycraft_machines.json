@@ -1,0 +1,22 @@
+{
+ "xycraft_machines/recipe/extractor/ae/certus_dust.json": {
+  "was": "ba1ae71865e6f9b8",
+  "/output/amount": null,
+  "/output/resource_type": null,
+  "/output/type": "xycraft:item"
+ },
+ "xycraft_machines/recipe/extractor/ae/certus_dust_catalyst.json": {
+  "was": "cc8fa9b50351920d",
+  "/adjacent": null,
+  "/output/amount": null,
+  "/output/resource_type": null,
+  "/output/type": "xycraft:item"
+ },
+ "xycraft_machines/recipe/extractor/ae/certus_dust_waterlogged.json": {
+  "was": "30490f31bd2e1dac",
+  "/adjacent": null,
+  "/output/amount": null,
+  "/output/resource_type": null,
+  "/output/type": "xycraft:item"
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "sources": [
+  {
+   "type": "minecraft:single",
+   "resource": "justdynathings:block/solar_panel/blazegold/bottom",
+   "sprite": "justdynathings:block/generator/blazegold/bottom"
+  },
+  {
+   "type": "minecraft:single",
+   "resource": "justdynathings:block/solar_panel/blazegold/side",
+   "sprite": "justdynathings:block/generator/blazegold/side"
+  },
+  {
+   "type": "minecraft:single",
+   "resource": "justdynathings:block/solar_panel/celestigem/bottom",
+   "sprite": "justdynathings:block/generator/celestigem/bottom"
+  },
+  {
+   "type": "minecraft:single",
+   "resource": "justdynathings:block/solar_panel/celestigem/side",
+   "sprite": "justdynathings:block/generator/celestigem/side"
+  },
+  {
+   "type": "minecraft:single",
+   "resource": "justdynathings:block/solar_panel/eclipse_alloy/bottom",
+   "sprite": "justdynathings:block/generator/eclipse_alloy/bottom"
+  },
+  {
+   "type": "minecraft:single",
+   "resource": "justdynathings:block/solar_panel/eclipse_alloy/side",
+   "sprite": "justdynathings:block/generator/eclipse_alloy/side"
+  },
+  {
+   "type": "minecraft:single",
+   "resource": "mobflowutilities:block/collector_down",
+   "sprite": "mobflowutilities:block/collector_down_on"
+  },
+  {
+   "type": "minecraft:single",
+   "resource": "agritechevolved:block/infused_farmland_sides",
+   "sprite": "agritechevolved:block/infused_farmland_sides_wet"
+  },
+  {
+   "type": "minecraft:single",
+   "resource": "compactmachines:block/machine/frame",
+   "sprite": "compactmachines:block/machine/tiny"
+  },
+  {
+   "type": "minecraft:single",
+   "resource": "utilitarian:entity/no_soliciting_banner",
+   "sprite": "utilitarian:item/no_soliciting_sign"
+  },
+  {
+   "type": "minecraft:filter",
+   "pattern": {
+    "namespace": "^mahoutsukai$",
+    "path": "^block/runes$"
+   }
+  },
+  {
+   "type": "overkill_fixes:even_sizes",
+   "textures": [
+    "productivefarming:block/crops/arugula/stage_0",
+    "productivefarming:block/crops/arugula/stage_1",
+    "productivefarming:block/crops/arugula/stage_2",
+    "productivefarming:block/crops/arugula/stage_3",
+    "productivefarming:block/crops/arugula/stage_4",
+    "productivefarming:block/crops/arugula/stage_5",
+    "productivefarming:block/crops/arugula/stage_6",
+    "productivefarming:block/herbs/spearmint/stage_0",
+    "productivefarming:block/herbs/spearmint/stage_1",
+    "productivefarming:block/herbs/spearmint/stage_2",
+    "productivefarming:block/herbs/spearmint/stage_3",
+    "productivefarming:block/herbs/spearmint/stage_4",
+    "advanced_ae:part/throughput_monitor_up",
+    "advanced_ae:part/throughput_monitor_down",
+    "mffs:model/force_cube",
+    "mffs:model/noise",
+    "railcraft:block/personal_world_spike_side",
+    "theurgy:block/logistics_nexus",
+    "drones:block/ion_pulse",
+    "occultism:entity/foliot_transporter",
+    "enderio:block/item_conduit_in",
+    "enderio:block/item_conduit_in_out_in",
+    "enderio:block/item_conduit_in_out_out",
+    "enderio:block/item_conduit_out",
+    "railcraft:block/crusher_top_north",
+    "railcraft:block/crusher_top_north_east",
+    "railcraft:block/crusher_top_north_west",
+    "railcraft:block/crusher_top_south",
+    "railcraft:block/crusher_top_south_east",
+    "railcraft:block/crusher_top_south_west"
+   ]
+  }
+ ]
+}

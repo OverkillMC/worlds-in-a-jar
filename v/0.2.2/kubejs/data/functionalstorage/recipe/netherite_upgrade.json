@@ -1,0 +1,9 @@
+{
+ "template": "#c:ingots/vitrium",
+ "base": "functionalstorage:diamond_upgrade",
+ "addition": "minecraft:netherite_ingot",
+ "result": {
+  "id": "functionalstorage:netherite_upgrade"
+ },
+ "type": "minecraft:smithing_transform"
+}

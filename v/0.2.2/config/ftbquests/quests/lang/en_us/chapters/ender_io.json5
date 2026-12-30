@@ -1,0 +1,84 @@
+{
+ "quest.2A066943D56337A1.title": "Grains of Infinity",
+ "quest.2A066943D56337A1.quest_desc": [
+  "Sieve dust to get Grains of Infinity, the basic material of Ender IO.",
+  "",
+  "Ender IO is good for alloys and for its conduits: power, items and fluids in a single block."
+ ],
+ "quest.5C0791CF81E30D49.title": "Void Chassis",
+ "quest.5C0791CF81E30D49.quest_desc": [
+  "The Void Chassis is the frame of nearly every Ender IO machine. Craft several at once."
+ ],
+ "quest.1476DB2AC3B4116A.title": "Alloy Smelter",
+ "quest.1476DB2AC3B4116A.quest_desc": [
+  "The Alloy Smelter melts up to three materials into an alloy, and it can smelt like a furnace.",
+  "",
+  "A button on its screen switches between alloys, smelting or both."
+ ],
+ "quest.4DD367ACAAC46F6B.title": "Basic Capacitor",
+ "quest.4DD367ACAAC46F6B.quest_desc": [
+  "Every Ender IO machine needs a capacitor in its slot to work. A better capacitor makes the same machine faster and lets it store more power."
+ ],
+ "quest.0B30645F456753B4.title": "Conductive Alloy",
+ "quest.0B30645F456753B4.quest_desc": [
+  "Conductive Alloy is made from iron and copper in the Alloy Smelter. All conduits need it."
+ ],
+ "quest.6EAB197F297C8396.title": "Conduit Binder",
+ "quest.6EAB197F297C8396.quest_desc": [
+  "Conduit Binder is the cover of every conduit. Craft the composite from gravel, sand and clay balls and smelt it.",
+  "",
+  "Eight conduits take six."
+ ],
+ "quest.3528A13B220BB6D8.title": "Energy Conduit",
+ "quest.3528A13B220BB6D8.quest_desc": [
+  "Energy Conduits carry power. You can place item and fluid conduits into the same block, and they do not mix.",
+  "",
+  "Right-click an end with an empty hand to set what goes in and out there."
+ ],
+ "quest.030A0B2A6C0E3A19.title": "Item Conduit",
+ "quest.030A0B2A6C0E3A19.quest_desc": [
+  "Item Conduits move items. Each end can take items out, put them in, filter them and use its own colour, so that different items can share one line.",
+  "",
+  "They need Pulsating Alloy."
+ ],
+ "quest.15EA2E20993F51DF.title": "Yeta Wrench",
+ "quest.15EA2E20993F51DF.quest_desc": [
+  "Right-click a side of a machine with the Yeta Wrench to set what goes in or out there, without opening its screen."
+ ],
+ "quest.75D5FC4F69BEAF5E.title": "SAG Mill",
+ "quest.75D5FC4F69BEAF5E.quest_desc": [
+  "The SAG Mill grinds raw ore into almost twice as much dust. Put a &6Grinding Ball&r into the extra slot to get even more."
+ ],
+ "quest.5FA49A60B99793DB.title": "Pulsating Alloy",
+ "quest.5FA49A60B99793DB.quest_desc": [
+  "Pulsating Alloy is made from iron and an Ender Pearl in the Alloy Smelter. Item Conduits and Travel Anchors need it."
+ ],
+ "quest.34AF08E3D1E7A3DC.title": "Travel Anchor",
+ "quest.34AF08E3D1E7A3DC.quest_desc": [
+  "Travel Anchors teleport you between each other. Place two, stand on one, look at the other and jump. Sneak to go to the one below.",
+  "",
+  "You can hide them as other blocks with the &6Painting Machine&r."
+ ],
+ "quest.5B77CE7912780338.title": "Energetic Alloy",
+ "quest.5B77CE7912780338.quest_desc": [
+  "Energetic Alloy is made from Conductive Alloy, gold and redstone. You need two for a Double-Layer Capacitor."
+ ],
+ "quest.14746945DCFC62A8.title": "Double-Layer Capacitor",
+ "quest.14746945DCFC62A8.quest_desc": [
+  "The Double-Layer Capacitor makes a machine much faster. Swap it with the basic one, which you can use in the next machine. Start with the Alloy Smelter.",
+  "",
+  "It needs coal dust from the SAG Mill."
+ ],
+ "quest.36099AD6C69181E3.title": "Octadic Capacitor",
+ "quest.36099AD6C69181E3.quest_desc": [
+  "The Octadic Capacitor is the best one of Ender IO. It takes two &6Vibrant Alloy&r, two Double-Layer Capacitors and a Vitrium Ingot.",
+  "",
+  "Vibrant Alloy is Energetic Alloy with an Ender Pearl and glowstone dust."
+ ],
+ "quest.171F67C7977D3BFE.title": "Vitrium Capacitor",
+ "quest.171F67C7977D3BFE.quest_desc": [
+  "The Vitrium Capacitor is stronger than the Octadic Capacitor and fits into the same machines. It takes two Octadic Capacitors, two Vitrium Ingots and one Vibrant Alloy.",
+  "",
+  "Machines use a lot more power with it."
+ ]
+}

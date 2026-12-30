@@ -1,0 +1,78 @@
+{
+ "quest.49B47BBB6823C3EE.title": "Dark Gem",
+ "quest.49B47BBB6823C3EE.quest_desc": [
+  "Sieve crushed deepslate with an iron mesh or better to get Dark Gems.",
+  "",
+  "EvilCraft uses blood as fuel. It has chests that repair tools, a machine that moves enchantments into books, and a flying broom."
+ ],
+ "quest.5B8DCE53FBA6CD81.title": "Blood Extractor",
+ "quest.5B8DCE53FBA6CD81.quest_desc": [
+  "The Blood Extractor collects blood from every mob you kill while you carry it. Bigger mobs give more.",
+  "",
+  "It holds five buckets. Craft two together to get one that holds ten."
+ ],
+ "quest.6830DF61C7AB7CE5.title": "Dark Tank",
+ "quest.6830DF61C7AB7CE5.quest_desc": [
+  "The Dark Tank holds 16 buckets of any fluid and keeps them when you pick it up. Craft two together for one twice as big.",
+  "",
+  "Right-click a placed tank to make it empty itself into the block below."
+ ],
+ "quest.066452B8CEF6E2C0.title": "Dark Power Gem",
+ "quest.066452B8CEF6E2C0.quest_desc": [
+  "To make a Dark Power Gem, dig five holes in the shape of a plus, one block deep. Right-click each with a full Blood Extractor to pour in a bucket. Then throw a Dark Gem into the middle.",
+  "",
+  "If the blood dries before you are ready, break it by hand to make it liquid again."
+ ],
+ "quest.1F4162DC7198984B.title": "Hardened Blood Shard",
+ "quest.1F4162DC7198984B.quest_desc": [
+  "Pour out a bucket of blood with no water within four blocks and wait until it hardens. Break it with &6Flint and Steel&r in your hand to get Hardened Blood Shards.",
+  "",
+  "With any other tool it turns back into liquid."
+ ],
+ "quest.7B456D88B1A6D683.title": "Blood Infuser",
+ "quest.7B456D88B1A6D683.quest_desc": [
+  "The Blood Infuser makes Dark Power Gems for only a quarter of a bucket of blood each, and fills items that run on blood. It needs no power.",
+  "",
+  "Put a Blood Extractor into its slot to fill it."
+ ],
+ "quest.5B5B2CCAB0DF1906.title": "Blood Chest",
+ "quest.5B5B2CCAB0DF1906.quest_desc": [
+  "The Blood Chest slowly repairs the tools inside with blood.",
+  "",
+  "Sometimes it puts a curse on one of them. The Purifier removes it."
+ ],
+ "quest.2221540724813413.title": "Purifier",
+ "quest.2221540724813413.quest_desc": [
+  "The Purifier removes curses. Right-click it with the Blood Extractor until it is full, then with the cursed tool. It uses one bucket per level. Take the tool back with an empty hand.",
+  "",
+  "[\"\", \"It also moves an enchantment from an item into a book and keeps the item. Fill it up and put in the item and a \", {\"text\": \"Blook\", \"color\": \"gold\"}, \", which the Blood Infuser makes after you have a \", {\"text\": \"Promise\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"03AF891D52AB6373\", \"page\": 0}}}, \".\"]"
+ ],
+ "quest.6610F706211613DB.title": "Dark Stick",
+ "quest.6610F706211613DB.quest_desc": [
+  "Dark Sticks are for the broom. You make them from a Dark Gem and Undead Planks.",
+  "",
+  "Craft a sapling with shears to get a dead one, and infuse it in the Blood Infuser to get an &6Undead Sapling&r. Plant that on dirt."
+ ],
+ "quest.2DAC7447045798B5.title": "Broom",
+ "quest.2DAC7447045798B5.quest_desc": [
+  "You can fly on the Broom as long as it has blood. Fill it in the Blood Infuser, right-click to fly and sneak to get off.",
+  "",
+  "Craft it from a rod, a brush and a cap. Each part can be made of many materials, which change how it flies.",
+  "",
+  "[\"\", \"You need seven \", {\"text\": \"Crushed Dark Gems\", \"color\": \"gold\"}, \". Crush them in the \", {\"text\": \"Squeezer\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"79F2F2D7F59DCAF8\", \"page\": 0}}}, \" one at a time and lift it with redstone after each.\"]"
+ ],
+ "quest.37C9740C34028D68.title": "Sanguinary Pedestal",
+ "quest.37C9740C34028D68.quest_desc": [
+  "The Sanguinary Pedestal collects blood for you. Put a &6Spiked Plate&r on top, at a place where monsters walk. The plate kills them, and they drop everything as if you had killed them.",
+  "",
+  "Use a fluid pipe to move the blood, for example into the Blood Infuser."
+ ],
+ "quest.03AF891D52AB6373.title": "Promise of Tenacity",
+ "quest.03AF891D52AB6373.quest_desc": [
+  "A Promise of Tenacity in the Blood Infuser unlocks better recipes.",
+  "",
+  "[\"\", \"1. Craft a bowl from three Dark Power Gems and add two \", {\"text\": \"Crushed Dark Gems\", \"color\": \"gold\"}, \" from the \", {\"text\": \"Squeezer\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"79F2F2D7F59DCAF8\", \"page\": 0}}}, \".\"]",
+  "2. Infuse the bowl for five buckets of blood and a block of iron for ten.",
+  "3. Craft both with a spider eye. You get the empty bowl back."
+ ]
+}

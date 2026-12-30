@@ -1,0 +1,20 @@
+{
+ "category": "misc",
+ "key": {
+  "1": "minecraft:egg",
+  "2": "#c:flour",
+  "3": "#c:milks",
+  "5": "#c:spinach",
+  "6": "#c:cheeses",
+  "7": "#c:frying_pans"
+ },
+ "pattern": [
+  "121",
+  "356",
+  " 7 "
+ ],
+ "result": {
+  "id": "croptopia:baked_crepes"
+ },
+ "type": "minecraft:crafting_shaped"
+}

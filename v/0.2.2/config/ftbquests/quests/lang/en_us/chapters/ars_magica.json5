@@ -1,0 +1,125 @@
+{
+ "quest.27ADE72393127C03.title": "Vinteum Dust",
+ "quest.27ADE72393127C03.quest_desc": [
+  "Sieve gravel to get Vinteum Dust, the basic material of Ars Magica. In this mod you build your own spells from parts.",
+  "",
+  "For &6Liquid Etherium&r, craft nine dust into a block and put the block, a water bucket and an empty bucket into one row of the crafting grid."
+ ],
+ "quest.133FC293EE556491.title": "Arcane Compendium",
+ "quest.133FC293EE556491.quest_desc": [
+  "The Arcane Compendium is the guide of the mod, and taking it lets you use magic.",
+  "",
+  "1. Put an &6Item Frame&r on a wall, one block above the floor, and a normal book into it.",
+  "2. Pour the Liquid Etherium on the floor two blocks in front of it.",
+  "3. Take the book after three seconds. Pick the Etherium up again, because you need it later.",
+  "",
+  "The eye on the page of a building shows the building in your world."
+ ],
+ "quest.29DCD29986389D09.title": "Occulus",
+ "quest.29DCD29986389D09.quest_desc": [
+  "In the Occulus you spend skill points on spell parts. You start with three blue points and get another with every level.",
+  "",
+  "Learn &6Touch&r and then &6Dig&r for your first spell. The third point is free.",
+  "",
+  "It takes a &6Topaz&r, which you get from sieved crushed deepslate."
+ ],
+ "quest.5B3B342D39EDBD40.title": "Inscription Table",
+ "quest.5B3B342D39EDBD40.quest_desc": [
+  "At the Inscription Table you write the recipe of a spell. Put in a &6Book and Quill&r. Your skills are at the top.",
+  "",
+  "Drag &6Touch&r into the first brown square and &6Dig&r into the row at the bottom, then take the book out. The spell itself is made at the Crafting Altar."
+ ],
+ "quest.370E84CFBF29CD40.title": "Crafting Altar",
+ "quest.370E84CFBF29CD40.quest_desc": [
+  "The Crafting Altar makes your spells. Show it with the &6Compendium&r and build it: 38 stone bricks, 12 stone brick stairs, six &6Magic Wall&r, the core, a lectern, a lever and five blocks of lapis lazuli. Keep the inside empty.",
+  "",
+  "Better blocks allow longer spells. With lapis a spell can have eleven ingredients, with Blocks of Vitrium 23. Your first one has ten."
+ ],
+ "quest.1D22870BB9F2C3C0.title": "First Spell",
+ "quest.1D22870BB9F2C3C0.quest_desc": [
+  "Put the recipe on the lectern of the altar. It shows the next ingredient above the lectern. Throw each one under the arch in that order. The four iron tools have to be new.",
+  "",
+  "Your first right-click with the spell asks for a name and an icon. It breaks blocks like an iron pickaxe and never wears out."
+ ],
+ "quest.22C7FA2BAC18122C.title": "Spell Book",
+ "quest.22C7FA2BAC18122C.quest_desc": [
+  "The Spell Book holds all your spells in one slot. Sneak and right-click to put spells in, and sneak and scroll to choose one.",
+  "",
+  "Scrolling only reaches the left page."
+ ],
+ "quest.3050B62981BDFE29.title": "Obelisk",
+ "quest.3050B62981BDFE29.quest_desc": [
+  "The Obelisk makes &6Etherium&r, which some spell parts need. Right-click it with Vinteum Dust or a bucket of Liquid Etherium. Then right-click it with the &6Crystal Wrench&r, and after it the altar core.",
+  "",
+  "When the altar asks for Etherium, flip its lever.",
+  "",
+  "&6Area of Effect&r is such a part: placed after Touch it makes Dig break nine blocks at once. This spell has twelve ingredients, so the altar needs better blocks than lapis."
+ ],
+ "quest.304CDA49E9A7860B.title": "Magic Level 10",
+ "quest.304CDA49E9A7860B.quest_desc": [
+  "You gain levels by casting spells. Each level gives more mana and one blue point. About 35 casts of &6Dig&r bring you to level 10.",
+  "",
+  "&6Area of Effect&r costs seven points: Projectile, Physical Damage, Fire Damage, Frost Damage, Lightning Damage, Magic Damage and then the skill itself. Take &6Frost Damage&r and not &6Frost&r, which is another skill.",
+  "",
+  "From level 10 on every second level also gives a &6green&r point for stronger parts."
+ ],
+ "quest.2FFA93E21F72ECAC.title": "Blink",
+ "quest.2FFA93E21F72ECAC.quest_desc": [
+  "Blink teleports you up to 16 blocks in the direction you look, also through walls. Combine it with &6Self&r. It does not check for a floor, so look before you use it.",
+  "",
+  "You can have it at level 12. The way there is Light, Night Vision, True Sight, Invisibility and Self for blue points, then Random Teleport and Blink for two green ones.",
+  "",
+  "[\"\", \"Self needs \", {\"text\": \"Aum\", \"color\": \"gold\"}, \", a flower from the \", {\"text\": \"Market\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"7542BB63AEE6F91D\", \"page\": 0}}}, \".\"]"
+ ],
+ "quest.4E610A1D529DB8E1.title": "Iron Inlay",
+ "quest.4E610A1D529DB8E1.quest_desc": [
+  "Iron Inlays form the ring that calls the first boss. You need eight.",
+  "",
+  "For &6Arcane Ash&r, craft &6Arcane Compound&r from two each of glowstone, redstone, netherrack and stone, and smelt it. One ash and eight iron ingots make an Iron Inlay."
+ ],
+ "quest.246C87D38859173E.title": "Ritual Ring",
+ "quest.246C87D38859173E.quest_desc": [
+  "Build the ring in a hall at least nine blocks wide and five high, away from your machines.",
+  "",
+  "1. Put one chiseled stone bricks into the middle of the floor and obsidian around it.",
+  "2. Lay the Iron Inlays on the obsidian.",
+  "3. Place the four Vinteum Torches two blocks from the middle.",
+  "",
+  "Keep an emerald, a Topaz and a &6Chimerite&r for the fight. You get Chimerite from sieved gravel.",
+  "",
+  "The plan is on the next page.",
+  "{@pagebreak}",
+  "{image:jarworlds:textures/plan/ars_magica_ring.png width:40 height:40}",
+  "[\"\", {\"text\": \"■ \", \"color\": \"#5dade2\"}, \"Vinteum Torch\"]",
+  "[\"\", {\"text\": \"■ \", \"color\": \"#b8b8c0\"}, \"Iron Inlay, obsidian below\"]",
+  "[\"\", {\"text\": \"■ \", \"color\": \"#c0392b\"}, \"stays empty, Chiseled Stone Bricks below\"]"
+ ],
+ "quest.37142F2B418249C6.title": "Earth Guardian",
+ "quest.37142F2B418249C6.quest_desc": [
+  "To call the Earth Guardian, stand in the middle of the ring, look down and drop an emerald, a Topaz and a Chimerite quickly one after the other. They are used up every time.",
+  "",
+  "It throws rocks and breaks walls when it is stuck. &6Frost Damage&r and &6Drowning Damage&r hurt it twice as much. Fire and lightning do nothing.",
+  "",
+  "It drops a strong chestplate."
+ ],
+ "quest.0D9A162E54D3DB95.title": "Arcane Guardian",
+ "quest.0D9A162E54D3DB95.quest_desc": [
+  "The Arcane Guardian drops the &6Arcane Spell Book&r, which makes your spells stronger and cheaper.",
+  "",
+  "Build a ring of eight Iron Inlays and an empty lectern that faces it, with three bookshelves on top of each other on both sides. The Compendium shows it. Then drop a second &6Compendium&r into the middle. It is used up."
+ ],
+ "quest.354F4B6ED8ECFD7F.title": "Gold Inlay",
+ "quest.354F4B6ED8ECFD7F.quest_desc": [
+  "You need eight Gold Inlays to call the Air Guardian. Each takes eight gold ingots and one &6Purified Vinteum Dust&r.",
+  "",
+  "[\"\", \"Craft that dust from Arcane Ash, Vinteum Dust and one each of \", {\"text\": \"Cerublossom\", \"color\": \"gold\"}, \" and \", {\"text\": \"Desert Nova\", \"color\": \"gold\"}, \", which the \", {\"text\": \"Market\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"7542BB63AEE6F91D\", \"page\": 0}}}, \" sells. Buy a \", {\"text\": \"Tarma Root\", \"color\": \"gold\"}, \" there too.\"]"
+ ],
+ "quest.00B64E0DEA0F2D40.title": "Air Guardian",
+ "quest.00B64E0DEA0F2D40.quest_desc": [
+  "The Air Guardian appears only at height 128 or more, which &bF3&r shows. Dig a wide hall there, ten blocks high, lay a ring of eight Gold Inlays and drop a &6Tarma Root&r into the middle.",
+  "",
+  "It breaks the roof and throws you far away, so wear your best armour. Use a sword, because arrows do nothing.",
+  "",
+  "It drops the &6Air Sled&r, which you can fly. Sneak and right-click the sled with an empty hand to pick it up."
+ ]
+}

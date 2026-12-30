@@ -1,0 +1,112 @@
+{
+ "quest.0E6BEC41125FF93E.title": "Certus Quartz",
+ "quest.0E6BEC41125FF93E.quest_desc": [
+  "Sieve sand to get your first Certus Quartz Crystals. AE2 needs them for almost everything, and you can grow more after the first few.",
+  "",
+  "With AE2 you can order a whole machine, and the network crafts it with all its parts."
+ ],
+ "quest.698FB48F0AA77199.title": "Charger",
+ "quest.698FB48F0AA77199.quest_desc": [
+  "The Charger turns Certus Quartz into &6Charged Certus Quartz Crystals&r. It needs power, or a wooden &6Crank&r on top that you turn by hand.",
+  "",
+  "Charge a normal book to get the AE2 guide."
+ ],
+ "quest.64A0AC04F8A20408.title": "Fluix Crystal",
+ "quest.64A0AC04F8A20408.quest_desc": [
+  "To get two Fluix Crystals, throw a Charged Certus Quartz, a Nether Quartz and a redstone into water.",
+  "",
+  "A charged crystal and one Certus Quartz Dust give two Certus Quartz in the same way."
+ ],
+ "quest.7BC483BFDDF7FC26.title": "Budding Certus Quartz",
+ "quest.7BC483BFDDF7FC26.quest_desc": [
+  "Budding Certus Quartz grows crystals on all sides. To make it, throw a charged crystal and a block of Certus Quartz into water.",
+  "",
+  "Break only the fully grown crystals, because small ones give dust. After a while the block turns back into normal Certus Quartz, and you can repeat it."
+ ],
+ "quest.63603B8F5DCEE338.title": "Growth Accelerator",
+ "quest.63603B8F5DCEE338.quest_desc": [
+  "The Growth Accelerator makes the crystals next to it grow faster. It needs power. Put one on every free side of the budding block."
+ ],
+ "quest.58C74EE8F361E839.title": "Inscriber",
+ "quest.58C74EE8F361E839.quest_desc": [
+  "The Inscriber prints circuits and grinds crystals into dust.",
+  "",
+  "One is enough at first. With five, one for each press and one for the last step, you can automate all processors."
+ ],
+ "quest.2B7C8967B17217F9.title": "Sky Stone",
+ "quest.2B7C8967B17217F9.quest_desc": [
+  "Smelt &6Sky Stone Dust&r to get Sky Stone. The dust comes from sieving dust.",
+  "",
+  "Each of the four presses needs four. Smelt four more again to get the smooth stone for the ME Controller."
+ ],
+ "quest.6496BF5C78E9C414.title": "Inscriber Presses",
+ "quest.6496BF5C78E9C414.quest_desc": [
+  "There are four presses: silicon, gold (logic), certus quartz (calculation) and diamond (engineering). Craft each with four Sky Stone and four iron.",
+  "",
+  "They are not used up. The Inscriber copies a press onto a block of iron."
+ ],
+ "quest.0FA1B3F9E4DD455E.title": "Logic Processor",
+ "quest.0FA1B3F9E4DD455E.quest_desc": [
+  "To make a Logic Processor, print gold with the logic press and silicon with the silicon press. Then put both prints and a redstone into an Inscriber without a press.",
+  "",
+  "&6Calculation Processors&r use certus quartz and &6Engineering Processors&r a diamond."
+ ],
+ "quest.00401DAC9CF3D420.title": "Fluix Glass Cable",
+ "quest.00401DAC9CF3D420.quest_desc": [
+  "Cables connect the network. Every drive, terminal, bus and pattern provider needs one &6channel&r, and this cable carries eight.",
+  "",
+  "A network without a controller has eight channels in total. If a device stays dark, it usually has no channel. Energy acceptors and assemblers need none."
+ ],
+ "quest.680A93F071C616F0.title": "Energy Acceptor",
+ "quest.680A93F071C616F0.quest_desc": [
+  "The Energy Acceptor powers the network from FE. Connect it to your energy pipes and to the AE2 cable."
+ ],
+ "quest.2F7D1846E6C1EF7C.title": "ME Drive",
+ "quest.2F7D1846E6C1EF7C.quest_desc": [
+  "The ME Drive holds ten storage cells. Its lamps show how full each cell is, from green to red."
+ ],
+ "quest.5B6EBA82188B01CB.title": "1k Storage Cell",
+ "quest.5B6EBA82188B01CB.quest_desc": [
+  "The 1k Storage Cell holds about 8,000 items of one kind, and up to 63 different kinds. Every new kind takes some of the space.",
+  "",
+  "Keep tools, armour and other single items in a chest with a &6Storage Bus&r. The network still shows them."
+ ],
+ "quest.3A5712F7BBF8ECAF.title": "Crafting Terminal",
+ "quest.3A5712F7BBF8ECAF.quest_desc": [
+  "The Crafting Terminal shows all your items and has a crafting table. Click the plus in JEI to fill in a recipe.",
+  "",
+  "An Energy Acceptor, an ME Drive with a cell and this terminal, connected with cable, are a complete network."
+ ],
+ "quest.589DB7319748BC26.title": "ME Controller",
+ "quest.589DB7319748BC26.quest_desc": [
+  "The ME Controller gives 32 channels on each side. You need it for more than eight devices. Several blocks next to each other form one bigger controller.",
+  "",
+  "Use &6Dense Cable&r at the controller, because it carries 32 channels."
+ ],
+ "quest.71023308A847AE8B.title": "Pattern Encoding Terminal",
+ "quest.71023308A847AE8B.quest_desc": [
+  "The Pattern Encoding Terminal saves recipes on &6Blank Patterns&r for autocrafting. You can fill them in from JEI.",
+  "",
+  "Crafting patterns are for crafting table recipes. Processing patterns are for machines: you set what goes in and what comes out."
+ ],
+ "quest.272E4833295A6FC7.title": "Pattern Provider",
+ "quest.272E4833295A6FC7.quest_desc": [
+  "The Pattern Provider holds patterns and gives the ingredients to the machine next to it. For crafting table recipes this has to be a &6Molecular Assembler&r."
+ ],
+ "quest.731EED75662CE59F.title": "1k Crafting Storage",
+ "quest.731EED75662CE59F.quest_desc": [
+  "The network needs a crafting CPU for every order. One Crafting Storage block is already a small CPU.",
+  "",
+  "To make a bigger one, build a solid box of several blocks. &6Co-Processing Units&r in it let it work on more steps at the same time."
+ ],
+ "quest.114E6181259AE205.title": "Molecular Assembler",
+ "quest.114E6181259AE205.quest_desc": [
+  "The Molecular Assembler crafts the patterns of the Pattern Provider next to it.",
+  "",
+  "To order something, click it in the terminal, enter the amount and press start. The network also crafts all parts it has patterns for."
+ ],
+ "quest.6B7E52DEEE7FABD1.title": "Vitrium Storage Cell",
+ "quest.6B7E52DEEE7FABD1.quest_desc": [
+  "The Vitrium Storage Cell comes after the 256k cell and is bigger. It holds 128 different kinds and stores items and fluids together."
+ ]
+}

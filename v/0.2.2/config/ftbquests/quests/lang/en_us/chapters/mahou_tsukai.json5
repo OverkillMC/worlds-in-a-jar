@@ -1,0 +1,71 @@
+{
+ "quest.4E53172E03CFFDF8.title": "Knowledge Compendium",
+ "quest.4E53172E03CFFDF8.quest_desc": [
+  "This guide lists all magic circles of Mahou Tsukai and the powders they need. Craft it from paper, leather and red dye."
+ ],
+ "quest.133637D7ADACB3D5.title": "Powdered Ender",
+ "quest.133637D7ADACB3D5.quest_desc": [
+  "Magic circles run on powders. Craft an Ender Pearl with the &6Hammer&r of this mod to get one Powdered Ender. You keep the hammer. A &6Mortar and Pestle&r makes two from one pearl, but costs four diamonds.",
+  "",
+  "You need six Powdered Ender for the first two circles."
+ ],
+ "quest.7306471363D48A16.title": "First Magic Circle",
+ "quest.7306471363D48A16.quest_desc": [
+  "[\"\", \"Right-click with the \", {\"text\": \"Dagger\", \"color\": \"gold\"}, \". It costs one heart. Within the next 15 seconds look along a flat floor and press \", {\"keybind\": \"key.drawMahoujin\", \"color\": \"aqua\"}, \" to draw a circle in front of you.\"]",
+  "",
+  "Circles and spells cost &6Mahou&r, the number on your screen. It refills slowly, faster when you are not hungry, and by half when you sleep. Using it raises your maximum."
+ ],
+ "quest.57CA52E8FBF88C48.title": "Teleport Circle",
+ "quest.57CA52E8FBF88C48.quest_desc": [
+  "Two of these circles teleport you between floors of your base. Right-click an empty circle with three &6Powdered Ender&r, then do the same with a second one.",
+  "",
+  "They can be at any height, but at most 20 blocks apart to the side. Each trip costs 40 mahou. Sneak to stand on a circle without teleporting."
+ ],
+ "quest.512B4546D94E1F7A.title": "Scroll of Strengthening",
+ "quest.512B4546D94E1F7A.quest_desc": [
+  "The Scroll of Strengthening makes a tool faster and more durable for a while.",
+  "",
+  "1. Craft &6Spell Cloth&r from the Dagger and white wool, place it and draw the circle on top.",
+  "2. Add two &6Powdered Diamond&r and one &6Powdered Iron&r, then right-click with an empty hand to get the scroll.",
+  "3. Hold the tool in your other hand, hold right-click with the scroll and let go."
+ ],
+ "quest.0574B409695608A6.title": "Durability Exchange",
+ "quest.0574B409695608A6.quest_desc": [
+  "Durability Exchange turns old tools and swords into mahou, up to ten per second.",
+  "",
+  "Draw a circle on top of a chest, without cloth, and add two &6Powdered Emerald&r and one &6Powdered Diamond&r. Stay near it. Stone swords are good enough. It destroys every tool in the chest."
+ ],
+ "quest.038E13B31A197A4E.title": "Attuned Diamond",
+ "quest.038E13B31A197A4E.quest_desc": [
+  "An Attuned Diamond stores 10,000 mahou for spells that cost more than you can hold. It pays from your inventory.",
+  "",
+  "Craft a diamond with an &6Attuner&r to make it. Hold right-click to fill it with your own mahou, best while you stand next to a Durability Exchange."
+ ],
+ "quest.48EC05283D1390E0.title": "Scroll of Projection",
+ "quest.48EC05283D1390E0.quest_desc": [
+  "The Scroll of Projection copies a tool for a short time. Make it with two &6Powdered Diamond&r and one &6Powdered Quartz&r on Spell Cloth.",
+  "",
+  "Look at the tool, for example in an item frame, and use the scroll once to save it. Use it again to get the copy. Each use costs 1,000 mahou."
+ ],
+ "quest.30E38BE1E04F4F6B.title": "Mystic Code",
+ "quest.30E38BE1E04F4F6B.quest_desc": [
+  "The Mystic Code holds three stacks of scrolls. Sneak and right-click to open it, and right-click to use the chosen scroll.",
+  "",
+  "[\"\", \"Hold \", {\"keybind\": \"key.changeMysticCode\", \"color\": \"aqua\"}, \", point at a scroll and let go to choose it.\"]"
+ ],
+ "quest.254AD3B4EDAB76AE.title": "Caliburn",
+ "quest.254AD3B4EDAB76AE.quest_desc": [
+  "Caliburn is a sword with up to 16 damage. &6Nether Stars&r in the water raise the limit, up to 40 with four.",
+  "",
+  "1. Dig a hall more than 20 blocks wide, far from your base. The floor turns into a lake.",
+  "2. Draw a circle without cloth and add two &6Powdered Diamond&r and one &6Powdered Emerald&r.",
+  "[\"\", \"3. When the circle is gone, throw a sword with \", {\"text\": \"Sharpness\", \"color\": \"gold\"}, \" or \", {\"text\": \"Smite\", \"color\": \"gold\"}, \" into the water with \", {\"keybind\": \"key.drop\", \"color\": \"aqua\"}, \". You need 5,000 mahou in your Attuned Diamond.\"]",
+  "4. Swim down in the middle and take Caliburn within three minutes."
+ ],
+ "quest.6845E2ADD570D247.title": "Scroll of the Reality Marble",
+ "quest.6845E2ADD570D247.quest_desc": [
+  "The Scroll of the Reality Marble takes you and the monster you look at into your own small world to fight. Make it with three &6Powdered Diamond&r on Spell Cloth. It costs 4,000 mahou.",
+  "",
+  "Take the &6Dagger&r with you. When the monster is dead, right-click with it to get back home. Jumping off the edge does not work."
+ ]
+}

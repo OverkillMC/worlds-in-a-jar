@@ -1,0 +1,65 @@
+{
+ "quest.25645AAC13ECFCFD.title": "Coke Oven",
+ "quest.25645AAC13ECFCFD.quest_desc": [
+  "The Coke Oven is a cube of 3 by 3 by 3 Coke Oven Bricks with an empty middle. It needs no power and no fuel.",
+  "",
+  "Railcraft adds steam trains, better tracks and a machine that digs tunnels."
+ ],
+ "quest.0E0801D472CF555E.title": "Creosote and Coal Coke",
+ "quest.0E0801D472CF555E.quest_desc": [
+  "Put coal into the Coke Oven to get &6Coal Coke&r, which burns twice as long as coal, and &6Creosote&r. Put an empty bucket into the slot at the tank to take the Creosote out."
+ ],
+ "quest.35182D1CA2A18CA8.title": "Wooden Railbed",
+ "quest.35182D1CA2A18CA8.quest_desc": [
+  "Every track needs a Railbed. Craft three &6Wooden Ties&r from three wooden slabs and a bucket of Creosote, and a Railbed from four ties."
+ ],
+ "quest.3BD1BE7270B9F8AF.title": "Manual Rolling Machine",
+ "quest.3BD1BE7270B9F8AF.quest_desc": [
+  "Rails are made in the Manual Rolling Machine. It needs no power.",
+  "",
+  "Put three iron down the left side and three down the right, click the rails it shows and wait. You get eight &6Standard Rails&r."
+ ],
+ "quest.59612B5D927E9316.title": "Rails",
+ "quest.59612B5D927E9316.quest_desc": [
+  "Craft six Standard Rails and one Railbed to get 32 Rails."
+ ],
+ "quest.37A075E1EDDA8DBC.title": "Crowbar",
+ "quest.37A075E1EDDA8DBC.quest_desc": [
+  "The Crowbar links carts to a train. Sneak and right-click one cart, then the next. Do the same to unlink them."
+ ],
+ "quest.40D299C92FE46DAE.title": "Blast Furnace Bricks",
+ "quest.40D299C92FE46DAE.quest_desc": [
+  "[\"\", \"You need two Blast Furnace Bricks for the locomotive. They take a Magma Cream, nether bricks and soul sand, which you make with \", {\"text\": \"Witch Water\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"40CDB75E7117D7A7\", \"page\": 0}}}, \".\"]",
+  "",
+  "With 34 of them you can also build a &6Blast Furnace&r, 3 by 3 and four high with an empty middle. It makes steel from iron and coal."
+ ],
+ "quest.77259187BC00745D.title": "Steam Locomotive",
+ "quest.77259187BC00745D.quest_desc": [
+  "Place the Steam Locomotive on a track, fill it with water from a bucket, put coal in and choose &6Running&r. It needs some time to heat up. It also takes coal from chest carts behind it.",
+  "",
+  "[\"\", \"You ride in a minecart linked to it. \", {\"keybind\": \"key.railcraft.loco.faster\", \"color\": \"aqua\"}, \" is faster, \", {\"keybind\": \"key.railcraft.loco.slower\", \"color\": \"aqua\"}, \" slower, \", {\"keybind\": \"key.railcraft.loco.reverse\", \"color\": \"aqua\"}, \" turns it round and \", {\"keybind\": \"key.railcraft.loco.mode\", \"color\": \"aqua\"}, \" changes the mode.\"]"
+ ],
+ "quest.4C40A41068ADF99E.title": "Item Loader and Unloader",
+ "quest.4C40A41068ADF99E.quest_desc": [
+  "The &6Item Loader&r goes above the track and fills carts from the chest beside it. The &6Item Unloader&r goes below the track and empties them into the chest beside it.",
+  "",
+  "Put a &6Locking Track Kit&r on the straight rail at each one, so the cart waits until it is done. Do not give these rails a redstone signal.",
+  "",
+  "Both need stripped acacia wood. You get the sapling from sieved moss."
+ ],
+ "quest.0654EC8E7FFE6524.title": "Tunnel Bore Head",
+ "quest.0654EC8E7FFE6524.quest_desc": [
+  "The Tunnel Bore needs a head to dig. The iron one lasts for 1,500 blocks. The &6Diamond Tunnel Bore Head&r lasts four times as long and is faster."
+ ],
+ "quest.0BAFCE1C149AD260.title": "Tunnel Bore",
+ "quest.0BAFCE1C149AD260.quest_desc": [
+  "The Tunnel Bore digs a tunnel and lays its own track.",
+  "",
+  "1. Dig a start three wide and three high with two free blocks in front and lay a straight rail.",
+  "2. Stand in line with the track and place the bore. It drives towards you.",
+  "3. Link chest carts behind it.",
+  "4. Give it a head, coal, rails and gravel for holes in the floor.",
+  "",
+  "It stops at lava and at blocks that are not natural ground."
+ ]
+}

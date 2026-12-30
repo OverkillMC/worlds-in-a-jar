@@ -1,0 +1,121 @@
+{
+ "quest.20CBE046F23BFC03.title": "Pity Machine Frame",
+ "quest.20CBE046F23BFC03.quest_desc": [
+  "The Pity Machine Frame is the base of the first Industrial Foregoing machines. Craft several.",
+  "",
+  "The mod has machines that sow, harvest, milk and shear for you."
+ ],
+ "quest.7C49A5A9F93AD0B6.title": "Fluid Extractor",
+ "quest.7C49A5A9F93AD0B6.quest_desc": [
+  "The Fluid Extractor gets &6Latex&r out of the log behind it. The back is the side away from its front.",
+  "",
+  "It works without power, but with power one log gives three times as much. The log is used up after a while. Acacia and mangrove give twice as much as oak."
+ ],
+ "quest.52181456724986A0.title": "Latex Processing Unit",
+ "quest.52181456724986A0.quest_desc": [
+  "The Latex Processing Unit makes &6Dry Rubber&r from Latex, water and a little power.",
+  "",
+  "Industrial Foregoing machines do not take or give anything at the sides until you set them. Click a coloured button in the screen, choose a side and set it to push or pull."
+ ],
+ "quest.61C79551F3451D3D.title": "Plastic",
+ "quest.61C79551F3451D3D.quest_desc": [
+  "Smelt Dry Rubber to get Plastic. Most of the next machines take two to four of it.",
+  "",
+  "The Plastic Sheet of Oritech works in the same recipes."
+ ],
+ "quest.648C543AEAF680FC.title": "Plant Sower",
+ "quest.648C543AEAF680FC.quest_desc": [
+  "The Plant Sower plants seeds. Place it under the field. It starts with one block, and a &6Range Addon&r makes the field bigger. Give the Plant Gatherer the same addon.",
+  "",
+  "From nine blocks on, each of its nine slots plants one part of the field, shown by the colours on the block."
+ ],
+ "quest.533E104C83730F54.title": "Plant Gatherer",
+ "quest.533E104C83730F54.quest_desc": [
+  "The Plant Gatherer harvests ripe plants and whole trees behind it. The button in its screen shows the area.",
+  "",
+  "Pipe some of the seeds back into the Plant Sower."
+ ],
+ "quest.58E8AFF7F2C39C56.title": "Bioreactor",
+ "quest.58E8AFF7F2C39C56.quest_desc": [
+  "The Bioreactor makes &6Biofuel&r from seeds, crops, saplings, mushrooms and dyes. It needs water and power.",
+  "",
+  "Put in many different things. With nine kinds, each one gives more than four times as much."
+ ],
+ "quest.34A9A81FD115C7B4.title": "Biofuel Generator",
+ "quest.34A9A81FD115C7B4.quest_desc": [
+  "The Biofuel Generator burns Biofuel for 160 FE per tick. It stops when its storage is full, so no fuel is lost."
+ ],
+ "quest.7D52A4C464386A10.title": "Dissolution Chamber",
+ "quest.7D52A4C464386A10.quest_desc": [
+  "The Dissolution Chamber crafts with up to eight items and one fluid. The order of the items does not matter.",
+  "",
+  "You need it for the better machine frames and for addons."
+ ],
+ "quest.5D9BFFB6F37E8FB6.title": "Simple Machine Frame",
+ "quest.5D9BFFB6F37E8FB6.quest_desc": [
+  "The Simple Machine Frame is made in the Dissolution Chamber with &6Latex&r. Pipe the Latex into its tank."
+ ],
+ "quest.0625F5B31CB8AF79.title": "Mob Slaughter Factory",
+ "quest.0625F5B31CB8AF79.quest_desc": [
+  "The Mob Slaughter Factory kills the mobs behind it and makes &6Liquid Meat&r and &6Pink Slime&r. They leave no items and no experience.",
+  "",
+  "You need Pink Slime for the next frame. Cows give a lot of it, zombies almost none."
+ ],
+ "quest.514F4F728C626662.title": "Advanced Machine Frame",
+ "quest.514F4F728C626662.quest_desc": [
+  "The Advanced Machine Frame needs two Netherite Scrap and 500 mB of Pink Slime, about three cows.",
+  "",
+  "You get Ancient Debris by sieving crushed blackstone."
+ ],
+ "quest.7960DD76ED31A4AE.title": "Mob Crusher",
+ "quest.7960DD76ED31A4AE.quest_desc": [
+  "The Mob Crusher kills mobs like a player, so you get all their drops. It stores the experience as liquid &6Essence&r.",
+  "",
+  "[\"\", \"Put it at the end of your \", {\"text\": \"Mob Farm\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"306FE07A7A254E3A\", \"page\": 0}}}, \".\"]"
+ ],
+ "quest.4D3EB2C07755010C.title": "Animal Rancher",
+ "quest.4D3EB2C07755010C.quest_desc": [
+  "The Animal Rancher milks the cows and shears the sheep behind it."
+ ],
+ "quest.30BC3689F248C126.title": "Sewer",
+ "quest.30BC3689F248C126.quest_desc": [
+  "The Sewer collects the waste of the animals above it. It also collects experience, including yours when you stand on it."
+ ],
+ "quest.607BBB5070F3F556.title": "Fertilizer",
+ "quest.607BBB5070F3F556.quest_desc": [
+  "Fertilizer works like bone meal. The &6Sewage Composter&r makes it from the waste of the Sewer."
+ ],
+ "quest.7DEB4DD4EFCC9114.title": "Hydroponic Bed",
+ "quest.7DEB4DD4EFCC9114.quest_desc": [
+  "The Hydroponic Bed grows one plant much faster than a field. Plant it on top and give the bed water and power. Nether wart works too."
+ ],
+ "quest.460C5384B44AC2C3.title": "Laser Drill",
+ "quest.460C5384B44AC2C3.quest_desc": [
+  "The Laser Drill makes ores from power, without a mine.",
+  "",
+  "1. Place the &6Ore Laser Base&r.",
+  "2. Step back, look straight at the base and place the drill with one free block between them. The laser comes out of its back.",
+  "3. Check its screen: it shows a target when it has found the base.",
+  "4. Set the depth on the screen of the base to 10.",
+  "",
+  "One drill uses 20 FE per tick and makes an ore about every four minutes. Several drills can work on one base."
+ ],
+ "quest.1E23F09D60417E96.title": "Laser Lens",
+ "quest.1E23F09D60417E96.quest_desc": [
+  "A Laser Lens in the Ore Laser Base makes one kind of ore more common. The colour decides which, and JEI shows them all.",
+  "",
+  "Light blue is for diamonds. Set the depth to 10 for it. Six lenses of one colour work best."
+ ],
+ "quest.3B8E2EAB1EFA5E5D.title": "Vitrium Laser Lens",
+ "quest.3B8E2EAB1EFA5E5D.quest_desc": [
+  "With the Vitrium Laser Lens the Laser Drill makes Vitrium Nuggets.",
+  "",
+  "Set the depth to 133 or more, where fewer other ores get in the way. Use six lenses and several drills to make it faster."
+ ],
+ "quest.2D93DDBD29EAFEFF.title": "Vitrium Processing Addon",
+ "quest.2D93DDBD29EAFEFF.quest_desc": [
+  "The Vitrium Processing Addon lets a machine do eight jobs at once. The best normal one does three.",
+  "",
+  "Each machine takes only one Processing Addon."
+ ]
+}

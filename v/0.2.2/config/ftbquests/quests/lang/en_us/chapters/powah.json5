@@ -1,0 +1,66 @@
+{
+ "quest.3036F96422BFE0A3.title": "Dielectric Paste",
+ "quest.3036F96422BFE0A3.quest_desc": [
+  "Dielectric Paste is the basic material of Powah. Craft it from coal, clay and a bucket of lava.",
+  "",
+  "Every Powah machine comes in seven tiers. You upgrade the old one, so nothing is lost."
+ ],
+ "quest.70A5AE12340135F1.title": "Dielectric Casing",
+ "quest.70A5AE12340135F1.quest_desc": [
+  "You need a Dielectric Casing for every Powah machine. Make &6Dielectric Rods&r from paste and iron bars first."
+ ],
+ "quest.13AB0FB2C3E916C9.title": "First Powah Generator",
+ "quest.13AB0FB2C3E916C9.quest_desc": [
+  "Choose one of three generators:",
+  "",
+  "• &6Furnator&r: burns coal",
+  "• &6Magmator&r: burns lava",
+  "• &6Thermo Generator&r: sits on top of lava without using it up, and needs a little water"
+ ],
+ "quest.11E1063D3CE640DC.title": "Energizing Orb",
+ "quest.11E1063D3CE640DC.quest_desc": [
+  "The Energizing Orb turns items into Powah's metals and crystals with power. It gets the power from Energizing Rods, not from a cable."
+ ],
+ "quest.07A4DFEC4E35E0AE.title": "Energizing Rod",
+ "quest.07A4DFEC4E35E0AE.quest_desc": [
+  "Energizing Rods power the orb. Place them at most four blocks away from it and connect them to a cable or an Energy Cell. More rods make it faster."
+ ],
+ "quest.53D1BA32F0EEA999.title": "Energized Steel",
+ "quest.53D1BA32F0EEA999.quest_desc": [
+  "Energize one iron and one gold ingot in the orb to get two Energized Steel. You need it for the &6Hardened&r tier of generators, cells and cables."
+ ],
+ "quest.3151F262B7D1BD88.title": "Blazing Crystal",
+ "quest.3151F262B7D1BD88.quest_desc": [
+  "Energize a Blaze Rod to get a Blazing Crystal for the next tier. It takes twelve times as much power as Energized Steel, so add more rods."
+ ],
+ "quest.25C41AC64D1408D4.title": "Niotic Crystal",
+ "quest.25C41AC64D1408D4.quest_desc": [
+  "Energize a diamond and a Vitrium Ingot to get a Niotic Crystal. Niotic machines are several times stronger than blazing ones."
+ ],
+ "quest.47F3163C3D1CBDB4.title": "Uraninite",
+ "quest.47F3163C3D1CBDB4.quest_desc": [
+  "Uraninite is the fuel of the reactor. Smelt uranium and energize the ingots in the orb.",
+  "",
+  "[\"\", \"Uranium comes from Grit with a \", {\"text\": \"Diamond Mesh\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"693901000F964028\", \"page\": 0}}}, \". The reactor takes 36 Uraninite to build and more as fuel, so use several \", {\"text\": \"Auto Sieves\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"1B7767096C05E9EC\", \"page\": 0}}}, \".\"]"
+ ],
+ "quest.463B419220002BBC.title": "Powah Reactor",
+ "quest.463B419220002BBC.quest_desc": [
+  "The Powah Reactor needs 36 blocks. Hold all of them and place one where 3 by 3 blocks are free, four high. The rest places itself.",
+  "",
+  "It burns uraninite. For cooling it needs water &6and&r ice: with both it makes more power and uses much less fuel. Water alone does nothing. Blue ice lasts longest, and the &6Fluid Freezer&r of Energized Power makes ice from water.",
+  "",
+  "Add coal and redstone for more power once the reactor is cold. In a hot reactor they only burn more fuel."
+ ],
+ "quest.78B91D1F04912311.title": "Ender Cell",
+ "quest.78B91D1F04912311.quest_desc": [
+  "Ender Cells on the same channel share their power, at any distance.",
+  "",
+  "They hold nothing at first. Shift-click an &6Energy Cell&r or a battery into the screen to add storage."
+ ],
+ "quest.78D0E4BDAC4A5FA7.title": "Player Transmitter",
+ "quest.78D0E4BDAC4A5FA7.quest_desc": [
+  "The Player Transmitter charges everything you wear and carry, anywhere in the same dimension. Right-click a &6Binding Card&r to link it to you, then put it in.",
+  "",
+  "To get the pearl for the card, craft an &6Aerial Pearl&r and use it on a zombie."
+ ]
+}

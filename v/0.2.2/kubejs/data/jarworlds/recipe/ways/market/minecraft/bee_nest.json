@@ -1,0 +1,33 @@
+{
+ "type": "farmingforblockheads:market",
+ "defaults": "selling.rare",
+ "category": "farmingforblockheads:other",
+ "result": {
+  "item": "minecraft:bee_nest",
+  "count": 1,
+  "components": {
+   "minecraft:bees": [
+    {
+     "entity_data": {
+      "id": "minecraft:bee"
+     },
+     "ticks_in_hive": 0,
+     "min_ticks_in_hive": 600
+    },
+    {
+     "entity_data": {
+      "id": "minecraft:bee"
+     },
+     "ticks_in_hive": 0,
+     "min_ticks_in_hive": 600
+    }
+   ]
+  }
+ },
+ "payment": {
+  "ingredient": [
+   "minecraft:emerald"
+  ],
+  "count": 8
+ }
+}

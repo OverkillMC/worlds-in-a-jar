@@ -1,0 +1,11 @@
+{
+ "type": "exdeorum:compressed_hammer",
+ "ingredient": [
+  "allthecompressed:deepslate_8x",
+  "allthecompressed:cobbled_deepslate_8x"
+ ],
+ "result": {
+  "id": "jarworlds:compressed_crushed_deepslate_8x"
+ },
+ "result_amount": 1.0
+}

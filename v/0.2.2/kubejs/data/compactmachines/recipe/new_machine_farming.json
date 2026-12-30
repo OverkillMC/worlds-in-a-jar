@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "WWW",
+  "EPS",
+  "WWW"
+ ],
+ "key": {
+  "W": "compactmachines:wall",
+  "E": "compactmachines:enlarging_module",
+  "S": "compactmachines:shrinking_module",
+  "P": "minecraft:diamond_hoe"
+ },
+ "result": {
+  "id": "compactmachines:new_machine",
+  "components": {
+   "compactmachines:machine_color": "#00FF00",
+   "compactmachines:room_template": "compactmachines:farming"
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "has": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "overkill_materials:steel_ingot"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "rewards": {
+  "function": "jarworlds:pack/cakesticklib/setup/steel_ingot"
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "block.mcwfences.acorn_metal_fence": "Acorn Metal Fence",
+ "block.mcwfences.bastion_metal_fence": "Bastion Metal Fence",
+ "block.mcwfences.cathedral_metal_fence": "Cathedral Metal Fence",
+ "block.mcwfences.curved_metal_fence": "Curved Metal Fence",
+ "block.mcwfences.double_curved_metal_fence": "Double Curved Metal Fence",
+ "block.mcwfences.expanded_mesh_metal_fence": "Expanded Mesh Metal Fence",
+ "block.mcwfences.fortress_metal_fence": "Fortress Metal Fence",
+ "block.mcwfences.guardian_metal_fence": "Guardian Metal Fence",
+ "block.mcwfences.mesh_metal_fence": "Mesh Metal Fence",
+ "block.mcwfences.ornate_metal_fence": "Ornate Metal Fence",
+ "block.mcwfences.panelled_metal_fence": "Panelled Metal Fence",
+ "block.mcwfences.twilight_metal_fence": "Twilight Metal Fence",
+ "block.mcwfences.vintage_metal_fence": "Vintage Metal Fence"
+}

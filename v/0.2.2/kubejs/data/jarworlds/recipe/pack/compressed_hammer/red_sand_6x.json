@@ -1,0 +1,8 @@
+{
+ "type": "exdeorum:compressed_hammer",
+ "ingredient": "jarworlds:compressed_crushed_netherrack_6x",
+ "result": {
+  "id": "allthecompressed:red_sand_6x"
+ },
+ "result_amount": 1.0
+}

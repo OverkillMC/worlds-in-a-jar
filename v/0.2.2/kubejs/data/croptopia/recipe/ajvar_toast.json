@@ -1,0 +1,15 @@
+{
+ "category": "misc",
+ "key": {
+  "1": "croptopia:ajvar",
+  "2": "#c:toasts"
+ },
+ "pattern": [
+  "1",
+  "2"
+ ],
+ "result": {
+  "id": "croptopia:ajvar_toast"
+ },
+ "type": "minecraft:crafting_shaped"
+}

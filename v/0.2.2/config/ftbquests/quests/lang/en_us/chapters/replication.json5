@@ -1,0 +1,30 @@
+{
+ "quest.15688FEC254FD579.title": "Replica Ingot",
+ "quest.15688FEC254FD579.quest_desc": [
+  "Sieve crushed deepslate with an iron mesh to get &6Raw Replica&r and smelt it to Replica Ingots. The &6Stratite Jar&r makes the deepslate.",
+  "",
+  "Replication breaks items down into matter and builds other items from it."
+ ],
+ "quest.7643E231056A5835.title": "Disintegrator",
+ "quest.7643E231056A5835.quest_desc": [
+  "The Disintegrator turns items into matter. Each uses 1,500 FE. Hold &bShift&r over an item to see its matter. Ores and some other items do not work.",
+  "",
+  "Connect it with &6Matter Network Pipes&r, which carry matter and power, at the back or the bottom. &6Matter Tanks&r connect only at the top or bottom, and each holds one kind of matter."
+ ],
+ "quest.47189B52DB569F57.title": "Identification Chamber",
+ "quest.47189B52DB569F57.quest_desc": [
+  "The Identification Chamber scans an item so that you can copy it. The item is used up.",
+  "",
+  "Place the &6Chip Storage&r directly on top with a &6Memory Chip&r inside and connect both to the pipe. A chip holds 16 items."
+ ],
+ "quest.305002E2278D8885.title": "Replicator",
+ "quest.305002E2278D8885.quest_desc": [
+  "The Replicator makes the scanned items from matter. Order them in the &6Replication Terminal&r: click an item, enter the amount and press &6Replicate&r. The terminal connects to the pipe only at its back.",
+  "",
+  "One item takes ten seconds and 16,000 FE. Several Replicators share the work."
+ ],
+ "quest.65BD8BAC475D5E6C.title": "Replicator Enclosure",
+ "quest.65BD8BAC475D5E6C.quest_desc": [
+  "Right-click a Replicator with the Enclosure to make it faster: eight seconds for each item instead of ten."
+ ]
+}

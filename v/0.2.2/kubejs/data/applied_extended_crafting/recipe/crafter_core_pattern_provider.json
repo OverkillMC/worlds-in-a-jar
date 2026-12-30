@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "ABA",
+  "CDC",
+  "AEA"
+ ],
+ "key": {
+  "A": "extendedcrafting:crystaltine_ingot",
+  "B": "extendedcrafting:crystaltine_catalyst",
+  "C": "extendedcrafting:crystaltine_component",
+  "D": "extendedcrafting:crafting_core",
+  "E": "ae2:molecular_assembler"
+ },
+ "result": {
+  "id": "applied_extended_crafting:crafter_core_pattern_provider"
+ }
+}

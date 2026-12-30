@@ -1,0 +1,19 @@
+{
+ "model": {
+  "type": "minecraft:condition",
+  "property": "minecraft:has_component",
+  "component": "evilcraft:broom_parts",
+  "on_true": {
+   "type": "evilcraft:broom_part",
+   "tints": [
+    {
+     "type": "evilcraft:broom_part"
+    }
+   ]
+  },
+  "on_false": {
+   "type": "minecraft:model",
+   "model": "evilcraft:item/plain_broom_part"
+  }
+ }
+}

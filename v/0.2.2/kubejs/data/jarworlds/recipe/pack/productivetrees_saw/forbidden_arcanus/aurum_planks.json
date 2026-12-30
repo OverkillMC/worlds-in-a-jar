@@ -1,0 +1,12 @@
+{
+ "type": "productivetrees:sawmill",
+ "input": "#forbidden_arcanus:mysterywood_logs",
+ "output": {
+  "id": "forbidden_arcanus:aurum_planks",
+  "count": 6
+ },
+ "secondary": {
+  "id": "energizedpower:sawdust",
+  "count": 2
+ }
+}

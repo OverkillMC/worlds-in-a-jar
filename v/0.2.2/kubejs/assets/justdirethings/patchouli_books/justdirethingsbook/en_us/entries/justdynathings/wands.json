@@ -1,0 +1,32 @@
+{
+ "name": "More Wands",
+ "icon": "justdynathings:swapper_wand",
+ "category": "justdirethings:justdynathings",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Each of these moves, swaps, lights or hurries blocks. The next pages show how to make them."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "justdynathings:swapper_wand"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "justdynathings:picker_wand"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "justdynathings:advanced_time_wand"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "justdynathings:light_wand"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "justdynathings:advanced_light_wand"
+  }
+ ],
+ "sortnum": 5
+}

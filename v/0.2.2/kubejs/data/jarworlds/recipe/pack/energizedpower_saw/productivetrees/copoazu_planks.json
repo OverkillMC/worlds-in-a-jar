@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:copoazu_logs",
+ "result": {
+  "id": "productivetrees:copoazu_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

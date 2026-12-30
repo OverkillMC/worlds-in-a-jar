@@ -1,0 +1,387 @@
+{
+ "type": "gateways:normal",
+ "size": "large",
+ "color": "#CF352E",
+ "waves": [
+  {
+   "max_wave_time": 600,
+   "setup_time": 100,
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "count": 5,
+     "entity": "minecraft:zombified_piglin"
+    },
+    {
+     "type": "gateways:standard",
+     "count": 3,
+     "entity": "minecraft:wither_skeleton"
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:zombified_piglin",
+     "rolls": 10
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:wither_skeleton",
+     "rolls": 10
+    }
+   ]
+  },
+  {
+   "max_wave_time": 1200,
+   "setup_time": 200,
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "count": 8,
+     "entity": "minecraft:zombified_piglin"
+    },
+    {
+     "type": "gateways:standard",
+     "count": 5,
+     "entity": "minecraft:wither_skeleton"
+    },
+    {
+     "type": "gateways:standard",
+     "count": 3,
+     "entity": "minecraft:blaze"
+    }
+   ],
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.1
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:movement_speed",
+     "operation": "add_multiplied_total",
+     "value": 0.05
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "apothic_attributes:fire_damage",
+     "operation": "add_value",
+     "value": 2.0
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:zombified_piglin",
+     "rolls": 15
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:wither_skeleton",
+     "rolls": 15
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:blaze",
+     "rolls": 10
+    }
+   ]
+  },
+  {
+   "max_wave_time": 1600,
+   "setup_time": 400,
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "count": 8,
+     "entity": "minecraft:zombified_piglin"
+    },
+    {
+     "type": "gateways:standard",
+     "count": 5,
+     "entity": "minecraft:wither_skeleton"
+    },
+    {
+     "type": "gateways:standard",
+     "count": 3,
+     "desc": "name.gateways.withered_ranger",
+     "entity": "minecraft:wither_skeleton",
+     "finalize_spawn": false,
+     "nbt": {
+      "CustomName": {
+       "translate": "name.gateways.withered_ranger",
+       "color": "red"
+      },
+      "CustomNameVisible": 1
+     },
+     "modifiers": [
+      {
+       "type": "gateways:gear_set",
+       "gear_set": "gateways:chain_with_bow"
+      },
+      {
+       "type": "gateways:attribute",
+       "attribute": "apothic_attributes:arrow_damage",
+       "operation": "add_multiplied_base",
+       "value": 0.2
+      }
+     ]
+    },
+    {
+     "type": "gateways:standard",
+     "count": 3,
+     "entity": "minecraft:blaze"
+    }
+   ],
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.15
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:movement_speed",
+     "operation": "add_multiplied_total",
+     "value": 0.05
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "apothic_attributes:fire_damage",
+     "operation": "add_value",
+     "value": 3.0
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "apothic_attributes:arrow_damage",
+     "operation": "add_value",
+     "value": 0.1
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "apothic_attributes:life_steal",
+     "operation": "add_value",
+     "value": 0.1
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:zombified_piglin",
+     "rolls": 15
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:wither_skeleton",
+     "rolls": 30
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:blaze",
+     "rolls": 15
+    }
+   ]
+  },
+  {
+   "max_wave_time": 2400,
+   "setup_time": 400,
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "desc": "name.gateways.butcher",
+     "entity": "minecraft:piglin_brute",
+     "finalize_spawn": false,
+     "nbt": {
+      "CustomName": {
+       "translate": "name.gateways.butcher",
+       "color": "red"
+      },
+      "CustomNameVisible": 1,
+      "IsImmuneToZombification": 1
+     },
+     "modifiers": [
+      {
+       "type": "gateways:gear_set",
+       "gear_set": "gateways:gold_with_axe"
+      },
+      {
+       "type": "gateways:attribute",
+       "attribute": "minecraft:max_health",
+       "operation": "add_value",
+       "value": 30.0
+      },
+      {
+       "type": "gateways:attribute",
+       "attribute": "apothic_attributes:armor_shred",
+       "operation": "add_value",
+       "value": 0.5
+      },
+      {
+       "type": "gateways:attribute",
+       "attribute": "apothic_attributes:prot_shred",
+       "operation": "add_value",
+       "value": 0.25
+      },
+      {
+       "type": "gateways:attribute",
+       "attribute": "minecraft:attack_knockback",
+       "operation": "add_value",
+       "value": 2.5
+      },
+      {
+       "type": "gateways:attribute",
+       "attribute": "minecraft:knockback_resistance",
+       "operation": "add_value",
+       "value": 0.25
+      },
+      {
+       "type": "gateways:attribute",
+       "attribute": "apothic_attributes:life_steal",
+       "operation": "add_value",
+       "value": 0.1
+      }
+     ]
+    },
+    {
+     "type": "gateways:standard",
+     "count": 5,
+     "desc": "name.gateways.withered_ranger",
+     "entity": "minecraft:wither_skeleton",
+     "finalize_spawn": false,
+     "nbt": {
+      "CustomName": {
+       "translate": "name.gateways.withered_ranger",
+       "color": "red"
+      },
+      "CustomNameVisible": 1
+     },
+     "modifiers": [
+      {
+       "type": "gateways:gear_set",
+       "gear_set": "gateways:chain_with_bow"
+      },
+      {
+       "type": "gateways:attribute",
+       "attribute": "apothic_attributes:arrow_damage",
+       "operation": "add_multiplied_base",
+       "value": 0.2
+      }
+     ]
+    },
+    {
+     "type": "gateways:standard",
+     "count": 3,
+     "entity": "minecraft:blaze"
+    }
+   ],
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.25
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:knockback_resistance",
+     "operation": "add_value",
+     "value": 0.5
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:armor",
+     "operation": "add_value",
+     "value": 3.0
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "apothic_attributes:fire_damage",
+     "operation": "add_value",
+     "value": 4.0
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "apothic_attributes:life_steal",
+     "operation": "add_value",
+     "value": 0.1
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:piglin_brute",
+     "rolls": 20
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:wither_skeleton",
+     "rolls": 40
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:blaze",
+     "rolls": 40
+    },
+    {
+     "type": "gateways:stack",
+     "stack": {
+      "id": "forbidden_arcanus:maledictus_pact",
+      "count": 1
+     }
+    },
+    {
+     "type": "gateways:stack",
+     "stack": {
+      "id": "minecraft:wither_skeleton_skull",
+      "count": 1
+     }
+    }
+   ]
+  }
+ ],
+ "rewards": [
+  {
+   "type": "gateways:loot_table",
+   "desc": "rewards.gateways.loot_table.nether_bridge",
+   "loot_table": "minecraft:chests/nether_bridge",
+   "rolls": 10
+  },
+  {
+   "type": "gateways:stack",
+   "stack": {
+    "components": {
+     "minecraft:block_entity_data": {
+      "SpawnData": {
+       "entity": {
+        "id": "minecraft:wither_skeleton"
+       }
+      },
+      "id": "minecraft:mob_spawner"
+     },
+     "minecraft:custom_name": "Wither Skeleton Spawner"
+    },
+    "id": "minecraft:spawner"
+   }
+  }
+ ],
+ "failures": [
+  {
+   "type": "gateways:explosion",
+   "block_damage": false,
+   "fire": false,
+   "strength": 4.0
+  },
+  {
+   "type": "gateways:summon",
+   "entity": {
+    "type": "gateways:standard",
+    "count": 2,
+    "entity": "minecraft:blaze"
+   }
+  }
+ ],
+ "spawn_algorithm": "gateways:inward_spiral"
+}

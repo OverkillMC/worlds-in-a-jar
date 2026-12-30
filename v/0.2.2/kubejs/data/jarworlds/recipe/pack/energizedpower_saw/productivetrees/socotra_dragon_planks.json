@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:socotra_dragon_logs",
+ "result": {
+  "id": "productivetrees:socotra_dragon_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

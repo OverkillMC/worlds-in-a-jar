@@ -1,0 +1,20 @@
+{
+ "category": "misc",
+ "key": {
+  "1": "#c:calamari",
+  "2": "#c:lemons",
+  "3": "#c:olive_oils",
+  "4": "#c:flour",
+  "5": "#c:frying_pans",
+  "6": "#c:sea_lettuce"
+ },
+ "pattern": [
+  "123",
+  "456"
+ ],
+ "result": {
+  "id": "croptopia:fried_calamari",
+  "count": 2
+ },
+ "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,24 @@
+{
+ "model": {
+  "type": "minecraft:condition",
+  "property": "minecraft:has_component",
+  "component": "enderio:block_paint",
+  "on_true": {
+   "type": "enderio:painted",
+   "model": {
+    "Name": "enderio:painted_trapdoor",
+    "Properties": {
+     "facing": "north",
+     "half": "bottom",
+     "open": "false",
+     "powered": "false",
+     "waterlogged": "false"
+    }
+   }
+  },
+  "on_false": {
+   "type": "minecraft:model",
+   "model": "minecraft:block/oak_trapdoor_bottom"
+  }
+ }
+}

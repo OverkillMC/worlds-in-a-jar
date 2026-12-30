@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " A ",
+  "ABA",
+  " A "
+ ],
+ "key": {
+  "A": "minecraft:amethyst_shard",
+  "B": "minecraft:ancient_debris"
+ },
+ "result": {
+  "id": "geore:ancient_debris_shard",
+  "count": 1
+ }
+}

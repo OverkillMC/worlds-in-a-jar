@@ -1,0 +1,14 @@
+{
+ "category": "misc",
+ "result": {
+  "id": "rootsclassic:healing_poultice",
+  "count": 2
+ },
+ "ingredients": [
+  "#c:crops/redcurrant",
+  "minecraft:paper",
+  "rootsclassic:pestle",
+  "rootsclassic:verdant_sprig"
+ ],
+ "type": "minecraft:crafting_shapeless"
+}

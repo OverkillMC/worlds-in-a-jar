@@ -1,0 +1,49 @@
+{
+ "quest.5ECC0148ED68EB6E.title": "Force Gem",
+ "quest.5ECC0148ED68EB6E.quest_desc": [
+  "Sieve gravel with an &6Iron Mesh&r or better to get Force Gems. They turn normal metal into strong tools early in the game.",
+  "",
+  "Keep all of them, because the Force Infuser needs more later."
+ ],
+ "quest.382E2BC220A6DE18.title": "Force Ingot",
+ "quest.382E2BC220A6DE18.quest_desc": [
+  "Craft Force Ingots from one Force Gem and two gold ingots. You get three with gold and two with iron.",
+  "",
+  "One ingot can be crafted into nuggets."
+ ],
+ "quest.1CFB4D922E31E0A3.title": "Force Furnace",
+ "quest.1CFB4D922E31E0A3.quest_desc": [
+  "The Force Furnace smelts twice as fast as a normal furnace with the same amount of fuel per item.",
+  "",
+  "It has one slot for a core. A &6Speed Core&r from the Force Infuser makes it five times faster again."
+ ],
+ "quest.51E004167E17732F.title": "Force Rod",
+ "quest.51E004167E17732F.quest_desc": [
+  "The Force Rod changes items in the crafting grid: iron tools into ingots, a red mushroom into a brown one, a sapling into a &6Force Sapling&r.",
+  "",
+  "With a normal stick it has only two uses, so spend the first one on a sapling. The wood of the Force Tree makes &6Force Sticks&r, and a rod with one of them has 75 uses."
+ ],
+ "quest.7817E572F6F9A81A.title": "Force Pickaxe",
+ "quest.7817E572F6F9A81A.quest_desc": [
+  "The Force Pickaxe is as fast and as durable as a diamond pickaxe, but needs no diamonds. Craft it from three Force Ingots and two &6Force Sticks&r.",
+  "",
+  "The &6Force Sword&r is as strong as a diamond sword. It takes two ingots and a new Force Rod."
+ ],
+ "quest.05CCC5A897EBA718.title": "Force Mitt",
+ "quest.05CCC5A897EBA718.quest_desc": [
+  "The Force Mitt is a pickaxe, shovel, axe and hoe in one."
+ ],
+ "quest.4082FE6F553FDA51.title": "Force Infuser",
+ "quest.4082FE6F553FDA51.quest_desc": [
+  "The Force Infuser puts upgrades into Force tools. Craft an enchanting table with a Force Rod to get it, and a book with a Force Rod to get the &6Upgrade Tome&r.",
+  "",
+  "It needs a little power, Force Gems in their slot and the tome in the book slot. Each upgrade uses four gems."
+ ],
+ "task.241EDD8981709C1B.title": "Done",
+ "quest.543388F6010FD553.title": "First Upgrade",
+ "quest.543388F6010FD553.quest_desc": [
+  "Put the tool into the middle of the Force Infuser, the tome into its slot, &6sugar&r into the open slots around it and press the arrow. Sugar makes a pickaxe faster. A Force Log makes an axe break whole trees.",
+  "",
+  "You can infuse a tool only &6once&r, so fill every open slot. A new tome opens two slots and one more with every level. It gains most from upgrades it has not seen before, so keep your best tools for later."
+ ]
+}

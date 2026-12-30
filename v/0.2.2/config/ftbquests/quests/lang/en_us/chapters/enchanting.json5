@@ -1,0 +1,66 @@
+{
+ "quest.74B14EDA95F49468.title": "Level 30",
+ "quest.74B14EDA95F49468.quest_desc": [
+  "Put 15 bookshelves around your Enchanting Table with one block of air between them, and take the bottom offer for three lapis lazuli.",
+  "",
+  "&6Apothic Enchanting&r lets you go far above level 30 with other shelves. The next quests show how."
+ ],
+ "quest.31A334768F3B4B3D.title": "Hellshelf",
+ "quest.31A334768F3B4B3D.quest_desc": [
+  "The Hellshelf adds &6Eterna&r and &6Quanta&r to the table. The three bars mean:",
+  "",
+  "• &6Eterna&r: the highest level",
+  "• &6Quanta&r: how much the result varies",
+  "• &6Arcana&r: rarer enchantments and more of them"
+ ],
+ "quest.3DB6DD2EA242DD9D.title": "Seashelf",
+ "quest.3DB6DD2EA242DD9D.quest_desc": [
+  "The Seashelf adds &6Eterna&r and &6Arcana&r. Good tables mix it with Hellshelves.",
+  "",
+  "It needs a &6pufferfish&r: craft a &6Driftfin&r or most other fish with four bamboo. You catch them with &6Starcatcher's Rod&r in any pool of water."
+ ],
+ "quest.6A38566277747983.title": "Tome of Scrapping",
+ "quest.6A38566277747983.quest_desc": [
+  "With a Tome of Scrapping you save enchantments from an item. Put both into an anvil, and half of the enchantments move into a book. The item is destroyed."
+ ],
+ "quest.32242CC1A664EC08.title": "Infused Hellshelf",
+ "quest.32242CC1A664EC08.quest_desc": [
+  "The Infused Hellshelf is stronger than the normal one. Put fifteen Hellshelves around the table and enchant one more. The last offer says &6Infusion&r.",
+  "",
+  "[\"\", \"For this you have to go above level 30, which the first world tier does not allow. Press \", {\"keybind\": \"key.apotheosis.open_world_tier_select\", \"color\": \"aqua\"}, \" and switch to Frontier. It goes up to 45.\"]"
+ ],
+ "quest.162F5B493E224FFB.title": "Enchantment Library",
+ "quest.162F5B493E224FFB.quest_desc": [
+  "The Enchantment Library stores all your enchanted books in one block and adds them up. You can take out any enchantment, up to the highest level you have put in."
+ ],
+ "quest.20C5170C84F368DA.title": "Hellshelf of Sight",
+ "quest.20C5170C84F368DA.quest_desc": [
+  "Each Hellshelf of Sight near the table shows one more of the enchantments you will get. Normally you see only one.",
+  "",
+  "It takes four blocks of gold."
+ ],
+ "quest.48CE6AB811B1A289.title": "Blazing Hellshelf",
+ "quest.48CE6AB811B1A289.quest_desc": [
+  "The Blazing Hellshelf gives twice as much Eterna as the infused one. Six of them bring the table to level 60.",
+  "",
+  "Each one hides one of the enchantments the table shows."
+ ],
+ "quest.357B430A6C9775E9.title": "Level 60",
+ "quest.357B430A6C9775E9.quest_desc": [
+  "The world tier &6Ascent&r lets you enchant up to level 60. Some enchantments only appear there, and others go far above their normal level.",
+  "",
+  "Use it for your best tools."
+ ],
+ "quest.1C0ADBA716CC1D6A.title": "Deepshelf",
+ "quest.1C0ADBA716CC1D6A.quest_desc": [
+  "The Deepshelf goes up to level 70 and adds some of all three bars. Craft a &6Dormant Deepshelf&r first and infuse it at the table with 60 Eterna, 40 Quanta and 40 Arcana.",
+  "",
+  "Eight Glowing Hellshelves and four Infused Seashelves are enough for that."
+ ],
+ "quest.217BA8C887B86DBF.title": "Tome of Extraction",
+ "quest.217BA8C887B86DBF.quest_desc": [
+  "The Tome of Extraction moves all enchantments of an item into a book and keeps the item.",
+  "",
+  "Infuse a Tome of Scrapping at the table to get a better one, and that one again. Too much Quanta does not work: use seven Glowing Hellshelves and five Infused Seashelves."
+ ]
+}

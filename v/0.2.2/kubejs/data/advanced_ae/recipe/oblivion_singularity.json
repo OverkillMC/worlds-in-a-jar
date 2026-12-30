@@ -1,0 +1,25 @@
+{
+ "type": "advanced_ae:react",
+ "itemOutput": {
+  "id": "extendedae_plus:oblivion_singularity"
+ },
+ "input_energy": 100000,
+ "input_items": [
+  {
+   "ingredient": "ae2:singularity",
+   "amount": 2
+  },
+  {
+   "ingredient": "minecraft:nether_star",
+   "amount": 1
+  },
+  {
+   "ingredient": "advanced_ae:quantum_alloy_plate",
+   "amount": 4
+  }
+ ],
+ "input_fluid": {
+  "ingredient": "advanced_ae:quantum_infusion_source",
+  "amount": 2000
+ }
+}

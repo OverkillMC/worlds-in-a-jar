@@ -1,0 +1,22 @@
+{
+ "input": {
+  "ingredient": "strainers:purified_gravel",
+  "count": 1
+ },
+ "fluid": {
+  "ingredient": "minecraft:water",
+  "amount": 25
+ },
+ "result": {
+  "item": {
+   "id": "strainers:ore_piece",
+   "components": {
+    "strainers:ore_type": "amber"
+   }
+  },
+  "chance": 0.015
+ },
+ "min_mesh_tier": 5,
+ "additional_chance_per_tier": 0.005,
+ "type": "strainers:strainer"
+}

@@ -1,0 +1,99 @@
+{
+ "quest.14998B620C229403.title": "Steel",
+ "quest.14998B620C229403.quest_desc": [
+  "Craft your first Steel from two iron and two coal. The Foundry makes it for half of that later.",
+  "",
+  "Oritech has a long chain of machines that gets more and more metal out of each ore."
+ ],
+ "quest.07E8D6502AEAC701.title": "Nickel",
+ "quest.07E8D6502AEAC701.quest_desc": [
+  "Sieve Grit to get nickel chunks. Four of them make one ore, which you smelt.",
+  "",
+  "[\"\", \"The \", {\"text\": \"Tide Washer\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"15FFBF22213999D2\", \"page\": 0}}}, \" also finds some nickel when it washes iron.\"]"
+ ],
+ "quest.323F3BD7126DCFA5.title": "Magnetic Coil",
+ "quest.323F3BD7126DCFA5.quest_desc": [
+  "The Magnetic Coil goes into every Motor. Craft it from nickel and steel."
+ ],
+ "quest.6CBBE9C475D54DA1.title": "Motor",
+ "quest.6CBBE9C475D54DA1.quest_desc": [
+  "Nearly every Oritech machine needs Motors. Craft the first ones by hand. The &6Assembler&r makes them cheaper later."
+ ],
+ "quest.2D85E8FE0587E22C.title": "Pulverizer",
+ "quest.2D85E8FE0587E22C.quest_desc": [
+  "The Pulverizer grinds coal into &6Coal Dust&r for the Foundry and the Centrifuge. For ores the Quake Crusher is better."
+ ],
+ "quest.7A238F6D0190EE45.title": "Machine Core",
+ "quest.7A238F6D0190EE45.quest_desc": [
+  "Bigger Oritech machines need Machine Cores around them. Right-click the machine to see where they go.",
+  "",
+  "Basic cores are good enough. Better ones let you attach more addons, but they do not make the machine faster."
+ ],
+ "quest.25596CC61ED1037A.title": "Foundry",
+ "quest.25596CC61ED1037A.quest_desc": [
+  "The Foundry makes Steel from one iron and one Coal Dust. It also makes all other alloys of Oritech."
+ ],
+ "quest.482EC628D62EEFC9.title": "Adamant",
+ "quest.482EC628D62EEFC9.quest_desc": [
+  "Make Adamant from a diamond and a nickel ingot in the Foundry. By hand it takes two of each."
+ ],
+ "quest.65AD203C974C045C.title": "Assembler",
+ "quest.65AD203C974C045C.quest_desc": [
+  "The Assembler makes Motors, coils and other parts with less metal. You can connect it to AE2 or Refined Storage for autocrafting."
+ ],
+ "quest.03C9F6F8DB77BDBE.title": "Centrifuge",
+ "quest.03C9F6F8DB77BDBE.quest_desc": [
+  "The Centrifuge turns Coal Dust into &6Carbon Fibre&r and crushed Ender Pearls into &6Enderic Compound&r."
+ ],
+ "quest.26A6F4836B712C03.title": "Plastic Sheet",
+ "quest.26A6F4836B712C03.quest_desc": [
+  "Plastic Sheets are made from wheat in the Centrifuge.",
+  "",
+  "1. Attach a &6Fluid Addon&r to the Centrifuge and give it water. Open the machine once afterwards, or it does not notice the addon.",
+  "2. Put in packed wheat to get biopolymer.",
+  "3. Put in the biopolymer to get plastic."
+ ],
+ "quest.504549A6DF53CEB1.title": "Speed Addon",
+ "quest.504549A6DF53CEB1.quest_desc": [
+  "The Speed Addon makes a machine 50 percent faster for 20 percent more power. Attach it directly to the machine.",
+  "",
+  "Use an &6Extender&r to get more places for addons."
+ ],
+ "quest.027414BB660FFAB1.title": "Enderic Laser",
+ "quest.027414BB660FFAB1.quest_desc": [
+  "The Enderic Laser digs through everything in one direction, up to 128 blocks. Aim it with the &6Target Designator&r, and never at your base. It does not break glass.",
+  "",
+  "Aim it at an amethyst cluster to get &6Fluxite&r."
+ ],
+ "quest.37E5899568DC9609.title": "Fragment Forge",
+ "quest.37E5899568DC9609.quest_desc": [
+  "The Fragment Forge breaks raw ore into clumps and also gives some of a second metal. The Centrifuge turns the clumps into dust.",
+  "",
+  "[\"\", \"It needs a \", {\"text\": \"Flux Gate\", \"color\": \"gold\"}, \", which takes platinum. Sieve Grit with a \", {\"text\": \"Diamond Mesh\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"693901000F964028\", \"page\": 0}}}, \" to get it.\"]"
+ ],
+ "quest.54CA8B77B1F6EAC2.title": "Cybernetic Augmentation Center",
+ "quest.54CA8B77B1F6EAC2.quest_desc": [
+  "The Cybernetic Augmentation Center gives you permanent upgrades, which you keep when you die.",
+  "",
+  "It needs ten Machine Cores. Right-click it to see where they go, and leave free space on every side.",
+  "",
+  "Do not break it later: you lose its power and all research you have not installed."
+ ],
+ "quest.4F130642659D388C.title": "Synthetic Muscles",
+ "quest.4F130642659D388C.quest_desc": [
+  "Synthetic Muscles make you run faster, and they are a good first upgrade.",
+  "",
+  "1. Place a &6Cybernetic Research Station&r with three cores beside or behind the center.",
+  "2. Fill the center with power and walk into it.",
+  "3. Research &6Synthetic Muscles&r for 5 million FE, two Motors and four Biosteel.",
+  "4. Install them for one more Motor."
+ ],
+ "quest.67046B6BF28BF654.title": "Vitrium Skin",
+ "quest.67046B6BF28BF654.quest_desc": [
+  "With this upgrade fire and lava do not hurt you.",
+  "",
+  "1. Research &6Hardened Plating&r, then &6Carbon-Reinforced Lungs&r. Both together take 50 million FE, steel, iron, Biosteel and Carbon Fibre.",
+  "2. Build an &6Arcane Research Station&r.",
+  "3. Research the skin with 32 vitrium, 64 blaze powder and 200 million FE. Installing it takes four more vitrium."
+ ]
+}

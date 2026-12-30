@@ -1,0 +1,18 @@
+{
+ "category": "misc",
+ "key": {
+  "D": "#c:dusts/ender_pearl",
+  "G": "#c:ingots/stratite",
+  "L": "appflux:core_256k",
+  "P": "ae2:engineering_processor"
+ },
+ "pattern": [
+  "DPD",
+  "LGL",
+  "DLD"
+ ],
+ "result": {
+  "id": "appflux:core_1m"
+ },
+ "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "5330464FF4473721",
+ "order_index": 0,
+ "loot_size": 1,
+ "rewards": [
+  {
+   "id": "1696236451C5C7C0",
+   "item": {
+    "id": "minecraft:torch",
+    "count": 1
+   },
+   "count": 32
+  },
+  {
+   "id": "61D7B65A2EC72D43",
+   "item": {
+    "id": "minecraft:oak_log",
+    "count": 1
+   },
+   "count": 32
+  },
+  {
+   "id": "4D5964445AD1BF6E",
+   "item": {
+    "id": "minecraft:cooked_beef",
+    "count": 1
+   },
+   "count": 8
+  }
+ ]
+}

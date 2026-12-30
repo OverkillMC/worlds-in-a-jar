@@ -1,0 +1,15 @@
+{
+ "category": "misc",
+ "result": {
+  "id": "croptopia:banana_nut_bread",
+  "count": 2
+ },
+ "ingredients": [
+  "#c:crops/cinnamon",
+  "minecraft:sugar",
+  "#c:flour",
+  "#c:bananas",
+  "#c:nuts"
+ ],
+ "type": "minecraft:crafting_shapeless"
+}

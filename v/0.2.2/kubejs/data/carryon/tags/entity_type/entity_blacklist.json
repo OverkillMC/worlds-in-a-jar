@@ -1,0 +1,128 @@
+{
+ "values": [
+  {
+   "id": "arsmagicalegacy:air_sled",
+   "required": false
+  },
+  {
+   "id": "arsmagicalegacy:witchwood_chest_boat",
+   "required": false
+  },
+  {
+   "id": "industrialforegoing:infinity_nuke",
+   "required": false
+  },
+  {
+   "id": "minecraft:acacia_chest_boat",
+   "required": false
+  },
+  {
+   "id": "minecraft:bamboo_chest_raft",
+   "required": false
+  },
+  {
+   "id": "minecraft:birch_chest_boat",
+   "required": false
+  },
+  {
+   "id": "minecraft:cherry_chest_boat",
+   "required": false
+  },
+  {
+   "id": "minecraft:dark_oak_chest_boat",
+   "required": false
+  },
+  {
+   "id": "minecraft:jungle_chest_boat",
+   "required": false
+  },
+  {
+   "id": "minecraft:mangrove_chest_boat",
+   "required": false
+  },
+  {
+   "id": "minecraft:oak_chest_boat",
+   "required": false
+  },
+  {
+   "id": "minecraft:pale_oak_chest_boat",
+   "required": false
+  },
+  {
+   "id": "minecraft:piglin",
+   "required": false
+  },
+  {
+   "id": "minecraft:spruce_chest_boat",
+   "required": false
+  },
+  {
+   "id": "minecraft:villager",
+   "required": false
+  },
+  {
+   "id": "occultism:afrit",
+   "required": false
+  },
+  {
+   "id": "occultism:beaver_familiar",
+   "required": false
+  },
+  {
+   "id": "occultism:djinni",
+   "required": false
+  },
+  {
+   "id": "occultism:dragon_familiar",
+   "required": false
+  },
+  {
+   "id": "occultism:drikwing",
+   "required": false
+  },
+  {
+   "id": "occultism:foliot",
+   "required": false
+  },
+  {
+   "id": "occultism:greedy_familiar",
+   "required": false
+  },
+  {
+   "id": "occultism:marid",
+   "required": false
+  },
+  {
+   "id": "occultism:otherplanks_chest_boat",
+   "required": false
+  },
+  {
+   "id": "occultism:wingnis",
+   "required": false
+  },
+  {
+   "id": "sophisticatedstorageinmotion:storage_boat",
+   "required": false
+  },
+  {
+   "id": "starcatcher:tackle_box_boat",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:arcane_bore",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:turret_crossbow",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:turret_crossbow_advanced",
+   "required": false
+  },
+  {
+   "id": "the_bumblezone:beehemoth",
+   "required": false
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "quest.3A2D6B2EEA8F90B1.title": "Model Framework",
+ "quest.3A2D6B2EEA8F90B1.quest_desc": [
+  "The Model Framework is an empty data model. Hostile Neural Networks makes mob loot with power, without a mob farm."
+ ],
+ "quest.0B659F61BB737AE8.title": "Data Model",
+ "quest.0B659F61BB737AE8.quest_desc": [
+  "Right-click a living mob with the Model Framework to get its Data Model. Each model works for one kind of mob.",
+  "",
+  "Start with a zombie: it gives iron, carrots and potatoes."
+ ],
+ "quest.6819725CAE3EDF0C.title": "Deep Learner",
+ "quest.6819725CAE3EDF0C.quest_desc": [
+  "Data Models get better while you carry them in the Deep Learner and kill that mob. It holds four.",
+  "",
+  "The first level takes six kills and the next one twelve."
+ ],
+ "quest.356EE3A0A9B3D950.title": "Prediction Matrix",
+ "quest.356EE3A0A9B3D950.quest_desc": [
+  "The Simulation Chamber uses one Prediction Matrix for every run, so you need a lot of them."
+ ],
+ "quest.0C6BF0577F4900F2.title": "Simulation Chamber",
+ "quest.0C6BF0577F4900F2.quest_desc": [
+  "The Simulation Chamber makes predictions from a Data Model, matrices and power. Every run gives a &6Generalized Prediction&r. A better model gives more predictions of the mob itself.",
+  "",
+  "You can also set it to train the model."
+ ],
+ "quest.7FDA669969C981E2.title": "Predictions",
+ "quest.7FDA669969C981E2.quest_desc": [
+  "Put the prediction of a mob into the Loot Fabricator to get its loot.",
+  "",
+  "[\"\", \"Generalized Predictions are for crafting: with a cheap item they become string, bones, Ender Pearls and more. Press \", {\"keybind\": \"key.jei.showUses\", \"color\": \"aqua\"}, \" on one to see everything.\"]"
+ ],
+ "quest.039BCA08F8CBE8E0.title": "Loot Fabricator",
+ "quest.039BCA08F8CBE8E0.quest_desc": [
+  "The Loot Fabricator turns the prediction of a mob into the drop you choose, for example a zombie prediction into eight iron ingots.",
+  "",
+  "It takes a Netherite Ingot."
+ ],
+ "quest.7F7D24B2888AA7BC.title": "Fabrication Directive",
+ "quest.7F7D24B2888AA7BC.quest_desc": [
+  "The Fabrication Directive copies the settings of one Loot Fabricator to another. Right-click to copy, sneak and right-click to paste."
+ ]
+}

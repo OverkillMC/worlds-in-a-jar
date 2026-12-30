@@ -1,0 +1,31 @@
+{
+ "id": "124EB20AAFC86044",
+ "order_index": 6,
+ "loot_size": 1,
+ "rewards": [
+  {
+   "id": "4814C0E522A0B565",
+   "item": {
+    "id": "minecraft:diamond",
+    "count": 1
+   },
+   "count": 2
+  },
+  {
+   "id": "10B4A8BCAB3D83EE",
+   "item": {
+    "id": "minecraft:quartz",
+    "count": 1
+   },
+   "count": 16
+  },
+  {
+   "id": "6D403737198280CD",
+   "item": {
+    "id": "minecraft:amethyst_shard",
+    "count": 1
+   },
+   "count": 16
+  }
+ ]
+}

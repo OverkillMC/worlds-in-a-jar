@@ -1,0 +1,14 @@
+{
+ "model": {
+  "type": "minecraft:condition",
+  "property": "minecraft:has_component",
+  "component": "enderio:conduit",
+  "on_true": {
+   "type": "enderio:conduit"
+  },
+  "on_false": {
+   "type": "minecraft:model",
+   "model": "enderio:item/plain_conduit"
+  }
+ }
+}

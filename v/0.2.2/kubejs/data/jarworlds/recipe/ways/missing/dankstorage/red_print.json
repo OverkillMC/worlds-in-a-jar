@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " R ",
+  "RPR",
+  " R "
+ ],
+ "key": {
+  "R": "minecraft:redstone",
+  "P": "minecraft:paper"
+ },
+ "result": {
+  "id": "dankstorage:red_print",
+  "count": 1
+ }
+}

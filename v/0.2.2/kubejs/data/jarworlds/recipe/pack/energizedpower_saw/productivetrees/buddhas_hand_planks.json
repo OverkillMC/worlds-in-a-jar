@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:buddhas_hand_logs",
+ "result": {
+  "id": "productivetrees:buddhas_hand_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

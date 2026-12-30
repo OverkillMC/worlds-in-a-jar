@@ -1,0 +1,40 @@
+{
+ "values": [
+  {
+   "id": "croptopia:bellpepper",
+   "required": false
+  },
+  {
+   "id": "croptopia:broccoli",
+   "required": false
+  },
+  {
+   "id": "croptopia:eggplant",
+   "required": false
+  },
+  {
+   "id": "croptopia:onion",
+   "required": false
+  },
+  {
+   "id": "croptopia:tomato",
+   "required": false
+  },
+  {
+   "id": "productivefarming:broccoli",
+   "required": false
+  },
+  {
+   "id": "productivefarming:chili_pepper",
+   "required": false
+  },
+  {
+   "id": "productivefarming:eggplant",
+   "required": false
+  },
+  {
+   "id": "productivefarming:onion",
+   "required": false
+  }
+ ]
+}

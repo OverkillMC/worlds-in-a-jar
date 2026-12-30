@@ -1,0 +1,175 @@
+{
+ "quest.3C86CE983AFEA155.title": "Quake Crusher",
+ "quest.3C86CE983AFEA155.quest_desc": [
+  "The Quake Crusher turns one raw ore into two &6Ore Shards&r. Each shard smelts into one ingot, so you get twice the metal.",
+  "",
+  "It works with the ores of all mods."
+ ],
+ "quest.495A89098B2A78BA.title": "Magma Smelter",
+ "quest.495A89098B2A78BA.quest_desc": [
+  "The Magma Smelter smelts with power instead of coal. It smelts everything a furnace does, and upgrades make it smelt several items at once."
+ ],
+ "quest.24957D4A396919F7.title": "Item Pipe",
+ "quest.24957D4A396919F7.quest_desc": [
+  "Item Pipes move items between machines and chests.",
+  "",
+  "Craft a &6Pipe Wrench&r, then sneak and right-click the end of the pipe that touches the Quake Crusher. That end now takes items out, and the pipe puts them into the Magma Smelter."
+ ],
+ "quest.1DF90F114A48D185.title": "Energy Pipe",
+ "quest.1DF90F114A48D185.quest_desc": [
+  "Energy Pipes carry power to machines that do not touch a generator.",
+  "",
+  "Sneak and right-click the end at the generator with the Pipe Wrench, so that it takes the power out there."
+ ],
+ "quest.00B797878834288F.title": "Iron Maw Grinder",
+ "quest.00B797878834288F.quest_desc": [
+  "The Iron Maw Grinder grinds World Soil into Grit by itself and faster than the first one. Pipe soil in and Grit out, into your Auto Sieves.",
+  "",
+  "You still need Grit for lead, silver, nickel, zinc and aluminum, because no jar makes them."
+ ],
+ "quest.48AF5B2E28FE2964.title": "Auto Heavy Sieve",
+ "quest.48AF5B2E28FE2964.quest_desc": [
+  "The Auto Heavy Sieve sieves compressed blocks by itself, such as Compressed Grit. It takes the same meshes as the Auto Sieve and uses 120 FE per tick."
+ ],
+ "quest.15FFBF22213999D2.title": "Tide Washer",
+ "quest.15FFBF22213999D2.quest_desc": [
+  "The Tide Washer turns two Ore Shards into three &6Ore Grains&r, and sometimes adds a second metal.",
+  "",
+  "It needs water: one bucket is enough for eight shards. It uses 60 FE per tick."
+ ],
+ "quest.711A6C19E912CEC5.title": "Vitrium Plate",
+ "quest.711A6C19E912CEC5.quest_desc": [
+  "Every vitrium upgrade needs four Vitrium Plates. Three ingots make two plates."
+ ],
+ "quest.6130A0E4A62788C2.title": "Speed Upgrade",
+ "quest.6130A0E4A62788C2.quest_desc": [
+  "The Speed Upgrade makes a machine twice as fast. It also uses more power for every item. A machine takes only one."
+ ],
+ "quest.579464530022201A.title": "Parallel Upgrade",
+ "quest.579464530022201A.quest_desc": [
+  "With the Parallel Upgrade a machine works on four items at the same time. It can be combined with a Speed Upgrade."
+ ],
+ "quest.15B9EDB94ED47F01.title": "Efficiency Upgrade",
+ "quest.15B9EDB94ED47F01.quest_desc": [
+  "The Efficiency Upgrade makes a machine use less power.",
+  "",
+  "It needs amethyst. The Crystal Jar makes it, and gravel gives some with an iron mesh."
+ ],
+ "quest.779AC311367845CF.title": "Iron Armour",
+ "quest.779AC311367845CF.quest_desc": [
+  "Put on a full set of Iron Armour and take an Iron Sword before you go on. The next quests are about monsters.",
+  "",
+  "[\"\", \"You get a \", {\"text\": \"Shield\", \"color\": \"gold\"}, \" for this quest. Put it into your other hand with \", {\"keybind\": \"key.swapOffhand\", \"color\": \"aqua\"}, \" and hold right-click to block.\"]",
+  "",
+  "When a creeper hisses, raise the shield or walk seven blocks away from it."
+ ],
+ "quest.7B88A03D1CB57B2E.title": "Nether Portal",
+ "quest.7B88A03D1CB57B2E.quest_desc": [
+  "Pour water over lava to make &6Obsidian&r and mine it with a diamond pickaxe. You need ten for a portal frame that is four wide and five high, without the corners. Light it with flint and steel.",
+  "",
+  "Wear your armour and take food, a sword and blocks. You have to enter the Nether yourself once to complete this quest."
+ ],
+ "quest.79C3C586710C0CB2.title": "Block Generator",
+ "quest.79C3C586710C0CB2.quest_desc": [
+  "The Block Generator makes endless blocks from water and lava. It needs still water on one side and still lava on the opposite side. Take the blocks with an empty hand, or put a chest on top.",
+  "",
+  "[\"\", \"The block below it decides what it makes. On normal ground it makes cobblestone, on Compressed World Soil it makes World Soil, and on granite it makes granite. With lava on both sides you can put netherrack or \", {\"text\": \"Blackstone\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"40CDB75E7117D7A7\", \"page\": 0}}}, \" below it.\"]"
+ ],
+ "quest.40CDB75E7117D7A7.title": "Witch Water",
+ "quest.40CDB75E7117D7A7.quest_desc": [
+  "Place a barrel of water on mycelium to turn the water into Witch Water. To make mycelium, sieve dirt for &6Mycelium Spores&r and right-click dirt with them.",
+  "",
+  "• Soul sand: right-click the barrel of Witch Water with sand.",
+  "• Netherrack: pour lava directly above a &6Stone Barrel&r filled with Witch Water.",
+  "• Blackstone: pour Witch Water directly above a &6Stone Barrel&r filled with lava."
+ ],
+ "quest.13266ACE1AD68B6E.title": "Blaze Rod",
+ "quest.13266ACE1AD68B6E.quest_desc": [
+  "Blazes only come through a &6Blaze Gateway&r. Craft one from blaze powder, an Ender Pearl and nether bricks, and right-click an open floor with it. Bring a shield.",
+  "",
+  "• Blaze powder: sieve dust.",
+  "[\"\", \"• Nether bricks: smelt netherrack. Mine it next to your portal, or make it with \", {\"text\": \"Witch Water\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"40CDB75E7117D7A7\", \"page\": 0}}}, \".\"]"
+ ],
+ "quest.05C6D47BED4E06BE.title": "Lava Rift Generator",
+ "quest.05C6D47BED4E06BE.quest_desc": [
+  "The Lava Rift Generator burns lava. Hot blocks that touch it, such as lava, magma blocks or campfires, make it stronger. With five of them it makes 320 FE per tick.",
+  "",
+  "One bucket lasts 50 seconds, so give it a crucible of its own."
+ ],
+ "quest.771926CAC71A8F83.title": "Iron Mesh",
+ "quest.771926CAC71A8F83.quest_desc": [
+  "With an Iron Mesh gravel gives &6Diamonds&r, &6Emeralds&r and the gems of several magic mods. It also gets more metal out of Grit, and it fits into the Auto Sieve."
+ ],
+ "quest.73E35428A3008DEA.title": "Golden Mesh",
+ "quest.73E35428A3008DEA.quest_desc": [
+  "The Golden Mesh finds more diamonds and emeralds in gravel. It also finds stones that an Iron Mesh does not, such as &6Raw Olivine&r."
+ ],
+ "quest.693901000F964028.title": "Diamond Mesh",
+ "quest.693901000F964028.quest_desc": [
+  "With a Diamond Mesh Grit gives the rarest metals: iridium, boron, platinum and uranium."
+ ],
+ "quest.0BAFE738BF427708.title": "Diamond",
+ "quest.0BAFE738BF427708.quest_desc": [
+  "Sieve gravel with an iron mesh or better to get Diamonds. No jar makes them.",
+  "",
+  "Use the first three for a pickaxe. You need it to mine Obsidian."
+ ],
+ "quest.7E342011C92DA63B.title": "Vitrium Maw Grinder",
+ "quest.7E342011C92DA63B.quest_desc": [
+  "[\"\", \"The Vitrium Maw Grinder is much faster than the iron one. Feed it with World Soil, or with cobblestone from \", {\"text\": \"Block Generators\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"79C3C586710C0CB2\", \"page\": 0}}}, \" to make gravel for coal and gems, sand for certus quartz and \", {\"text\": \"Dust\", \"color\": \"gold\"}, \" for Grains of Infinity.\"]",
+  "",
+  "It also takes double compressed blocks. Every block costs 80 FE, so give it its own power cable."
+ ],
+ "task.526BA2888751F7AB.title": "The room is dark",
+ "quest.6C6FF00583C2560D.title": "A Dark Room for Endermen",
+ "quest.6C6FF00583C2560D.quest_desc": [
+  "You need Ender Pearls, and Endermen only appear in a dark room.",
+  "",
+  "1. Dig a tunnel one wide, two high and 30 long, away from your spawn point.",
+  "2. At its end dig a room of 11 by 11 blocks, three high, with a floor of cobblestone or planks and no torch.",
+  "3. Wait in the tunnel, 24 to 32 blocks away from the room. Monsters do not appear when you are closer."
+ ],
+ "quest.040BA0DB1B5C17A9.title": "Ender Pearl",
+ "quest.040BA0DB1B5C17A9.quest_desc": [
+  "Stand two blocks inside the tunnel. Look at an Enderman to draw it over, then hit its legs. It does not fit into the tunnel.",
+  "",
+  "If none appear, wait in the tunnel 25 blocks from the room. You need three Ender Pearls for the Gale Charms and one for the Blaze Gateway."
+ ],
+ "quest.7F4B684DBF1AC636.title": "Kill an Enderman",
+ "quest.7F4B684DBF1AC636.quest_desc": [
+  "Kill one Enderman. This quest gives you an Ender Pearl even if it drops none.",
+  "",
+  "If no Enderman appears, kill &6eight other monsters&r instead."
+ ],
+ "quest.050AD7410A7A665A.title": "Gale Charm",
+ "quest.050AD7410A7A665A.quest_desc": [
+  "The Gale Charm goes into its own slot in the Gale Separator and is never used up.",
+  "",
+  "[\"\", \"Craft three: one for the separator and two for the Jar Shelf. Keep one more Ender Pearl for the \", {\"text\": \"Blaze Gateway\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"13266ACE1AD68B6E\", \"page\": 0}}}, \".\"]"
+ ],
+ "quest.0F1E461506A2BC4F.title": "Gale Separator",
+ "quest.0F1E461506A2BC4F.quest_desc": [
+  "The Gale Separator turns three Ore Grains into four &6Ore Concentrate&r. It needs a Gale Charm in its own slot to work.",
+  "",
+  "It uses 120 FE per tick. One Hearth Generator is not enough for it."
+ ],
+ "task.1294894CCC6FFDC5.title": "Continue",
+ "quest.65FA0ACADA5D37F8.title": "Next: The Jar Shelf",
+ "quest.65FA0ACADA5D37F8.quest_desc": [
+  "Crusher, washer and separator together make four ingots from one raw ore. The Pressure Press makes six.",
+  "",
+  "[\"\", \"It needs Stratite, which you get from \", {\"text\": \"The Jar Shelf\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"07A48527A243C615\", \"page\": 0}}}, \".\"]"
+ ],
+ "quest.537FFCB82D909B68.title": "Iron Furnace",
+ "quest.537FFCB82D909B68.quest_desc": [
+  "The Iron Furnace is a quarter faster than a normal furnace, and it is the first of several tiers. Each tier is crafted from the one before.",
+  "",
+  "It has slots for augments. &6Speed&r makes it twice as fast for twice the fuel. &6Factory&r smelts two items at once and uses power instead of coal."
+ ],
+ "quest.791903808439647C.title": "Obsidian Furnace",
+ "quest.791903808439647C.quest_desc": [
+  "The Obsidian Furnace is ten times as fast as the Iron Furnace. With a &6Factory&r augment it smelts six items at once.",
+  "",
+  "You get there over gold, diamond and then emerald or crystal. Craft each tier, or sneak and right-click the placed furnace with an &6upgrade&r. Pick the finished one up once to complete this quest."
+ ]
+}

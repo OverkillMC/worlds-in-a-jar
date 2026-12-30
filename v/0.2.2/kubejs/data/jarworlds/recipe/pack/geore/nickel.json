@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " A ",
+  "ABA",
+  " A "
+ ],
+ "key": {
+  "A": "minecraft:amethyst_shard",
+  "B": "#c:storage_blocks/nickel"
+ },
+ "result": {
+  "id": "geore:nickel_shard",
+  "count": 1
+ }
+}

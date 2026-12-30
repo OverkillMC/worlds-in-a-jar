@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:monkey_puzzle_logs",
+ "result": {
+  "id": "productivetrees:monkey_puzzle_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

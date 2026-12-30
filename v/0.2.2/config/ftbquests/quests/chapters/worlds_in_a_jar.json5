@@ -1,0 +1,679 @@
+{
+ "id": "573434463B442B06",
+ "group": "5DA37CD6A952EAD3",
+ "order_index": 1,
+ "icon": {
+  "id": "jarworlds:jar",
+  "count": 1
+ },
+ "filename": "worlds_in_a_jar",
+ "default_quest_shape": "",
+ "default_hide_dependency_lines": false,
+ "quests": [
+  {
+   "id": "6749259910675840",
+   "x": -3.6,
+   "y": 0.0,
+   "shape": "gear",
+   "size": 1.75,
+   "dependencies": [
+    "64D257BBEAF7F3C6"
+   ],
+   "tasks": [
+    {
+     "id": "506CF8F08633B4EB",
+     "type": "item",
+     "item": {
+      "id": "jarworlds:jar",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "1825817DE3F9C89B",
+     "type": "item",
+     "item": {
+      "id": "minecraft:flint",
+      "count": 1
+     },
+     "count": 4
+    },
+    {
+     "id": "381AE1804ABBC173",
+     "type": "item",
+     "item": {
+      "id": "minecraft:coal",
+      "count": 1
+     },
+     "count": 4
+    },
+    {
+     "id": "421521CDA3AC1662",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "1F89B3BA1507A310",
+   "x": 0.0,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 2.0,
+   "dependencies": [
+    "6749259910675840"
+   ],
+   "tags": [
+    "after_6749259910675840"
+   ],
+   "tasks": [
+    {
+     "id": "34F4804301CDB0DC",
+     "type": "item",
+     "item": {
+      "id": "jarworlds:dim_spark",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "3A81AE6C23B1A522",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "4869A67E65D363B8",
+   "x": 3.6,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "1F89B3BA1507A310"
+   ],
+   "tasks": [
+    {
+     "id": "7B89280B352BEC31",
+     "type": "item",
+     "item": {
+      "id": "jarworlds:spark",
+      "count": 1,
+      "components": {
+       "jarworlds:world": "jarworlds:iron"
+      }
+     },
+     "match_components": "fuzzy"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "52876D3915AF1B7E",
+     "type": "item",
+     "item": {
+      "id": "jarworlds:jar",
+      "count": 1
+     }
+    },
+    {
+     "id": "1B3486FBEDC8E169",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "607B4F6EACE7BAE7",
+   "x": 5.75,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.75,
+   "dependencies": [
+    "4869A67E65D363B8"
+   ],
+   "tasks": [
+    {
+     "id": "5DF78E84AF8D34D2",
+     "type": "item",
+     "item": {
+      "id": "jarworlds:jar",
+      "count": 1,
+      "components": {
+       "jarworlds:jar": {
+        "world": "jarworlds:iron"
+       }
+      }
+     },
+     "match_components": "fuzzy"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "69E3E7559963A09D",
+     "type": "choice",
+     "exclude_from_claim_all": true,
+     "table_id": 115361009050126549
+    },
+    {
+     "id": "2FF5B94F688173C2",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "7727F1F433C144CD",
+   "x": 8.0,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "607B4F6EACE7BAE7"
+   ],
+   "tags": [
+    "after_607b4f6eace7bae7"
+   ],
+   "tasks": [
+    {
+     "id": "31967F600A793583",
+     "type": "item",
+     "item": {
+      "id": "jarworlds:jar_shaker",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "3E963EA3E4518677",
+     "type": "item",
+     "item": {
+      "id": "minecraft:hopper",
+      "count": 1
+     }
+    },
+    {
+     "id": "3A97C0DC01B418EB",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "68513EA66909268F",
+   "x": 10.25,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "7727F1F433C144CD"
+   ],
+   "tags": [
+    "after_7727f1f433c144cd"
+   ],
+   "tasks": [
+    {
+     "id": "2EBDED0021887299",
+     "type": "item",
+     "item": {
+      "id": "jarworlds:jar",
+      "count": 1,
+      "components": {
+       "jarworlds:jar": {
+        "world": "jarworlds:vitrium"
+       }
+      }
+     },
+     "match_components": "fuzzy"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "46C5EB0036E8B192",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "164175E98B938AD0",
+   "x": 12.5,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.75,
+   "dependencies": [
+    "68513EA66909268F"
+   ],
+   "tasks": [
+    {
+     "id": "2BC06D55F7309923",
+     "type": "item",
+     "item": {
+      "id": "overkill_metals:vitrium_ingot",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "2B5396A43F0BB55B",
+     "type": "choice",
+     "exclude_from_claim_all": true,
+     "table_id": 1992617840634565427
+    },
+    {
+     "id": "124FF3E0B5C49B3E",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "1154FB5C8208B5A4",
+   "x": 12.5,
+   "y": -2.5,
+   "shape": "hexagon",
+   "size": 1.25,
+   "dependencies": [
+    "164175E98B938AD0"
+   ],
+   "optional": true,
+   "tasks": [
+    {
+     "id": "1F7887420EB80849",
+     "type": "item",
+     "item": {
+      "id": "jarworlds:jar",
+      "count": 1,
+      "components": {
+       "jarworlds:jar": {
+        "world": "jarworlds:crystal"
+       }
+      }
+     },
+     "match_components": "fuzzy"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "708C01CCA97F2E12",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "6555D1E7025BDECE",
+   "x": -3.12,
+   "y": -1.8,
+   "shape": "rsquare",
+   "size": 1.25,
+   "dependencies": [
+    "1F89B3BA1507A310"
+   ],
+   "optional": true,
+   "tasks": [
+    {
+     "id": "61B3C49084F38B6E",
+     "type": "item",
+     "item": {
+      "id": "jarworlds:jar",
+      "count": 1,
+      "components": {
+       "jarworlds:jar": {
+        "world": "jarworlds:wood"
+       }
+      }
+     },
+     "match_components": "fuzzy"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "64EB5E83BE8182CC",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "446CF85D328E2360",
+   "x": -1.8,
+   "y": -3.12,
+   "shape": "rsquare",
+   "size": 1.25,
+   "dependencies": [
+    "1F89B3BA1507A310"
+   ],
+   "optional": true,
+   "tasks": [
+    {
+     "id": "28554D9B0C6C2869",
+     "type": "item",
+     "item": {
+      "id": "jarworlds:jar",
+      "count": 1,
+      "components": {
+       "jarworlds:jar": {
+        "world": "jarworlds:coal"
+       }
+      }
+     },
+     "match_components": "fuzzy"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "2266CBC00711DE68",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "652E6E55F3EC90AC",
+   "x": -0.0,
+   "y": -3.6,
+   "shape": "rsquare",
+   "size": 1.25,
+   "dependencies": [
+    "1F89B3BA1507A310"
+   ],
+   "optional": true,
+   "tasks": [
+    {
+     "id": "1EF18C09BB1300B9",
+     "type": "item",
+     "item": {
+      "id": "jarworlds:jar",
+      "count": 1,
+      "components": {
+       "jarworlds:jar": {
+        "world": "jarworlds:copper"
+       }
+      }
+     },
+     "match_components": "fuzzy"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "715AD308E165FAF3",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "2D451A622ECDDF95",
+   "x": 1.8,
+   "y": -3.12,
+   "shape": "rsquare",
+   "size": 1.25,
+   "dependencies": [
+    "1F89B3BA1507A310"
+   ],
+   "optional": true,
+   "tasks": [
+    {
+     "id": "4E785B05CB7BA87E",
+     "type": "item",
+     "item": {
+      "id": "jarworlds:jar",
+      "count": 1,
+      "components": {
+       "jarworlds:jar": {
+        "world": "jarworlds:redstone"
+       }
+      }
+     },
+     "match_components": "fuzzy"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "6758EBC929964532",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "1FE67CB6C94607AA",
+   "x": 3.12,
+   "y": -1.8,
+   "shape": "rsquare",
+   "size": 1.25,
+   "dependencies": [
+    "1F89B3BA1507A310"
+   ],
+   "optional": true,
+   "tasks": [
+    {
+     "id": "7C52591C43ED6117",
+     "type": "item",
+     "item": {
+      "id": "jarworlds:jar",
+      "count": 1,
+      "components": {
+       "jarworlds:jar": {
+        "world": "jarworlds:gold"
+       }
+      }
+     },
+     "match_components": "fuzzy"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "28DED2E296462764",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "2B0D633C6AED3970",
+   "x": -3.12,
+   "y": 1.8,
+   "shape": "rsquare",
+   "size": 1.25,
+   "dependencies": [
+    "1F89B3BA1507A310"
+   ],
+   "optional": true,
+   "tasks": [
+    {
+     "id": "415F8918466D3E23",
+     "type": "item",
+     "item": {
+      "id": "jarworlds:jar",
+      "count": 1,
+      "components": {
+       "jarworlds:jar": {
+        "world": "jarworlds:stone"
+       }
+      }
+     },
+     "match_components": "fuzzy"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "3A8DDD786B518C15",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "55C87B1E35A863A1",
+   "x": -1.8,
+   "y": 3.12,
+   "shape": "rsquare",
+   "size": 1.25,
+   "dependencies": [
+    "1F89B3BA1507A310"
+   ],
+   "optional": true,
+   "tasks": [
+    {
+     "id": "6E15A0ECCFA0DE0A",
+     "type": "item",
+     "item": {
+      "id": "jarworlds:jar",
+      "count": 1,
+      "components": {
+       "jarworlds:jar": {
+        "world": "jarworlds:ocean"
+       }
+      }
+     },
+     "match_components": "fuzzy"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "079053FCA1A92A54",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "65DCB365AB3EA538",
+   "x": 0.0,
+   "y": 3.6,
+   "shape": "rsquare",
+   "size": 1.25,
+   "dependencies": [
+    "1F89B3BA1507A310"
+   ],
+   "optional": true,
+   "tasks": [
+    {
+     "id": "31AA2F17DB0FEF7F",
+     "type": "item",
+     "item": {
+      "id": "jarworlds:jar",
+      "count": 1,
+      "components": {
+       "jarworlds:jar": {
+        "world": "jarworlds:farm"
+       }
+      }
+     },
+     "match_components": "fuzzy"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "3B918639FD8D2A58",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "76F8992A6DF1A18E",
+   "x": 1.8,
+   "y": 3.12,
+   "shape": "rsquare",
+   "size": 1.25,
+   "dependencies": [
+    "1F89B3BA1507A310"
+   ],
+   "optional": true,
+   "tasks": [
+    {
+     "id": "3E2F1135A13D8CEC",
+     "type": "item",
+     "item": {
+      "id": "jarworlds:jar",
+      "count": 1,
+      "components": {
+       "jarworlds:jar": {
+        "world": "jarworlds:slime"
+       }
+      }
+     },
+     "match_components": "fuzzy"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "5729623E03F2A7C3",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "2932030A1F14FE19",
+   "x": 3.12,
+   "y": 1.8,
+   "shape": "rsquare",
+   "size": 1.25,
+   "dependencies": [
+    "1F89B3BA1507A310"
+   ],
+   "optional": true,
+   "tasks": [
+    {
+     "id": "045ADE15BC402349",
+     "type": "item",
+     "item": {
+      "id": "jarworlds:jar",
+      "count": 1,
+      "components": {
+       "jarworlds:jar": {
+        "world": "jarworlds:monster"
+       }
+      }
+     },
+     "match_components": "fuzzy"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "2B5EE2AA8A65496D",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "6C971F4E1062A710",
+   "x": 15.0,
+   "y": 0.0,
+   "shape": "gear",
+   "size": 1.75,
+   "dependencies": [
+    "164175E98B938AD0"
+   ],
+   "icon": {
+    "id": "overkill_metals:vitrium_block",
+    "count": 1
+   },
+   "tags": [
+    "after_164175e98b938ad0"
+   ],
+   "tasks": [
+    {
+     "id": "038327ADB4ED85C4",
+     "type": "checkmark"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "4410D314E889E610",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  }
+ ],
+ "quest_links": []
+}

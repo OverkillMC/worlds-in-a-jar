@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:wild_cherry_logs",
+ "result": {
+  "id": "productivetrees:wild_cherry_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

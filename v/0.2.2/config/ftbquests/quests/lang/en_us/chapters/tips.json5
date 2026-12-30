@@ -1,0 +1,110 @@
+{
+ "task.1BD86A61E8CCD2F2.title": "Continue",
+ "quest.251E879D87528402.title": "Tips and Tricks",
+ "quest.251E879D87528402.quest_desc": [
+  "This chapter shows keys and small items that save you time. Keys and tricks are on the right, items to craft on the left."
+ ],
+ "task.4690F483A4AF95D4.title": "Continue",
+ "quest.248AE59E471E22FC.title": "Item Search",
+ "quest.248AE59E471E22FC.quest_desc": [
+  "Search for every item of the pack in the box at the bottom of the inventory screen. &b@ae2&r shows only the items of one mod, and a minus sign hides a word.",
+  "",
+  "[\"\", \"Press \", {\"keybind\": \"key.jei.bookmark\", \"color\": \"aqua\"}, \" over an item to pin it to the left side. Press \", {\"keybind\": \"key.findme.search\", \"color\": \"aqua\"}, \" over an item to make every chest nearby that contains it light up.\"]"
+ ],
+ "task.025FB010AF80D128.title": "Continue",
+ "quest.36C48161F5825F8D.title": "Keys",
+ "quest.36C48161F5825F8D.quest_desc": [
+  "To find a key, open Options, then Controls, and use the search box. Keys that are used twice are red.",
+  "",
+  "&6Key Bundles&r puts many keys on one wheel: hold one key and choose with the mouse.",
+  "",
+  "[\"\", {\"keybind\": \"key.buildinggadgets2.range\", \"color\": \"aqua\"}, \" opens the settings of the tool in your hand, for example the range of a Building Gadget. \", {\"keybind\": \"key.logisticsnetworks.wrench_modes\", \"color\": \"aqua\"}, \" does the same for the Logistics Networks wrench.\"]"
+ ],
+ "task.548F982DA746A3D4.title": "Continue",
+ "quest.3E8C224E8AAD6BB6.title": "Ultimine",
+ "quest.3E8C224E8AAD6BB6.quest_desc": [
+  "[\"\", \"Hold \", {\"keybind\": \"key.ftbultimine.default.ftbultimine\", \"color\": \"aqua\"}, \" (usually left of \", {\"text\": \"1\", \"color\": \"aqua\"}, \") while you break a block, and all connected blocks of the same kind break too. It works on trees, ores and crops, but not on World Soil.\"]",
+  "",
+  "[\"\", \"While you hold it, \", {\"keybind\": \"key.ftbultimine.default.change_shape.prev\", \"color\": \"aqua\"}, \" and \", {\"keybind\": \"key.ftbultimine.default.change_shape.next\", \"color\": \"aqua\"}, \" change the shape, for example to a tunnel. It makes you hungry.\"]"
+ ],
+ "task.6D4E69FBBAF77C43.title": "Continue",
+ "quest.49AA69BAED0A747E.title": "Trash Slot",
+ "quest.49AA69BAED0A747E.quest_desc": [
+  "The trash slot beside your inventory deletes items. You can take the last item back until you put in the next one.",
+  "",
+  "[\"\", \"Press \", {\"keybind\": \"key.trashslot.toggle\", \"color\": \"aqua\"}, \" in your inventory to show or hide it.\"]"
+ ],
+ "task.73F29B9B0E5AAF8A.title": "Continue",
+ "quest.643A9AC4664B682D.title": "Sorting",
+ "quest.643A9AC4664B682D.quest_desc": [
+  "Point at your inventory and press the middle mouse button to sort it. Your hotbar stays as it is.",
+  "",
+  "[\"\", \"Hold \", {\"keybind\": \"key.inventoryessentials.drag_transfer\", \"color\": \"aqua\"}, \" and drag over items to move them all into the open chest.\"]"
+ ],
+ "task.16E32CD02A0AE6C9.title": "Continue",
+ "quest.5D5CB1D75A176BC7.title": "Carry a Chest",
+ "quest.5D5CB1D75A176BC7.quest_desc": [
+  "To carry a chest with everything inside, sneak and right-click it with both hands empty. This also works on many machines and on animals. You walk slowly with a full chest.",
+  "",
+  "[\"\", \"To place a single item on a table or shelf, hold it, look there and press \", {\"keybind\": \"key.plonk.place\", \"color\": \"aqua\"}, \".\"]"
+ ],
+ "quest.555BFBCAC9BDF298.title": "Shrinking Device",
+ "quest.555BFBCAC9BDF298.quest_desc": [
+  "The Personal Shrinking Device makes you small enough for tiny gaps. It takes iron, glass, a stone button and two Ender Pearls.",
+  "",
+  "Charge it, right-click it and click the down arrow until it says -0.80. Then sneak and right-click to shrink. Do the same to grow back, which also needs a little power.",
+  "",
+  "For a gap one block high you can crawl instead. &6Crawl&r has no key yet, so set one in Controls."
+ ],
+ "task.6BEDCEE3B8C74457.title": "Continue",
+ "quest.76246732BFE47CD3.title": "Harvest by Right-Click",
+ "quest.76246732BFE47CD3.quest_desc": [
+  "Right-click a ripe plant to harvest it. It is replanted by itself.",
+  "",
+  "Sneak up and down next to your crops to make them grow faster. It works on everything within three blocks, except the crops of Mystical Agriculture."
+ ],
+ "quest.138438AA0F8CBAF2.title": "Tool Belt",
+ "quest.138438AA0F8CBAF2.quest_desc": [
+  "[\"\", \"A Tool Belt holds tools outside your inventory. Wear it, then hold \", {\"keybind\": \"key.toolbelt.open\", \"color\": \"aqua\"}, \" and choose a tool. It swaps with the one in your hand.\"]",
+  "",
+  "It starts with two slots. &6Belt Pouches&r add more."
+ ],
+ "quest.0DBAD06955BFBA82.title": "Basic Magnet",
+ "quest.0DBAD06955BFBA82.quest_desc": [
+  "The Basic Magnet pulls items on the ground to you while you carry it. Right-click to turn it on or off."
+ ],
+ "quest.0818BD44446E5859.title": "Sleeping Bag",
+ "quest.0818BD44446E5859.quest_desc": [
+  "A Sleeping Bag lets you sleep anywhere without changing your respawn point.",
+  "",
+  "It takes three wool. The Farm Jar makes some."
+ ],
+ "quest.662F118BC373E0EA.title": "Elevator",
+ "quest.662F118BC373E0EA.quest_desc": [
+  "Elevators take you from one floor to the next. Place one on each floor, exactly above each other. Jump to go up and sneak to go down."
+ ],
+ "quest.3930F0A0A90AFF98.title": "Waystone",
+ "quest.3930F0A0A90AFF98.quest_desc": [
+  "Waystones let you teleport between places. Put one wherever you go often, give it a name and right-click any Waystone to travel to another."
+ ],
+ "task.6455DC5F791CD3EB.title": "Continue",
+ "quest.30797A7C61A08284.title": "Tome of Scrapping",
+ "quest.30797A7C61A08284.quest_desc": [
+  "A Tome of Scrapping saves enchantments from an item you do not need. Put the item and the tome into an anvil and half of the enchantments move into a book. The item is destroyed.",
+  "",
+  "Better tomes save all enchantments, and the best one also keeps the item."
+ ],
+ "task.70BD718D97CA6FE4.title": "Continue",
+ "quest.52065D1C0EC62D85.title": "Muffler",
+ "quest.52065D1C0EC62D85.quest_desc": [
+  "The Muffler turns down single sounds. Open it with the small speaker button in your inventory. &6Recent&r lists the sounds you have just heard.",
+  "",
+  "With an &6anchor&r it only works around one place. The machines of this pack have their own volume in the settings of &6Worlds in a Jar&r."
+ ],
+ "quest.6D70F2763E912D7B.title": "The Glass Above",
+ "quest.6D70F2763E912D7B.quest_desc": [
+  "You have dug up to the glass: your own world is inside a jar too.",
+  "",
+  "Dig a shaft from here down to your base to get daylight. Solar panels and beacons work below it, and it never rains."
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:flickering_sun_logs",
+ "result": {
+  "id": "productivetrees:flickering_sun_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

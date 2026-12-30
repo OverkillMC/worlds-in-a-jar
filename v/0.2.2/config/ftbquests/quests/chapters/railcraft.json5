@@ -1,0 +1,405 @@
+{
+ "id": "0488E1D4C6B03CE4",
+ "group": "7CDECC5561526912",
+ "order_index": 20,
+ "icon": {
+  "id": "railcraft:steam_locomotive",
+  "count": 1
+ },
+ "filename": "railcraft",
+ "default_quest_shape": "",
+ "default_hide_dependency_lines": false,
+ "quests": [
+  {
+   "id": "25645AAC13ECFCFD",
+   "x": 0.0,
+   "y": 0.0,
+   "shape": "gear",
+   "size": 2.0,
+   "dependencies": [
+    "477AB10DA09E5B9F"
+   ],
+   "tasks": [
+    {
+     "id": "3C2983C499B3A3E7",
+     "type": "item",
+     "item": {
+      "id": "railcraft:coke_oven_bricks",
+      "count": 1
+     },
+     "count": 26
+    }
+   ],
+   "rewards": [
+    {
+     "id": "72BF005C3D2B6976",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "0E0801D472CF555E",
+   "x": 2.25,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "25645AAC13ECFCFD"
+   ],
+   "tags": [
+    "after_25645aac13ecfcfd"
+   ],
+   "tasks": [
+    {
+     "id": "082D65451F829F5E",
+     "type": "item",
+     "item": {
+      "id": "railcraft:coal_coke",
+      "count": 1
+     },
+     "count": 4
+    },
+    {
+     "id": "14A21430A8E62610",
+     "type": "item",
+     "item": {
+      "id": "railcraft:creosote_bucket",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "120FB9171496881E",
+     "type": "item",
+     "item": {
+      "id": "minecraft:coal",
+      "count": 1
+     },
+     "count": 8
+    },
+    {
+     "id": "226C81EF39413860",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "35182D1CA2A18CA8",
+   "x": 4.5,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "0E0801D472CF555E"
+   ],
+   "tags": [
+    "after_0e0801d472cf555e"
+   ],
+   "tasks": [
+    {
+     "id": "497AF8CAFBB3E958",
+     "type": "item",
+     "item": {
+      "id": "railcraft:wooden_railbed",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "42A2A26913F3D031",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "3BD1BE7270B9F8AF",
+   "x": 4.5,
+   "y": 1.75,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "0E0801D472CF555E"
+   ],
+   "tags": [
+    "after_0e0801d472cf555e"
+   ],
+   "tasks": [
+    {
+     "id": "4F22E677DFFBE272",
+     "type": "item",
+     "item": {
+      "id": "railcraft:manual_rolling_machine",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "4B8EAEB026C7436B",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "59612B5D927E9316",
+   "x": 6.75,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "35182D1CA2A18CA8",
+    "3BD1BE7270B9F8AF"
+   ],
+   "tasks": [
+    {
+     "id": "7B384DF6A66CD8BF",
+     "type": "item",
+     "item": {
+      "id": "minecraft:rail",
+      "count": 1
+     },
+     "count": 32
+    }
+   ],
+   "rewards": [
+    {
+     "id": "36B6DDA78CB093D4",
+     "type": "item",
+     "item": {
+      "id": "minecraft:powered_rail",
+      "count": 1
+     },
+     "count": 8
+    },
+    {
+     "id": "14F0F8D7753DB1CF",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "37A075E1EDDA8DBC",
+   "x": 9.0,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "59612B5D927E9316"
+   ],
+   "tags": [
+    "after_59612b5d927e9316"
+   ],
+   "tasks": [
+    {
+     "id": "6932BE1FBFDAD82A",
+     "type": "item",
+     "item": {
+      "id": "railcraft:iron_crowbar",
+      "count": 1
+     }
+    },
+    {
+     "id": "4DBB2938525312F6",
+     "type": "item",
+     "item": {
+      "id": "minecraft:chest_minecart",
+      "count": 1
+     },
+     "count": 2
+    }
+   ],
+   "rewards": [
+    {
+     "id": "64D5C070FD31F7D0",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "40D299C92FE46DAE",
+   "x": 9.0,
+   "y": 1.75,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "59612B5D927E9316"
+   ],
+   "tags": [
+    "after_59612b5d927e9316"
+   ],
+   "tasks": [
+    {
+     "id": "5F5347065931AE0C",
+     "type": "item",
+     "item": {
+      "id": "railcraft:blast_furnace_bricks",
+      "count": 1
+     },
+     "count": 4
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7586A204304B8973",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "77259187BC00745D",
+   "x": 11.25,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "37A075E1EDDA8DBC",
+    "40D299C92FE46DAE"
+   ],
+   "tags": [
+    "after_37a075e1edda8dbc",
+    "after_40d299c92fe46dae"
+   ],
+   "tasks": [
+    {
+     "id": "1F2ACC9F7FA6DC9B",
+     "type": "item",
+     "item": {
+      "id": "railcraft:steam_locomotive",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "37BBA516AC3623D2",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "4C40A41068ADF99E",
+   "x": 13.5,
+   "y": 1.75,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "77259187BC00745D"
+   ],
+   "tags": [
+    "after_77259187bc00745d"
+   ],
+   "tasks": [
+    {
+     "id": "0A24547C8A844A9D",
+     "type": "item",
+     "item": {
+      "id": "railcraft:item_loader",
+      "count": 1
+     }
+    },
+    {
+     "id": "417B1E52F00AC9B0",
+     "type": "item",
+     "item": {
+      "id": "railcraft:item_unloader",
+      "count": 1
+     }
+    },
+    {
+     "id": "050A3CE477E667DF",
+     "type": "item",
+     "item": {
+      "id": "railcraft:locking_track_kit",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "781F53FDA9582EB5",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "0654EC8E7FFE6524",
+   "x": 13.5,
+   "y": -1.75,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "77259187BC00745D"
+   ],
+   "tags": [
+    "after_77259187bc00745d"
+   ],
+   "tasks": [
+    {
+     "id": "072DBF782EE35AF8",
+     "type": "item",
+     "item": {
+      "id": "railcraft:iron_tunnel_bore_head",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "5E03E76AAFBB99EB",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "0BAFCE1C149AD260",
+   "x": 15.75,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.75,
+   "dependencies": [
+    "0654EC8E7FFE6524",
+    "4C40A41068ADF99E"
+   ],
+   "tags": [
+    "after_0654ec8e7ffe6524",
+    "after_4c40a41068adf99e"
+   ],
+   "tasks": [
+    {
+     "id": "13D5430DD9DF8BBC",
+     "type": "item",
+     "item": {
+      "id": "railcraft:tunnel_bore",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "3035447C4C812D66",
+     "type": "choice",
+     "exclude_from_claim_all": true,
+     "table_id": 4691830789885429266
+    },
+    {
+     "id": "5F7237B8469A2F73",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  }
+ ],
+ "quest_links": []
+}

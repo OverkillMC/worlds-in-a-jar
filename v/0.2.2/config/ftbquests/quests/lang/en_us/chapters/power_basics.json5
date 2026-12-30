@@ -1,0 +1,41 @@
+{
+ "task.177E68F090AB4E3D.title": "Continue",
+ "quest.2460E2AE10C1DA6B.title": "Which Generator?",
+ "quest.2460E2AE10C1DA6B.quest_desc": [
+  "Most upgrades make a machine use more power, so you will need better generators. This chapter shows what each power mod is good for.",
+  "",
+  "They all make FE, so you can mix them."
+ ],
+ "quest.61BE87DF76D6D2CA.title": "Furnator",
+ "quest.61BE87DF76D6D2CA.quest_desc": [
+  "The Furnator of &6Powah&r burns coal. It comes in seven tiers, and each is much stronger than the one before.",
+  "",
+  "The basic one is only as good as a Hearth Generator, so go for the next tier."
+ ],
+ "quest.7780887E0C1E57C2.title": "Thermo Generator",
+ "quest.7780887E0C1E57C2.quest_desc": [
+  "The Thermo Generator needs no fuel. Put it on top of something hot, such as lava or a magma block, and fill it with water.",
+  "",
+  "One makes only a little power, so build several."
+ ],
+ "quest.1645E9F03CF54B2F.title": "Generator Galore",
+ "quest.1645E9F03CF54B2F.quest_desc": [
+  "The generators of Generator Galore burn things you do not need, such as old food, potions, enchanted books or slime.",
+  "",
+  "Start with the Copper Generator, then pick the one that fits your leftovers."
+ ],
+ "quest.71E63D42DBE1D305.title": "Energy Cell",
+ "quest.71E63D42DBE1D305.quest_desc": [
+  "An Energy Cell stores power for the times when your machines need more than your generators make. Put it between them.",
+  "",
+  "Set its sides: one takes power in, the others give it out."
+ ],
+ "quest.593C5C1894520A84.title": "Charging Station",
+ "quest.593C5C1894520A84.quest_desc": [
+  "The Charging Station charges gadgets, wireless grids and other items with a battery."
+ ],
+ "quest.02561B8A36B9A4F4.title": "Energy Meter",
+ "quest.02561B8A36B9A4F4.quest_desc": [
+  "The Energy Meter shows how much power flows through a cable. Put it into the line when your machines are slow, to see if they get enough."
+ ]
+}

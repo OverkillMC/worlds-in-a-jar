@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:cherry_plum_logs",
+ "result": {
+  "id": "productivetrees:cherry_plum_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

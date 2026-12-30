@@ -1,0 +1,11 @@
+{
+ "type": "utility:summoning",
+ "input": {
+  "ingredient": "minecraft:gold_ingot",
+  "count": 1
+ },
+ "below_block": {
+  "Name": "minecraft:blackstone"
+ },
+ "entity": "minecraft:piglin"
+}

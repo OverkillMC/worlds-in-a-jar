@@ -1,0 +1,69 @@
+{
+ "quest.7D30D273CD2E9CFE.title": "Honeycomb",
+ "quest.7D30D273CD2E9CFE.quest_desc": [
+  "[\"\", \"Honeycomb comes from normal bees, which you need before the special ones. The \", {\"text\": \"Market\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"7542BB63AEE6F91D\", \"page\": 0}}}, \" sells a nest with two bees for eight emeralds. An oak sapling planted next to a flower can also grow with a nest.\"]",
+  "",
+  "Bees need a flower nearby. Put a campfire under the nest before you use shears for comb or a bottle for honey, or the bees attack you.",
+  "",
+  "&6Productive Bees&r adds bees that make iron, redstone, diamonds and much more."
+ ],
+ "quest.17EF1FF40603C486.title": "Bee Cage",
+ "quest.17EF1FF40603C486.quest_desc": [
+  "Right-click a bee with the Bee Cage to catch it, and right-click the ground to let it go. Sneak and right-click a hive to make it the bee's home.",
+  "",
+  "Craft a cage with a book to get the guide of the mod."
+ ],
+ "quest.0E7BF99AF089E6F2.title": "Coarse Dirt Nest",
+ "quest.0E7BF99AF089E6F2.quest_desc": [
+  "The Coarse Dirt Nest attracts wild bees. Craft it from &6Coarse Dirt&r and a wooden sword, place it, right-click it with a &6Honey Treat&r and wait.",
+  "",
+  "You need the &6Ashy Mining Bee&r. If another bee comes, let it go and use another treat."
+ ],
+ "quest.3CEC67E8FA989550.title": "Advanced Hive",
+ "quest.3CEC67E8FA989550.quest_desc": [
+  "The Advanced Hive holds three bees and shows what they have made. You can take it out without a campfire.",
+  "",
+  "Every kind of bee needs its own flower nearby. For special bees this is often a block, such as a block of iron."
+ ],
+ "quest.7DDCA65EB1CB3E80.title": "Expansion Box",
+ "quest.7DDCA65EB1CB3E80.quest_desc": [
+  "An Expansion Box on top of or beside the hive makes room for five bees and for upgrades.",
+  "",
+  "Start with the &6Simulator Upgrade&r: the bees work without leaving the hive. Place their flower directly in front of the hive, one block lower than the entrance."
+ ],
+ "quest.20C025343E74214A.title": "Centrifuge",
+ "quest.20C025343E74214A.quest_desc": [
+  "The Centrifuge separates combs into honey, wax and the resource. It needs no power. The &6Powered Centrifuge&r is faster."
+ ],
+ "quest.0EE308B4E184D0B2.title": "Crystalline Bee",
+ "quest.0EE308B4E184D0B2.quest_desc": [
+  "You need the Crystalline Bee to breed bees for most metals.",
+  "",
+  "1. Craft eight quartz with one netherrack, and the result with an iron sword to get the nest.",
+  "2. Place the nest in the Nether, because the bee only comes there.",
+  "3. Right-click it with Nether Quartz. This bee takes no treat.",
+  "4. Catch the bee and take it home."
+ ],
+ "quest.24A914A4DBAF32E8.title": "Iron Bee",
+ "quest.24A914A4DBAF32E8.quest_desc": [
+  "Breed the Iron Bee from a Crystalline Bee and an Ashy Mining Bee by feeding each a flower. They can also get a copper bee, so repeat it until you have iron.",
+  "",
+  "Its flower is a block of iron. Spin its combs in the Centrifuge to get &6Raw Iron&r."
+ ],
+ "quest.10C2C4CEA45D51FA.title": "Breeding Chamber",
+ "quest.10C2C4CEA45D51FA.quest_desc": [
+  "The Breeding Chamber breeds bees with power. Put in two caged bees and two flowers, and you get a caged young one.",
+  "",
+  "Point at any comb in JEI to see which parents you need. The chamber takes a rose bush, which the &6Market&r sells."
+ ],
+ "quest.4D57C0141DD7D560.title": "Diamond Bee",
+ "quest.4D57C0141DD7D560.quest_desc": [
+  "The Diamond Bee takes several steps of breeding:",
+  "",
+  "1. Glowing Bee: glowstone nest in the Nether, with glowstone dust.",
+  "2. Redstone Bee: Glowing Bee and Chocolate Mining Bee.",
+  "3. Lapis Bee: Redstone Bee and Blue Banded Bee, which comes to a dark oak nest.",
+  "4. Ender Bee: end stone nest in the End, with &6Popped Chorus Fruit&r.",
+  "5. Diamond Bee: Lapis Bee and Ender Bee. Its flower is a block of diamond."
+ ]
+}

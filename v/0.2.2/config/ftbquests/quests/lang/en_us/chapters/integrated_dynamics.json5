@@ -1,0 +1,72 @@
+{
+ "quest.2342138129C05FEB.title": "Menril Sapling",
+ "quest.2342138129C05FEB.quest_desc": [
+  "[\"\", \"The Menril Tree gives the wood for everything in Integrated Dynamics. The \", {\"text\": \"Market\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"7542BB63AEE6F91D\", \"page\": 0}}}, \" sells the sapling for two emeralds. Keep the berries from its leaves.\"]",
+  "",
+  "With this mod you control machines by conditions, for example a farm that stops when the chest is full."
+ ],
+ "quest.79F2F2D7F59DCAF8.title": "Squeezer",
+ "quest.79F2F2D7F59DCAF8.quest_desc": [
+  "Put a menril log into the Squeezer and jump on it until it is flat to get menril resin. A redstone signal lifts it again."
+ ],
+ "quest.1657DDF9D0EB5BCF.title": "Crystallized Menril",
+ "quest.1657DDF9D0EB5BCF.quest_desc": [
+  "Place a &6Drying Basin&r beside the Squeezer where the resin comes out. After a few seconds it holds a block of Crystallized Menril.",
+  "",
+  "One block makes nine chunks, the basic material of the mod."
+ ],
+ "quest.4750A6AC407638C4.title": "Logic Cable",
+ "quest.4750A6AC407638C4.quest_desc": [
+  "All parts on one line of Logic Cables form a network. Parts sit on the side of a cable and work with the block in front of them. The network needs no controller and no power."
+ ],
+ "quest.7F527D9FE20ABFC3.title": "Item Importer and Interface",
+ "quest.7F527D9FE20ABFC3.quest_desc": [
+  "These two parts move items between chests. Put the &6Item Importer&r at the chest you want to empty and the &6Item Interface&r at the other, with cable between them. Open the importer and put an &6empty&r card beside &6Import All Items&r.",
+  "",
+  "There are also exporters, and the same parts for fluids and power."
+ ],
+ "quest.65B0719A14A16014.title": "Variable Card",
+ "quest.65B0719A14A16014.quest_desc": [
+  "A Variable Card holds a value that is always up to date, for example the number of items in a chest. You put it into other parts that use this value."
+ ],
+ "quest.10740C0B18FB4C73.title": "Inventory Reader",
+ "quest.10740C0B18FB4C73.quest_desc": [
+  "The Inventory Reader reads values from a chest, for example whether it is full or how many items it holds. Put it on a cable facing the chest.",
+  "",
+  "Open it and put an empty card beside &6Inventory Count&r to save this value on the card."
+ ],
+ "quest.16DFBB4B0D303C5A.title": "Display Panel",
+ "quest.16DFBB4B0D303C5A.quest_desc": [
+  "The Display Panel shows the value of a Variable Card. Put it on the same network and put the card in.",
+  "",
+  "There are also readers for tanks, machines, redstone and weather."
+ ],
+ "quest.1B7A2974AB5DB57A.title": "Logic Programmer",
+ "quest.1B7A2974AB5DB57A.quest_desc": [
+  "In the Logic Programmer you calculate with values. To check for more than 1,000 items:",
+  "",
+  "1. Search for &6greater than&r.",
+  "2. Put your card into the first slot, type 1000 into the second and press Enter.",
+  "3. Put an empty card into the last slot. It now holds yes or no."
+ ],
+ "quest.2B007F6328713D8C.title": "Variable Store",
+ "quest.2B007F6328713D8C.quest_desc": [
+  "A new card only works while the card it was made from is in the network. Put your first card into the Variable Store on the same network.",
+  "",
+  "If a part shows an error, a card is usually missing here."
+ ],
+ "quest.197DAE30E7ADB4A0.title": "Redstone Writer",
+ "quest.197DAE30E7ADB4A0.quest_desc": [
+  "The Redstone Writer gives a redstone signal while the value of its card is yes. Put your yes-or-no card in to turn on a lamp or stop a farm at 1,000 items."
+ ],
+ "quest.475E16BA42F4AB57.title": "Integrated Storage Terminal",
+ "quest.475E16BA42F4AB57.quest_desc": [
+  "This terminal shows the items of all connected chests in one window and lets you craft. Put an &6Item Interface&r on every chest and connect them with cable.",
+  "",
+  "It needs no disks and no power."
+ ],
+ "quest.203CF0E1BFEE8A01.title": "Mechanical Squeezer",
+ "quest.203CF0E1BFEE8A01.quest_desc": [
+  "The Mechanical Squeezer squeezes logs by itself with power. It also turns an ore &6block&r into several raw ores."
+ ]
+}

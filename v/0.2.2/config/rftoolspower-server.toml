@@ -1,0 +1,3 @@
+# Count the shards from mining and bees when comparing a timed ring with other generators.
+[general.endergenic]
+    powergenFactor = 0.4

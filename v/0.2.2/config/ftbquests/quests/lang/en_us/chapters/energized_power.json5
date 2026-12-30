@@ -1,0 +1,78 @@
+{
+ "quest.390F57DC2AE6E6CA.title": "Basic Machine Frame",
+ "quest.390F57DC2AE6E6CA.quest_desc": [
+  "The Basic Machine Frame is the start of most Energized Power machines. It needs a block of silicon: smelt nine Nether Quartz.",
+  "",
+  "Energized Power has simple machines, and at the end two that change the time and the weather."
+ ],
+ "quest.6B4F5A11FE3B3F23.title": "Compressor",
+ "quest.6B4F5A11FE3B3F23.quest_desc": [
+  "The Compressor presses one plate from one ingot. Most machines here need plates.",
+  "",
+  "Make the first four iron plates with an &6Iron Hammer&r in the crafting grid. The Compressor works with iron, copper, tin, gold, steel and some others. The hammer cannot press the harder metals."
+ ],
+ "quest.70BC7B1F58870E72.title": "Metal Press",
+ "quest.70BC7B1F58870E72.quest_desc": [
+  "The Metal Press makes three wires from one plate. It needs a mold for that.",
+  "",
+  "Put six clay balls into the &6Press Mold Maker&r, choose the wire and bake the mold in a furnace. It lasts for 2,000 uses."
+ ],
+ "quest.04A8D96F2C287D78.title": "Auto Crafter",
+ "quest.04A8D96F2C287D78.quest_desc": [
+  "The Auto Crafter crafts one recipe again and again. Set the recipe in its grid, where nothing is used up, and give it power.",
+  "",
+  "Put the ingredients into the slots below, but not into the first three. Those are for the finished items, and a hopper below the machine takes only them.",
+  "",
+  "Set it to &6Basic Circuits&r first. You need more than 30."
+ ],
+ "quest.4A4CD16DFF2D2428.title": "Advanced Alloy Ingot",
+ "quest.4A4CD16DFF2D2428.quest_desc": [
+  "Make Advanced Alloy in the &6Alloy Furnace&r, which burns coal. One ingot takes three steel, three copper, three tin and two minutes. You need seven for the first big machine.",
+  "",
+  "The same furnace makes steel from one iron and three coal."
+ ],
+ "quest.019118CA15C8432A.title": "Assembling Machine",
+ "quest.019118CA15C8432A.quest_desc": [
+  "The Assembling Machine makes parts that a crafting table cannot, such as better circuits and crystals.",
+  "",
+  "It needs a &6Hardened Machine Frame&r, two Basic Circuits, two blocks of silicon, gears and steel."
+ ],
+ "quest.65E5E09041EDBB21.title": "Energized Copper",
+ "quest.65E5E09041EDBB21.quest_desc": [
+  "Put a copper ingot into the &6Charger&r to get Energized Copper. It takes over four million FE and seven minutes.",
+  "",
+  "You need six. They go into the Energizer, which makes it for less than a hundredth of the power."
+ ],
+ "quest.79767C26C47E3BD7.title": "Energizer",
+ "quest.79767C26C47E3BD7.quest_desc": [
+  "The Energizer makes Energized Copper for 33,000 FE an ingot, and also Energized Gold.",
+  "",
+  "It takes your six ingots: four for an &6Advanced Machine Frame&r and two pressed into plates."
+ ],
+ "quest.11A8F967D09710A2.title": "Energized Crystal Matrix",
+ "quest.11A8F967D09710A2.quest_desc": [
+  "The Energized Crystal Matrix is a part of both big machines. Each machine takes six.",
+  "",
+  "1. Make a &6Redstone Alloy Ingot&r from tin, silicon and two redstone in the Alloy Furnace.",
+  "2. Put it into the Assembling Machine with two diamonds, two emeralds and six amethyst to get a &6Crystal Matrix&r.",
+  "3. Put that into the Energizer."
+ ],
+ "quest.2E69CEE19B1E717F.title": "Processing Unit",
+ "quest.2E69CEE19B1E717F.quest_desc": [
+  "The Processing Unit is made in the Assembling Machine from four &6Advanced Circuits&r, and each of those from four Basic Circuits and wires of energized copper and gold.",
+  "",
+  "[\"\", \"You need two units, which is 32 Basic Circuits. Let the \", {\"text\": \"Auto Crafter\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"04A8D96F2C287D78\", \"page\": 0}}}, \" make them.\"]"
+ ],
+ "quest.44BE232D04273541.title": "Time Controller",
+ "quest.44BE232D04273541.quest_desc": [
+  "The Time Controller sets the time to day, noon, night or midnight. It only works when it is full, and every use takes 8.4 million FE.",
+  "",
+  "[\"\", \"Some \", {\"text\": \"fish\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"3A27BE421F00828D\", \"page\": 0}}}, \" bite only at night. The time changes for everybody on the server.\"]"
+ ],
+ "quest.6E2E697D9C74FA1F.title": "Weather Controller",
+ "quest.6E2E697D9C74FA1F.quest_desc": [
+  "The Weather Controller sets clear weather, rain or thunder for 16 minutes. Every use takes 8.4 million FE.",
+  "",
+  "It needs six Energized Crystal Matrices and two Processing Units, like the Time Controller. Some fish bite only then: the &6Rainfin&r in rain and the &6Thunder Bass&r in a storm."
+ ]
+}

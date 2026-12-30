@@ -1,0 +1,1082 @@
+{
+ "decorativewoodenlattices/recipe/acacia_lattice_004.json": {
+  "was": "3c0554991bbb1db2",
+  "/ingredient": "minecraft:acacia_planks",
+  "/result/id": "decorativewoodenlattices:acacia_lattice_004"
+ },
+ "decorativewoodenlattices/recipe/acacia_lattice_014.json": {
+  "was": "3449387a050bf1d7",
+  "/ingredient": "minecraft:acacia_planks",
+  "/result/id": "decorativewoodenlattices:acacia_lattice_014"
+ },
+ "decorativewoodenlattices/recipe/acacia_lattice_024.json": {
+  "was": "deb5830cc2a4a622",
+  "/ingredient": "minecraft:acacia_planks",
+  "/result/id": "decorativewoodenlattices:acacia_lattice_024"
+ },
+ "decorativewoodenlattices/recipe/acacia_lattice_034.json": {
+  "was": "f4f3211d6884ba42",
+  "/ingredient": "minecraft:acacia_planks",
+  "/result/id": "decorativewoodenlattices:acacia_lattice_034"
+ },
+ "decorativewoodenlattices/recipe/acacia_lattice_040.json": {
+  "was": "bc862bc875656dee",
+  "/ingredient": "minecraft:acacia_planks",
+  "/result/id": "decorativewoodenlattices:acacia_lattice_040"
+ },
+ "decorativewoodenlattices/recipe/acacia_lattice_041.json": {
+  "was": "3449387a050bf1d7",
+  "/ingredient": "minecraft:acacia_planks",
+  "/result/id": "decorativewoodenlattices:acacia_lattice_041"
+ },
+ "decorativewoodenlattices/recipe/acacia_lattice_042.json": {
+  "was": "9d25d47de5a1ebf1",
+  "/ingredient": "minecraft:acacia_planks",
+  "/result/id": "decorativewoodenlattices:acacia_lattice_042"
+ },
+ "decorativewoodenlattices/recipe/acacia_lattice_043.json": {
+  "was": "db0ecb86d0686d2e",
+  "/ingredient": "minecraft:acacia_planks",
+  "/result/id": "decorativewoodenlattices:acacia_lattice_043"
+ },
+ "decorativewoodenlattices/recipe/acacia_lattice_044.json": {
+  "was": "3449387a050bf1d7",
+  "/ingredient": "minecraft:acacia_planks",
+  "/result/id": "decorativewoodenlattices:acacia_lattice_044"
+ },
+ "decorativewoodenlattices/recipe/acacia_lattice_045.json": {
+  "was": "6fdf3d6502171aa8",
+  "/ingredient": "minecraft:acacia_planks",
+  "/result/id": "decorativewoodenlattices:acacia_lattice_045"
+ },
+ "decorativewoodenlattices/recipe/acacia_lattice_046.json": {
+  "was": "dd8e137f0b9a6354",
+  "/ingredient": "minecraft:acacia_planks",
+  "/result/id": "decorativewoodenlattices:acacia_lattice_046"
+ },
+ "decorativewoodenlattices/recipe/acacia_lattice_047.json": {
+  "was": "2aa211e4c9c3fb69",
+  "/ingredient": "minecraft:acacia_planks",
+  "/result/id": "decorativewoodenlattices:acacia_lattice_047"
+ },
+ "decorativewoodenlattices/recipe/acacia_lattice_048.json": {
+  "was": "d0c899eae0e228b3",
+  "/ingredient": "minecraft:acacia_planks",
+  "/result/id": "decorativewoodenlattices:acacia_lattice_048"
+ },
+ "decorativewoodenlattices/recipe/acacia_lattice_049.json": {
+  "was": "ef065a371d0febe1",
+  "/ingredient": "minecraft:acacia_planks",
+  "/result/id": "decorativewoodenlattices:acacia_lattice_049"
+ },
+ "decorativewoodenlattices/recipe/acacia_lattice_054.json": {
+  "was": "5c043f4dc6e78bc2",
+  "/ingredient": "minecraft:acacia_planks",
+  "/result/id": "decorativewoodenlattices:acacia_lattice_054"
+ },
+ "decorativewoodenlattices/recipe/acacia_lattice_064.json": {
+  "was": "4d331e5d8a2270a6",
+  "/ingredient": "minecraft:acacia_planks",
+  "/result/id": "decorativewoodenlattices:acacia_lattice_064"
+ },
+ "decorativewoodenlattices/recipe/acacia_lattice_074.json": {
+  "was": "4d9906054aa90b2a",
+  "/ingredient": "minecraft:acacia_planks",
+  "/result/id": "decorativewoodenlattices:acacia_lattice_074"
+ },
+ "decorativewoodenlattices/recipe/acacia_lattice_084.json": {
+  "was": "103bbc09c4570054",
+  "/ingredient": "minecraft:acacia_planks",
+  "/result/id": "decorativewoodenlattices:acacia_lattice_084"
+ },
+ "decorativewoodenlattices/recipe/bamboo_lattice_004.json": {
+  "was": "71bbbbb737ea6adb",
+  "/ingredient": "minecraft:bamboo_planks",
+  "/result/id": "decorativewoodenlattices:bamboo_lattice_004"
+ },
+ "decorativewoodenlattices/recipe/bamboo_lattice_014.json": {
+  "was": "b963c09f4e7fd990",
+  "/ingredient": "minecraft:bamboo_planks",
+  "/result/id": "decorativewoodenlattices:bamboo_lattice_014"
+ },
+ "decorativewoodenlattices/recipe/bamboo_lattice_024.json": {
+  "was": "a4046bbdb418e106",
+  "/ingredient": "minecraft:bamboo_planks",
+  "/result/id": "decorativewoodenlattices:bamboo_lattice_024"
+ },
+ "decorativewoodenlattices/recipe/bamboo_lattice_034.json": {
+  "was": "ebc1bbf5af7bbfb5",
+  "/ingredient": "minecraft:bamboo_planks",
+  "/result/id": "decorativewoodenlattices:bamboo_lattice_034"
+ },
+ "decorativewoodenlattices/recipe/bamboo_lattice_040.json": {
+  "was": "0a48c274cebb6dc3",
+  "/ingredient": "minecraft:bamboo_planks",
+  "/result/id": "decorativewoodenlattices:bamboo_lattice_040"
+ },
+ "decorativewoodenlattices/recipe/bamboo_lattice_041.json": {
+  "was": "b963c09f4e7fd990",
+  "/ingredient": "minecraft:bamboo_planks",
+  "/result/id": "decorativewoodenlattices:bamboo_lattice_041"
+ },
+ "decorativewoodenlattices/recipe/bamboo_lattice_042.json": {
+  "was": "d3781c27398b9ad2",
+  "/ingredient": "minecraft:bamboo_planks",
+  "/result/id": "decorativewoodenlattices:bamboo_lattice_042"
+ },
+ "decorativewoodenlattices/recipe/bamboo_lattice_043.json": {
+  "was": "69c035a745977292",
+  "/ingredient": "minecraft:bamboo_planks",
+  "/result/id": "decorativewoodenlattices:bamboo_lattice_043"
+ },
+ "decorativewoodenlattices/recipe/bamboo_lattice_044.json": {
+  "was": "b963c09f4e7fd990",
+  "/ingredient": "minecraft:bamboo_planks",
+  "/result/id": "decorativewoodenlattices:bamboo_lattice_044"
+ },
+ "decorativewoodenlattices/recipe/bamboo_lattice_045.json": {
+  "was": "68030da1b5fef4f2",
+  "/ingredient": "minecraft:bamboo_planks",
+  "/result/id": "decorativewoodenlattices:bamboo_lattice_045"
+ },
+ "decorativewoodenlattices/recipe/bamboo_lattice_046.json": {
+  "was": "46d7fe392b522b4c",
+  "/ingredient": "minecraft:bamboo_planks",
+  "/result/id": "decorativewoodenlattices:bamboo_lattice_046"
+ },
+ "decorativewoodenlattices/recipe/bamboo_lattice_047.json": {
+  "was": "ad486a7944e1b232",
+  "/ingredient": "minecraft:bamboo_planks",
+  "/result/id": "decorativewoodenlattices:bamboo_lattice_047"
+ },
+ "decorativewoodenlattices/recipe/bamboo_lattice_048.json": {
+  "was": "605e7284da3361fd",
+  "/ingredient": "minecraft:bamboo_planks",
+  "/result/id": "decorativewoodenlattices:bamboo_lattice_048"
+ },
+ "decorativewoodenlattices/recipe/bamboo_lattice_049.json": {
+  "was": "de8ca54c7519b9a5",
+  "/ingredient": "minecraft:bamboo_planks",
+  "/result/id": "decorativewoodenlattices:bamboo_lattice_049"
+ },
+ "decorativewoodenlattices/recipe/bamboo_lattice_054.json": {
+  "was": "9ac68ee85a67af44",
+  "/ingredient": "minecraft:bamboo_planks",
+  "/result/id": "decorativewoodenlattices:bamboo_lattice_054"
+ },
+ "decorativewoodenlattices/recipe/bamboo_lattice_064.json": {
+  "was": "04b8de3cae6da5e1",
+  "/ingredient": "minecraft:bamboo_planks",
+  "/result/id": "decorativewoodenlattices:bamboo_lattice_064"
+ },
+ "decorativewoodenlattices/recipe/bamboo_lattice_074.json": {
+  "was": "97db6e43d72b35d6",
+  "/ingredient": "minecraft:bamboo_planks",
+  "/result/id": "decorativewoodenlattices:bamboo_lattice_074"
+ },
+ "decorativewoodenlattices/recipe/bamboo_lattice_084.json": {
+  "was": "e88ab6e281633781",
+  "/ingredient": "minecraft:bamboo_planks",
+  "/result/id": "decorativewoodenlattices:bamboo_lattice_084"
+ },
+ "decorativewoodenlattices/recipe/birch_lattice_004.json": {
+  "was": "6aef0557132eab76",
+  "/ingredient": "minecraft:birch_planks",
+  "/result/id": "decorativewoodenlattices:birch_lattice_004"
+ },
+ "decorativewoodenlattices/recipe/birch_lattice_014.json": {
+  "was": "073090d3342411ca",
+  "/ingredient": "minecraft:birch_planks",
+  "/result/id": "decorativewoodenlattices:birch_lattice_014"
+ },
+ "decorativewoodenlattices/recipe/birch_lattice_024.json": {
+  "was": "4e9d6660ca8e2fbb",
+  "/ingredient": "minecraft:birch_planks",
+  "/result/id": "decorativewoodenlattices:birch_lattice_024"
+ },
+ "decorativewoodenlattices/recipe/birch_lattice_034.json": {
+  "was": "9e68852e7ee13b98",
+  "/ingredient": "minecraft:birch_planks",
+  "/result/id": "decorativewoodenlattices:birch_lattice_034"
+ },
+ "decorativewoodenlattices/recipe/birch_lattice_040.json": {
+  "was": "f4fe7543c36591a2",
+  "/ingredient": "minecraft:birch_planks",
+  "/result/id": "decorativewoodenlattices:birch_lattice_040"
+ },
+ "decorativewoodenlattices/recipe/birch_lattice_041.json": {
+  "was": "073090d3342411ca",
+  "/ingredient": "minecraft:birch_planks",
+  "/result/id": "decorativewoodenlattices:birch_lattice_041"
+ },
+ "decorativewoodenlattices/recipe/birch_lattice_042.json": {
+  "was": "08e762e9d073e819",
+  "/ingredient": "minecraft:birch_planks",
+  "/result/id": "decorativewoodenlattices:birch_lattice_042"
+ },
+ "decorativewoodenlattices/recipe/birch_lattice_043.json": {
+  "was": "4a959556fb78fa05",
+  "/ingredient": "minecraft:birch_planks",
+  "/result/id": "decorativewoodenlattices:birch_lattice_043"
+ },
+ "decorativewoodenlattices/recipe/birch_lattice_044.json": {
+  "was": "073090d3342411ca",
+  "/ingredient": "minecraft:birch_planks",
+  "/result/id": "decorativewoodenlattices:birch_lattice_044"
+ },
+ "decorativewoodenlattices/recipe/birch_lattice_045.json": {
+  "was": "daa63cfb93e0fc2e",
+  "/ingredient": "minecraft:birch_planks",
+  "/result/id": "decorativewoodenlattices:birch_lattice_045"
+ },
+ "decorativewoodenlattices/recipe/birch_lattice_046.json": {
+  "was": "da777a4f8ad3d88e",
+  "/ingredient": "minecraft:birch_planks",
+  "/result/id": "decorativewoodenlattices:birch_lattice_046"
+ },
+ "decorativewoodenlattices/recipe/birch_lattice_047.json": {
+  "was": "a5f27fecec68a84b",
+  "/ingredient": "minecraft:birch_planks",
+  "/result/id": "decorativewoodenlattices:birch_lattice_047"
+ },
+ "decorativewoodenlattices/recipe/birch_lattice_048.json": {
+  "was": "e89de31589df72c8",
+  "/ingredient": "minecraft:birch_planks",
+  "/result/id": "decorativewoodenlattices:birch_lattice_048"
+ },
+ "decorativewoodenlattices/recipe/birch_lattice_049.json": {
+  "was": "4f7bb702833e0677",
+  "/ingredient": "minecraft:birch_planks",
+  "/result/id": "decorativewoodenlattices:birch_lattice_049"
+ },
+ "decorativewoodenlattices/recipe/birch_lattice_054.json": {
+  "was": "ea401a6d66e6c5fb",
+  "/ingredient": "minecraft:birch_planks",
+  "/result/id": "decorativewoodenlattices:birch_lattice_054"
+ },
+ "decorativewoodenlattices/recipe/birch_lattice_064.json": {
+  "was": "23238dd812db4aa0",
+  "/ingredient": "minecraft:birch_planks",
+  "/result/id": "decorativewoodenlattices:birch_lattice_064"
+ },
+ "decorativewoodenlattices/recipe/birch_lattice_074.json": {
+  "was": "64706c0716285798",
+  "/ingredient": "minecraft:birch_planks",
+  "/result/id": "decorativewoodenlattices:birch_lattice_074"
+ },
+ "decorativewoodenlattices/recipe/birch_lattice_084.json": {
+  "was": "be613d3aec8942d5",
+  "/ingredient": "minecraft:birch_planks",
+  "/result/id": "decorativewoodenlattices:birch_lattice_084"
+ },
+ "decorativewoodenlattices/recipe/cherry_lattice_004.json": {
+  "was": "99d990ca15ade82b",
+  "/ingredient": "minecraft:cherry_planks",
+  "/result/id": "decorativewoodenlattices:cherry_lattice_004"
+ },
+ "decorativewoodenlattices/recipe/cherry_lattice_014.json": {
+  "was": "05b53a54c875d6fe",
+  "/ingredient": "minecraft:cherry_planks",
+  "/result/id": "decorativewoodenlattices:cherry_lattice_014"
+ },
+ "decorativewoodenlattices/recipe/cherry_lattice_024.json": {
+  "was": "620dc29cca8008bb",
+  "/ingredient": "minecraft:cherry_planks",
+  "/result/id": "decorativewoodenlattices:cherry_lattice_024"
+ },
+ "decorativewoodenlattices/recipe/cherry_lattice_034.json": {
+  "was": "da638bd4d5868b57",
+  "/ingredient": "minecraft:cherry_planks",
+  "/result/id": "decorativewoodenlattices:cherry_lattice_034"
+ },
+ "decorativewoodenlattices/recipe/cherry_lattice_040.json": {
+  "was": "17bc509e8c574ee4",
+  "/ingredient": "minecraft:cherry_planks",
+  "/result/id": "decorativewoodenlattices:cherry_lattice_040"
+ },
+ "decorativewoodenlattices/recipe/cherry_lattice_041.json": {
+  "was": "05b53a54c875d6fe",
+  "/ingredient": "minecraft:cherry_planks",
+  "/result/id": "decorativewoodenlattices:cherry_lattice_041"
+ },
+ "decorativewoodenlattices/recipe/cherry_lattice_042.json": {
+  "was": "435e5315cd95a279",
+  "/ingredient": "minecraft:cherry_planks",
+  "/result/id": "decorativewoodenlattices:cherry_lattice_042"
+ },
+ "decorativewoodenlattices/recipe/cherry_lattice_043.json": {
+  "was": "454230ae0496fb62",
+  "/ingredient": "minecraft:cherry_planks",
+  "/result/id": "decorativewoodenlattices:cherry_lattice_043"
+ },
+ "decorativewoodenlattices/recipe/cherry_lattice_044.json": {
+  "was": "05b53a54c875d6fe",
+  "/ingredient": "minecraft:cherry_planks",
+  "/result/id": "decorativewoodenlattices:cherry_lattice_044"
+ },
+ "decorativewoodenlattices/recipe/cherry_lattice_045.json": {
+  "was": "05229bfc86d0f4d1",
+  "/ingredient": "minecraft:cherry_planks",
+  "/result/id": "decorativewoodenlattices:cherry_lattice_045"
+ },
+ "decorativewoodenlattices/recipe/cherry_lattice_046.json": {
+  "was": "694642b4014430a9",
+  "/ingredient": "minecraft:cherry_planks",
+  "/result/id": "decorativewoodenlattices:cherry_lattice_046"
+ },
+ "decorativewoodenlattices/recipe/cherry_lattice_047.json": {
+  "was": "7a3b6462a10203e3",
+  "/ingredient": "minecraft:cherry_planks",
+  "/result/id": "decorativewoodenlattices:cherry_lattice_047"
+ },
+ "decorativewoodenlattices/recipe/cherry_lattice_048.json": {
+  "was": "4def5c0bd1aa7bad",
+  "/ingredient": "minecraft:cherry_planks",
+  "/result/id": "decorativewoodenlattices:cherry_lattice_048"
+ },
+ "decorativewoodenlattices/recipe/cherry_lattice_049.json": {
+  "was": "0948188434ccd4c8",
+  "/ingredient": "minecraft:cherry_planks",
+  "/result/id": "decorativewoodenlattices:cherry_lattice_049"
+ },
+ "decorativewoodenlattices/recipe/cherry_lattice_054.json": {
+  "was": "62d688c328507a05",
+  "/ingredient": "minecraft:cherry_planks",
+  "/result/id": "decorativewoodenlattices:cherry_lattice_054"
+ },
+ "decorativewoodenlattices/recipe/cherry_lattice_064.json": {
+  "was": "2efabd2a6f799e62",
+  "/ingredient": "minecraft:cherry_planks",
+  "/result/id": "decorativewoodenlattices:cherry_lattice_064"
+ },
+ "decorativewoodenlattices/recipe/cherry_lattice_074.json": {
+  "was": "3e54e28507b9ae59",
+  "/ingredient": "minecraft:cherry_planks",
+  "/result/id": "decorativewoodenlattices:cherry_lattice_074"
+ },
+ "decorativewoodenlattices/recipe/cherry_lattice_084.json": {
+  "was": "6e9cb1428bfbddc3",
+  "/ingredient": "minecraft:cherry_planks",
+  "/result/id": "decorativewoodenlattices:cherry_lattice_084"
+ },
+ "decorativewoodenlattices/recipe/crimson_lattice_04.json": {
+  "was": "9df9c828c51ed1f1",
+  "/ingredient": "minecraft:crimson_planks",
+  "/result/id": "decorativewoodenlattices:crimson_lattice_004"
+ },
+ "decorativewoodenlattices/recipe/crimson_lattice_064.json": {
+  "was": "df45c5a33dfe9305",
+  "/ingredient": "minecraft:crimson_planks",
+  "/result/id": "decorativewoodenlattices:crimson_lattice_064"
+ },
+ "decorativewoodenlattices/recipe/crimson_lattice_074.json": {
+  "was": "cd14e50aae8be446",
+  "/ingredient": "minecraft:crimson_planks",
+  "/result/id": "decorativewoodenlattices:crimson_lattice_074"
+ },
+ "decorativewoodenlattices/recipe/crimson_lattice_084.json": {
+  "was": "7c792fef91af357b",
+  "/ingredient": "minecraft:crimson_planks",
+  "/result/id": "decorativewoodenlattices:crimson_lattice_084"
+ },
+ "decorativewoodenlattices/recipe/crimson_lattice_14.json": {
+  "was": "54b52d6ac35adf31",
+  "/ingredient": "minecraft:crimson_planks",
+  "/result/id": "decorativewoodenlattices:crimson_lattice_014"
+ },
+ "decorativewoodenlattices/recipe/crimson_lattice_24.json": {
+  "was": "0d41b2dd8f033b68",
+  "/ingredient": "minecraft:crimson_planks",
+  "/result/id": "decorativewoodenlattices:crimson_lattice_024"
+ },
+ "decorativewoodenlattices/recipe/crimson_lattice_34.json": {
+  "was": "57876d6fb4517bf4",
+  "/ingredient": "minecraft:crimson_planks",
+  "/result/id": "decorativewoodenlattices:crimson_lattice_034"
+ },
+ "decorativewoodenlattices/recipe/crimson_lattice_40.json": {
+  "was": "edd1bda542951e82",
+  "/ingredient": "minecraft:crimson_planks",
+  "/result/id": "decorativewoodenlattices:crimson_lattice_040"
+ },
+ "decorativewoodenlattices/recipe/crimson_lattice_41.json": {
+  "was": "54b52d6ac35adf31",
+  "/ingredient": "minecraft:crimson_planks",
+  "/result/id": "decorativewoodenlattices:crimson_lattice_041"
+ },
+ "decorativewoodenlattices/recipe/crimson_lattice_42.json": {
+  "was": "1da6944b074fba10",
+  "/ingredient": "minecraft:crimson_planks",
+  "/result/id": "decorativewoodenlattices:crimson_lattice_042"
+ },
+ "decorativewoodenlattices/recipe/crimson_lattice_43.json": {
+  "was": "536dceaec78599eb",
+  "/ingredient": "minecraft:crimson_planks",
+  "/result/id": "decorativewoodenlattices:crimson_lattice_043"
+ },
+ "decorativewoodenlattices/recipe/crimson_lattice_44.json": {
+  "was": "54b52d6ac35adf31",
+  "/ingredient": "minecraft:crimson_planks",
+  "/result/id": "decorativewoodenlattices:crimson_lattice_044"
+ },
+ "decorativewoodenlattices/recipe/crimson_lattice_45.json": {
+  "was": "12829b796c1be086",
+  "/ingredient": "minecraft:crimson_planks",
+  "/result/id": "decorativewoodenlattices:crimson_lattice_045"
+ },
+ "decorativewoodenlattices/recipe/crimson_lattice_46.json": {
+  "was": "6d5fd6749a252597",
+  "/ingredient": "minecraft:crimson_planks",
+  "/result/id": "decorativewoodenlattices:crimson_lattice_046"
+ },
+ "decorativewoodenlattices/recipe/crimson_lattice_47.json": {
+  "was": "b79cf8901fd47ce3",
+  "/ingredient": "minecraft:crimson_planks",
+  "/result/id": "decorativewoodenlattices:crimson_lattice_047"
+ },
+ "decorativewoodenlattices/recipe/crimson_lattice_48.json": {
+  "was": "dc84bc882edf3c56",
+  "/ingredient": "minecraft:crimson_planks",
+  "/result/id": "decorativewoodenlattices:crimson_lattice_048"
+ },
+ "decorativewoodenlattices/recipe/crimson_lattice_49.json": {
+  "was": "1ab89fe92a76d116",
+  "/ingredient": "minecraft:crimson_planks",
+  "/result/id": "decorativewoodenlattices:crimson_lattice_049"
+ },
+ "decorativewoodenlattices/recipe/crimson_lattice_54.json": {
+  "was": "15b5b163b6fa0f5e",
+  "/ingredient": "minecraft:crimson_planks",
+  "/result/id": "decorativewoodenlattices:crimson_lattice_054"
+ },
+ "decorativewoodenlattices/recipe/dark_oak_lattice_004.json": {
+  "was": "873c40165607cd12",
+  "/ingredient": "minecraft:dark_oak_planks",
+  "/result/id": "decorativewoodenlattices:dark_oak_lattice_004"
+ },
+ "decorativewoodenlattices/recipe/dark_oak_lattice_014.json": {
+  "was": "63303d681cc7195b",
+  "/ingredient": "minecraft:dark_oak_planks",
+  "/result/id": "decorativewoodenlattices:dark_oak_lattice_014"
+ },
+ "decorativewoodenlattices/recipe/dark_oak_lattice_024.json": {
+  "was": "e59e80f51febb1ab",
+  "/ingredient": "minecraft:dark_oak_planks",
+  "/result/id": "decorativewoodenlattices:dark_oak_lattice_024"
+ },
+ "decorativewoodenlattices/recipe/dark_oak_lattice_034.json": {
+  "was": "53d2630a83184df3",
+  "/ingredient": "minecraft:dark_oak_planks",
+  "/result/id": "decorativewoodenlattices:dark_oak_lattice_034"
+ },
+ "decorativewoodenlattices/recipe/dark_oak_lattice_040.json": {
+  "was": "02a38b98fde460ac",
+  "/ingredient": "minecraft:dark_oak_planks",
+  "/result/id": "decorativewoodenlattices:dark_oak_lattice_040"
+ },
+ "decorativewoodenlattices/recipe/dark_oak_lattice_041.json": {
+  "was": "63303d681cc7195b",
+  "/ingredient": "minecraft:dark_oak_planks",
+  "/result/id": "decorativewoodenlattices:dark_oak_lattice_041"
+ },
+ "decorativewoodenlattices/recipe/dark_oak_lattice_042.json": {
+  "was": "b36ddc53b8e240fe",
+  "/ingredient": "minecraft:dark_oak_planks",
+  "/result/id": "decorativewoodenlattices:dark_oak_lattice_042"
+ },
+ "decorativewoodenlattices/recipe/dark_oak_lattice_043.json": {
+  "was": "bb5b61e29066490a",
+  "/ingredient": "minecraft:dark_oak_planks",
+  "/result/id": "decorativewoodenlattices:dark_oak_lattice_043"
+ },
+ "decorativewoodenlattices/recipe/dark_oak_lattice_044.json": {
+  "was": "63303d681cc7195b",
+  "/ingredient": "minecraft:dark_oak_planks",
+  "/result/id": "decorativewoodenlattices:dark_oak_lattice_044"
+ },
+ "decorativewoodenlattices/recipe/dark_oak_lattice_045.json": {
+  "was": "96254f77962bbb7e",
+  "/ingredient": "minecraft:dark_oak_planks",
+  "/result/id": "decorativewoodenlattices:dark_oak_lattice_045"
+ },
+ "decorativewoodenlattices/recipe/dark_oak_lattice_046.json": {
+  "was": "6a798a497464865a",
+  "/ingredient": "minecraft:dark_oak_planks",
+  "/result/id": "decorativewoodenlattices:dark_oak_lattice_046"
+ },
+ "decorativewoodenlattices/recipe/dark_oak_lattice_047.json": {
+  "was": "95441fe45a0f3e87",
+  "/ingredient": "minecraft:dark_oak_planks",
+  "/result/id": "decorativewoodenlattices:dark_oak_lattice_047"
+ },
+ "decorativewoodenlattices/recipe/dark_oak_lattice_048.json": {
+  "was": "edb09beca8e791aa",
+  "/ingredient": "minecraft:dark_oak_planks",
+  "/result/id": "decorativewoodenlattices:dark_oak_lattice_048"
+ },
+ "decorativewoodenlattices/recipe/dark_oak_lattice_049.json": {
+  "was": "8541c34a92d2393e",
+  "/ingredient": "minecraft:dark_oak_planks",
+  "/result/id": "decorativewoodenlattices:dark_oak_lattice_049"
+ },
+ "decorativewoodenlattices/recipe/dark_oak_lattice_054.json": {
+  "was": "b2a3cc8089deccf5",
+  "/ingredient": "minecraft:dark_oak_planks",
+  "/result/id": "decorativewoodenlattices:dark_oak_lattice_054"
+ },
+ "decorativewoodenlattices/recipe/dark_oak_lattice_064.json": {
+  "was": "69e5b6974a069e4b",
+  "/ingredient": "minecraft:dark_oak_planks",
+  "/result/id": "decorativewoodenlattices:dark_oak_lattice_064"
+ },
+ "decorativewoodenlattices/recipe/dark_oak_lattice_074.json": {
+  "was": "4202fe2743b0bfa9",
+  "/ingredient": "minecraft:dark_oak_planks",
+  "/result/id": "decorativewoodenlattices:dark_oak_lattice_074"
+ },
+ "decorativewoodenlattices/recipe/dark_oak_lattice_084.json": {
+  "was": "715b8ef5da92b849",
+  "/ingredient": "minecraft:dark_oak_planks",
+  "/result/id": "decorativewoodenlattices:dark_oak_lattice_084"
+ },
+ "decorativewoodenlattices/recipe/jungle_lattice_004.json": {
+  "was": "99904ef4bdd3814f",
+  "/ingredient": "minecraft:jungle_planks",
+  "/result/id": "decorativewoodenlattices:jungle_lattice_004"
+ },
+ "decorativewoodenlattices/recipe/jungle_lattice_014.json": {
+  "was": "999b38b98d668927",
+  "/ingredient": "minecraft:jungle_planks",
+  "/result/id": "decorativewoodenlattices:jungle_lattice_014"
+ },
+ "decorativewoodenlattices/recipe/jungle_lattice_024.json": {
+  "was": "ded2c15890a5eb50",
+  "/ingredient": "minecraft:jungle_planks",
+  "/result/id": "decorativewoodenlattices:jungle_lattice_024"
+ },
+ "decorativewoodenlattices/recipe/jungle_lattice_034.json": {
+  "was": "618e92285683ad0b",
+  "/ingredient": "minecraft:jungle_planks",
+  "/result/id": "decorativewoodenlattices:jungle_lattice_034"
+ },
+ "decorativewoodenlattices/recipe/jungle_lattice_040.json": {
+  "was": "c9687c972b4ce49a",
+  "/ingredient": "minecraft:jungle_planks",
+  "/result/id": "decorativewoodenlattices:jungle_lattice_040"
+ },
+ "decorativewoodenlattices/recipe/jungle_lattice_041.json": {
+  "was": "999b38b98d668927",
+  "/ingredient": "minecraft:jungle_planks",
+  "/result/id": "decorativewoodenlattices:jungle_lattice_041"
+ },
+ "decorativewoodenlattices/recipe/jungle_lattice_042.json": {
+  "was": "906f104189d5b020",
+  "/ingredient": "minecraft:jungle_planks",
+  "/result/id": "decorativewoodenlattices:jungle_lattice_042"
+ },
+ "decorativewoodenlattices/recipe/jungle_lattice_043.json": {
+  "was": "1f87f01c3b628ab8",
+  "/ingredient": "minecraft:jungle_planks",
+  "/result/id": "decorativewoodenlattices:jungle_lattice_043"
+ },
+ "decorativewoodenlattices/recipe/jungle_lattice_044.json": {
+  "was": "999b38b98d668927",
+  "/ingredient": "minecraft:jungle_planks",
+  "/result/id": "decorativewoodenlattices:jungle_lattice_044"
+ },
+ "decorativewoodenlattices/recipe/jungle_lattice_045.json": {
+  "was": "88d5c8c3c9fb8320",
+  "/ingredient": "minecraft:jungle_planks",
+  "/result/id": "decorativewoodenlattices:jungle_lattice_045"
+ },
+ "decorativewoodenlattices/recipe/jungle_lattice_046.json": {
+  "was": "4251ddd397946428",
+  "/ingredient": "minecraft:jungle_planks",
+  "/result/id": "decorativewoodenlattices:jungle_lattice_046"
+ },
+ "decorativewoodenlattices/recipe/jungle_lattice_047.json": {
+  "was": "f4586eb5970a1e14",
+  "/ingredient": "minecraft:jungle_planks",
+  "/result/id": "decorativewoodenlattices:jungle_lattice_047"
+ },
+ "decorativewoodenlattices/recipe/jungle_lattice_048.json": {
+  "was": "4b53ce10396ec790",
+  "/ingredient": "minecraft:jungle_planks",
+  "/result/id": "decorativewoodenlattices:jungle_lattice_048"
+ },
+ "decorativewoodenlattices/recipe/jungle_lattice_049.json": {
+  "was": "3d5d4f16a6940594",
+  "/ingredient": "minecraft:jungle_planks",
+  "/result/id": "decorativewoodenlattices:jungle_lattice_049"
+ },
+ "decorativewoodenlattices/recipe/jungle_lattice_054.json": {
+  "was": "32de07556670004a",
+  "/ingredient": "minecraft:jungle_planks",
+  "/result/id": "decorativewoodenlattices:jungle_lattice_054"
+ },
+ "decorativewoodenlattices/recipe/jungle_lattice_064.json": {
+  "was": "f00e36ffa209855c",
+  "/ingredient": "minecraft:jungle_planks",
+  "/result/id": "decorativewoodenlattices:jungle_lattice_064"
+ },
+ "decorativewoodenlattices/recipe/jungle_lattice_074.json": {
+  "was": "3901b3fb9a4621f2",
+  "/ingredient": "minecraft:jungle_planks",
+  "/result/id": "decorativewoodenlattices:jungle_lattice_074"
+ },
+ "decorativewoodenlattices/recipe/jungle_lattice_084.json": {
+  "was": "7b4d1878ebe454e7",
+  "/ingredient": "minecraft:jungle_planks",
+  "/result/id": "decorativewoodenlattices:jungle_lattice_084"
+ },
+ "decorativewoodenlattices/recipe/mangrove_lattice_004.json": {
+  "was": "8b637ba5ff6ae2c0",
+  "/ingredient": "minecraft:mangrove_planks",
+  "/result/id": "decorativewoodenlattices:mangrove_lattice_004"
+ },
+ "decorativewoodenlattices/recipe/mangrove_lattice_014.json": {
+  "was": "e237ae3f77e398c7",
+  "/ingredient": "minecraft:mangrove_planks",
+  "/result/id": "decorativewoodenlattices:mangrove_lattice_014"
+ },
+ "decorativewoodenlattices/recipe/mangrove_lattice_024.json": {
+  "was": "6603ddad35fd1391",
+  "/ingredient": "minecraft:mangrove_planks",
+  "/result/id": "decorativewoodenlattices:mangrove_lattice_024"
+ },
+ "decorativewoodenlattices/recipe/mangrove_lattice_034.json": {
+  "was": "cff7de659bc9916f",
+  "/ingredient": "minecraft:mangrove_planks",
+  "/result/id": "decorativewoodenlattices:mangrove_lattice_034"
+ },
+ "decorativewoodenlattices/recipe/mangrove_lattice_040.json": {
+  "was": "007c03438d133d4f",
+  "/ingredient": "minecraft:mangrove_planks",
+  "/result/id": "decorativewoodenlattices:mangrove_lattice_040"
+ },
+ "decorativewoodenlattices/recipe/mangrove_lattice_041.json": {
+  "was": "e237ae3f77e398c7",
+  "/ingredient": "minecraft:mangrove_planks",
+  "/result/id": "decorativewoodenlattices:mangrove_lattice_041"
+ },
+ "decorativewoodenlattices/recipe/mangrove_lattice_042.json": {
+  "was": "e54be45dbdf3da60",
+  "/ingredient": "minecraft:mangrove_planks",
+  "/result/id": "decorativewoodenlattices:mangrove_lattice_042"
+ },
+ "decorativewoodenlattices/recipe/mangrove_lattice_043.json": {
+  "was": "5ade8b18f0c06a0a",
+  "/ingredient": "minecraft:mangrove_planks",
+  "/result/id": "decorativewoodenlattices:mangrove_lattice_043"
+ },
+ "decorativewoodenlattices/recipe/mangrove_lattice_044.json": {
+  "was": "e237ae3f77e398c7",
+  "/ingredient": "minecraft:mangrove_planks",
+  "/result/id": "decorativewoodenlattices:mangrove_lattice_044"
+ },
+ "decorativewoodenlattices/recipe/mangrove_lattice_045.json": {
+  "was": "46e475e4fa1fcece",
+  "/ingredient": "minecraft:mangrove_planks",
+  "/result/id": "decorativewoodenlattices:mangrove_lattice_045"
+ },
+ "decorativewoodenlattices/recipe/mangrove_lattice_046.json": {
+  "was": "dfe19a39ef36598f",
+  "/ingredient": "minecraft:mangrove_planks",
+  "/result/id": "decorativewoodenlattices:mangrove_lattice_046"
+ },
+ "decorativewoodenlattices/recipe/mangrove_lattice_047.json": {
+  "was": "b1cfa967aa88de94",
+  "/ingredient": "minecraft:mangrove_planks",
+  "/result/id": "decorativewoodenlattices:mangrove_lattice_047"
+ },
+ "decorativewoodenlattices/recipe/mangrove_lattice_048.json": {
+  "was": "ad006f05d3e0896b",
+  "/ingredient": "minecraft:mangrove_planks",
+  "/result/id": "decorativewoodenlattices:mangrove_lattice_048"
+ },
+ "decorativewoodenlattices/recipe/mangrove_lattice_049.json": {
+  "was": "d567438b89b01b24",
+  "/ingredient": "minecraft:mangrove_planks",
+  "/result/id": "decorativewoodenlattices:mangrove_lattice_049"
+ },
+ "decorativewoodenlattices/recipe/mangrove_lattice_054.json": {
+  "was": "f75f6d99d385fd21",
+  "/ingredient": "minecraft:mangrove_planks",
+  "/result/id": "decorativewoodenlattices:mangrove_lattice_054"
+ },
+ "decorativewoodenlattices/recipe/mangrove_lattice_064.json": {
+  "was": "ade26a5380095eff",
+  "/ingredient": "minecraft:mangrove_planks",
+  "/result/id": "decorativewoodenlattices:mangrove_lattice_064"
+ },
+ "decorativewoodenlattices/recipe/mangrove_lattice_074.json": {
+  "was": "424c150f5dc6278e",
+  "/ingredient": "minecraft:mangrove_planks",
+  "/result/id": "decorativewoodenlattices:mangrove_lattice_074"
+ },
+ "decorativewoodenlattices/recipe/mangrove_lattice_084.json": {
+  "was": "9aaab5c152422571",
+  "/ingredient": "minecraft:mangrove_planks",
+  "/result/id": "decorativewoodenlattices:mangrove_lattice_084"
+ },
+ "decorativewoodenlattices/recipe/oak_lattice_004.json": {
+  "was": "d994f9d4a364209f",
+  "/ingredient": "minecraft:oak_planks",
+  "/result/id": "decorativewoodenlattices:oak_lattice_004"
+ },
+ "decorativewoodenlattices/recipe/oak_lattice_014.json": {
+  "was": "594de61a58b395a3",
+  "/ingredient": "minecraft:oak_planks",
+  "/result/id": "decorativewoodenlattices:oak_lattice_014"
+ },
+ "decorativewoodenlattices/recipe/oak_lattice_024.json": {
+  "was": "d09b3a3204a1a76b",
+  "/ingredient": "minecraft:oak_planks",
+  "/result/id": "decorativewoodenlattices:oak_lattice_024"
+ },
+ "decorativewoodenlattices/recipe/oak_lattice_034.json": {
+  "was": "09ac463be8070a0a",
+  "/ingredient": "minecraft:oak_planks",
+  "/result/id": "decorativewoodenlattices:oak_lattice_034"
+ },
+ "decorativewoodenlattices/recipe/oak_lattice_040.json": {
+  "was": "ccf827f7a50dbbd0",
+  "/ingredient": "minecraft:oak_planks",
+  "/result/id": "decorativewoodenlattices:oak_lattice_040"
+ },
+ "decorativewoodenlattices/recipe/oak_lattice_041.json": {
+  "was": "594de61a58b395a3",
+  "/ingredient": "minecraft:oak_planks",
+  "/result/id": "decorativewoodenlattices:oak_lattice_041"
+ },
+ "decorativewoodenlattices/recipe/oak_lattice_042.json": {
+  "was": "b215ad770f24e188",
+  "/ingredient": "minecraft:oak_planks",
+  "/result/id": "decorativewoodenlattices:oak_lattice_042"
+ },
+ "decorativewoodenlattices/recipe/oak_lattice_043.json": {
+  "was": "e8ee6ef89d952df3",
+  "/ingredient": "minecraft:oak_planks",
+  "/result/id": "decorativewoodenlattices:oak_lattice_043"
+ },
+ "decorativewoodenlattices/recipe/oak_lattice_044.json": {
+  "was": "594de61a58b395a3",
+  "/ingredient": "minecraft:oak_planks",
+  "/result/id": "decorativewoodenlattices:oak_lattice_044"
+ },
+ "decorativewoodenlattices/recipe/oak_lattice_045.json": {
+  "was": "f9e18a8ad7630a75",
+  "/ingredient": "minecraft:oak_planks",
+  "/result/id": "decorativewoodenlattices:oak_lattice_045"
+ },
+ "decorativewoodenlattices/recipe/oak_lattice_046.json": {
+  "was": "d4cd608b697a171c",
+  "/ingredient": "minecraft:oak_planks",
+  "/result/id": "decorativewoodenlattices:oak_lattice_046"
+ },
+ "decorativewoodenlattices/recipe/oak_lattice_047.json": {
+  "was": "df7c7ee2cac2ca68",
+  "/ingredient": "minecraft:oak_planks",
+  "/result/id": "decorativewoodenlattices:oak_lattice_047"
+ },
+ "decorativewoodenlattices/recipe/oak_lattice_048.json": {
+  "was": "880712f4b8dd2e4c",
+  "/ingredient": "minecraft:oak_planks",
+  "/result/id": "decorativewoodenlattices:oak_lattice_048"
+ },
+ "decorativewoodenlattices/recipe/oak_lattice_049.json": {
+  "was": "854c5177a8437283",
+  "/ingredient": "minecraft:oak_planks",
+  "/result/id": "decorativewoodenlattices:oak_lattice_049"
+ },
+ "decorativewoodenlattices/recipe/oak_lattice_054.json": {
+  "was": "338b19ebd2bd1834",
+  "/ingredient": "minecraft:oak_planks",
+  "/result/id": "decorativewoodenlattices:oak_lattice_054"
+ },
+ "decorativewoodenlattices/recipe/oak_lattice_064.json": {
+  "was": "ae91fa7104e50671",
+  "/ingredient": "minecraft:oak_planks",
+  "/result/id": "decorativewoodenlattices:oak_lattice_064"
+ },
+ "decorativewoodenlattices/recipe/oak_lattice_074.json": {
+  "was": "6f9fe9a90bf072f9",
+  "/ingredient": "minecraft:oak_planks",
+  "/result/id": "decorativewoodenlattices:oak_lattice_074"
+ },
+ "decorativewoodenlattices/recipe/oak_lattice_084.json": {
+  "was": "8e70c9b2e07abbb7",
+  "/ingredient": "minecraft:oak_planks",
+  "/result/id": "decorativewoodenlattices:oak_lattice_084"
+ },
+ "decorativewoodenlattices/recipe/pale_oak_lattice_004.json": {
+  "was": "84ce665900f8ce11",
+  "/ingredient": "minecraft:pale_oak_planks",
+  "/result/id": "decorativewoodenlattices:pale_oak_lattice_004"
+ },
+ "decorativewoodenlattices/recipe/pale_oak_lattice_014.json": {
+  "was": "9172a405d10b5cbc",
+  "/ingredient": "minecraft:pale_oak_planks",
+  "/result/id": "decorativewoodenlattices:pale_oak_lattice_014"
+ },
+ "decorativewoodenlattices/recipe/pale_oak_lattice_024.json": {
+  "was": "efc8dfa1c2cc3759",
+  "/ingredient": "minecraft:pale_oak_planks",
+  "/result/id": "decorativewoodenlattices:pale_oak_lattice_024"
+ },
+ "decorativewoodenlattices/recipe/pale_oak_lattice_034.json": {
+  "was": "1af267798ef50e1e",
+  "/ingredient": "minecraft:pale_oak_planks",
+  "/result/id": "decorativewoodenlattices:pale_oak_lattice_034"
+ },
+ "decorativewoodenlattices/recipe/pale_oak_lattice_040.json": {
+  "was": "79177ebc66ad7d54",
+  "/ingredient": "minecraft:pale_oak_planks",
+  "/result/id": "decorativewoodenlattices:pale_oak_lattice_040"
+ },
+ "decorativewoodenlattices/recipe/pale_oak_lattice_041.json": {
+  "was": "9172a405d10b5cbc",
+  "/ingredient": "minecraft:pale_oak_planks",
+  "/result/id": "decorativewoodenlattices:pale_oak_lattice_041"
+ },
+ "decorativewoodenlattices/recipe/pale_oak_lattice_042.json": {
+  "was": "c990d2b68c9b4770",
+  "/ingredient": "minecraft:pale_oak_planks",
+  "/result/id": "decorativewoodenlattices:pale_oak_lattice_042"
+ },
+ "decorativewoodenlattices/recipe/pale_oak_lattice_043.json": {
+  "was": "053699bdbf3ed7f8",
+  "/ingredient": "minecraft:pale_oak_planks",
+  "/result/id": "decorativewoodenlattices:pale_oak_lattice_043"
+ },
+ "decorativewoodenlattices/recipe/pale_oak_lattice_044.json": {
+  "was": "9172a405d10b5cbc",
+  "/ingredient": "minecraft:pale_oak_planks",
+  "/result/id": "decorativewoodenlattices:pale_oak_lattice_044"
+ },
+ "decorativewoodenlattices/recipe/pale_oak_lattice_045.json": {
+  "was": "b6e312502556d4af",
+  "/ingredient": "minecraft:pale_oak_planks",
+  "/result/id": "decorativewoodenlattices:pale_oak_lattice_045"
+ },
+ "decorativewoodenlattices/recipe/pale_oak_lattice_046.json": {
+  "was": "6d2282937a2ec142",
+  "/ingredient": "minecraft:pale_oak_planks",
+  "/result/id": "decorativewoodenlattices:pale_oak_lattice_046"
+ },
+ "decorativewoodenlattices/recipe/pale_oak_lattice_047.json": {
+  "was": "a6db1f948d80470b",
+  "/ingredient": "minecraft:pale_oak_planks",
+  "/result/id": "decorativewoodenlattices:pale_oak_lattice_047"
+ },
+ "decorativewoodenlattices/recipe/pale_oak_lattice_048.json": {
+  "was": "94944bd2cc02b50a",
+  "/ingredient": "minecraft:pale_oak_planks",
+  "/result/id": "decorativewoodenlattices:pale_oak_lattice_048"
+ },
+ "decorativewoodenlattices/recipe/pale_oak_lattice_049.json": {
+  "was": "fea4093d6ff57f8b",
+  "/ingredient": "minecraft:pale_oak_planks",
+  "/result/id": "decorativewoodenlattices:pale_oak_lattice_049"
+ },
+ "decorativewoodenlattices/recipe/pale_oak_lattice_054.json": {
+  "was": "9b3acff1cb522a16",
+  "/ingredient": "minecraft:pale_oak_planks",
+  "/result/id": "decorativewoodenlattices:pale_oak_lattice_054"
+ },
+ "decorativewoodenlattices/recipe/pale_oak_lattice_064.json": {
+  "was": "76dffe94fac10fe4",
+  "/ingredient": "minecraft:pale_oak_planks",
+  "/result/id": "decorativewoodenlattices:pale_oak_lattice_064"
+ },
+ "decorativewoodenlattices/recipe/pale_oak_lattice_074.json": {
+  "was": "b60e8c39c8f5628f",
+  "/ingredient": "minecraft:pale_oak_planks",
+  "/result/id": "decorativewoodenlattices:pale_oak_lattice_074"
+ },
+ "decorativewoodenlattices/recipe/pale_oak_lattice_084.json": {
+  "was": "7f994d8903d3b24d",
+  "/ingredient": "minecraft:pale_oak_planks",
+  "/result/id": "decorativewoodenlattices:pale_oak_lattice_084"
+ },
+ "decorativewoodenlattices/recipe/spruce_lattice_004.json": {
+  "was": "5399c9a304538f0a",
+  "/ingredient": "minecraft:spruce_planks",
+  "/result/id": "decorativewoodenlattices:spruce_lattice_004"
+ },
+ "decorativewoodenlattices/recipe/spruce_lattice_014.json": {
+  "was": "749c67b78ed15296",
+  "/ingredient": "minecraft:spruce_planks",
+  "/result/id": "decorativewoodenlattices:spruce_lattice_014"
+ },
+ "decorativewoodenlattices/recipe/spruce_lattice_024.json": {
+  "was": "4e5b2a063f9447d3",
+  "/ingredient": "minecraft:spruce_planks",
+  "/result/id": "decorativewoodenlattices:spruce_lattice_024"
+ },
+ "decorativewoodenlattices/recipe/spruce_lattice_034.json": {
+  "was": "44ab2fa1c53d836b",
+  "/ingredient": "minecraft:spruce_planks",
+  "/result/id": "decorativewoodenlattices:spruce_lattice_034"
+ },
+ "decorativewoodenlattices/recipe/spruce_lattice_040.json": {
+  "was": "e4f18d341054accb",
+  "/ingredient": "minecraft:spruce_planks",
+  "/result/id": "decorativewoodenlattices:spruce_lattice_040"
+ },
+ "decorativewoodenlattices/recipe/spruce_lattice_041.json": {
+  "was": "749c67b78ed15296",
+  "/ingredient": "minecraft:spruce_planks",
+  "/result/id": "decorativewoodenlattices:spruce_lattice_041"
+ },
+ "decorativewoodenlattices/recipe/spruce_lattice_042.json": {
+  "was": "881105c85dde0031",
+  "/ingredient": "minecraft:spruce_planks",
+  "/result/id": "decorativewoodenlattices:spruce_lattice_042"
+ },
+ "decorativewoodenlattices/recipe/spruce_lattice_043.json": {
+  "was": "e9b43f29ace6d4d5",
+  "/ingredient": "minecraft:spruce_planks",
+  "/result/id": "decorativewoodenlattices:spruce_lattice_043"
+ },
+ "decorativewoodenlattices/recipe/spruce_lattice_044.json": {
+  "was": "749c67b78ed15296",
+  "/ingredient": "minecraft:spruce_planks",
+  "/result/id": "decorativewoodenlattices:spruce_lattice_044"
+ },
+ "decorativewoodenlattices/recipe/spruce_lattice_045.json": {
+  "was": "a9cafad0ea911208",
+  "/ingredient": "minecraft:spruce_planks",
+  "/result/id": "decorativewoodenlattices:spruce_lattice_045"
+ },
+ "decorativewoodenlattices/recipe/spruce_lattice_046.json": {
+  "was": "e55d8377f3a667ce",
+  "/ingredient": "minecraft:spruce_planks",
+  "/result/id": "decorativewoodenlattices:spruce_lattice_046"
+ },
+ "decorativewoodenlattices/recipe/spruce_lattice_047.json": {
+  "was": "9c643e0ea4f15815",
+  "/ingredient": "minecraft:spruce_planks",
+  "/result/id": "decorativewoodenlattices:spruce_lattice_047"
+ },
+ "decorativewoodenlattices/recipe/spruce_lattice_048.json": {
+  "was": "b6857c05af0d758a",
+  "/ingredient": "minecraft:spruce_planks",
+  "/result/id": "decorativewoodenlattices:spruce_lattice_048"
+ },
+ "decorativewoodenlattices/recipe/spruce_lattice_049.json": {
+  "was": "b1e55d858b419a5d",
+  "/ingredient": "minecraft:spruce_planks",
+  "/result/id": "decorativewoodenlattices:spruce_lattice_049"
+ },
+ "decorativewoodenlattices/recipe/spruce_lattice_054.json": {
+  "was": "2894b8f9b5fe3b52",
+  "/ingredient": "minecraft:spruce_planks",
+  "/result/id": "decorativewoodenlattices:spruce_lattice_054"
+ },
+ "decorativewoodenlattices/recipe/spruce_lattice_064.json": {
+  "was": "85df403383eb6cbb",
+  "/ingredient": "minecraft:spruce_planks",
+  "/result/id": "decorativewoodenlattices:spruce_lattice_064"
+ },
+ "decorativewoodenlattices/recipe/spruce_lattice_074.json": {
+  "was": "06b15dec78c04fa3",
+  "/ingredient": "minecraft:spruce_planks",
+  "/result/id": "decorativewoodenlattices:spruce_lattice_074"
+ },
+ "decorativewoodenlattices/recipe/spruce_lattice_084.json": {
+  "was": "03faf537a7c75c34",
+  "/ingredient": "minecraft:spruce_planks",
+  "/result/id": "decorativewoodenlattices:spruce_lattice_084"
+ },
+ "decorativewoodenlattices/recipe/warped_lattice_004.json": {
+  "was": "0e0f3b79879ec413",
+  "/ingredient": "minecraft:warped_planks",
+  "/result/id": "decorativewoodenlattices:warped_lattice_004"
+ },
+ "decorativewoodenlattices/recipe/warped_lattice_014.json": {
+  "was": "5fdedf7af72093fa",
+  "/ingredient": "minecraft:warped_planks",
+  "/result/id": "decorativewoodenlattices:warped_lattice_014"
+ },
+ "decorativewoodenlattices/recipe/warped_lattice_024.json": {
+  "was": "d13e864a04747ab2",
+  "/ingredient": "minecraft:warped_planks",
+  "/result/id": "decorativewoodenlattices:warped_lattice_024"
+ },
+ "decorativewoodenlattices/recipe/warped_lattice_034.json": {
+  "was": "225dc737fd165c05",
+  "/ingredient": "minecraft:warped_planks",
+  "/result/id": "decorativewoodenlattices:warped_lattice_034"
+ },
+ "decorativewoodenlattices/recipe/warped_lattice_040.json": {
+  "was": "9263c49d0b3aee20",
+  "/ingredient": "minecraft:warped_planks",
+  "/result/id": "decorativewoodenlattices:warped_lattice_040"
+ },
+ "decorativewoodenlattices/recipe/warped_lattice_041.json": {
+  "was": "5fdedf7af72093fa",
+  "/ingredient": "minecraft:warped_planks",
+  "/result/id": "decorativewoodenlattices:warped_lattice_041"
+ },
+ "decorativewoodenlattices/recipe/warped_lattice_042.json": {
+  "was": "d60cd826f8f8a3a6",
+  "/ingredient": "minecraft:warped_planks",
+  "/result/id": "decorativewoodenlattices:warped_lattice_042"
+ },
+ "decorativewoodenlattices/recipe/warped_lattice_043.json": {
+  "was": "70e165e0cd4cde0b",
+  "/ingredient": "minecraft:warped_planks",
+  "/result/id": "decorativewoodenlattices:warped_lattice_043"
+ },
+ "decorativewoodenlattices/recipe/warped_lattice_044.json": {
+  "was": "5fdedf7af72093fa",
+  "/ingredient": "minecraft:warped_planks",
+  "/result/id": "decorativewoodenlattices:warped_lattice_044"
+ },
+ "decorativewoodenlattices/recipe/warped_lattice_045.json": {
+  "was": "7533e40a4e9cd4ff",
+  "/ingredient": "minecraft:warped_planks",
+  "/result/id": "decorativewoodenlattices:warped_lattice_045"
+ },
+ "decorativewoodenlattices/recipe/warped_lattice_046.json": {
+  "was": "931dbb1d8c0ac407",
+  "/ingredient": "minecraft:warped_planks",
+  "/result/id": "decorativewoodenlattices:warped_lattice_046"
+ },
+ "decorativewoodenlattices/recipe/warped_lattice_047.json": {
+  "was": "5e94835a1bf95811",
+  "/ingredient": "minecraft:warped_planks",
+  "/result/id": "decorativewoodenlattices:warped_lattice_047"
+ },
+ "decorativewoodenlattices/recipe/warped_lattice_048.json": {
+  "was": "3ee8de360ffa65f9",
+  "/ingredient": "minecraft:warped_planks",
+  "/result/id": "decorativewoodenlattices:warped_lattice_048"
+ },
+ "decorativewoodenlattices/recipe/warped_lattice_049.json": {
+  "was": "687348c2fe27ea41",
+  "/ingredient": "minecraft:warped_planks",
+  "/result/id": "decorativewoodenlattices:warped_lattice_049"
+ },
+ "decorativewoodenlattices/recipe/warped_lattice_054.json": {
+  "was": "17eb81d9c342a751",
+  "/ingredient": "minecraft:warped_planks",
+  "/result/id": "decorativewoodenlattices:warped_lattice_054"
+ },
+ "decorativewoodenlattices/recipe/warped_lattice_064.json": {
+  "was": "6cec498aa48df021",
+  "/ingredient": "minecraft:warped_planks",
+  "/result/id": "decorativewoodenlattices:warped_lattice_064"
+ },
+ "decorativewoodenlattices/recipe/warped_lattice_074.json": {
+  "was": "316708993853ab67",
+  "/ingredient": "minecraft:warped_planks",
+  "/result/id": "decorativewoodenlattices:warped_lattice_074"
+ },
+ "decorativewoodenlattices/recipe/warped_lattice_084.json": {
+  "was": "b63282041f11227f",
+  "/ingredient": "minecraft:warped_planks",
+  "/result/id": "decorativewoodenlattices:warped_lattice_084"
+ }
+}

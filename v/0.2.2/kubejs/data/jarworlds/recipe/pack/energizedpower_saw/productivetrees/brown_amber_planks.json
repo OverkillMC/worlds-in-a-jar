@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:brown_amber_logs",
+ "result": {
+  "id": "productivetrees:brown_amber_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

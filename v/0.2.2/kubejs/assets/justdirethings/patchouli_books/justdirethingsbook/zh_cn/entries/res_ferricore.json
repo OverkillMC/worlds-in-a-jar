@@ -1,0 +1,16 @@
+{
+ "name": "\u6838\u6e90\u94c1\u952d",
+ "icon": "justdirethings:ferricore_ingot",
+ "category": "justdirethings:resources",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "\u70e7\u70bc\u4ece\u51dd\u80f6\u8f6c\u5316\u7684\u65b9\u5757\u4e2d\u6316\u51fa\u7684\u7c97\u77ff\u3002"
+  },
+  {
+   "type": "patchouli:smelting",
+   "recipe": "minecraft:ferricore_ingot_smelted"
+  }
+ ],
+ "sortnum": 1
+}

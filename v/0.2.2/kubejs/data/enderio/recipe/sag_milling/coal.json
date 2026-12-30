@@ -1,0 +1,13 @@
+{
+ "input": "#minecraft:coals",
+ "outputs": [
+  {
+   "item": {
+    "id": "enderio:powdered_coal"
+   }
+  }
+ ],
+ "energy": 2400,
+ "type": "enderio:sag_milling",
+ "bonus": "none"
+}

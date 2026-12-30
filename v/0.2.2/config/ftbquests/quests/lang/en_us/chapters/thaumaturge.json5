@@ -1,0 +1,146 @@
+{
+ "quest.47AD9EC90EC7E2AC.title": "Vis Crystal",
+ "quest.47AD9EC90EC7E2AC.quest_desc": [
+  "Sieve dust with an iron mesh to get an Air, Fire, Water, Earth, Order or Entropy Crystal.",
+  "",
+  "Place it and break it to get &6Vis Crystals&r. Then sleep in a bed to start with Thaumaturge."
+ ],
+ "quest.432728AC924D0AD6.title": "Salis Mundus",
+ "quest.432728AC924D0AD6.quest_desc": [
+  "Salis Mundus is the dust that starts nearly everything in Thaumaturge. Craft it from three crystals of different kinds, a flint, a bowl and a redstone. You keep the flint and the bowl.",
+  "",
+  "Make five."
+ ],
+ "quest.005DC97FCF0FDEB9.title": "Thaumonomicon",
+ "quest.005DC97FCF0FDEB9.quest_desc": [
+  "The Thaumonomicon is the research book of the mod. Right-click a &6Bookshelf&r with Salis Mundus to make it.",
+  "",
+  "Open it and click the entry &6First Steps&r. A recipe works only after you have clicked its entry. When you have everything an entry asks for, click &6Complete&r at the bottom."
+ ],
+ "quest.74B37A7FD6AF4F93.title": "Arcane Workbench",
+ "quest.74B37A7FD6AF4F93.quest_desc": [
+  "Sneak and right-click a crafting table with Salis Mundus to get an Arcane Workbench. Break it and pick it up once to complete this quest.",
+  "",
+  "It has six slots for crystals, one of each kind. Its recipes also use &6vis&r, the magic in the air around it, which refills slowly."
+ ],
+ "quest.69A6D977427029FC.title": "Wand",
+ "quest.69A6D977427029FC.quest_desc": [
+  "The Wand stores vis. Craft it from a stick and two &6Iron Caps&r, and hold right-click to fill it from the air.",
+  "",
+  "In the Arcane Workbench it can replace crystals. You also need it later for the Infusion Altar."
+ ],
+ "quest.66E64AD86C6244EF.title": "Thaumometer",
+ "quest.66E64AD86C6244EF.quest_desc": [
+  "The Thaumometer scans blocks, items and animals and gives you points in their &6aspects&r. Research costs these points. Complete the first page of &6First Steps&r to unlock it.",
+  "",
+  "Hold right-click to scan things in the world. For items in your inventory, pick up the Thaumometer with the mouse and hold it over them."
+ ],
+ "quest.0AC29BD9C3314B17.title": "Research Table",
+ "quest.0AC29BD9C3314B17.quest_desc": [
+  "At the Research Table you combine two aspects into a new one. You need this when the Thaumometer tells you to study something else first.",
+  "",
+  "Place two &6Wood Tables&r side by side and right-click one with &6Scribing Tools&r. Click one aspect, then another, then &6Combine&r.",
+  "",
+  "• Earth and water: &6Victus&r",
+  "• Victus and entropy: &6Mortuus&r",
+  "• Victus and Mortuus: &6Spiritus&r",
+  "",
+  "Now scan paper, coal and Salis Mundus to finish &6First Steps&r."
+ ],
+ "quest.080EECBCA5ABCA78.title": "Crucible",
+ "quest.080EECBCA5ABCA78.quest_desc": [
+  "The Crucible melts items into their aspects and makes new items from them. Unlock it with the entry &6Discovering Alchemy&r, then use Salis Mundus on an empty &6Cauldron&r. Break it once to complete this quest.",
+  "",
+  "Place it over lava, a campfire or a magma block and fill it with water. Sneak and right-click with an empty hand to empty it.",
+  "",
+  "If you need more aspects: &6Permutatio&r is order and entropy, &6Alkimia&r is Praecantatio and water."
+ ],
+ "quest.4B1F0A81998BE9BF.title": "Nitor",
+ "quest.4B1F0A81998BE9BF.quest_desc": [
+  "Nitor is a light that you can place in the air. Complete the page of the Crucible first, or the Crucible only melts the items.",
+  "",
+  "Throw one coal and two torches into the boiling water, then one &6Glowstone Dust&r.",
+  "",
+  "Hold Shift over a scanned item to see its aspects. Leftover aspects go into the air as &6flux&r, so throw in only what you need."
+ ],
+ "quest.437F6F94B89A1692.title": "Brass and Thaumium",
+ "quest.437F6F94B89A1692.quest_desc": [
+  "Thaumium is stronger than iron and takes better enchantments. Click &6Basic Alchemy&r, then &6Alchemical Metallurgy&r.",
+  "",
+  "• Brass: throw a flint into the Crucible, then a copper ingot.",
+  "• Thaumium: complete the page of Brass, throw in one Salis Mundus and one dirt, then an iron ingot."
+ ],
+ "quest.203F1EDEDC89A1A2.title": "Goggles of Revealing",
+ "quest.203F1EDEDC89A1A2.quest_desc": [
+  "The Goggles of Revealing show what is inside jars and crucibles, and your recipes use less vis while you wear them.",
+  "",
+  "They need the entry &6Discovering Artifice&r. Scan glowstone dust and a wooden button for it."
+ ],
+ "quest.7DB4D061EDD7899C.title": "Theory",
+ "quest.7DB4D061EDD7899C.quest_desc": [
+  "Some entries need a theory. Click the note on the page while you have paper and Scribing Tools in your inventory, and you get a research note.",
+  "",
+  "Put the note and the tools into the Research Table. Connect the given signs with a line of aspects. Two aspects fit next to each other if one is made from the other. Then take the note out and right-click it."
+ ],
+ "quest.71269F295005C125.title": "Greatwood and Silverwood",
+ "quest.71269F295005C125.quest_desc": [
+  "[\"\", \"The \", {\"text\": \"Market\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"7542BB63AEE6F91D\", \"page\": 0}}}, \" sells both saplings. Plant \", {\"text\": \"four\", \"color\": \"gold\"}, \" Greatwood saplings in a square, but only one Silverwood. Both trees get wide and tall.\"]",
+  "",
+  "The next machine needs planks of each."
+ ],
+ "quest.7D1163AEB7B69F50.title": "Hungry Chest",
+ "quest.7D1163AEB7B69F50.quest_desc": [
+  "The Hungry Chest picks up every item that falls on it. Place it under a mob farm.",
+  "",
+  "It needs the entry &6Basic Artifice&r, which takes a chest and a hopper from you."
+ ],
+ "quest.2D76A3C4F4A9D7C1.title": "Quartz Slivers",
+ "quest.2D76A3C4F4A9D7C1.quest_desc": [
+  "You need Quartz Slivers for the entry &6Essentia Smelting&r, which asks for ten new kinds of crystals. One quartz makes nine slivers.",
+  "",
+  "To make a crystal, throw an item with the right aspect into the Crucible, then a sliver. If another crystal comes out first, add more slivers.",
+  "",
+  "These items have all the aspects you need: bowl, torch, trapdoor, glass, iron, wheat, bone, redstone, copper and a stack of snowballs. Complete &6Alumentum&r first."
+ ],
+ "quest.5FBB16697B6B58F0.title": "Essentia Smeltery",
+ "quest.5FBB16697B6B58F0.quest_desc": [
+  "The Essentia Smeltery burns coal and melts items into liquid essentia. Complete its page and one theory to unlock the &6Arcane Alembic&r.",
+  "",
+  "Place an Alembic on top to collect one kind of essentia, and stack another one for the second kind. The smeltery stops when a kind has no room."
+ ],
+ "quest.76CA4DB29665CE1B.title": "Warded Jar",
+ "quest.76CA4DB29665CE1B.quest_desc": [
+  "The Warded Jar stores one kind of essentia. Right-click an Alembic with it to fill it, then place it. A &6Glass Phial&r takes ten essentia out of a jar.",
+  "",
+  "Fill one jar with &6Aer&r, because you need about 60 for the ring. Put at least six air crystals that you have &6not&r broken into the smeltery."
+ ],
+ "quest.60D21DD73BB65C6E.title": "Runic Matrix",
+ "quest.60D21DD73BB65C6E.quest_desc": [
+  "The Runic Matrix is the main part of the Infusion Altar. It needs three entries:",
+  "",
+  "1. &6Discovering Infusion&r: scan amethyst and Salis Mundus.",
+  "2. &6Basic Infusion&r: free.",
+  "3. &6Infusion&r: takes a stone, a feather, a phial of Aer and a theory.",
+  "",
+  "It costs about 190 vis. If the Arcane Workbench shows no result, the vis there is used up. Carry the workbench at least 16 blocks away. Complete the page of the matrix before you go on."
+ ],
+ "quest.0DDBD64FF3CFB9E1.title": "Infusion Altar",
+ "quest.0DDBD64FF3CFB9E1.quest_desc": [
+  "Build the Infusion Altar like this:",
+  "",
+  "1. Place an Arcane Pedestal on the floor and a column of &6Arcane Stone&r, two blocks high, at each of its four corners.",
+  "2. Place the Runic Matrix two blocks above the pedestal. Use a dirt block to place it and remove the dirt.",
+  "[\"\", \"3. Use Salis Mundus on it and tap it with your \", {\"text\": \"Wand\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"69A6D977427029FC\", \"page\": 0}}}, \".\"]",
+  "",
+  "Place the other pedestals a few blocks away in pairs, opposite each other, so the infusion stays stable."
+ ],
+ "quest.1992F419127802BD.title": "Cloudstepper Ring",
+ "quest.1992F419127802BD.quest_desc": [
+  "With the Cloudstepper Ring you can jump again in the air, which also saves you from a long fall.",
+  "",
+  "1. Complete its entry.",
+  "2. Put a &6Mundane Ring&r on the middle pedestal, and a feather and an &6Aer Vis Crystal&r on two others.",
+  "3. Place a jar with 50 Aer nearby.",
+  "4. Tap the matrix with the Wand and step back."
+ ]
+}

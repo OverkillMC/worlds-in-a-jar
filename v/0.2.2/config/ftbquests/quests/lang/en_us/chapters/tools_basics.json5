@@ -1,0 +1,72 @@
+{
+ "task.73F6118A7590F032.title": "Continue",
+ "quest.74ACD525968AE0F9.title": "Which Tool Mod?",
+ "quest.74ACD525968AE0F9.quest_desc": [
+  "You need only one good tool and one good set of armour. Pick the mod you like best:",
+  "",
+  "[\"\", \"• \", {\"text\": \"Silent Gear\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"7684EEA312C95083\", \"page\": 0}}}, \": tools from any mix of materials\"]",
+  "[\"\", \"• \", {\"text\": \"Hephaestus\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"1CDF3668421E6ED1\", \"page\": 0}}}, \": one tool that levels up while you use it\"]",
+  "• Mining Gadgets: fast digging with power",
+  "• Apotheosis: strong gear from monsters"
+ ],
+ "quest.032409F3A556D846.title": "Pickaxe Blueprint",
+ "quest.032409F3A556D846.quest_desc": [
+  "A Pickaxe Blueprint lets you craft pickaxes from almost any metal, gem or wood with &6Silent Gear&r. It is not used up, so you need only one."
+ ],
+ "quest.0C2B7471D2DDB28E.title": "Silent Gear Pickaxe",
+ "quest.0C2B7471D2DDB28E.quest_desc": [
+  "Craft the pickaxe from the blueprint, three of one material and a stick. All three have to be the same.",
+  "",
+  "[\"\", \"Point at the finished pickaxe and hold \", {\"keybind\": \"key.silentgear.displayItemProperties\", \"color\": \"aqua\"}, \" to see what the material does. With a \", {\"text\": \"Rod Blueprint\", \"color\": \"gold\"}, \" you can make handles from other materials too.\"]"
+ ],
+ "quest.1DD777AF0CE1E440.title": "Mining Gadget",
+ "quest.1DD777AF0CE1E440.quest_desc": [
+  "The Mining Gadget digs with a laser and runs on power. It is the fastest way to clear a big room.",
+  "",
+  "For a single vein or tree a normal pickaxe is quicker."
+ ],
+ "quest.713869DD9AFAA30E.title": "Modification Table",
+ "quest.713869DD9AFAA30E.quest_desc": [
+  "The Modification Table puts upgrades into the Mining Gadget, such as a 3x3 area, Silk Touch, Fortune or a magnet. You can take them out again."
+ ],
+ "quest.55E368174B1B1B34.title": "Simple Reforging Table",
+ "quest.55E368174B1B1B34.quest_desc": [
+  "The Simple Reforging Table adds powers to your gear, such as more attack damage or faster mining. &6Apotheosis&r monsters also drop such gear, with a coloured name, and gems to put into it.",
+  "",
+  "It needs Gem Dust. Drop an anvil on a gem you do not want to make some."
+ ],
+ "quest.6B36CA3E9C863337.title": "Salvaging Table",
+ "quest.6B36CA3E9C863337.quest_desc": [
+  "The Salvaging Table breaks Apotheosis gear you do not want into the material for the next reforging.",
+  "",
+  "You need two Gem Dust to build it."
+ ],
+ "quest.5B2244D188D7C226.title": "World Tier: Frontier",
+ "quest.5B2244D188D7C226.quest_desc": [
+  "The world tier Frontier gives better loot and stronger monsters. To unlock it, wear Apotheosis gear in every armour slot and hold an Apotheosis weapon. Common gear is enough.",
+  "",
+  "You do not have to wait for drops: reforge your own iron gear to &6common&r. The first choice costs one &6Mysterious Scrap Metal&r and a little experience. How to switch the tier on is on the next page.",
+  "{@pagebreak}",
+  "[\"\", \"After you unlock it, press \", {\"keybind\": \"key.apotheosis.open_world_tier_select\", \"color\": \"aqua\"}, \" and switch the tier on.\"]",
+  "",
+  "From then on bosses with a name can appear in your own dark rooms. If it gets too hard, switch back to Haven on the same screen."
+ ],
+ "quest.7B651440D1702413.title": "World Tier: Ascent",
+ "quest.7B651440D1702413.quest_desc": [
+  "To unlock Ascent, wear a full set of uncommon gear and kill one &6Invader&r.",
+  "",
+  "Invaders almost never come to your base. The &6Gateway of the First Frontier&r brings two in its last wave, and the kill counts even if you lose the gateway afterwards. Bring enchanted diamond armour."
+ ],
+ "quest.434817EA1525EFE3.title": "Enchanting Table",
+ "quest.434817EA1525EFE3.quest_desc": [
+  "The Enchanting Table goes far past the normal limit in this pack. Special shelves give it more power, and enchantments reach higher levels.",
+  "",
+  "Search for &bshelf&r to see all of them."
+ ],
+ "quest.1E8032C1B303A4A9.title": "Jetpack",
+ "quest.1E8032C1B303A4A9.quest_desc": [
+  "A Jetpack lets you fly as long as it has power. The wooden one is slow and runs empty quickly. Better metals fly faster and longer.",
+  "",
+  "[\"\", \"At home a \", {\"text\": \"Flight Block\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"7A57559F5D7CAC8C\", \"page\": 0}}}, \" is easier.\"]"
+ ]
+}

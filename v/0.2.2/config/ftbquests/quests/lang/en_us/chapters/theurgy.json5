@@ -1,0 +1,90 @@
+{
+ "quest.42054E2ACC4AD61B.title": "The Hermetica",
+ "quest.42054E2ACC4AD61B.quest_desc": [
+  "The Hermetica is the guide of Theurgy. Craft it from a book and two sand.",
+  "",
+  "Theurgy splits metals into sulfur, salt and mercury and puts them together again. This gives three ingots from one raw ore, and later turns iron into gold, without power."
+ ],
+ "quest.3A372B81D8F54112.title": "Pyromantic Brazier",
+ "quest.3A372B81D8F54112.quest_desc": [
+  "The Pyromantic Brazier heats the machine on top of it. Put any furnace fuel in.",
+  "",
+  "A click puts in the whole stack. Sneak and click to put in one."
+ ],
+ "quest.11297DE13564D3BB.title": "Mercury Shard",
+ "quest.11297DE13564D3BB.quest_desc": [
+  "You get Mercury Shards from the &6Mercury Distiller&r, which stands on a brazier. Ten cobblestone or one bread make one shard.",
+  "",
+  "Take them out with an empty hand. A hopper on top fills the machine."
+ ],
+ "quest.77159C589DECF493.title": "Mineral Salt",
+ "quest.77159C589DECF493.quest_desc": [
+  "Metals and gems need Mineral Salt. The &6Calcination Oven&r makes two from an ingot and one from a raw ore.",
+  "",
+  "You can also use cobblestone: it becomes salt of the strata, and five of those make one Mineral Salt."
+ ],
+ "quest.783AC8E5F1BBDC51.title": "Sal Ammoniac",
+ "quest.783AC8E5F1BBDC51.quest_desc": [
+  "Sal Ammoniac is the liquid that takes the sulfur out of a metal. Place the tank, put the accumulator on top and pour in water. It needs no heat.",
+  "",
+  "Add a &6Sal Ammoniac Crystal&r to get a full bucket from one bucket of water. Without it you get only a little. The crystals come from sieved sand."
+ ],
+ "quest.3C65BD64D0B314AB.title": "Iron Sulfur",
+ "quest.3C65BD64D0B314AB.quest_desc": [
+  "Place a &6Liquefaction Cauldron&r on a brazier, fill in a bucket of Sal Ammoniac and add &6raw iron&r to get three Iron Sulfur. An ingot gives only one.",
+  "",
+  "This also works with copper, gold and most other metals."
+ ],
+ "quest.715BFDBF3061A2A2.title": "Incubator",
+ "quest.715BFDBF3061A2A2.quest_desc": [
+  "The Incubator makes one ingot from one sulfur, one salt and one mercury. Place it on a brazier and put its three vessels right beside it."
+ ],
+ "quest.378BE120FF760619.title": "Mercury Catalyst",
+ "quest.378BE120FF760619.quest_desc": [
+  "The Mercury Catalyst makes &6Mercury Flux&r from mercury shards. The next machines run on it. It needs no heat, and its sides turn blue as it fills."
+ ],
+ "quest.41B5C282D38FA08D.title": "Caloric Flux Emitter",
+ "quest.41B5C282D38FA08D.quest_desc": [
+  "The Caloric Flux Emitter heats a machine without fuel. Right-click the machine with it, then place it on the Mercury Catalyst, at most eight blocks away.",
+  "",
+  "You need one for each machine."
+ ],
+ "quest.2547B86BB6DD1909.title": "Reformation Pedestals",
+ "quest.2547B86BB6DD1909.quest_desc": [
+  "The three pedestals turn one kind of sulfur into another. Place them close together.",
+  "",
+  "• Source: the sulfur you give away",
+  "• Target: the sulfur you want. It is not used up.",
+  "• Result: here the new sulfur appears"
+ ],
+ "quest.34FC6195F3A90B17.title": "Sulfuric Flux Emitter",
+ "quest.34FC6195F3A90B17.quest_desc": [
+  "The Sulfuric Flux Emitter runs the pedestals. Right-click all three with it, then place it on the Mercury Catalyst.",
+  "",
+  "Try lapis sulfur on the source and quartz sulfur on the target. Materials of the same type and value can be swapped one for one, for example iron and tin."
+ ],
+ "quest.43E6E90256C9ED79.title": "Fermentation Vat",
+ "quest.43E6E90256C9ED79.quest_desc": [
+  "Iron and gold do not have the same value, so you need &6Niter&r to change one into the other. The Fermentation Vat makes it from sulfur, water and a crop.",
+  "",
+  "Sneak and right-click with an empty hand to close the lid. Iron sulfur becomes niter of common metals."
+ ],
+ "quest.03714872CC0BE31B.title": "Purified Gold",
+ "quest.03714872CC0BE31B.quest_desc": [
+  "You need one Purified Gold for every step to a better metal. The &6Digestion Vat&r makes twenty from one gold ingot, one salt of any kind and a bucket of water. Close its lid to start."
+ ],
+ "quest.07DADD06FBB9952E.title": "Gold from Iron",
+ "quest.07DADD06FBB9952E.quest_desc": [
+  "Turn iron into gold in three steps:",
+  "",
+  "1. Put four niter of common metals, one Purified Gold and some Sal Ammoniac into the Digestion Vat to get niter of rare metals.",
+  "2. Put it on the source pedestal and gold sulfur on the target.",
+  "3. Turn the result into an ingot in the Incubator."
+ ],
+ "quest.69334DD33307968F.title": "Netherite from Gold",
+ "quest.69334DD33307968F.quest_desc": [
+  "Four niter of rare metals make one niter of precious metals in the Digestion Vat. Netherite is one of them.",
+  "",
+  "Dissolve one Netherite Ingot and leave its sulfur on the target pedestal. From then on every four gold make one Netherite Ingot."
+ ]
+}
