@@ -1,8 +1,7 @@
-- Sieving gravel no longer gives metal. You still get coal, flint and gems.
-- For metals and redstone, grind World Soil in the Maw Grinder and sieve the Grit. Compressed World Soil gives Compressed Grit.
-- Sieve crushed deepslate for titanium, chromium, niobium and tungsten.
-- Use a hoe on World Soil to make dirt. Sieve dirt for grass seeds.
-- A Compressed Hammer keeps the compression level from 1x to 9x. For example, 2x gravel becomes 2x sand. The Auto Compressed Hammer does the same in two seconds per block.
-- Fixed a bug that doubled drops from Compressed Hammers and Heavy Sieves.
-- The quest book gives shorter instructions.
-- The Block Generator makes World Soil when Compressed World Soil is below it. On other blocks it works as before.
+- The new World Soil Generator makes World Soil without power and puts it into a chest or a Maw Grinder beside it. There are four, one for each Maw Grinder.
+- Existing sieves on crushed deepslate stop giving titanium, niobium, tungsten, chromium and Raw Replica. Feed them Grit for those metals.
+- Sieve gravel for diamonds, emeralds, amethyst and lapis. Crushed deepslate no longer gives them. Sand no longer gives flint.
+- The Maw Grinder no longer takes dirt or coarse dirt. Remove any dirt left inside and feed it World Soil instead.
+- The Wood Jar gives two dirt per harvest instead of one.
+- Existing Block Generators still work.
+- Fixed a crash when breaking a block beside a Fancy Cable.
