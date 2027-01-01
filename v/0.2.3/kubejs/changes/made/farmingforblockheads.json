@@ -1,0 +1,410 @@
+{
+ "farmingforblockheads/recipe/shipping_bin/minecraft/beetroot.json": {
+  "was": "229c9c007c39cf5f",
+  "/predicate": {
+   "type": "shogi:any",
+   "conditions": [
+    {
+     "type": "shogi:assignment",
+     "variable": "left",
+     "value": {
+      "type": "shogi:binary_op",
+      "op": "/",
+      "left": 1,
+      "right": {
+       "type": "shogi:clamp_min",
+       "min": 0,
+       "value": {
+        "type": "shogi:binary_op",
+        "op": "-",
+        "left": 128,
+        "right": {
+         "type": "farmingforblockheads:recently_sold",
+         "timespan": 1200
+        }
+       }
+      }
+     }
+    },
+    {
+     "type": "shogi:has_value",
+     "variable": "left"
+    }
+   ]
+  }
+ },
+ "farmingforblockheads/recipe/shipping_bin/minecraft/carrot.json": {
+  "was": "1dd03bdd925863ed",
+  "/predicate": {
+   "type": "shogi:any",
+   "conditions": [
+    {
+     "type": "shogi:assignment",
+     "variable": "left",
+     "value": {
+      "type": "shogi:binary_op",
+      "op": "/",
+      "left": 1,
+      "right": {
+       "type": "shogi:clamp_min",
+       "min": 0,
+       "value": {
+        "type": "shogi:binary_op",
+        "op": "-",
+        "left": 128,
+        "right": {
+         "type": "farmingforblockheads:recently_sold",
+         "timespan": 1200
+        }
+       }
+      }
+     }
+    },
+    {
+     "type": "shogi:has_value",
+     "variable": "left"
+    }
+   ]
+  }
+ },
+ "farmingforblockheads/recipe/shipping_bin/minecraft/glow_berries.json": {
+  "was": "3e10a85bdc8fec0e",
+  "/predicate": {
+   "type": "shogi:any",
+   "conditions": [
+    {
+     "type": "shogi:assignment",
+     "variable": "left",
+     "value": {
+      "type": "shogi:binary_op",
+      "op": "/",
+      "left": 1,
+      "right": {
+       "type": "shogi:clamp_min",
+       "min": 0,
+       "value": {
+        "type": "shogi:binary_op",
+        "op": "-",
+        "left": 128,
+        "right": {
+         "type": "farmingforblockheads:recently_sold",
+         "timespan": 1200
+        }
+       }
+      }
+     }
+    },
+    {
+     "type": "shogi:has_value",
+     "variable": "left"
+    }
+   ]
+  }
+ },
+ "farmingforblockheads/recipe/shipping_bin/minecraft/kelp.json": {
+  "was": "e891a86684880a52",
+  "/predicate": {
+   "type": "shogi:any",
+   "conditions": [
+    {
+     "type": "shogi:assignment",
+     "variable": "left",
+     "value": {
+      "type": "shogi:binary_op",
+      "op": "/",
+      "left": 1,
+      "right": {
+       "type": "shogi:clamp_min",
+       "min": 0,
+       "value": {
+        "type": "shogi:binary_op",
+        "op": "-",
+        "left": 128,
+        "right": {
+         "type": "farmingforblockheads:recently_sold",
+         "timespan": 1200
+        }
+       }
+      }
+     }
+    },
+    {
+     "type": "shogi:has_value",
+     "variable": "left"
+    }
+   ]
+  }
+ },
+ "farmingforblockheads/recipe/shipping_bin/minecraft/melon.json": {
+  "was": "1efd5f36b5d12cea",
+  "/predicate": {
+   "type": "shogi:any",
+   "conditions": [
+    {
+     "type": "shogi:assignment",
+     "variable": "left",
+     "value": {
+      "type": "shogi:binary_op",
+      "op": "/",
+      "left": 1,
+      "right": {
+       "type": "shogi:clamp_min",
+       "min": 0,
+       "value": {
+        "type": "shogi:binary_op",
+        "op": "-",
+        "left": 128,
+        "right": {
+         "type": "farmingforblockheads:recently_sold",
+         "timespan": 1200
+        }
+       }
+      }
+     }
+    },
+    {
+     "type": "shogi:has_value",
+     "variable": "left"
+    }
+   ]
+  }
+ },
+ "farmingforblockheads/recipe/shipping_bin/minecraft/melon_slice.json": {
+  "was": "7e3a40afbaac89a9",
+  "/predicate": {
+   "type": "shogi:any",
+   "conditions": [
+    {
+     "type": "shogi:assignment",
+     "variable": "left",
+     "value": {
+      "type": "shogi:binary_op",
+      "op": "/",
+      "left": 1,
+      "right": {
+       "type": "shogi:clamp_min",
+       "min": 0,
+       "value": {
+        "type": "shogi:binary_op",
+        "op": "-",
+        "left": 128,
+        "right": {
+         "type": "farmingforblockheads:recently_sold",
+         "timespan": 1200
+        }
+       }
+      }
+     }
+    },
+    {
+     "type": "shogi:has_value",
+     "variable": "left"
+    }
+   ]
+  }
+ },
+ "farmingforblockheads/recipe/shipping_bin/minecraft/nether_wart.json": {
+  "was": "56dc6278e1412f32",
+  "/predicate": {
+   "type": "shogi:any",
+   "conditions": [
+    {
+     "type": "shogi:assignment",
+     "variable": "left",
+     "value": {
+      "type": "shogi:binary_op",
+      "op": "/",
+      "left": 1,
+      "right": {
+       "type": "shogi:clamp_min",
+       "min": 0,
+       "value": {
+        "type": "shogi:binary_op",
+        "op": "-",
+        "left": 128,
+        "right": {
+         "type": "farmingforblockheads:recently_sold",
+         "timespan": 1200
+        }
+       }
+      }
+     }
+    },
+    {
+     "type": "shogi:has_value",
+     "variable": "left"
+    }
+   ]
+  }
+ },
+ "farmingforblockheads/recipe/shipping_bin/minecraft/potato.json": {
+  "was": "c133e52702d41bc6",
+  "/predicate": {
+   "type": "shogi:any",
+   "conditions": [
+    {
+     "type": "shogi:assignment",
+     "variable": "left",
+     "value": {
+      "type": "shogi:binary_op",
+      "op": "/",
+      "left": 1,
+      "right": {
+       "type": "shogi:clamp_min",
+       "min": 0,
+       "value": {
+        "type": "shogi:binary_op",
+        "op": "-",
+        "left": 128,
+        "right": {
+         "type": "farmingforblockheads:recently_sold",
+         "timespan": 1200
+        }
+       }
+      }
+     }
+    },
+    {
+     "type": "shogi:has_value",
+     "variable": "left"
+    }
+   ]
+  }
+ },
+ "farmingforblockheads/recipe/shipping_bin/minecraft/pumpkin.json": {
+  "was": "e1c19976c35b2394",
+  "/predicate": {
+   "type": "shogi:any",
+   "conditions": [
+    {
+     "type": "shogi:assignment",
+     "variable": "left",
+     "value": {
+      "type": "shogi:binary_op",
+      "op": "/",
+      "left": 1,
+      "right": {
+       "type": "shogi:clamp_min",
+       "min": 0,
+       "value": {
+        "type": "shogi:binary_op",
+        "op": "-",
+        "left": 128,
+        "right": {
+         "type": "farmingforblockheads:recently_sold",
+         "timespan": 1200
+        }
+       }
+      }
+     }
+    },
+    {
+     "type": "shogi:has_value",
+     "variable": "left"
+    }
+   ]
+  }
+ },
+ "farmingforblockheads/recipe/shipping_bin/minecraft/sugar_cane.json": {
+  "was": "fee747d628cf878f",
+  "/predicate": {
+   "type": "shogi:any",
+   "conditions": [
+    {
+     "type": "shogi:assignment",
+     "variable": "left",
+     "value": {
+      "type": "shogi:binary_op",
+      "op": "/",
+      "left": 1,
+      "right": {
+       "type": "shogi:clamp_min",
+       "min": 0,
+       "value": {
+        "type": "shogi:binary_op",
+        "op": "-",
+        "left": 128,
+        "right": {
+         "type": "farmingforblockheads:recently_sold",
+         "timespan": 1200
+        }
+       }
+      }
+     }
+    },
+    {
+     "type": "shogi:has_value",
+     "variable": "left"
+    }
+   ]
+  }
+ },
+ "farmingforblockheads/recipe/shipping_bin/minecraft/sweet_berries.json": {
+  "was": "6a0fdfbf7f7bfa01",
+  "/predicate": {
+   "type": "shogi:any",
+   "conditions": [
+    {
+     "type": "shogi:assignment",
+     "variable": "left",
+     "value": {
+      "type": "shogi:binary_op",
+      "op": "/",
+      "left": 1,
+      "right": {
+       "type": "shogi:clamp_min",
+       "min": 0,
+       "value": {
+        "type": "shogi:binary_op",
+        "op": "-",
+        "left": 128,
+        "right": {
+         "type": "farmingforblockheads:recently_sold",
+         "timespan": 1200
+        }
+       }
+      }
+     }
+    },
+    {
+     "type": "shogi:has_value",
+     "variable": "left"
+    }
+   ]
+  }
+ },
+ "farmingforblockheads/recipe/shipping_bin/minecraft/wheat.json": {
+  "was": "45cad5fe6af0aa33",
+  "/predicate": {
+   "type": "shogi:any",
+   "conditions": [
+    {
+     "type": "shogi:assignment",
+     "variable": "left",
+     "value": {
+      "type": "shogi:binary_op",
+      "op": "/",
+      "left": 1,
+      "right": {
+       "type": "shogi:clamp_min",
+       "min": 0,
+       "value": {
+        "type": "shogi:binary_op",
+        "op": "-",
+        "left": 128,
+        "right": {
+         "type": "farmingforblockheads:recently_sold",
+         "timespan": 1200
+        }
+       }
+      }
+     }
+    },
+    {
+     "type": "shogi:has_value",
+     "variable": "left"
+    }
+   ]
+  }
+ }
+}

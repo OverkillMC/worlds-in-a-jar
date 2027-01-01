@@ -1,0 +1,11 @@
+{
+ "type": "utility:summoning",
+ "input": {
+  "ingredient": "minecraft:magma_block",
+  "count": 1
+ },
+ "below_block": {
+  "Name": "minecraft:basalt"
+ },
+ "entity": "minecraft:magma_cube"
+}

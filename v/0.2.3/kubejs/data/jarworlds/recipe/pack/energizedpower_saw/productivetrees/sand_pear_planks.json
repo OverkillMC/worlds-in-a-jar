@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:sand_pear_logs",
+ "result": {
+  "id": "productivetrees:sand_pear_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

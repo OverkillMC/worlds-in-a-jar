@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#forbidden_arcanus:mysterywood_logs",
+ "result": {
+  "id": "forbidden_arcanus:aurum_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

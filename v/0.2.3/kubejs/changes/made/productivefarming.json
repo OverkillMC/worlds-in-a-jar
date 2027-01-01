@@ -1,0 +1,74 @@
+{
+ "productivefarming/recipe/cooking/black_tea_from_smelting.json": {
+  "was": "b53d8ff7208b7691",
+  "/ingredient": "#c:crops/tea"
+ },
+ "productivefarming/recipe/crates/blackberry.json": {
+  "was": "5582d79fea8afc6a",
+  "/key/#": "#c:crops/blackberry"
+ },
+ "productivefarming/recipe/crates/blackcurrant.json": {
+  "was": "888e45f4fffbbfe8",
+  "/key/#": "#c:crops/blackcurrant"
+ },
+ "productivefarming/recipe/crates/blueberry.json": {
+  "was": "07965d968b918cdc",
+  "/key/#": "#c:crops/blueberry"
+ },
+ "productivefarming/recipe/crates/broccoli.json": {
+  "was": "8309c17ef0d640d9",
+  "/key/#": "#c:crops/broccoli"
+ },
+ "productivefarming/recipe/crates/cantaloupe.json": {
+  "was": "14525e173f254fd5",
+  "/key/#": "#c:crops/cantaloupe"
+ },
+ "productivefarming/recipe/crates/cauliflower.json": {
+  "was": "306be084cbc7f810",
+  "/key/#": "#c:crops/cauliflower"
+ },
+ "productivefarming/recipe/crates/chili_pepper.json": {
+  "was": "57a5a45a72785435",
+  "/key/#": "#c:crops/chili_pepper"
+ },
+ "productivefarming/recipe/crates/cranberry.json": {
+  "was": "1aa830383f61cd87",
+  "/key/#": "#c:crops/cranberry"
+ },
+ "productivefarming/recipe/crates/eggplant.json": {
+  "was": "25caaf4f4d53d8c5",
+  "/key/#": "#c:crops/eggplant"
+ },
+ "productivefarming/recipe/crates/garlic.json": {
+  "was": "8d4e700145c516ff",
+  "/key/#": "#c:crops/garlic"
+ },
+ "productivefarming/recipe/crates/green_bean.json": {
+  "was": "b142a07b352c82cc",
+  "/key/#": "#c:crops/green_bean"
+ },
+ "productivefarming/recipe/crates/onion.json": {
+  "was": "291bfb67c59d916f",
+  "/key/#": "#c:crops/onion"
+ },
+ "productivefarming/recipe/crates/pineapple.json": {
+  "was": "2171333bb8d47499",
+  "/key/#": "#c:crops/pineapple"
+ },
+ "productivefarming/recipe/crates/raspberry.json": {
+  "was": "bd51ba426f15b175",
+  "/key/#": "#c:crops/raspberry"
+ },
+ "productivefarming/recipe/crates/redcurrant.json": {
+  "was": "97536a007828183f",
+  "/key/#": "#c:crops/redcurrant"
+ },
+ "productivefarming/recipe/crates/sweet_potato.json": {
+  "was": "8ca39504e4644e47",
+  "/key/#": "#c:crops/sweet_potato"
+ },
+ "productivefarming/recipe/crates/yam.json": {
+  "was": "01eca399d314aaa7",
+  "/key/#": "#c:crops/yam"
+ }
+}

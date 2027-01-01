@@ -1,0 +1,51 @@
+{
+ "task.6249A68664F547C1.title": "Continue",
+ "quest.1D7C4A4B3866DDA0.title": "Which Pipe?",
+ "quest.1D7C4A4B3866DDA0.quest_desc": [
+  "This chapter shows the mods that move items, fluids and power. Start with the simplest one that does the job. You can replace it later."
+ ],
+ "quest.094A286B8B149E82.title": "Wooden Pipes",
+ "quest.094A286B8B149E82.quest_desc": [
+  "Wooden pipes from &6Classic Pipes&r move and sort items without power. They cost only planks and glass."
+ ],
+ "quest.61DC0DE17FBB28B0.title": "Universal Pipe",
+ "quest.61DC0DE17FBB28B0.quest_desc": [
+  "The Universal Pipe of &6Pipez&r moves items, fluids and power in one line. It is cheap and good for short ways.",
+  "",
+  "Put upgrades into the end that takes things out to make it faster."
+ ],
+ "quest.0976F5ABE1146713.title": "Laser Node",
+ "quest.0976F5ABE1146713.quest_desc": [
+  "A Laser Node from &6LaserIO&r is good for many machines close together. Each side takes nine cards, and each card moves something else.",
+  "",
+  "Connect the nodes with the &6Laser Wrench&r. They need no cables."
+ ],
+ "quest.0F5EF37E03DC4314.title": "Modular Router",
+ "quest.0F5EF37E03DC4314.quest_desc": [
+  "A Modular Router does small jobs, depending on the modules you put in: it moves items, places and breaks blocks, feeds you or fills your inventory.",
+  "",
+  "Look at its modules in JEI to see everything it can do."
+ ],
+ "quest.7DEA1BDFC553AD61.title": "Logistics Node",
+ "quest.7DEA1BDFC553AD61.quest_desc": [
+  "Logistics Nodes move things over long distances without pipes. Put one on each machine and set them to the same channel."
+ ],
+ "quest.65B5A49DF767B7CC.title": "Item Collector",
+ "quest.65B5A49DF767B7CC.quest_desc": [
+  "The Item Collector picks up items around it and puts them into the block it sits on. Use it for farms and mob rooms."
+ ],
+ "quest.06FBB0F00E104E63.title": "Tesseract",
+ "quest.06FBB0F00E104E63.quest_desc": [
+  "Two Tesseracts on the same channel move items, fluids and power between them at any distance.",
+  "",
+  "Each one takes a block of diamond and four Ender Pearls."
+ ],
+ "quest.7CC02B359B740A54.title": "Conveyor Belt",
+ "quest.7CC02B359B740A54.quest_desc": [
+  "Item Conveyor Belts carry items where you can see them, without power. They run in the direction you look when you place them.",
+  "",
+  "1. Look at the chest and place the &6Loader&r against it. It takes items out and drops them in front.",
+  "2. Turn round and place the belt from the Loader away from the chest.",
+  "3. End the belt at another chest or machine. The items go in by themselves."
+ ]
+}

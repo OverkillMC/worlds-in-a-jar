@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:aquilaria_logs",
+ "result": {
+  "id": "productivetrees:aquilaria_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

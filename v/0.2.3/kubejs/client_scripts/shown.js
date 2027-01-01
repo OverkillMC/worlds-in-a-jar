@@ -1,0 +1,57 @@
+// Things a player can get, but their mods forgot to put into the item list. Found by the check jei of 26 December 2026.
+RecipeViewerEvents.addEntries('item', event => {
+    // A thing its mod has taken out again is left out, instead of stopping the whole list.
+    const show = id => { if (Item.exists(id)) event.add(id) }
+    // Buckets of molten metals. Hephaestus Metalworks lists none; these are all whose metal is in the pack.
+    ;[
+        'adamant',
+        'advanced_alloy',
+        'blazegold',
+        'certus_quartz',
+        'conductive_alloy',
+        'crystallized_alloy',
+        'dark_gem',
+        'dark_steel',
+        'duratium',
+        'eclipse_alloy',
+        'end_steel',
+        'energetic_alloy',
+        'energized_alloy',
+        'energized_copper',
+        'energized_gold',
+        'entro',
+        'ferricore',
+        'fluix',
+        'fluxite',
+        'hellforged',
+        'iesnium',
+        'moonstone',
+        'onyx',
+        'prometheum',
+        'pulsating_alloy',
+        'redstone_alloy',
+        'replica',
+        'soularium',
+        'spirit_attuned',
+        'thaumium',
+        'titanium',
+        'vibrant_alloy',
+        'void_metal',
+    ].forEach(metal => show('hephaestusmetalworks:molten_' + metal + '_bucket'))
+    ;[
+        'forbidden_arcanus:aurum_stairs',
+        'megacells:sky_osmium_block',
+        'megacells:sky_osmium_ingot',
+        'productivetrees:copper_beech_sapling',
+        'productivetrees:moonlight_magic_crepe_myrtle_sapling',
+        'productivetrees:pink_ipe_sapling',
+        'productivetrees:purple_blackthorn_sapling',
+        'productivetrees:purple_ipe_sapling',
+        'productivetrees:red_crepe_myrtle_sapling',
+        'productivetrees:tuscarora_crepe_myrtle_sapling',
+        'productivetrees:white_ipe_sapling',
+        'thaumaturge:rare_earth',
+        'utilitarian:well_behaved_dropper',
+        'xnet:connector_upgrade',
+    ].forEach(show)
+})

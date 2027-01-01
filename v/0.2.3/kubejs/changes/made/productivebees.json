@@ -1,0 +1,226 @@
+{
+ "productivebees/loot_table/blocks/advanced_biomesoplenty_dead_beehive.json": {
+  "was": "f007b7279d1e6e50",
+  "/pools/0": null,
+  "/random_sequence": null
+ },
+ "productivebees/loot_table/blocks/advanced_biomesoplenty_fir_beehive.json": {
+  "was": "2e11dabf2b8a82ad",
+  "/pools/0": null,
+  "/random_sequence": null
+ },
+ "productivebees/loot_table/blocks/advanced_biomesoplenty_hellbark_beehive.json": {
+  "was": "3afed2989c8f5e75",
+  "/pools/0": null,
+  "/random_sequence": null
+ },
+ "productivebees/loot_table/blocks/advanced_biomesoplenty_jacaranda_beehive.json": {
+  "was": "c31f44f4581bb179",
+  "/pools/0": null,
+  "/random_sequence": null
+ },
+ "productivebees/loot_table/blocks/advanced_biomesoplenty_magic_beehive.json": {
+  "was": "13018326fb9d8e96",
+  "/pools/0": null,
+  "/random_sequence": null
+ },
+ "productivebees/loot_table/blocks/advanced_biomesoplenty_mahogany_beehive.json": {
+  "was": "f9790d03b661df0d",
+  "/pools/0": null,
+  "/random_sequence": null
+ },
+ "productivebees/loot_table/blocks/advanced_biomesoplenty_palm_beehive.json": {
+  "was": "6d2b7f8ba3dc6f2f",
+  "/pools/0": null,
+  "/random_sequence": null
+ },
+ "productivebees/loot_table/blocks/advanced_biomesoplenty_redwood_beehive.json": {
+  "was": "c961e9c8dfe64f96",
+  "/pools/0": null,
+  "/random_sequence": null
+ },
+ "productivebees/loot_table/blocks/advanced_biomesoplenty_umbran_beehive.json": {
+  "was": "4250039504966354",
+  "/pools/0": null,
+  "/random_sequence": null
+ },
+ "productivebees/loot_table/blocks/advanced_biomesoplenty_willow_beehive.json": {
+  "was": "b5dd37b1ba863548",
+  "/pools/0": null,
+  "/random_sequence": null
+ },
+ "productivebees/loot_table/blocks/advanced_regions_unexplored_baobab_beehive.json": {
+  "was": "a465d4413e5ea910",
+  "/pools/0": null,
+  "/random_sequence": null
+ },
+ "productivebees/loot_table/blocks/advanced_regions_unexplored_blackwood_beehive.json": {
+  "was": "006eea4a6a3bb8d5",
+  "/pools/0": null,
+  "/random_sequence": null
+ },
+ "productivebees/loot_table/blocks/advanced_regions_unexplored_blue_bioshroom_beehive.json": {
+  "was": "de3b92f79c5a39bc",
+  "/pools/0": null,
+  "/random_sequence": null
+ },
+ "productivebees/loot_table/blocks/advanced_regions_unexplored_brimwood_beehive.json": {
+  "was": "b6d88a76c9e898c6",
+  "/pools/0": null,
+  "/random_sequence": null
+ },
+ "productivebees/loot_table/blocks/advanced_regions_unexplored_cobalt_beehive.json": {
+  "was": "2219e35f8f4f34f9",
+  "/pools/0": null,
+  "/random_sequence": null
+ },
+ "productivebees/loot_table/blocks/advanced_regions_unexplored_cypress_beehive.json": {
+  "was": "7265b79fa141f450",
+  "/pools/0": null,
+  "/random_sequence": null
+ },
+ "productivebees/loot_table/blocks/advanced_regions_unexplored_dead_beehive.json": {
+  "was": "72e5d91b1f7eb746",
+  "/pools/0": null,
+  "/random_sequence": null
+ },
+ "productivebees/loot_table/blocks/advanced_regions_unexplored_eucalyptus_beehive.json": {
+  "was": "38ec46852a7bb64f",
+  "/pools/0": null,
+  "/random_sequence": null
+ },
+ "productivebees/loot_table/blocks/advanced_regions_unexplored_green_bioshroom_beehive.json": {
+  "was": "5246a5344e19f108",
+  "/pools/0": null,
+  "/random_sequence": null
+ },
+ "productivebees/loot_table/blocks/advanced_regions_unexplored_joshua_beehive.json": {
+  "was": "b4c22b12d15e3b1f",
+  "/pools/0": null,
+  "/random_sequence": null
+ },
+ "productivebees/loot_table/blocks/advanced_regions_unexplored_kapok_beehive.json": {
+  "was": "98d3948c2d511190",
+  "/pools/0": null,
+  "/random_sequence": null
+ },
+ "productivebees/loot_table/blocks/advanced_regions_unexplored_larch_beehive.json": {
+  "was": "8bfcb5f550b13e1f",
+  "/pools/0": null,
+  "/random_sequence": null
+ },
+ "productivebees/loot_table/blocks/advanced_regions_unexplored_magnolia_beehive.json": {
+  "was": "8d869658b06a5b4c",
+  "/pools/0": null,
+  "/random_sequence": null
+ },
+ "productivebees/loot_table/blocks/advanced_regions_unexplored_maple_beehive.json": {
+  "was": "5627dd525fd61de1",
+  "/pools/0": null,
+  "/random_sequence": null
+ },
+ "productivebees/loot_table/blocks/advanced_regions_unexplored_palm_beehive.json": {
+  "was": "9580da2341743dbe",
+  "/pools/0": null,
+  "/random_sequence": null
+ },
+ "productivebees/loot_table/blocks/advanced_regions_unexplored_pine_beehive.json": {
+  "was": "49de8052ee6ae4c5",
+  "/pools/0": null,
+  "/random_sequence": null
+ },
+ "productivebees/loot_table/blocks/advanced_regions_unexplored_pink_bioshroom_beehive.json": {
+  "was": "1f45685e238e6ffa",
+  "/pools/0": null,
+  "/random_sequence": null
+ },
+ "productivebees/loot_table/blocks/advanced_regions_unexplored_redwood_beehive.json": {
+  "was": "6ae792377f9dbd4f",
+  "/pools/0": null,
+  "/random_sequence": null
+ },
+ "productivebees/loot_table/blocks/advanced_regions_unexplored_socotra_beehive.json": {
+  "was": "79458c5a3982e12d",
+  "/pools/0": null,
+  "/random_sequence": null
+ },
+ "productivebees/loot_table/blocks/advanced_regions_unexplored_willow_beehive.json": {
+  "was": "5b1ebcb1169cfd15",
+  "/pools/0": null,
+  "/random_sequence": null
+ },
+ "productivebees/loot_table/blocks/advanced_regions_unexplored_wisteria_beehive.json": {
+  "was": "b605f4e63251f4b6",
+  "/pools/0": null,
+  "/random_sequence": null
+ },
+ "productivebees/loot_table/blocks/advanced_regions_unexplored_yellow_bioshroom_beehive.json": {
+  "was": "a77da46f07bcee1d",
+  "/pools/0": null,
+  "/random_sequence": null
+ },
+ "productivebees/recipe/bee_fishing/atm/patrick_bee.json": {
+  "was": "e6f1039c5e3494c2",
+  "/biomes": "#c:is_overworld"
+ },
+ "productivebees/recipe/bee_fishing/fluids/oily_bee.json": {
+  "was": "a0d31e33b325b8b4",
+  "/biomes": "#c:is_overworld"
+ },
+ "productivebees/recipe/bee_fishing/prismarine_bee.json": {
+  "was": "327da6c6debccb34",
+  "/biomes": "#c:is_overworld"
+ },
+ "productivebees/recipe/bee_fishing/sponge_bee.json": {
+  "was": "3c5460be5b600fab",
+  "/biomes": "#c:is_overworld"
+ },
+ "productivebees/recipe/bee_fishing/water_bee.json": {
+  "was": "c66ed245aebf748a",
+  "/biomes": "#c:is_overworld"
+ },
+ "productivebees/recipe/bee_spawning/ashy_mining_gravel_nest.json": {
+  "was": "4e50e25ac482845a",
+  "/biomes": "#c:is_overworld"
+ },
+ "productivebees/recipe/bee_spawning/ashy_mining_sand_nest.json": {
+  "was": "55a963993ccea065",
+  "/biomes": "#c:is_overworld"
+ },
+ "productivebees/recipe/bee_spawning/bumble_bee_bumble_bee_nest.json": {
+  "was": "06579a4b87bc2dfe",
+  "/biomes": "#c:is_overworld"
+ },
+ "productivebees/recipe/bee_spawning/chocolate_mining_gravel_nest.json": {
+  "was": "3bdda527d094029b",
+  "/biomes": "#c:is_overworld"
+ },
+ "productivebees/recipe/bee_spawning/chocolate_mining_sand_nest.json": {
+  "was": "b7e2c7513b6712c5",
+  "/biomes": "#c:is_overworld"
+ },
+ "productivebees/recipe/bee_spawning/digger_gravel_nest.json": {
+  "was": "3c7c5f52b2e74725",
+  "/biomes": "#c:is_overworld"
+ },
+ "productivebees/recipe/bee_spawning/slimy_slimy_nest.json": {
+  "was": "9b952dd0c9825d2f",
+  "/biomes": "#c:is_overworld"
+ },
+ "productivebees/recipe/bee_spawning/sweat_snow_nest.json": {
+  "was": "1a0f1c410de43567",
+  "/biomes": "#c:is_overworld"
+ },
+ "productivebees/recipe/bottler/experience_bottle.json": {
+  "was": "214b8780dd43d1f2",
+  "/fluid/amount": 160
+ },
+ "productivebees/recipe/honey_bucket_from_block.json": {
+  "was": "23ae55ad1ff814a8",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "BBB",
+  "BCB",
+  "BBB"
+ ],
+ "key": {
+  "B": "minecraft:blackstone",
+  "C": "forbidden_arcanus:arcane_crystal_dust"
+ },
+ "result": {
+  "id": "forbidden_arcanus:darkstone",
+  "count": 8
+ }
+}

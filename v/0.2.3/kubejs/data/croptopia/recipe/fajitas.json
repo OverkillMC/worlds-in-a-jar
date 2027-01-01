@@ -1,0 +1,16 @@
+{
+ "category": "misc",
+ "result": {
+  "id": "croptopia:fajitas",
+  "count": 2
+ },
+ "ingredients": [
+  "#croptopia:meat_replacements",
+  "#c:bellpeppers",
+  "#c:onions",
+  "#c:tomatoes",
+  "#c:cheeses",
+  "#c:frying_pans"
+ ],
+ "type": "minecraft:crafting_shapeless"
+}

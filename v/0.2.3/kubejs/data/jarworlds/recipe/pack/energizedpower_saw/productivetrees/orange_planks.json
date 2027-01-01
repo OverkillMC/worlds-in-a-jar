@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:orange_logs",
+ "result": {
+  "id": "productivetrees:orange_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

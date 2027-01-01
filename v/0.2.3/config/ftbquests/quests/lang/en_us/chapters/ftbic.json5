@@ -1,0 +1,64 @@
+{
+ "quest.5634C58DC59308B9.title": "LV Cable",
+ "quest.5634C58DC59308B9.quest_desc": [
+  "LV Cables carry the power of FTB Industrial Contraptions. Craft six from three copper and six rubber. Smelt slimeballs to get rubber.",
+  "",
+  "You need about 24 for the first machines."
+ ],
+ "quest.7818101CBDD01319.title": "Basic Generator",
+ "quest.7818101CBDD01319.quest_desc": [
+  "The Basic Generator burns coal for ten &6zaps&r per tick. One zap is 8 FE, and only the cables of this mod carry them.",
+  "",
+  "Smelt iron ingots again to get &6Industrial Grade Metal&r for it. The &6LV Battery&r needs tin, which you get from Grit."
+ ],
+ "quest.1824911756126862.title": "LV Rectifier",
+ "quest.1824911756126862.quest_desc": [
+  "The LV Rectifier turns FE from your other generators into zaps, up to 32 per tick.",
+  "",
+  "Connect the FE at its &6front&r. The zaps come out at all other sides."
+ ],
+ "quest.5F5074CF4A87E1B9.title": "Macerator",
+ "quest.5F5074CF4A87E1B9.quest_desc": [
+  "The Macerator turns one raw ore into two &6Crushed Ore&r. Connect it to the generator with LV Cable.",
+  "",
+  "Every machine needs a &6Machine Block&r and an &6Electronic Circuit&r. If a cable gives too much power, the machine burns out. Right-click it with a &6Fuse&r to repair it."
+ ],
+ "quest.2ED6411F03F6B607.title": "Extruder",
+ "quest.2ED6411F03F6B607.quest_desc": [
+  "The Extruder makes two rods from an ingot and two wires from a rod. Craft eight copper wires and an iron rod into a &6Copper Coil&r. You need a lot of coils."
+ ],
+ "quest.7A256D5AEE6BF773.title": "Carbon Plate",
+ "quest.7A256D5AEE6BF773.quest_desc": [
+  "Carbon Plates are pressed in the &6Compressor&r. One takes 16 coal:",
+  "",
+  "1. Grind the coal in the Macerator.",
+  "2. Craft four coal dust into &6Carbon Fibers&r and four fibers into a mesh.",
+  "3. Press the mesh."
+ ],
+ "quest.5A39AA90840C7A23.title": "Advanced Alloy",
+ "quest.5A39AA90840C7A23.quest_desc": [
+  "Make Advanced Alloy in the &6Alloy Smelter&r from one steel, two bronze and one aluminum. The same machine makes steel from Industrial Grade Metal and coal, and bronze from three copper and one tin. Aluminum comes from Grit.",
+  "",
+  "It uses 48 zaps per tick, more than one LV Cable carries. Place two rectifiers directly against it."
+ ],
+ "quest.23BD184AEBCF4937.title": "Quarry",
+ "quest.23BD184AEBCF4937.quest_desc": [
+  "The Quarry digs out everything in a rectangle, down to the bottom, for three zaps per tick.",
+  "",
+  "1. Place a &6Landmark&r at each corner.",
+  "2. &6Then&r place the Quarry outside, with one landmark directly behind it.",
+  "3. Connect power and an item pipe.",
+  "",
+  "It pauses when it is full. Open it and press the button to go on."
+ ],
+ "quest.4D40F4843F99C435.title": "Charge Pad",
+ "quest.4D40F4843F99C435.quest_desc": [
+  "The Charge Pad charges all batteries and tools of this mod in your inventory while you stand on it."
+ ],
+ "quest.766350483C719786.title": "Mechanical Elytra",
+ "quest.766350483C719786.quest_desc": [
+  "[\"\", \"The Mechanical Elytra flies with power, about eight minutes on a full battery. \", {\"keybind\": \"key.sneak\", \"color\": \"aqua\"}, \" slows you down.\"]",
+  "",
+  "It is made from an elytra, which the Ender Dragon drops in this pack. It wears out, so repair it with iron in an anvil."
+ ]
+}

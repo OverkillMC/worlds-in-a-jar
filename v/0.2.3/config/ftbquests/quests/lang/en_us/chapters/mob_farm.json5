@@ -1,0 +1,109 @@
+{
+ "task.0574DE2BCD715BF7.title": "The room is dark",
+ "quest.306FE07A7A254E3A.title": "Dark Room",
+ "quest.306FE07A7A254E3A.quest_desc": [
+  "A mob farm needs a dark room with a floor of stone or planks. Monsters do not appear on World Soil, glass or ice, and only while you are more than 24 blocks away.",
+  "",
+  "[\"\", \"The \", {\"text\": \"room for your first Ender Pearl\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"6C6FF00583C2560D\", \"page\": 0}}}, \" is good enough: a tunnel of 30 blocks and a room of 11 by 11, three high.\"]"
+ ],
+ "quest.23ADB4B8C2EC67EB.title": "Flow Pads",
+ "quest.23ADB4B8C2EC67EB.quest_desc": [
+  "Flow Pads move mobs in the direction you look when you place them. Place them so that the whole room flows to one spot.",
+  "",
+  "They are from &6Mob Flow Utilities&r, the cheapest way to build a mob farm."
+ ],
+ "quest.2D49948A231D14D1.title": "Damage Pads",
+ "quest.2D49948A231D14D1.quest_desc": [
+  "Damage Pads hurt the mobs that stand on them. Place them where the flow ends. They need a controller to work."
+ ],
+ "quest.7C64ED53CA609A62.title": "Mob Farm Controller",
+ "quest.7C64ED53CA609A62.quest_desc": [
+  "The Controller runs the Damage Pads. Place it within eight blocks of them and give it a redstone signal, for example with a lever. It needs no power.",
+  "",
+  "It takes modules for damage, fire and looting, up to ten of each."
+ ],
+ "quest.4C6158E82DB62EAF.title": "Pad Wrench",
+ "quest.4C6158E82DB62EAF.quest_desc": [
+  "Link the Damage Pads to the controller with the Pad Wrench, one by one or a whole area at once. A controller takes up to 25 pads."
+ ],
+ "quest.4090C797A11C27EF.title": "Collector",
+ "quest.4090C797A11C27EF.quest_desc": [
+  "The Collector picks up drops and experience. Move its area in the menu until it covers your pads.",
+  "",
+  "Connect a pipe to take the items out. The experience stays inside until you take it with a click."
+ ],
+ "quest.7F083C4D3F20DBF7.title": "Looting Module",
+ "quest.7F083C4D3F20DBF7.quest_desc": [
+  "The Looting Module gives more drops from every kill. Put it into the controller first, and then the &6Sharpness Module&r for more damage."
+ ],
+ "quest.637145DBE434FE10.title": "Liquid Experience",
+ "quest.637145DBE434FE10.quest_desc": [
+  "Right-click the Collector with an empty bucket to take the experience as a liquid. A fluid pipe works too."
+ ],
+ "quest.0C7AAA9544DD59C0.title": "Gloom Spore",
+ "quest.0C7AAA9544DD59C0.quest_desc": [
+  "The Gloom Spore turns five by five blocks of dirt into &6Dark Dirt&r, where monsters appear much faster, and you do not have to be near.",
+  "",
+  "Dark Dirt needs full darkness. Daylight turns it back into dirt."
+ ],
+ "quest.66DAA233B2A7F5B9.title": "Fan",
+ "quest.66DAA233B2A7F5B9.quest_desc": [
+  "The Fan pushes mobs, or pulls them when you turn it round. Use it for big rooms and for mobs that stay in the corners."
+ ],
+ "quest.7A252EF4C89EFA1F.title": "Genesis Chamber",
+ "quest.7A252EF4C89EFA1F.quest_desc": [
+  "The Genesis Chamber makes one kind of mob from its spawn egg. The egg is not used up. The chamber burns coal, and you make the eggs with the &6Life Catalyst&r.",
+  "",
+  "[\"\", \"It costs 18 diamonds. If you need only the loot, a \", {\"text\": \"Simulation Chamber\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"0C6BF0577F4900F2\", \"page\": 0}}}, \" also works, but it gives no experience.\"]"
+ ],
+ "quest.0433CD66BBBB86A5.title": "Splash Potion of Weakness",
+ "quest.0433CD66BBBB86A5.quest_desc": [
+  "You need this potion and a Golden Apple to turn a zombie villager into a villager.",
+  "",
+  "1. Craft a &6Fermented Spider Eye&r from a spider eye, sugar and a brown mushroom.",
+  "2. Brew it in a &6Brewing Stand&r with a water bottle and blaze powder as fuel.",
+  "3. Add gunpowder.",
+  "",
+  "[\"\", \"Brown mushrooms grow on mycelium around a barrel while its water turns into \", {\"text\": \"Witch Water\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"40CDB75E7117D7A7\", \"page\": 0}}}, \".\"]"
+ ],
+ "quest.638FB2C08CAF890C.title": "First Villager",
+ "quest.638FB2C08CAF890C.quest_desc": [
+  "Turn off your Damage Pads and wait for a zombie villager. Lock it in, throw the potion at it and right-click it with a &6Golden Apple&r. It turns into a villager within five minutes.",
+  "",
+  "Sneak and right-click the villager with an empty hand to pick it up."
+ ],
+ "quest.299E3DB7DDACBB51.title": "Breeder",
+ "quest.299E3DB7DDACBB51.quest_desc": [
+  "The Breeder makes more villagers. Put two villagers in and give them food: six bread or 24 carrots or potatoes for each child.",
+  "",
+  "To take a villager out of any of these blocks, sneak and right-click with an empty hand."
+ ],
+ "quest.0F596B3C3CB32424.title": "Trader",
+ "quest.0F596B3C3CB32424.quest_desc": [
+  "The Trader lets you trade with a villager in a block. Right-click it with a grown villager, then with the block for its job: a composter for a farmer, a lectern for a librarian. A villager in a green coat never takes a job.",
+  "",
+  "[\"\", \"Right-click again to trade. The button at the top left gives new offers until your first trade. You can spend emeralds at the \", {\"text\": \"Market\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"7542BB63AEE6F91D\", \"page\": 0}}}, \".\"]"
+ ],
+ "quest.1825F101C1A3C48F.title": "Iron Farm",
+ "quest.1825F101C1A3C48F.quest_desc": [
+  "The Iron Farm makes iron without power or fuel. Right-click it with any villager, even a child.",
+  "",
+  "One gives three to five iron every four minutes, so build several."
+ ],
+ "quest.161ED6EFF3BA697A.title": "Summoning Block",
+ "quest.161ED6EFF3BA697A.quest_desc": [
+  "The Summoning Block calls an animal for one item, without power. Put it on dirt with free space above, right-click it and put the item in: a bone for a wolf, a fish for a cat, a slimeball for a frog, a carrot for a rabbit.",
+  "",
+  "[\"\", \"Point at the block and press \", {\"keybind\": \"key.jei.showUses\", \"color\": \"aqua\"}, \" to see all of them. Some need water, sand or leaves below.\"]"
+ ],
+ "quest.7A1B5A57A90C9260.title": "Barterer",
+ "quest.7A1B5A57A90C9260.quest_desc": [
+  "The Barterer trades gold with a piglin for &6Crying Obsidian&r, Ender Pearls, quartz and more. Right-click it with a piglin and put gold in.",
+  "",
+  "To catch a piglin:",
+  "",
+  "1. Put the &6Summoning Block&r on blackstone in the Nether, near your portal and away from other piglins. Add a gold ingot.",
+  "2. Wear a piece of gold armour and keep one inventory slot free.",
+  "3. Sneak and right-click the piglin before it is angry. It has to be grown up."
+ ]
+}

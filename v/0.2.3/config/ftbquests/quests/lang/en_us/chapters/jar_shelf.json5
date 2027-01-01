@@ -1,0 +1,97 @@
+{
+ "quest.07A48527A243C615.title": "Block of Vitrium",
+ "quest.07A48527A243C615.quest_desc": [
+  "The Jar Shelf Controller needs four Blocks of Vitrium, and every Jar Rack needs vitrium too.",
+  "",
+  "Use a second Jar Shaker and the Quake Crusher to get the ingots faster."
+ ],
+ "quest.026B383C3142F9BF.title": "Jar Rack",
+ "quest.026B383C3142F9BF.quest_desc": [
+  "A Jar Rack holds four jars. Right-click a place with a jar to put it in, and with an empty hand to take it out.",
+  "",
+  "Racks have to touch each other. One controller works with up to eight racks."
+ ],
+ "quest.4F107F3771DB2A6B.title": "Jar Shelf Controller",
+ "quest.4F107F3771DB2A6B.quest_desc": [
+  "The Jar Shelf Controller harvests all jars in the racks that are connected to it, up to 32. Each jar runs twice as fast as in a powered shaker.",
+  "",
+  "You need two Gale Charms and one &6Vitrium Ore Concentrate&r for it. Send Raw Vitrium through the crusher, the washer and the separator to make the concentrate.",
+  "",
+  "Every jar uses 20 to 80 FE per tick, so start with the worlds you need most."
+ ],
+ "task.46A574C123522C15.title": "Continue",
+ "quest.7EE51142ED96517C.title": "Stock Limits",
+ "quest.7EE51142ED96517C.quest_desc": [
+  "The controller stores what the jars make. Every item has a limit, and the shelf stops making it there. It uses no power for items that are full.",
+  "",
+  "Click the number of an item to type a new limit. Shift-click plus or minus to change all of them."
+ ],
+ "task.264EDC842253A336.title": "Continue",
+ "quest.678A5C372CB1C364.title": "Getting Items Out",
+ "quest.678A5C372CB1C364.quest_desc": [
+  "Turn on &6Auto-eject&r and the controller pushes its items into chests, drawers and pipes next to it.",
+  "",
+  "You can also connect it to a storage network, with an ME Storage Bus in AE2 or an External Storage in Refined Storage. The network then sees everything the shelf holds."
+ ],
+ "task.287084F874B3D2EB.title": "Continue",
+ "quest.37A84BC0FFA22E0F.title": "Big Goals",
+ "quest.37A84BC0FFA22E0F.quest_desc": [
+  "[\"\", \"The main path ends here. The chapter \", {\"text\": \"Big Goals\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"190D3DEAC0A1F86E\", \"page\": 0}}}, \" shows seven directions with one big goal each: storage, power, machines, magic, farming, fights and building.\"]"
+ ],
+ "quest.797BAB82E780E891.title": "Speed for the Shelf",
+ "quest.797BAB82E780E891.quest_desc": [
+  "The controller has one slot for a speed upgrade and one for an efficiency upgrade. One Vitrium Speed Upgrade makes all 32 jars twice as fast."
+ ],
+ "quest.07587895DD67E3B7.title": "Stratite Jar",
+ "quest.07587895DD67E3B7.quest_desc": [
+  "The Stratite Jar makes &6Raw Stratite&r, deepslate and sometimes obsidian. It only works in the Jar Shelf, not in a shaker.",
+  "",
+  "Send the ore through your ore machines to get four ingots from each."
+ ],
+ "quest.2811D3681B1656C1.title": "Stratite Ingot",
+ "quest.2811D3681B1656C1.quest_desc": [
+  "[\"\", \"You need Stratite Ingots for the bigger versions of many machines. Point at the ingot and press \", {\"keybind\": \"key.jei.showUses\", \"color\": \"aqua\"}, \" to see all of them.\"]",
+  "",
+  "[\"\", \"The \", {\"text\": \"Pressure Press\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"313288FB4CCD49A1\", \"page\": 0}}}, \" and the \", {\"text\": \"Stratite Speed Upgrade\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"45ABBD996FA0E9BA\", \"page\": 0}}}, \" are good first choices.\"]"
+ ],
+ "quest.313288FB4CCD49A1.title": "Pressure Press",
+ "quest.313288FB4CCD49A1.quest_desc": [
+  "The Pressure Press is the last machine of the ore line. It turns four Ore Concentrate into six &6Ore Pellets&r, so one raw ore becomes six ingots.",
+  "",
+  "It also makes one plate from one ingot, which is cheaper than crafting plates. It uses 400 FE per tick."
+ ],
+ "quest.45ABBD996FA0E9BA.title": "Stratite Speed Upgrade",
+ "quest.45ABBD996FA0E9BA.quest_desc": [
+  "The Stratite Speed Upgrade makes a machine four times as fast and goes into the same slot as the vitrium one. Put the first one into the Jar Shelf Controller.",
+  "",
+  "The shelf uses a lot more power with it, so build another generator first."
+ ],
+ "quest.24D518DA7FCB5A63.title": "Stratite Maw Grinder",
+ "quest.24D518DA7FCB5A63.quest_desc": [
+  "The Stratite Maw Grinder is the fastest one. A &6Stratite World Soil Generator&r next to it keeps it busy.",
+  "",
+  "At full speed it uses about 4,000 FE per tick."
+ ],
+ "quest.3436D06A6E2990AD.title": "Nether Jar",
+ "quest.3436D06A6E2990AD.quest_desc": [
+  "The Nether Jar makes netherrack, quartz, soul sand and nether wart.",
+  "",
+  "[\"\", \"Its spark takes two Blaze Rods. You get them from a \", {\"text\": \"Blaze Gateway\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"13266ACE1AD68B6E\", \"page\": 0}}}, \".\"]"
+ ],
+ "quest.3D460F3C807F1800.title": "End Jar",
+ "quest.3D460F3C807F1800.quest_desc": [
+  "The End Jar makes end stone and &6Chorus Fruit&r.",
+  "",
+  "Its spark takes four end stone. To make the first ones, fill a &6Stone Barrel&r with lava and right-click it with glowstone dust."
+ ],
+ "quest.4C965083A6FE93F4.title": "End Portal",
+ "quest.4C965083A6FE93F4.quest_desc": [
+  "Place twelve &6End Portal Frames&r in a ring around a gap of three by three blocks. Stand inside the ring while you place them. Then put an &6Eye of Ender&r into each.",
+  "",
+  "[\"\", \"• End stone: from the \", {\"text\": \"End Jar\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"3D460F3C807F1800\", \"page\": 0}}}]",
+  "[\"\", \"• Ender Pearls: from a \", {\"text\": \"dark room\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"306FE07A7A254E3A\", \"page\": 0}}}]",
+  "[\"\", \"• Blaze powder: from the \", {\"text\": \"Blaze Gateway\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"13266ACE1AD68B6E\", \"page\": 0}}}]",
+  "",
+  "[\"\", \"The Ender Dragon is on the other side. Take your best armour, arrows and a potion of slow falling, which is brewed from a \", {\"text\": \"phantom membrane\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"7F7311F695CF4AA3\", \"page\": 0}}}, \".\"]"
+ ]
+}

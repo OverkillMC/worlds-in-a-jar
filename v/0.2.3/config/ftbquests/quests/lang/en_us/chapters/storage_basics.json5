@@ -1,0 +1,52 @@
+{
+ "task.51496B40586DBF64.title": "Continue",
+ "quest.46BDBE4289F80AEF.title": "Which Storage?",
+ "quest.46BDBE4289F80AEF.quest_desc": [
+  "This chapter shows the storage mods of the pack and what each one is good for. They all work together, so start with the one you need now."
+ ],
+ "quest.673A89CB0783847C.title": "Sophisticated Storage",
+ "quest.673A89CB0783847C.quest_desc": [
+  "The chests and barrels of Sophisticated Storage take upgrades that sort, craft, smelt, press ingots into blocks or pick up items nearby.",
+  "",
+  "Surround a barrel with a better metal in the crafting grid to make it bigger. It keeps everything inside."
+ ],
+ "quest.0CB0A9300A269CED.title": "Compacting Drawer",
+ "quest.0CB0A9300A269CED.quest_desc": [
+  "A Compacting Drawer stores ingots, nuggets and blocks of one metal together. Put ingots in and take blocks out.",
+  "",
+  "Upgrades let every drawer hold much more, up to billions of one item."
+ ],
+ "quest.439ABFF227B681B6.title": "Storage Controller",
+ "quest.439ABFF227B681B6.quest_desc": [
+  "The Storage Controller connects a whole wall of drawers. Link them with the &6Linking Tool&r, then put items into the controller and they go into the right drawer.",
+  "",
+  "Pipes and networks have to touch only this block."
+ ],
+ "quest.0484E58F29E41D57.title": "Dank Storage",
+ "quest.0484E58F29E41D57.quest_desc": [
+  "A Dank Storage picks up blocks such as cobblestone or soil while you dig, so they do not fill your inventory. It holds large amounts of a few kinds of items.",
+  "",
+  "You can carry a backpack as well."
+ ],
+ "quest.29862F4113EB9BD0.title": "Packing Tape",
+ "quest.29862F4113EB9BD0.quest_desc": [
+  "Packing Tape packs up a full chest so that you can carry it and place it somewhere else. Everything stays inside."
+ ],
+ "quest.6AF148FA42BD48AF.title": "Item Trash Can",
+ "quest.6AF148FA42BD48AF.quest_desc": [
+  "The Item Trash Can deletes everything you pipe into it. Use it for the overflow of a farm, so the farm does not stop when the chest is full.",
+  "",
+  "Set its filter first, or it deletes things you want to keep."
+ ],
+ "quest.6748399A6901F71C.title": "Dimensional Chest",
+ "quest.6748399A6901F71C.quest_desc": [
+  "Two Dimensional Chests with the same settings share one inventory, at any distance."
+ ],
+ "task.45752B77D6BAF582.title": "Continue",
+ "quest.6E09ACA35D4A100D.title": "Storage Network",
+ "quest.6E09ACA35D4A100D.quest_desc": [
+  "A storage network crafts for you: order an item, and it makes all the parts first. It also reaches every machine and chest of your base.",
+  "",
+  "[\"\", {\"text\": \"Refined Storage\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"4028DCBE53ED1CC5\", \"page\": 0}}}, \" is easy to build and good for large amounts. \", {\"text\": \"Applied Energistics 2\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"0E6BEC41125FF93E\", \"page\": 0}}}, \" needs more planning and is better at automatic crafting. You can use both.\"]"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "input": [
+  "#c:storage_blocks/stratite",
+  "#industrialforegoing:machine_frame/supreme",
+  "#c:plastics",
+  "minecraft:netherite_ingot",
+  "minecraft:netherite_ingot",
+  "#c:gears/diamond",
+  "minecraft:nether_star",
+  "#c:gears/diamond"
+ ],
+ "inputFluid": {
+  "ingredient": "industrialforegoing:ether_gas",
+  "amount": 500
+ },
+ "output": {
+  "id": "industrialforegoing:mycelial_reactor"
+ },
+ "processingTime": 600,
+ "type": "industrialforegoing:dissolution_chamber"
+}

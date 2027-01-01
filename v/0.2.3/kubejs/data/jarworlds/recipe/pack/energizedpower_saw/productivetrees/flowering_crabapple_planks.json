@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:flowering_crabapple_logs",
+ "result": {
+  "id": "productivetrees:flowering_crabapple_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

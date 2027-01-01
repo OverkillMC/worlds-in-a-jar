@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:brazilwood_logs",
+ "result": {
+  "id": "productivetrees:brazilwood_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

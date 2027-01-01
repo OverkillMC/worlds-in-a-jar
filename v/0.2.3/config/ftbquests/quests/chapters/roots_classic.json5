@@ -1,0 +1,371 @@
+{
+ "id": "1BD2F8EFBA26ECA1",
+ "group": "080182E36F030B1C",
+ "order_index": 37,
+ "icon": {
+  "id": "rootsclassic:altar",
+  "count": 1
+ },
+ "filename": "roots_classic",
+ "default_quest_shape": "",
+ "default_hide_dependency_lines": false,
+ "quests": [
+  {
+   "id": "354A3AB7D6DC6C53",
+   "x": 0.0,
+   "y": 0.0,
+   "shape": "gear",
+   "size": 2.0,
+   "tasks": [
+    {
+     "id": "03CEF1590E48FDD4",
+     "type": "item",
+     "item": {
+      "id": "rootsclassic:runic_tablet",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "10BBBAF1796AE6E1",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "1282023D37059C3A",
+   "x": 2.25,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "354A3AB7D6DC6C53"
+   ],
+   "tags": [
+    "after_354a3ab7d6dc6c53"
+   ],
+   "tasks": [
+    {
+     "id": "3C4235C339EC3F74",
+     "type": "item",
+     "item": {
+      "id": "rootsclassic:mortar",
+      "count": 1
+     }
+    },
+    {
+     "id": "370A21A32DC9F371",
+     "type": "item",
+     "item": {
+      "id": "rootsclassic:pestle",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "2215094BF5EF87B9",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "3D6360958C706013",
+   "x": 4.5,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "1282023D37059C3A"
+   ],
+   "icon": {
+    "id": "rootsclassic:staff",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "id": "05B1CCDDA008E0C8",
+     "type": "item",
+     "item": {
+      "id": "rootsclassic:imbuer",
+      "count": 1
+     }
+    },
+    {
+     "id": "4DC4408AF5EE17EB",
+     "type": "item",
+     "item": {
+      "id": "rootsclassic:staff",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "6DCEC79432F9C81E",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "31B94D6E82592742",
+   "x": 6.75,
+   "y": -1.25,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "3D6360958C706013"
+   ],
+   "tags": [
+    "after_3d6360958c706013"
+   ],
+   "tasks": [
+    {
+     "id": "2253B903B94DD2CE",
+     "type": "item",
+     "item": {
+      "id": "rootsclassic:verdant_sprig",
+      "count": 1
+     },
+     "count": 3
+    }
+   ],
+   "rewards": [
+    {
+     "id": "5A7B026880DF1481",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "58EAEA9D27F7F519",
+   "x": 6.75,
+   "y": 1.25,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "3D6360958C706013"
+   ],
+   "tags": [
+    "after_3d6360958c706013"
+   ],
+   "tasks": [
+    {
+     "id": "7C81749D3F989244",
+     "type": "item",
+     "item": {
+      "id": "rootsclassic:bark_knife",
+      "count": 1
+     }
+    },
+    {
+     "id": "092F233FDAE05A99",
+     "type": "item",
+     "item": {
+      "id": "rootsclassic:oak_bark",
+      "count": 1
+     },
+     "count": 2
+    }
+   ],
+   "rewards": [
+    {
+     "id": "6B89E2D284DB869C",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "50D411B09B51FFC2",
+   "x": 9.0,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "31B94D6E82592742",
+    "58EAEA9D27F7F519"
+   ],
+   "tags": [
+    "after_31b94d6e82592742",
+    "after_58eaea9d27f7f519"
+   ],
+   "tasks": [
+    {
+     "id": "01D4CCE0E7572AB5",
+     "type": "item",
+     "item": {
+      "id": "rootsclassic:altar",
+      "count": 1
+     }
+    },
+    {
+     "id": "6B082D8A07DFB6C3",
+     "type": "item",
+     "item": {
+      "id": "rootsclassic:brazier",
+      "count": 1
+     },
+     "count": 2
+    }
+   ],
+   "rewards": [
+    {
+     "id": "0B4D8812A8CA4314",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "35D93195CAB524E2",
+   "x": 11.25,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "50D411B09B51FFC2"
+   ],
+   "icon": {
+    "id": "rootsclassic:living_pickaxe",
+    "count": 1
+   },
+   "tags": [
+    "after_50d411b09b51ffc2"
+   ],
+   "tasks": [
+    {
+     "id": "3767A5A4F0A4E96E",
+     "type": "item",
+     "item": {
+      "id": "ftbfiltersystem:smart_filter",
+      "count": 1,
+      "components": {
+       "ftbfiltersystem:filter": "or(item(rootsclassic:living_pickaxe)item(rootsclassic:living_axe)item(rootsclassic:living_shovel)item(rootsclassic:living_hoe)item(rootsclassic:living_sword))"
+      }
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7B00B471D2BE0E53",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "5CE4BEE8CECBA695",
+   "x": 13.5,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "35D93195CAB524E2"
+   ],
+   "tags": [
+    "after_35d93195cab524e2"
+   ],
+   "tasks": [
+    {
+     "id": "7F204DAA49B39178",
+     "type": "item",
+     "item": {
+      "id": "rootsclassic:mundane_standing_stone",
+      "count": 1
+     },
+     "count": 8
+    },
+    {
+     "id": "111C5697F6137FD3",
+     "type": "item",
+     "item": {
+      "id": "rootsclassic:attuned_standing_stone",
+      "count": 1
+     },
+     "count": 4
+    }
+   ],
+   "rewards": [
+    {
+     "id": "59CF354406E7D7EB",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "6CC4A99DB616DE64",
+   "x": 15.75,
+   "y": -1.25,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "5CE4BEE8CECBA695"
+   ],
+   "icon": {
+    "id": "rootsclassic:accelerator_standing_stone",
+    "count": 1
+   },
+   "tags": [
+    "after_5ce4bee8cecba695"
+   ],
+   "tasks": [
+    {
+     "id": "6D5EEAB251EFF52D",
+     "type": "item",
+     "item": {
+      "id": "ftbfiltersystem:smart_filter",
+      "count": 1,
+      "components": {
+       "ftbfiltersystem:filter": "or(item(rootsclassic:accelerator_standing_stone)item(rootsclassic:healer_standing_stone))"
+      }
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "4D78F352149D9C4E",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "2BEF1AD630E4FA61",
+   "x": 15.75,
+   "y": 1.25,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "5CE4BEE8CECBA695"
+   ],
+   "tags": [
+    "after_5ce4bee8cecba695"
+   ],
+   "tasks": [
+    {
+     "id": "700F5B0A606C319D",
+     "type": "item",
+     "item": {
+      "id": "rootsclassic:crystal_staff",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "683A1AE480B1578C",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  }
+ ],
+ "quest_links": []
+}

@@ -1,0 +1,14 @@
+# Only what this pack sets; the game adds the rest. A charger without cables is worth its price.
+[General]
+    [General."Basic Wireless Block Charger"]
+        basicBlockChargerCapacity = 100000
+        basicBlockChargerTransferRate = 500
+    [General."Advanced Wireless Block Charger"]
+        advancedBlockChargerCapacity = 1000000
+        advancedBlockChargerTransferRate = 5000
+    [General."Basic Wireless Player Charger"]
+        basicPlayerChargerCapacity = 100000
+        basicPlayerChargerTransferRate = 500
+    [General."Advanced Wireless Player Charger"]
+        advancedPlayerChargerCapacity = 1000000
+        advancedPlayerChargerTransferRate = 5000

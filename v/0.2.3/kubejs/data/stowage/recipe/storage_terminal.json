@@ -1,0 +1,18 @@
+{
+ "category": "misc",
+ "key": {
+  "I": "minecraft:iron_ingot",
+  "G": "minecraft:glass_pane",
+  "C": "minecraft:chest",
+  "R": "minecraft:copper_ingot"
+ },
+ "pattern": [
+  "IGI",
+  "ICI",
+  "IRI"
+ ],
+ "result": {
+  "id": "stowage:storage_terminal"
+ },
+ "type": "minecraft:crafting_shaped"
+}

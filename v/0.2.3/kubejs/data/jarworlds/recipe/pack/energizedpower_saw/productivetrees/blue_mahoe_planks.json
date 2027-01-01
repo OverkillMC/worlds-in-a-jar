@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:blue_mahoe_logs",
+ "result": {
+  "id": "productivetrees:blue_mahoe_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

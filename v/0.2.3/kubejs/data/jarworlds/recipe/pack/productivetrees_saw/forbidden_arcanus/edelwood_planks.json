@@ -1,0 +1,12 @@
+{
+ "type": "productivetrees:sawmill",
+ "input": "#forbidden_arcanus:edelwood_logs",
+ "output": {
+  "id": "forbidden_arcanus:edelwood_planks",
+  "count": 3
+ },
+ "secondary": {
+  "id": "energizedpower:sawdust",
+  "count": 2
+ }
+}

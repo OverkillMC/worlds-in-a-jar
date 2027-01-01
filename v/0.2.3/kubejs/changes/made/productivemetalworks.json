@@ -1,0 +1,22 @@
+{
+ "productivemetalworks/recipe/melting/diamond_horse_armor.json": {
+  "was": "29e57cb4ea9b2613",
+  "/result/0/amount": 400
+ },
+ "productivemetalworks/recipe/melting/golden_horse_armor.json": {
+  "was": "73dfa9b35ba920ab",
+  "/result/0/amount": 360
+ },
+ "productivemetalworks/recipe/melting/iron_horse_armor.json": {
+  "was": "d5751dba47ba8e22",
+  "/result/0/amount": 360
+ },
+ "productivemetalworks/recipe/melting/ores/power.json": {
+  "was": "8633b74eb6e4d334",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ }
+}

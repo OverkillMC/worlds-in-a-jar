@@ -1,0 +1,624 @@
+{
+ "id": "16BB0AB3AADC56D1",
+ "group": "080182E36F030B1C",
+ "order_index": 46,
+ "icon": {
+  "id": "the_bumblezone:honeycomb_brood_block",
+  "count": 1
+ },
+ "filename": "bumblezone",
+ "default_quest_shape": "",
+ "default_hide_dependency_lines": false,
+ "quests": [
+  {
+   "id": "0679D3C0D185BBF0",
+   "x": 0.0,
+   "y": 0.0,
+   "shape": "gear",
+   "size": 2.0,
+   "dependencies": [
+    "7D30D273CD2E9CFE"
+   ],
+   "tasks": [
+    {
+     "id": "142E419F2E88BF32",
+     "type": "item",
+     "item": {
+      "id": "minecraft:beehive",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "66903C6434828611",
+     "type": "item",
+     "item": {
+      "id": "minecraft:honey_bottle",
+      "count": 1
+     },
+     "count": 4
+    },
+    {
+     "id": "643F003B9D37CCFB",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "36B85B35DACF78D5",
+   "x": 2.25,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "0679D3C0D185BBF0"
+   ],
+   "icon": {
+    "id": "minecraft:ender_pearl",
+    "count": 1
+   },
+   "tags": [
+    "after_0679d3c0d185bbf0"
+   ],
+   "tasks": [
+    {
+     "id": "00F0D39579CB14DA",
+     "type": "dimension",
+     "dimension": "the_bumblezone:the_bumblezone"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "124129EE39CFA05D",
+     "type": "item",
+     "item": {
+      "id": "minecraft:golden_carrot",
+      "count": 1
+     },
+     "count": 8
+    },
+    {
+     "id": "037F10205B62F84D",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "23838FB4B9BC1076",
+   "x": 4.5,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "36B85B35DACF78D5"
+   ],
+   "icon": {
+    "id": "minecraft:honey_bottle",
+    "count": 1
+   },
+   "tags": [
+    "after_36b85b35dacf78d5"
+   ],
+   "tasks": [
+    {
+     "id": "2A2960DCB7319101",
+     "type": "advancement",
+     "advancement": "the_bumblezone:effects/getting_protection",
+     "criterion": "",
+     "icon": {
+      "id": "minecraft:honey_bottle",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "524AEC87874B80C3",
+     "type": "item",
+     "item": {
+      "id": "minecraft:glass_bottle",
+      "count": 1
+     },
+     "count": 8
+    },
+    {
+     "id": "1D18E0AFFEA22D7F",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "7AB24A1082D549F7",
+   "x": 4.5,
+   "y": -1.75,
+   "shape": "diamond",
+   "size": 1.0,
+   "dependencies": [
+    "23838FB4B9BC1076"
+   ],
+   "icon": {
+    "id": "the_bumblezone:filled_porous_honeycomb_block",
+    "count": 1
+   },
+   "optional": true,
+   "tags": [
+    "after_23838fb4b9bc1076"
+   ],
+   "tasks": [
+    {
+     "id": "3A501D69128C3F22",
+     "type": "advancement",
+     "advancement": "the_bumblezone:effects/honey_permission",
+     "criterion": "",
+     "icon": {
+      "id": "the_bumblezone:filled_porous_honeycomb_block",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "13DBF0C5066D6811",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "2101314D9F15800C",
+   "x": 6.75,
+   "y": -1.75,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "23838FB4B9BC1076"
+   ],
+   "icon": {
+    "id": "minecraft:saddle",
+    "count": 1
+   },
+   "tags": [
+    "after_23838fb4b9bc1076"
+   ],
+   "tasks": [
+    {
+     "id": "649AC99CF182561F",
+     "type": "advancement",
+     "advancement": "the_bumblezone:beehemoth/tamed_beehemoth",
+     "criterion": "",
+     "icon": {
+      "id": "minecraft:saddle",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "47D6485489D981DA",
+     "type": "item",
+     "item": {
+      "id": "minecraft:honey_bottle",
+      "count": 1
+     },
+     "count": 8
+    },
+    {
+     "id": "5BE4FE15CFEE59BC",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "4759AF3C690A7A11",
+   "x": 4.5,
+   "y": 1.75,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "36B85B35DACF78D5"
+   ],
+   "tags": [
+    "after_36b85b35dacf78d5"
+   ],
+   "tasks": [
+    {
+     "id": "2D21F8A03272397A",
+     "type": "item",
+     "item": {
+      "id": "the_bumblezone:pollen_puff",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "0B1A5BB0EC0500C4",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "0A3CE0D649378B20",
+   "x": 4.5,
+   "y": 3.0,
+   "shape": "diamond",
+   "size": 1.0,
+   "dependencies": [
+    "4759AF3C690A7A11"
+   ],
+   "optional": true,
+   "tasks": [
+    {
+     "id": "2AF97370B7D86052",
+     "type": "item",
+     "item": {
+      "id": "the_bumblezone:bee_bread",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "5DF56EF16ABE2EB6",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "1FE612E04FAC19E3",
+   "x": 6.75,
+   "y": 1.75,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "4759AF3C690A7A11"
+   ],
+   "tags": [
+    "after_4759af3c690a7a11"
+   ],
+   "tasks": [
+    {
+     "id": "3D1C1AD982E04EF5",
+     "type": "item",
+     "item": {
+      "id": "the_bumblezone:honey_crystal_shards",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "0DD493468FBBAF31",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "34B59D9110CD52B7",
+   "x": 6.75,
+   "y": 3.0,
+   "shape": "diamond",
+   "size": 1.0,
+   "dependencies": [
+    "1FE612E04FAC19E3"
+   ],
+   "optional": true,
+   "tasks": [
+    {
+     "id": "3FB7ABE212344C59",
+     "type": "item",
+     "item": {
+      "id": "the_bumblezone:honey_crystal_shield",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "45F14B14B2EFC3A2",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "2A29DCC4B837D93D",
+   "x": 6.75,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "23838FB4B9BC1076"
+   ],
+   "tags": [
+    "after_23838fb4b9bc1076"
+   ],
+   "tasks": [
+    {
+     "id": "1DCE2ED57275DA44",
+     "type": "item",
+     "item": {
+      "id": "the_bumblezone:flower_headwear",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "473F8AEAB69F528C",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "2A3CF82CBCC5AB96",
+   "x": 9.0,
+   "y": 1.75,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "1FE612E04FAC19E3"
+   ],
+   "tasks": [
+    {
+     "id": "15AA8BC4C9138795",
+     "type": "item",
+     "item": {
+      "id": "the_bumblezone:honey_compass",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "597B76A83EDB9D4F",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "5CCB427DFF8A831F",
+   "x": 9.0,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "2A29DCC4B837D93D",
+    "2A3CF82CBCC5AB96"
+   ],
+   "icon": {
+    "id": "minecraft:honeycomb_block",
+    "count": 1
+   },
+   "tags": [
+    "after_2a29dcc4b837d93d",
+    "after_2a3cf82cbcc5ab96"
+   ],
+   "tasks": [
+    {
+     "id": "3B0387DDAE51C273",
+     "type": "advancement",
+     "advancement": "the_bumblezone:structures/enter_cell_maze",
+     "criterion": "",
+     "icon": {
+      "id": "minecraft:honeycomb_block",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "489B11A77D57C88D",
+     "type": "item",
+     "item": {
+      "id": "minecraft:golden_apple",
+      "count": 1
+     },
+     "count": 2
+    },
+    {
+     "id": "41473CFE6D46532C",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "1B1C8A962B4F46F3",
+   "x": 11.25,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "5CCB427DFF8A831F"
+   ],
+   "icon": {
+    "id": "the_bumblezone:honey_cocoon",
+    "count": 1
+   },
+   "tags": [
+    "after_5ccb427dff8a831f"
+   ],
+   "tasks": [
+    {
+     "id": "719AE117CC02FA4F",
+     "type": "advancement",
+     "advancement": "the_bumblezone:tools/obtain_throne_honey_compass",
+     "criterion": "",
+     "icon": {
+      "id": "the_bumblezone:honey_cocoon",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7D6B68B2A5C24133",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "081283A00C51FDFD",
+   "x": 13.5,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.75,
+   "dependencies": [
+    "1B1C8A962B4F46F3"
+   ],
+   "icon": {
+    "id": "the_bumblezone:royal_jelly_bottle",
+    "count": 1
+   },
+   "tags": [
+    "after_1b1c8a962b4f46f3"
+   ],
+   "tasks": [
+    {
+     "id": "0951FF55AEBB9896",
+     "type": "advancement",
+     "advancement": "the_bumblezone:the_queens_desire/the_beginning",
+     "criterion": "",
+     "icon": {
+      "id": "the_bumblezone:royal_jelly_bottle",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "4C8ABECAA0B93ABD",
+     "type": "item",
+     "item": {
+      "id": "minecraft:honey_block",
+      "count": 1
+     },
+     "count": 4
+    },
+    {
+     "id": "6DCF3616370082CD",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "66038993BC206C26",
+   "x": 15.75,
+   "y": -2.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "081283A00C51FDFD"
+   ],
+   "tags": [
+    "after_081283a00c51fdfd"
+   ],
+   "tasks": [
+    {
+     "id": "13C6C9E332AE6889",
+     "type": "item",
+     "item": {
+      "id": "ftbfiltersystem:smart_filter",
+      "count": 1,
+      "components": {
+       "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(the_bumblezone:armors/boots)"
+      }
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "6C940A51BC87A977",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "762F55BE5DA0DF79",
+   "x": 15.75,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.75,
+   "dependencies": [
+    "081283A00C51FDFD"
+   ],
+   "tags": [
+    "after_081283a00c51fdfd"
+   ],
+   "tasks": [
+    {
+     "id": "28F47A99D1E0983F",
+     "type": "item",
+     "item": {
+      "id": "the_bumblezone:essence_of_the_bees",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "57C53C9A5086B845",
+     "type": "item",
+     "item": {
+      "id": "minecraft:enchanted_golden_apple",
+      "count": 1
+     }
+    },
+    {
+     "id": "1390296CAB7CB4D6",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "281B0A0A5247173C",
+   "x": 18.0,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "762F55BE5DA0DF79"
+   ],
+   "icon": {
+    "id": "the_bumblezone:essence_radiance",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "id": "595632AF03CD3BDA",
+     "type": "item",
+     "item": {
+      "id": "ftbfiltersystem:smart_filter",
+      "count": 1,
+      "components": {
+       "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(the_bumblezone:ability_essence_items)"
+      }
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "0863CE4229087B80",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  }
+ ],
+ "quest_links": []
+}

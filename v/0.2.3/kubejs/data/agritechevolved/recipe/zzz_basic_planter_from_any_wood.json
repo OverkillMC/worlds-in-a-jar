@@ -1,0 +1,15 @@
+{
+ "category": "misc",
+ "key": {
+  "H": "minecraft:hopper",
+  "P": "#jarworlds:planks_without_own_planter"
+ },
+ "pattern": [
+  "PHP",
+  "PPP"
+ ],
+ "result": {
+  "id": "agritechevolved:basic_planter"
+ },
+ "type": "minecraft:crafting_shaped"
+}

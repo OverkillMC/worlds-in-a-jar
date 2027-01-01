@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:soursop_logs",
+ "result": {
+  "id": "productivetrees:soursop_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

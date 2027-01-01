@@ -1,0 +1,11 @@
+{
+ "type": "exdeorum:compressed_hammer",
+ "ingredient": [
+  "allthecompressed:sand_7x",
+  "allthecompressed:red_sand_7x"
+ ],
+ "result": {
+  "id": "jarworlds:compressed_dust_7x"
+ },
+ "result_amount": 1.0
+}

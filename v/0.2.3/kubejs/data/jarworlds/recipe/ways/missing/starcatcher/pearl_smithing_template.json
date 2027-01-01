@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "PPP",
+  "PDP",
+  "PPP"
+ ],
+ "key": {
+  "P": "starcatcher:pearl",
+  "D": "minecraft:diamond"
+ },
+ "result": {
+  "id": "starcatcher:pearl_smithing_template",
+  "count": 1
+ }
+}

@@ -1,0 +1,7 @@
+{
+ "name": "singularity.overkill_addons.vitrium",
+ "overlay_color": "#2FD3B3",
+ "underlay_color": "#053B42",
+ "ingredient": "overkill_metals:vitrium_ingot",
+ "ingredient_count": 4000
+}

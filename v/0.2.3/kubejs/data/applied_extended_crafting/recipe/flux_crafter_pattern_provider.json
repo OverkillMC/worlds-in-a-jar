@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "ABA",
+  "CDE",
+  "ABA"
+ ],
+ "key": {
+  "A": "extendedcrafting:enhanced_redstone_ingot",
+  "B": "extendedcrafting:flux_star",
+  "C": "ae2:annihilation_core",
+  "D": "extendedcrafting:auto_flux_crafter",
+  "E": "ae2:formation_core"
+ },
+ "result": {
+  "id": "applied_extended_crafting:flux_crafter_pattern_provider"
+ }
+}

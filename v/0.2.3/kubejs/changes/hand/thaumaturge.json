@@ -1,0 +1,10 @@
+{
+ "thaumaturge/neoforge/biome_modifier/add_nether_firebats.json": {
+  "was": "5c11e26922ba9766",
+  "/biomes": ["minecraft:nether_wastes", "minecraft:basalt_deltas"]
+ },
+ "thaumaturge/neoforge/biome_modifier/add_nether_wisps.json": {
+  "was": "de3f68a9561e8fc1",
+  "/biomes": ["minecraft:nether_wastes", "minecraft:basalt_deltas"]
+ }
+}

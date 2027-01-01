@@ -1,0 +1,118 @@
+{
+ "quest.50B8B8B14D8895FE.title": "Ara Vitae",
+ "quest.50B8B8B14D8895FE.quest_desc": [
+  "The Ara Vitae is the blood altar of Neo Vitae. Nearly everything in the mod is made on it with &6EV&r, which you get from your own health.",
+  "",
+  "Neo Vitae has endless water and lava, rituals that make crops grow, and a dangerous place of its own."
+ ],
+ "quest.7A8FAF29EE3A4EFB.title": "Novicius Orb of Vitae",
+ "quest.7A8FAF29EE3A4EFB.quest_desc": [
+  "Put a diamond on the altar and stand near it. It takes half a heart at a time but does not kill you. Eat and stay near it until the diamond becomes an orb.",
+  "",
+  "Right-click with the orb once to bind it to you. From then on each right-click near the altar gives it one heart, which is 200 EV."
+ ],
+ "quest.0F8122B54B34EF75.title": "Tabula Rasa",
+ "quest.0F8122B54B34EF75.quest_desc": [
+  "Most things in Neo Vitae need a Tabula Rasa. Put a deepslate on the altar with 1,000 EV.",
+  "",
+  "To use the blood of monsters, hold the orb in your other hand while you fight. When it is full, put it on the altar to empty it."
+ ],
+ "quest.0185B83DF2E0CC72.title": "Incense Altar",
+ "quest.0185B83DF2E0CC72.quest_desc": [
+  "The Incense Altar makes your next offering worth more. Place it in the middle of a floor of 3 by 3 blocks and stand near it for a moment. The offering then takes nearly all your hearts.",
+  "",
+  "For a bigger bonus, build paths three blocks wide to all four sides, with water, crops and trees beside them. &6Wood Brick Paths&r work up to three blocks out and stone ones further."
+ ],
+ "quest.242C82BF8FA40231.title": "Tabula Vitae",
+ "quest.242C82BF8FA40231.quest_desc": [
+  "The Tabula Vitae makes powders and reagents. Put your orb into the slot on the right. The table takes EV from your &6Anima&r, which is your account.",
+  "",
+  "To fill the account, put an &6empty&r orb on an altar that has blood in it. If the orb has just emptied itself there, take it off once and put it back."
+ ],
+ "quest.2932184796B91382.title": "Blank Runes",
+ "quest.2932184796B91382.quest_desc": [
+  "Eight Blank Runes raise the altar to its second level. Place them in a ring around the block below the altar, one block lower than the altar.",
+  "",
+  "You get the orb in the recipe back. Later you can replace them with better runes, for example &6Speed Runes&r."
+ ],
+ "quest.7DD18153862637D4.title": "Discipulus Orb of Vitae",
+ "quest.7DD18153862637D4.quest_desc": [
+  "Put a block of redstone on the altar with 5,000 EV to get the second orb. Bind it with a right-click and use it in the Tabula Vitae from now on.",
+  "",
+  "The altar now also turns a Tabula Rasa into a &6Tabula Robur&r when you leave it there. Take it out in time if you need the first one."
+ ],
+ "quest.018F87A7400060CF.title": "Divination Sigil",
+ "quest.018F87A7400060CF.quest_desc": [
+  "The Divination Sigil shows how much EV is in your account, or in the altar when you right-click that.",
+  "",
+  "1. Make an &6Arcane Scribe Tool&r in the Tabula Vitae with the second orb.",
+  "2. Right-click once to bind it, then on the floor to draw a circle.",
+  "3. Put redstone on the circle, then a Tabula Rasa.",
+  "",
+  "A &6Water Sigil&r is made in the same way with &6Reagent Water&r from the table."
+ ],
+ "quest.69ABC09DC38CE953.title": "Hellfire Forge",
+ "quest.69ABC09DC38CE953.quest_desc": [
+  "The Hellfire Forge makes weapons and gems with &6Spiritus&r, which you get from monsters. The next quest shows how."
+ ],
+ "quest.242648DF4DAAF079.title": "Petty Spiritus Gem",
+ "quest.242648DF4DAAF079.quest_desc": [
+  "A Spiritus Gem stores Spiritus. Make &6two&r, because the sword uses one up.",
+  "",
+  "1. Make &6Throwing Daggers&r in the Tabula Vitae from two iron and a string. You need the second orb.",
+  "2. Hit a zombie or skeleton with a dagger and kill it within a minute with a normal weapon. It drops &6Spiritus Essence&r.",
+  "3. Put the essence into the fuel slot of the Hellfire Forge and glass, gold, redstone and lapis lazuli into the corners."
+ ],
+ "quest.221A256947E51714.title": "Sentient Sword",
+ "quest.221A256947E51714.quest_desc": [
+  "The Sentient Sword collects Spiritus from the monsters you kill. The gem in your inventory stores it, and the more it holds, the more damage the sword does. Very small monsters may give none.",
+  "",
+  "Put an iron sword and a gem into two corners of the Hellfire Forge. Each better gem holds four times as much."
+ ],
+ "quest.26FDBCF7A095381A.title": "Veneficus Orb of Vitae",
+ "quest.26FDBCF7A095381A.quest_desc": [
+  "The altar needs its third level for this orb. Your account can then hold 150,000 EV.",
+  "",
+  "1. Place 16 more runes in a wider ring, one block lower.",
+  "2. Place four &6Blood Stained Glass&r outside of it, each on two solid blocks. For the glass, put soul sand on the altar and smelt the result.",
+  "3. Put a block of gold on the altar and give 25,000 EV. It does not fit in at once, so keep giving.",
+  "4. Bind the orb with a right-click.",
+  "",
+  "The plan is on the next page.",
+  "{@pagebreak}",
+  "{image:jarworlds:textures/plan/neo_vitae_third_orb.png width:72 height:72}",
+  "[\"\", {\"text\": \"■ \", \"color\": \"#c0392b\"}, \"the altar\"]",
+  "[\"\", {\"text\": \"■ \", \"color\": \"#8f8fa0\"}, \"your eight runes, one step lower\"]",
+  "[\"\", {\"text\": \"■ \", \"color\": \"#55556a\"}, \"sixteen more, one step lower again\"]",
+  "[\"\", {\"text\": \"■ \", \"color\": \"#b07a3a\"}, \"Blood Stained Glass, on two solid blocks from one step below the altar\"]"
+ ],
+ "quest.48E516E3F3126837.title": "Ritual Diviner",
+ "quest.48E516E3F3126837.quest_desc": [
+  "The Ritual Diviner places the stones of a ritual for you. Right-click the air to choose a ritual, and sneak and right-click to turn it.",
+  "",
+  "The four tools in its recipe are made on the altar from a ghast tear, a magma cream, obsidian and a block of lapis lazuli."
+ ],
+ "quest.48123D8D207FE797.title": "Activation Crystal",
+ "quest.48123D8D207FE797.quest_desc": [
+  "The Activation Crystal starts a ritual. Put a &6Lava Crystal&r on the altar with 10,000 EV and right-click once with the result to bind it.",
+  "",
+  "You also need twelve &6Ritual Stones&r and one &6Master Ritual Stone&r for the first ritual."
+ ],
+ "quest.769E7F7994AB69DE.title": "Ritual of Overgrowth",
+ "quest.769E7F7994AB69DE.quest_desc": [
+  "The Ritual of Overgrowth makes crops, saplings and crystal buds above it grow much faster.",
+  "",
+  "1. Have more than 1,000 EV in your account. The ritual keeps using some.",
+  "2. Choose it on the Ritual Diviner.",
+  "3. Place the Master Ritual Stone in the middle of your field and right-click it with the diviner. This places the twelve stones.",
+  "4. Right-click it with the Activation Crystal.",
+  "",
+  "A lever on the master stone turns it off."
+ ],
+ "quest.67947FF107CBC313.title": "Demon Realm",
+ "quest.67947FF107CBC313.quest_desc": [
+  "The ritual &6Breaching the Edge of Demon Realm&r opens the way to a dangerous place. Its loot lets you build the next altar level.",
+  "",
+  "It takes 36 stones, a lot of space and 80,000 EV in your account. Right-click the pillar it leaves to enter. Bring good armour, food and torches."
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "type": "exdeorum:compressed_hammer",
+ "ingredient": "allthecompressed:netherrack_5x",
+ "result": {
+  "id": "jarworlds:compressed_crushed_netherrack_5x"
+ },
+ "result_amount": 1.0
+}

@@ -1,0 +1,52 @@
+{
+ "quest.7684EEA312C95083.title": "Silent Gear Hammer",
+ "quest.7684EEA312C95083.quest_desc": [
+  "The Hammer breaks 3 by 3 blocks at once. Craft its blueprint first, then the hammer from the blueprint, six of one material and a stick.",
+  "",
+  "Sneak to break a single block."
+ ],
+ "quest.51786D412F251BA9.title": "Tip Upgrade",
+ "quest.51786D412F251BA9.quest_desc": [
+  "A Tip Upgrade improves a finished tool. Redstone makes it faster, lapis lazuli gives more luck, and a diamond makes it last longer.",
+  "",
+  "Craft the tip together with the tool. A new tip replaces the old one."
+ ],
+ "quest.4946D406B672E408.title": "Repair Kit",
+ "quest.4946D406B672E408.quest_desc": [
+  "The Repair Kit repairs Silent Gear anywhere. Craft the kit with the material of your tool to fill it, then craft it with the tool.",
+  "",
+  "Silent Gear does not disappear when it breaks. It only stops working until you repair it."
+ ],
+ "quest.1EFDFE6B497CE49F.title": "Silent Gear Chestplate",
+ "quest.1EFDFE6B497CE49F.quest_desc": [
+  "To make the Chestplate, craft &6Chestplate Plates&r from the blueprint and eight of one material. Then put the plates into the crafting grid alone.",
+  "",
+  "[\"\", \"Many materials have \", {\"text\": \"traits\", \"color\": \"gold\"}, \". Point at an item and hold \", {\"keybind\": \"key.silentgear.displayItemProperties\", \"color\": \"aqua\"}, \" to see them, and \", {\"keybind\": \"key.silentgear.displayTraitDescriptions\", \"color\": \"aqua\"}, \" as well to read what they do.\"]"
+ ],
+ "quest.777456D619E6E2E9.title": "Crimson Iron",
+ "quest.777456D619E6E2E9.quest_desc": [
+  "Crimson Iron mines faster than diamond but does not last as long. Sieve crushed netherrack to get &6Raw Crimson Iron&r and smelt it."
+ ],
+ "quest.01806A416EFD01DF.title": "Salvager",
+ "quest.01806A416EFD01DF.quest_desc": [
+  "The Salvager breaks old gear into parts and materials, also the armour that monsters drop. Worn gear gives less. It needs no power."
+ ],
+ "quest.659EF6EA05635FB4.title": "Material Grader",
+ "quest.659EF6EA05635FB4.quest_desc": [
+  "The Material Grader gives a material a grade from E to MAX. A higher grade makes the gear you craft from it better, up to 30 percent.",
+  "",
+  "Each try uses one &6Glowing Dust&r. &6Blazing Dust&r gives better results. Grade the material before you craft with it."
+ ],
+ "quest.673E53C5319934A9.title": "Crimson Steel",
+ "quest.673E53C5319934A9.quest_desc": [
+  "Crimson Steel is about as good as netherite. It takes four Crimson Iron, two Blaze Rods and a Magma Cream.",
+  "",
+  "Keep four for the Alloy Forge."
+ ],
+ "quest.0C9A7931D3725485.title": "Alloy Forge",
+ "quest.0C9A7931D3725485.quest_desc": [
+  "The Alloy Forge mixes several metals into one that has properties of each. It needs no fuel.",
+  "",
+  "The metals lose their grade in the forge, so grade the finished alloy."
+ ]
+}

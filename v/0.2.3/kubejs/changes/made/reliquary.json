@@ -1,0 +1,24 @@
+{
+ "reliquary/loot_table/inject/entities/bat.json": {
+  "was": "f64608fc8afb08cc",
+  "/pools/0": null,
+  "/pools/1": null,
+  "/random_sequence": null
+ },
+ "reliquary/recipe/alkahestry/crafting/nether_star.json": {
+  "was": "bb2c364cb3f8ea8f",
+  "/charge": 1000
+ },
+ "reliquary/recipe/alkahestry/crafting/silver_ingot.json": {
+  "was": "a01cd67608b8619e",
+  "/ingredient": "overkill_materials:silver_ingot"
+ },
+ "reliquary/recipe/alkahestry/crafting/steel_ingot.json": {
+  "was": "6b54a921f5fa47c6",
+  "/ingredient": "overkill_materials:steel_ingot"
+ },
+ "reliquary/recipe/alkahestry/crafting/tin_ingot.json": {
+  "was": "6a2b25ac7da9b469",
+  "/ingredient": "overkill_materials:tin_ingot"
+ }
+}

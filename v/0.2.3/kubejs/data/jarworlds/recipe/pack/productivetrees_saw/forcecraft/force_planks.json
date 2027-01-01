@@ -1,0 +1,12 @@
+{
+ "type": "productivetrees:sawmill",
+ "input": "#forcecraft:force_logs",
+ "output": {
+  "id": "forcecraft:force_planks",
+  "count": 6
+ },
+ "secondary": {
+  "id": "energizedpower:sawdust",
+  "count": 2
+ }
+}

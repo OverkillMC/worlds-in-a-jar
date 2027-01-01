@@ -1,0 +1,12 @@
+{
+ "type": "productivetrees:sawmill",
+ "input": "#thaumaturge:silverwood_logs",
+ "output": {
+  "id": "thaumaturge:plank_silverwood",
+  "count": 6
+ },
+ "secondary": {
+  "id": "energizedpower:sawdust",
+  "count": 2
+ }
+}

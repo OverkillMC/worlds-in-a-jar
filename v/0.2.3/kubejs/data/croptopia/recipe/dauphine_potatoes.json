@@ -1,0 +1,19 @@
+{
+ "category": "misc",
+ "key": {
+  "1": "#c:frying_pans",
+  "2": "#c:water_bottles",
+  "3": "#c:milks",
+  "4": "#c:butters",
+  "5": "#c:flour",
+  "6": "#c:olive_oils"
+ },
+ "pattern": [
+  "213",
+  "456"
+ ],
+ "result": {
+  "id": "croptopia:dauphine_potatoes"
+ },
+ "type": "minecraft:crafting_shaped"
+}

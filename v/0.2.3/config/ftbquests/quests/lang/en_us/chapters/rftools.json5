@@ -1,0 +1,79 @@
+{
+ "quest.09E0F28E88609F3E.title": "Machine Frame",
+ "quest.09E0F28E88609F3E.quest_desc": [
+  "Nearly all RFTools blocks need a Machine Frame. The mod has a builder, a quarry, teleporters, screens and shields.",
+  "",
+  "Its guide book explains every block."
+ ],
+ "quest.7B0F0D4AA1822F74.title": "Crafter",
+ "quest.7B0F0D4AA1822F74.quest_desc": [
+  "The Crafter crafts by itself with power. Click the first line in the list, put a recipe into the small grid and press &6Apply&r. Then put the ingredients into the large field.",
+  "",
+  "This one knows two recipes. The upgrades know four and eight."
+ ],
+ "quest.4F7463A36193D715.title": "Screen",
+ "quest.4F7463A36193D715.quest_desc": [
+  "A Screen shows information, for example how full a battery is.",
+  "",
+  "1. Right-click the battery with the &6Energy Module&r.",
+  "2. Sneak and right-click the Screen with an empty hand and put the module in.",
+  "3. Place a &6Screen Controller&r within 32 blocks, give it power and press &6Scan&r.",
+  "",
+  "Other modules show chests, tanks, text and buttons."
+ ],
+ "quest.2A934D5D55BD56BE.title": "Builder: Fill an Area",
+ "quest.2A934D5D55BD56BE.quest_desc": [
+  "[\"\", \"The Builder can fill the space between two corners with blocks. The chapter \", {\"text\": \"Building\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"1ADD482BFD7C0D8E\", \"page\": 0}}}, \" shows how to set it up.\"]",
+  "",
+  "1. Sneak and right-click the Builder with a &6Shape Card&r, then right-click the two opposite corners.",
+  "2. Put the card into the Builder and blocks into the chest on top.",
+  "3. Turn it on with a lever. Each block takes 500 FE."
+ ],
+ "quest.1DB3A6EE76E35B00.title": "Quarry Card",
+ "quest.1DB3A6EE76E35B00.quest_desc": [
+  "With a Quarry Card the Builder digs out the area and puts the blocks into the chest. World Soil and dirt take 900 FE each, hard stone more.",
+  "",
+  "It leaves dirt in place of the blocks. Craft the card with eight glass to leave nothing.",
+  "",
+  "It takes &6everything&r in the area, also your machines and chests, so check the corners."
+ ],
+ "quest.185227FA47B261BA.title": "Teleporter",
+ "quest.185227FA47B261BA.quest_desc": [
+  "A teleporter takes you to a &6Matter Receiver&r, also in another dimension.",
+  "",
+  "1. Place the Matter Receiver at the destination and give it a name.",
+  "2. Place the &6Matter Transmitter&r at home with two free blocks above and the &6Dialing Device&r beside it. All three need power.",
+  "3. Choose the receiver in the lower list of the Dialing Device and press &6Dial&r.",
+  "4. Stand on the transmitter.",
+  "",
+  "A trip to another dimension takes 100,000 FE. Keep 5,000 FE in the receiver, or you get hurt."
+ ],
+ "quest.27E3402610F4A800.title": "Charged Porter",
+ "quest.27E3402610F4A800.quest_desc": [
+  "The Charged Porter teleports you to one receiver from anywhere. Sneak and right-click the receiver with it to set it. Charge it first.",
+  "",
+  "A trip from another dimension takes 150,000 FE of the 200,000 it holds."
+ ],
+ "quest.75D048C98C00819B.title": "Shield",
+ "quest.75D048C98C00819B.quest_desc": [
+  "A Shield is a wall that stops monsters but lets you through.",
+  "",
+  "1. Build the wall from &6Blue Shield Templates&r. One of them has to touch the &6Shield Projector&r.",
+  "2. Give the projector power and right-click it with the &6Smart Wrench&r.",
+  "3. Open it, choose &6Hostile&r and &6Solid&r and press &6Add&r, or it stops nobody."
+ ],
+ "quest.6E94A7DC00986D33.title": "Machine Infuser",
+ "quest.6E94A7DC00986D33.quest_desc": [
+  "The Machine Infuser makes RFTools blocks better with &6Dimensional Shards&r, up to 256 for each block. A Builder with all of them is more than three times as fast and uses a third less power.",
+  "",
+  "Put the shards into the left slot and the block into the right one."
+ ],
+ "quest.1A00BA0A26A765DD.title": "Environmental Controller",
+ "quest.1A00BA0A26A765DD.quest_desc": [
+  "The Environmental Controller gives an effect to all players within 50 blocks. With the &6Saturation Module&r you never get hungry at home.",
+  "",
+  "For the module, hit zombies ten times with a &6Syringe&r and nothing else in between. Craft the full syringe with a &6Module Template&r and seven rotten flesh.",
+  "",
+  "It works between height 30 and 70 at first, so set both numbers to fit your base. It uses about 320 FE per tick, and less with a smaller area."
+ ]
+}

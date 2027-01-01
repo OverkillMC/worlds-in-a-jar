@@ -1,0 +1,10 @@
+{
+ "category": "food",
+ "ingredient": "#c:crops/corn",
+ "result": {
+  "id": "croptopia:popcorn"
+ },
+ "experience": 0.2,
+ "cookingtime": 100,
+ "type": "minecraft:smoking"
+}

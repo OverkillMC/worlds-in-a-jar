@@ -1,0 +1,87 @@
+{
+ "quest.7542BB63AEE6F91D.title": "Market",
+ "quest.7542BB63AEE6F91D.quest_desc": [
+  "The Market sells seeds, saplings and flowers. Most of them cost one &6Emerald&r.",
+  "",
+  "You get emeralds from gravel with an iron or golden mesh. The Market needs red wool: sieve &6Dirt&r for beetroot seeds and make red dye from the beetroot."
+ ],
+ "quest.31FA4849D1E8D014.title": "Food Book",
+ "quest.31FA4849D1E8D014.quest_desc": [
+  "The Food Book lists every food you have eaten. Every fifth new food gives you two more hearts, up to 25 foods, and you keep them when you die.",
+  "",
+  "One bite of each food is enough."
+ ],
+ "quest.34D55574F770BB67.title": "Two More Hearts",
+ "quest.34D55574F770BB67.quest_desc": [
+  "Eat five different foods to get your first two hearts. Bread, a carrot, a beetroot, an apple and cooked beef are easy ones. Raw and cooked food count separately.",
+  "",
+  "You can only eat when you are hungry."
+ ],
+ "quest.535658663F0E77AB.title": "Cooking for Blockheads",
+ "quest.535658663F0E77AB.quest_desc": [
+  "Smelt a normal book in a furnace to get this recipe book. It shows every meal you can make from the items in your inventory."
+ ],
+ "quest.677EB0838C610EB7.title": "Cooking Table",
+ "quest.677EB0838C610EB7.quest_desc": [
+  "The Cooking Table makes meals with two clicks in its list.",
+  "",
+  "It needs a better recipe book first: craft yours with two diamonds and two crafting tables. Every kitchen block that touches the table, or touches another kitchen block, belongs to the kitchen."
+ ],
+ "quest.71997A9DF385D516.title": "Fridge",
+ "quest.71997A9DF385D516.quest_desc": [
+  "The Fridge stores food for the Cooking Table, so you do not have to carry it. &6Kitchen Counters&r and cabinets do the same, but a normal chest does not work.",
+  "",
+  "Use a &6Kitchen Connector&r to close a gap between two kitchen blocks."
+ ],
+ "quest.2C78E7591158303D.title": "Oven",
+ "quest.2C78E7591158303D.quest_desc": [
+  "With an Oven in the kitchen the Cooking Table can also make fried, baked and smelted food. Fuel lasts only a third as long as in a furnace.",
+  "",
+  "Right-click the oven with a &6Heating Unit&r to run it on power instead."
+ ],
+ "quest.7A3CCCD46F0BFDB2.title": "Kitchen Sink",
+ "quest.7A3CCCD46F0BFDB2.quest_desc": [
+  "The Kitchen Sink gives endless water for recipes and buckets.",
+  "",
+  "With three hay bales and two planks it becomes a &6Chicken Sink&r. Give it an egg and twenty wheat seeds, and it lays eggs once the chick is grown."
+ ],
+ "quest.27A426695C947448.title": "Cow in a Jar",
+ "quest.27A426695C947448.quest_desc": [
+  "The Cow in a Jar makes a bucket of milk every 50 seconds.",
+  "",
+  "Place a &6Milk Jar&r, get a cow to stand right beside it and drop an anvil on it."
+ ],
+ "quest.575A5A630AC8C676.title": "Artisan Press",
+ "quest.575A5A630AC8C676.quest_desc": [
+  "The Artisan Press turns bread into flatbread and a bucket of milk into &6Cheese&r. It also gets the seeds out of ripe vegetables.",
+  "",
+  "It needs mud bricks. Use a water bottle on dirt to make mud and craft it with wheat."
+ ],
+ "quest.74544677086932AE.title": "Pizza",
+ "quest.74544677086932AE.quest_desc": [
+  "Make a Pizza from flatbread, tomato and cheese. It counts as a new food.",
+  "",
+  "You have to grow the tomatoes. The Market also sells corn, rice, strawberries and a peach tree."
+ ],
+ "quest.66767DC6D812B078.title": "Twenty Hearts",
+ "quest.66767DC6D812B078.quest_desc": [
+  "Eat 25 different foods to get all ten extra hearts. The Food Book shows which ones are missing.",
+  "",
+  "Cook every kind of meat, bake cookies and pumpkin pie, and buy new seeds at the Market."
+ ],
+ "quest.42100CB31F899643.title": "Kitchen with AE2",
+ "quest.42100CB31F899643.quest_desc": [
+  "This Kitchen Station lets the Cooking Table use everything in your &6Applied Energistics&r network.",
+  "",
+  "Open a powered &6ME Wireless Access Point&r, put the station into the slot and take it out again. Then place it beside the kitchen. Its screen is purple when it works."
+ ],
+ "quest.484ED21A3AB52FCB.title": "Kitchen with Refined Storage",
+ "quest.484ED21A3AB52FCB.quest_desc": [
+  "The Kitchen Access Point connects a kitchen to your &6Refined Storage&r network.",
+  "",
+  "1. Place a &6Kitchen Station&r beside the kitchen and right-click it with a &6Kitchen Network Card&r.",
+  "2. Put the card into the access point and connect the access point to your network.",
+  "",
+  "The screen of the station is green when it works."
+ ]
+}

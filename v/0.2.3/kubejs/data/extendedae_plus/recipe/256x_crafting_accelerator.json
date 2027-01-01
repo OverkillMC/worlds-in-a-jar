@@ -1,0 +1,14 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "AA",
+  "AA"
+ ],
+ "key": {
+  "A": "extendedae_plus:64x_crafting_accelerator"
+ },
+ "result": {
+  "id": "extendedae_plus:256x_crafting_accelerator"
+ }
+}

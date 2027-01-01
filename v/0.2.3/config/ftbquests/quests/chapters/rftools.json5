@@ -1,0 +1,383 @@
+{
+ "id": "641FC9043C0FB8BE",
+ "group": "77721DC3CF235EF6",
+ "order_index": 32,
+ "icon": {
+  "id": "rftoolsbuilder:builder",
+  "count": 1
+ },
+ "filename": "rftools",
+ "default_quest_shape": "",
+ "default_hide_dependency_lines": false,
+ "quests": [
+  {
+   "id": "09E0F28E88609F3E",
+   "x": 0.0,
+   "y": 0.0,
+   "shape": "gear",
+   "size": 2.0,
+   "tasks": [
+    {
+     "id": "2279691762CF1B61",
+     "type": "item",
+     "item": {
+      "id": "rftoolsbase:machine_frame",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "2808FC563880B201",
+     "type": "item",
+     "item": {
+      "id": "rftoolsbase:manual",
+      "count": 1
+     }
+    },
+    {
+     "id": "12446466449AA28F",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "7B0F0D4AA1822F74",
+   "x": 2.25,
+   "y": -1.75,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "09E0F28E88609F3E"
+   ],
+   "tasks": [
+    {
+     "id": "06441E676B1FEBB9",
+     "type": "item",
+     "item": {
+      "id": "rftoolsutility:crafter1",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "62BAB069D8CFCFBF",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "4F7463A36193D715",
+   "x": 2.25,
+   "y": 1.75,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "09E0F28E88609F3E"
+   ],
+   "tasks": [
+    {
+     "id": "57A1F13C4F6625B9",
+     "type": "item",
+     "item": {
+      "id": "rftoolsutility:screen",
+      "count": 1
+     }
+    },
+    {
+     "id": "2517E3E2B3B350AE",
+     "type": "item",
+     "item": {
+      "id": "rftoolsutility:screen_controller",
+      "count": 1
+     }
+    },
+    {
+     "id": "6534CEC18566BBCA",
+     "type": "item",
+     "item": {
+      "id": "rftoolsutility:energy_module",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "4840B5420618B642",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "2A934D5D55BD56BE",
+   "x": 4.5,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "09E0F28E88609F3E"
+   ],
+   "tasks": [
+    {
+     "id": "58E071E748A092E7",
+     "type": "item",
+     "item": {
+      "id": "rftoolsbuilder:builder",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "16B6E375CD9FC641",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "1DB3A6EE76E35B00",
+   "x": 6.75,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "2A934D5D55BD56BE"
+   ],
+   "tags": [
+    "after_2a934d5d55bd56be"
+   ],
+   "tasks": [
+    {
+     "id": "5EAE9A6735ADDDF8",
+     "type": "item",
+     "item": {
+      "id": "rftoolsbuilder:shape_card_quarry",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7FF676F7C7F47105",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "185227FA47B261BA",
+   "x": 4.5,
+   "y": 3.5,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "4F7463A36193D715"
+   ],
+   "tags": [
+    "after_4f7463a36193d715"
+   ],
+   "tasks": [
+    {
+     "id": "44128F807C706A81",
+     "type": "item",
+     "item": {
+      "id": "rftoolsutility:matter_transmitter",
+      "count": 1
+     }
+    },
+    {
+     "id": "001ACF4BA80DCBB6",
+     "type": "item",
+     "item": {
+      "id": "rftoolsutility:matter_receiver",
+      "count": 1
+     }
+    },
+    {
+     "id": "5CE0714F5B99ABF7",
+     "type": "item",
+     "item": {
+      "id": "rftoolsutility:dialing_device",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "72D9D6B5FD49E5DC",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "27E3402610F4A800",
+   "x": 6.75,
+   "y": 3.5,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "185227FA47B261BA"
+   ],
+   "tags": [
+    "after_185227fa47b261ba"
+   ],
+   "tasks": [
+    {
+     "id": "17B02DF1DB68EF91",
+     "type": "item",
+     "item": {
+      "id": "rftoolsutility:charged_porter",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "757C5CF491B13DAB",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "75D048C98C00819B",
+   "x": 6.75,
+   "y": -2.25,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "2A934D5D55BD56BE"
+   ],
+   "tags": [
+    "after_2a934d5d55bd56be"
+   ],
+   "tasks": [
+    {
+     "id": "7BC748C6E017325E",
+     "type": "item",
+     "item": {
+      "id": "rftoolsbuilder:shield_block1",
+      "count": 1
+     }
+    },
+    {
+     "id": "3B4330E7127B4ED1",
+     "type": "item",
+     "item": {
+      "id": "rftoolsbuilder:blue_shield_template_block",
+      "count": 1
+     },
+     "count": 8
+    },
+    {
+     "id": "4AB4C66DBB3FFDAA",
+     "type": "item",
+     "item": {
+      "id": "rftoolsbase:smartwrench",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "718D000A2FC5F989",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "6E94A7DC00986D33",
+   "x": 9.0,
+   "y": -2.25,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "2A934D5D55BD56BE"
+   ],
+   "tags": [
+    "after_2a934d5d55bd56be"
+   ],
+   "tasks": [
+    {
+     "id": "54DDF4C9AD3D98EC",
+     "type": "item",
+     "item": {
+      "id": "rftoolsbase:dimensionalshard",
+      "count": 1
+     },
+     "count": 8
+    },
+    {
+     "id": "4C51F39F54C1D74F",
+     "type": "item",
+     "item": {
+      "id": "rftoolsbase:machine_infuser",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "6A9E91CC0FC63A7A",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "1A00BA0A26A765DD",
+   "x": 11.25,
+   "y": -2.25,
+   "shape": "hexagon",
+   "size": 1.75,
+   "dependencies": [
+    "6E94A7DC00986D33"
+   ],
+   "tags": [
+    "after_6e94a7dc00986d33"
+   ],
+   "tasks": [
+    {
+     "id": "1B769603EBEA45A6",
+     "type": "item",
+     "item": {
+      "id": "rftoolsutility:environmental_controller",
+      "count": 1
+     }
+    },
+    {
+     "id": "3FDEFB867E4F8C51",
+     "type": "item",
+     "item": {
+      "id": "rftoolsutility:saturation_module",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "04CF3269488B4D58",
+     "type": "item",
+     "item": {
+      "id": "rftoolsbase:dimensionalshard",
+      "count": 1
+     },
+     "count": 8
+    },
+    {
+     "id": "58A0FF58314F8BE1",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  }
+ ],
+ "quest_links": []
+}

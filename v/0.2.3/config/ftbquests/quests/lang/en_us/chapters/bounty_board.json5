@@ -1,0 +1,67 @@
+{
+ "task.057BDADEBD9F2FED.title": "Continue",
+ "quest.1CD62EE364168102.title": "Bounty Board",
+ "quest.1CD62EE364168102.quest_desc": [
+  "Each quest on this board gives a reward once for killing a certain monster. You can do them in any order, and kills from before count.",
+  "",
+  "Monsters do not appear on World Soil. Build a dark floor of stone and stay more than 24 blocks away for a while."
+ ],
+ "quest.5C512B403C54C1A5.title": "10 Zombies",
+ "quest.5C512B403C54C1A5.quest_desc": [
+  "Kill ten Zombies. They sometimes drop carrots and potatoes."
+ ],
+ "quest.40D098315B43F88B.title": "10 Skeletons",
+ "quest.40D098315B43F88B.quest_desc": [
+  "Kill ten Skeletons. Wait behind a corner so they cannot shoot you from a distance. Their bones make bone meal."
+ ],
+ "quest.5C544EF400D7C980.title": "10 Spiders",
+ "quest.5C544EF400D7C980.quest_desc": [
+  "Kill ten Spiders. They do not fit through a gap one block wide, so you can hit them from inside."
+ ],
+ "quest.5C6F680345C90461.title": "5 Creepers",
+ "quest.5C6F680345C90461.quest_desc": [
+  "Kill five Creepers. Hit, step back and hit again. A shield blocks the explosion, and cats keep them away."
+ ],
+ "quest.02E1092CF87A23FF.title": "10 Slimes",
+ "quest.02E1092CF87A23FF.quest_desc": [
+  "Kill ten Slimes. The small ones count too.",
+  "",
+  "They only appear below height 40 and only in some places. A &6Slime Gateway&r brings them to you."
+ ],
+ "quest.4AFD3253BA4DAE87.title": "5 Endermen",
+ "quest.4AFD3253BA4DAE87.quest_desc": [
+  "Kill five Endermen. Stand under a ceiling two blocks high, where they cannot reach you, and hit their legs."
+ ],
+ "quest.7015A88026899E0B.title": "1 Witch",
+ "quest.7015A88026899E0B.quest_desc": [
+  "[\"\", \"Kill one Witch. The gateway \", {\"text\": \"Overworldian Nights\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"60858BC79C508ACB\", \"page\": 0}}}, \" brings them from its second wave on.\"]",
+  "",
+  "A shield does not block their potions. Wait behind a corner until the witch is close, then hit fast, because it heals itself."
+ ],
+ "quest.2805F3F812D7DCF1.title": "10 Zombified Piglins",
+ "quest.2805F3F812D7DCF1.quest_desc": [
+  "Kill ten Zombified Piglins. If you hit one, all of them attack, so stand in a tunnel one block wide.",
+  "",
+  "[\"\", \"To make them at home, lock a pig into a small pen and empty a bucket of \", {\"text\": \"Witch Water\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"40CDB75E7117D7A7\", \"page\": 0}}}, \" on the floor. Do not step into it yourself.\"]"
+ ],
+ "quest.1DA95347281197E8.title": "10 Magma Cubes",
+ "quest.1DA95347281197E8.quest_desc": [
+  "[\"\", \"Kill ten Magma Cubes. The \", {\"text\": \"Summoning Block\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"161ED6EFF3BA697A\", \"page\": 0}}}, \" on basalt calls a small one for each \", {\"text\": \"Magma Block\", \"color\": \"gold\"}, \".\"]",
+  "",
+  "Only the big ones in the Nether drop Magma Cream."
+ ],
+ "quest.5589B387AD98CAEF.title": "1 Ghast",
+ "quest.5589B387AD98CAEF.quest_desc": [
+  "Kill one Ghast. Hit its fireball to send it back.",
+  "",
+  "[\"\", \"To call one, build a room eight blocks wide and high that may be damaged. Put the \", {\"text\": \"Summoning Block\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"161ED6EFF3BA697A\", \"page\": 0}}}, \" on \", {\"text\": \"Soul Sand\", \"color\": \"gold\"}, \" in the middle and add a \", {\"text\": \"Fire Charge\", \"color\": \"gold\"}, \".\"]"
+ ],
+ "quest.4CC704F389D3007F.title": "5 Hoglins",
+ "quest.4CC704F389D3007F.quest_desc": [
+  "Kill five Hoglins in the Nether. At home they turn into another monster after 15 seconds and do not count. Fight with a wall behind you, because they throw you into the air.",
+  "",
+  "[\"\", \"To call them, put the \", {\"text\": \"Summoning Block\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"161ED6EFF3BA697A\", \"page\": 0}}}, \" on crimson nylium and add one \", {\"text\": \"Crimson Fungus\", \"color\": \"gold\"}, \" for each. Keep two blocks above it free.\"]",
+  "",
+  "For the nylium, use &6Crimson Nylium Spores&r from sieved crushed netherrack on netherrack. Bone meal on it grows the fungus."
+ ]
+}

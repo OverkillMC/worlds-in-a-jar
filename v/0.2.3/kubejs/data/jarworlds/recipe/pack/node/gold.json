@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "BEB",
+  "EHE",
+  "BEB"
+ ],
+ "key": {
+  "B": "#c:storage_blocks/raw_gold",
+  "E": "oritech:enderic_compound",
+  "H": "oritech:heisenberg_compensator"
+ },
+ "result": {
+  "id": "oritech:gold_resource_node",
+  "count": 1
+ }
+}

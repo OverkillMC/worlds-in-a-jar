@@ -1,0 +1,12 @@
+{
+ "category": "misc",
+ "result": {
+  "id": "croptopia:grilled_cheese"
+ },
+ "ingredients": [
+  "minecraft:bread",
+  "#c:cheeses",
+  "#c:frying_pans"
+ ],
+ "type": "minecraft:crafting_shapeless"
+}

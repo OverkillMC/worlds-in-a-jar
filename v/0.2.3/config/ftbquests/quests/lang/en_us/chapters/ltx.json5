@@ -1,0 +1,65 @@
+{
+ "quest.3D550246BDAB2272.title": "Titanium",
+ "quest.3D550246BDAB2272.quest_desc": [
+  "You need Titanium for everything in LTX Industries, a mod with machines, drills and energy weapons.",
+  "",
+  "Sieve Grit with an iron mesh or better to get &6Raw Titanium&r."
+ ],
+ "quest.786D2112E32D911B.title": "Basic Circuit and Machine Housing",
+ "quest.786D2112E32D911B.quest_desc": [
+  "Every machine takes a &6Machine Housing&r and one or two &6Basic Circuits&r, so craft several. The circuits need silver from Grit."
+ ],
+ "quest.6E4F525CEB49713F.title": "Portable Generator",
+ "quest.6E4F525CEB49713F.quest_desc": [
+  "The Portable Generator burns furnace fuel for 80 FE per tick and powers every machine that touches it. You can also connect the machines to your own power."
+ ],
+ "quest.515F9CC6F3097E9B.title": "Grinder",
+ "quest.515F9CC6F3097E9B.quest_desc": [
+  "The Grinder makes &6Carbon Dust&r and &6Sulfur Dust&r from coal. Click the Recipe Mode button at the lower left and choose &6Element Extraction&r first, or it does nothing with coal."
+ ],
+ "quest.464BE4D4EC6E9677.title": "Arc Furnace",
+ "quest.464BE4D4EC6E9677.quest_desc": [
+  "The Arc Furnace makes &6Titanium Glass&r from one titanium and three quartz, without a Recipe Mode. Most of the next machines need it."
+ ],
+ "quest.200C1CEB09DCE12D.title": "ElectroCentrifuge",
+ "quest.200C1CEB09DCE12D.quest_desc": [
+  "Set the ElectroCentrifuge to &6Element Extraction&r and put in quartz to get &6Silicon Dust&r and &6Oxygen&r. Do not use water: it also makes hydrogen, which blocks the next machine.",
+  "",
+  "Smelt two Silicon Dust in the Arc Furnace on &6Unshielded Smelting&r to get a Silicon Ingot."
+ ],
+ "quest.0EFC7A6DAA15C971.title": "Slatesteel",
+ "quest.0EFC7A6DAA15C971.quest_desc": [
+  "Slatesteel is made in the Arc Furnace on &6Unshielded Smelting&r from iron, one Carbon Dust, two deepslate dust and oxygen. Grind whole deepslate for the dust.",
+  "",
+  "To send the oxygen over, place the centrifuge beside the Arc Furnace. Open &6Configure Fluids IO&r, set the side between them to output and turn on &6Auto Output&r."
+ ],
+ "quest.2EC2A18869ACC54B.title": "Polymer Bar",
+ "quest.2EC2A18869ACC54B.quest_desc": [
+  "Polymer Bars take four steps:",
+  "",
+  "1. Grind sugar cane or bamboo to &6Resinous Biomass&r.",
+  "2. &6Chem Lab&r: four sulfur dust and oxygen make &6Sulphurine&r.",
+  "3. &6Chem Lab&r: Sulphurine and water make &6Sulfuric Acid&r.",
+  "4. &6Mixer&r: four biomass, water and acid make two bars.",
+  "",
+  "Eight bars take 16 sulfur dust, which is about 60 coal."
+ ],
+ "quest.6D8F007D94A7684E.title": "Enhanced Circuit",
+ "quest.6D8F007D94A7684E.quest_desc": [
+  "Enhanced Circuits are made in the &6Assembler&r from plates, cells and Basic Circuits. The &6Material Press&r makes the plates.",
+  "",
+  "[\"\", \"The larger \", {\"text\": \"Voltaic Cell\", \"color\": \"gold\"}, \" needs sodium: grind \", {\"text\": \"Spark Fruit\", \"color\": \"gold\"}, \" on \", {\"text\": \"Element Extraction\", \"color\": \"gold\"}, \". The \", {\"text\": \"Market\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"7542BB63AEE6F91D\", \"page\": 0}}}, \" sells the plant. It grows under jungle or mangrove leaves, and you get a jungle sapling from sieved moss.\"]"
+ ],
+ "quest.662FE0134A9D5645.title": "Fabricator",
+ "quest.662FE0134A9D5645.quest_desc": [
+  "The Fabricator makes the tools and weapons of the mod. Keep the parts in your inventory, click an item to choose it and click again to start.",
+  "",
+  "It takes half a million FE for a small tool and a million for a drill. Connect the power at the left, the back or the bottom, not at the top or the right."
+ ],
+ "quest.5747E2677D0F199D.title": "Serenity",
+ "quest.5747E2677D0F199D.quest_desc": [
+  "[\"\", \"Serenity is an energy rifle with 45 shots. Hold right-click to aim and press \", {\"keybind\": \"key.ltxi.reload_weapon\", \"color\": \"aqua\"}, \" to reload from its battery.\"]",
+  "",
+  "[\"\", \"It needs 24 olivine, which you get from gravel with a \", {\"text\": \"Golden Mesh\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"73E35428A3008DEA\", \"page\": 0}}}, \", and a million FE. Charge it in an \", {\"text\": \"Energy Cell Array\", \"color\": \"gold\"}, \" before you use it.\"]"
+ ]
+}

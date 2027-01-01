@@ -1,0 +1,12 @@
+{
+ "type": "productivetrees:sawmill",
+ "input": "#minecraft:bamboo_blocks",
+ "output": {
+  "id": "minecraft:bamboo_planks",
+  "count": 3
+ },
+ "secondary": {
+  "id": "energizedpower:sawdust",
+  "count": 2
+ }
+}

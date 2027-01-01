@@ -1,0 +1,14 @@
+{
+ "railcraft/recipe/blast_furnace/blasting_steel_block.json": {
+  "was": "96d4a6171bc7511d",
+  "/result/count": 1
+ },
+ "railcraft/recipe/crusher/crushing_nether_wart_block.json": {
+  "was": "df270194fcd643e0",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "type": "neovitae:athanor",
+ "guaranteed_outputs": [
+  {
+   "id": "minecraft:nether_star"
+  }
+ ],
+ "input_fluid": {
+  "amount": 4000,
+  "ingredient": "neovitae:essentia_vitae_source"
+ },
+ "inputs": [
+  "minecraft:wither_skeleton_skull",
+  "neovitae:ingot_hellforged"
+ ],
+ "spiritus_costs": {
+  "raw": 50.0
+ },
+ "tool": "#neovitae:athanor_tool/resonator"
+}

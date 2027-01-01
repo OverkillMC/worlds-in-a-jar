@@ -1,0 +1,38 @@
+{
+ "apotheosis/gateways/gateways/tiered/ascent.json": {
+  "was": "c33831279028bf38",
+  "/spawn_algorithm": "gateways:inward_spiral"
+ },
+ "apotheosis/gateways/gateways/tiered/frontier.json": {
+  "was": "2c43a8f0b954adb8",
+  "/spawn_algorithm": "gateways:inward_spiral"
+ },
+ "apotheosis/gateways/gateways/tiered/pinnacle.json": {
+  "was": "1329906bc5afd4f8",
+  "/spawn_algorithm": "gateways:inward_spiral"
+ },
+ "apotheosis/gateways/gateways/tiered/summit.json": {
+  "was": "38c1ca10c5ad02de",
+  "/spawn_algorithm": "gateways:inward_spiral"
+ },
+ "apotheosis/recipe/salvaging/other/copper_horse_armor.json": {
+  "was": "6883d8deb6088b50",
+  "/outputs/0/max_count": 4,
+  "/outputs/0/min_count": 1
+ },
+ "apotheosis/recipe/salvaging/other/diamond_horse_armor.json": {
+  "was": "d166869498285467",
+  "/outputs/0/max_count": 4,
+  "/outputs/0/min_count": 1
+ },
+ "apotheosis/recipe/salvaging/other/golden_horse_armor.json": {
+  "was": "d33b3e10e76cd5b7",
+  "/outputs/0/max_count": 4,
+  "/outputs/0/min_count": 1
+ },
+ "apotheosis/recipe/salvaging/other/iron_horse_armor.json": {
+  "was": "6dcb6079a798aa3b",
+  "/outputs/0/max_count": 4,
+  "/outputs/0/min_count": 1
+ }
+}

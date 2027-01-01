@@ -1,0 +1,18 @@
+{
+ "category": "building",
+ "result": {
+  "id": "occultism:tallow_block"
+ },
+ "ingredients": [
+  "occultism:tallow",
+  "occultism:tallow",
+  "occultism:tallow",
+  "occultism:tallow",
+  "occultism:tallow",
+  "occultism:tallow",
+  "occultism:tallow",
+  "occultism:tallow",
+  "occultism:tallow"
+ ],
+ "type": "minecraft:crafting_shapeless"
+}

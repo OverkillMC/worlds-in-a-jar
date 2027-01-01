@@ -1,0 +1,18 @@
+{
+ "category": "misc",
+ "key": {
+  "#": "#c:obsidians",
+  "X": "#c:glass_blocks/colorless",
+  "Y": "#c:rods/blaze",
+  "V": "#c:ingots/vitrium"
+ },
+ "pattern": [
+  "#Y#",
+  "VXV",
+  "#Y#"
+ ],
+ "result": {
+  "id": "ironfurnaces:upgrade_obsidian2"
+ },
+ "type": "minecraft:crafting_shaped"
+}

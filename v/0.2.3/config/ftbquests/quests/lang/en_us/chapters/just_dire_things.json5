@@ -1,0 +1,61 @@
+{
+ "quest.42BB8B72377BB9A0.title": "Primogel Goo",
+ "quest.42BB8B72377BB9A0.quest_desc": [
+  "Primogel Goo changes blocks that touch it into new materials. It is the start of Just Dire Things, a mod with machines that click, break and place blocks for you."
+ ],
+ "quest.218ED82A1A93C96B.title": "Ferricore",
+ "quest.218ED82A1A93C96B.quest_desc": [
+  "Place a &6block&r of iron against the goo and wait two minutes. It turns into an ore. Mine and smelt it to get Ferricore.",
+  "",
+  "All sides of the goo work at the same time. When it turns grey, right-click it with sugar or rotten flesh."
+ ],
+ "quest.258635D18C20E858.title": "Simple Clicker",
+ "quest.258635D18C20E858.quest_desc": [
+  "The Simple Clicker clicks the block or mob in front of it with the item inside. You can choose left or right click.",
+  "",
+  "It can milk cows, open doors and harvest jars. It cannot use a sieve. Build an &6Auto Sieve&r for that."
+ ],
+ "quest.2E867AEA4AE44E95.title": "Simple Block Breaker",
+ "quest.2E867AEA4AE44E95.quest_desc": [
+  "The Simple Block Breaker breaks the block in front of it with the tool inside. Fortune and Silk Touch work."
+ ],
+ "quest.276432B85827FACF.title": "Simple Block Placer",
+ "quest.276432B85827FACF.quest_desc": [
+  "The Simple Block Placer places blocks in front of it. Together with a Block Breaker it makes Ferricore for you:",
+  "",
+  "1. Let the placer put blocks of iron next to the goo.",
+  "2. Let the breaker face the same spot.",
+  "3. Set the redstone mode of the breaker to &6Pulse&r and give it a short signal every three minutes, so it waits until the block has changed."
+ ],
+ "quest.4F7E4C7421B0FBBD.title": "Simple Coal Generator",
+ "quest.4F7E4C7421B0FBBD.quest_desc": [
+  "The Simple Coal Generator makes power from coal. Blocks of coal next to the goo turn into a better coal that burns longer."
+ ],
+ "quest.62603ADC64182091.title": "Blank Upgrade",
+ "quest.62603ADC64182091.quest_desc": [
+  "The Blank Upgrade is the base for all upgrades of Ferricore tools and armour. Some break whole trees or veins, others make you run faster.",
+  "",
+  "Search for &b@justdirethings upgrade&r to see them."
+ ],
+ "quest.09B7A7969EB87CB6.title": "Ferricore Pickaxe",
+ "quest.09B7A7969EB87CB6.quest_desc": [
+  "The Ferricore Pickaxe takes upgrades. Add them at a smithing table."
+ ],
+ "quest.308E9DF1F5BE3934.title": "Blazebloom Goo",
+ "quest.308E9DF1F5BE3934.quest_desc": [
+  "Blazebloom Goo also changes blocks of gold. It needs blaze powder and nether wart.",
+  "",
+  "• Blaze powder: sieve dust.",
+  "[\"\", \"• Nether wart: sieve soul sand, which you make with \", {\"text\": \"Witch Water\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"40CDB75E7117D7A7\", \"page\": 0}}}, \".\"]"
+ ],
+ "quest.3A364AC9C1D9E021.title": "Blazegold",
+ "quest.3A364AC9C1D9E021.quest_desc": [
+  "Place a block of gold against Blazebloom Goo and wait two minutes. Mine and smelt the ore to get Blazegold.",
+  "",
+  "Feed this goo with nether wart or blaze powder. It does not take sugar."
+ ],
+ "quest.516F162EB8334075.title": "Experience Holder",
+ "quest.516F162EB8334075.quest_desc": [
+  "The Experience Holder stores your experience. You can take out as many levels as you need, for example for an enchantment."
+ ]
+}

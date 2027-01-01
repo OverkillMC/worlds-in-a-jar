@@ -1,0 +1,31 @@
+{
+ "id": "411CBB3EB95C8612",
+ "order_index": 4,
+ "loot_size": 1,
+ "rewards": [
+  {
+   "id": "0FB9FA3378FFE11E",
+   "item": {
+    "id": "minecraft:raw_gold",
+    "count": 1
+   },
+   "count": 8
+  },
+  {
+   "id": "675D5FC5D4F88976",
+   "item": {
+    "id": "minecraft:raw_copper",
+    "count": 1
+   },
+   "count": 24
+  },
+  {
+   "id": "576B44D841A10155",
+   "item": {
+    "id": "minecraft:redstone",
+    "count": 1
+   },
+   "count": 32
+  }
+ ]
+}

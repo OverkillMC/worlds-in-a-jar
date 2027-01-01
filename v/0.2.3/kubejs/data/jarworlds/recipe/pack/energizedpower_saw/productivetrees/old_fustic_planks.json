@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:old_fustic_logs",
+ "result": {
+  "id": "productivetrees:old_fustic_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

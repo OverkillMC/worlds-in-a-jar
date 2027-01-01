@@ -1,0 +1,3 @@
+[TagConfig]
+	#A list of mod ids sorted by preference when getting an Item for a tag
+	ITEM_PREFERENCE = ["minecraft", "overkill_materials", "ae2", "appflux", "colossal_reactors", "hephaestus", "industrialforegoing", "ltxi", "mffs", "occultism", "railcraft", "silentgear", "silentgems", "thaumaturge", "witchery", "xycraft_machines", "xycraft_world", "enderio", "energizedpower", "refinedstorage", "neovitae", "arsmagicalegacy", "cakesticklib", "extendedae", "oritech", "productivetrees", "irons_jewelry", "ftbic"]

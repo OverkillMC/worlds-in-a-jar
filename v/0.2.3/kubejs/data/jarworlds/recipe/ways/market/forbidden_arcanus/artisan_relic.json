@@ -1,0 +1,15 @@
+{
+ "type": "farmingforblockheads:market",
+ "defaults": "selling.rare",
+ "category": "farmingforblockheads:other",
+ "result": {
+  "item": "forbidden_arcanus:artisan_relic",
+  "count": 1
+ },
+ "payment": {
+  "ingredient": [
+   "minecraft:emerald"
+  ],
+  "count": 32
+ }
+}

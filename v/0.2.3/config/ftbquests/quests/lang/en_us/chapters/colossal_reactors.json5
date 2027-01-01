@@ -1,0 +1,68 @@
+{
+ "quest.3ED0D2B3D751FE8A.title": "Graphite",
+ "quest.3ED0D2B3D751FE8A.quest_desc": [
+  "Smelt coal in a &6Smoker&r to get Graphite. You need it for the reactor.",
+  "",
+  "A Colossal Reactor can be as big as you want. The first one here is three blocks wide."
+ ],
+ "quest.57AF51C953BA7832.title": "Tough Alloy",
+ "quest.57AF51C953BA7832.quest_desc": [
+  "Craft &6Unrefined Tough Alloy&r from one iron and one lead ingot and smelt it in a &6Blast Furnace&r. A normal furnace does not work.",
+  "",
+  "You get lead from Grit with a flint mesh or better. You need about 30 Tough Alloy in the end."
+ ],
+ "quest.34721DB9A216879B.title": "Reactor Casing",
+ "quest.34721DB9A216879B.quest_desc": [
+  "The smallest reactor is a cube of 3 by 3 by 3 blocks. Build the outside with 26 Reactor Casings, including floor and roof, and leave the middle free.",
+  "",
+  "You can use &6Reactor Glass&r in place of any casing."
+ ],
+ "quest.1F35E5BEE1959283.title": "Rod and Ports",
+ "quest.1F35E5BEE1959283.quest_desc": [
+  "Put the &6Reactor Rod&r into the middle and replace three wall blocks with ports: one &6Resource Port&r for fuel, one for waste, and a &6Power Port&r.",
+  "",
+  "Connect a cable, a battery or a machine to the Power Port. Without it the reactor fills up with power and stops."
+ ],
+ "quest.15F030DB53EDC138.title": "Uranium",
+ "quest.15F030DB53EDC138.quest_desc": [
+  "[\"\", \"Uranium is the fuel of this reactor. It comes from Grit, but only with a \", {\"text\": \"Diamond Mesh\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"693901000F964028\", \"page\": 0}}}, \". Smelt it into ingots.\"]",
+  "",
+  "One ingot lasts about 25 minutes."
+ ],
+ "quest.197AA09C557F5B12.title": "Reactor Controller",
+ "quest.197AA09C557F5B12.quest_desc": [
+  "Place the Reactor Controller on the &6outside&r against one of the four side walls, not on top or below. Right-click it. If something is wrong, a message above your hotbar tells you.",
+  "",
+  "Then put uranium into a Resource Port. This reactor makes 500 FE per tick. It needs no water and cannot explode."
+ ],
+ "quest.250B10DBAB8615D1.title": "Azurite",
+ "quest.250B10DBAB8615D1.quest_desc": [
+  "Azurite is a fuel made from two &6Nuclear Waste&r and one lapis lazuli. In a bigger reactor it gives up to two and a half times the power of uranium. In the smallest one it gives no more and burns faster.",
+  "",
+  "The reactor stops when it is full of waste. Set the second Resource Port to &6Extract&r and connect a chest or a pipe."
+ ],
+ "quest.7491C46695884408.title": "Blocks Between the Rods",
+ "quest.7491C46695884408.quest_desc": [
+  "From five blocks wide you can place blocks between the rods. Gold and diamond blocks give more power. Graphite makes the fuel last longer but gives less power.",
+  "",
+  "Stack the rods from floor to roof and put a &6Reactor Rod Controller&r into the roof above every stack, or above none. Leave space between the rods, because rods next to each other or to the wall give less."
+ ],
+ "quest.247B4489F0BBBB25.title": "Reactor Builder",
+ "quest.247B4489F0BBBB25.quest_desc": [
+  "The Reactor Builder builds a bigger reactor for you.",
+  "",
+  "1. Place it with its front to you. The reactor is built behind it.",
+  "2. Set the size and a pattern and click &6Simulation&r. &6Required for Build&r shows the blocks you need. &6Esc&r takes you back.",
+  "3. Fill it and press &6Build&r. Add the ports and the controller yourself.",
+  "",
+  "A reactor of five blocks full of rods makes about 1,460 FE per tick with uranium. The largest one is 32 blocks wide."
+ ],
+ "quest.5FD7F1C3EDC90162.title": "Red Cake",
+ "quest.5FD7F1C3EDC90162.quest_desc": [
+  "Red Cake is a fuel with up to four times the power of uranium. It leaves twice as much waste, so keep the waste port empty.",
+  "",
+  "[\"\", \"It takes \", {\"text\": \"Californium Crystals\", \"color\": \"gold\"}, \", redstone and a phantom membrane from the \", {\"text\": \"Phantom Gateway\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"7F7311F695CF4AA3\", \"page\": 0}}}, \".\"]",
+  "",
+  "For the crystals, craft a uranium ingot with four popped chorus fruit and four glowstone dust. You also get some from crushed end stone with a diamond mesh."
+ ]
+}

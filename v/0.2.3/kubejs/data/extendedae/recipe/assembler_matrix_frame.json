@@ -1,0 +1,18 @@
+{
+ "category": "misc",
+ "key": {
+  "L": "minecraft:lapis_lazuli",
+  "M": "extendedae:machine_frame",
+  "Q": "#c:gems/quartz",
+  "V": "#c:ingots/vitrium"
+ },
+ "pattern": [
+  "QVQ",
+  "LML",
+  "QLQ"
+ ],
+ "result": {
+  "id": "extendedae:assembler_matrix_frame"
+ },
+ "type": "minecraft:crafting_shaped"
+}

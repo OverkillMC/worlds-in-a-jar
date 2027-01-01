@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:mango_logs",
+ "result": {
+  "id": "productivetrees:mango_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

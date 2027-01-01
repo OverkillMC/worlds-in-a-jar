@@ -1,0 +1,381 @@
+{
+ "id": "1C4EEFF1E018FAC8",
+ "group": "68BF6A9E22E502D4",
+ "order_index": 24,
+ "icon": {
+  "id": "overkill_materials:uranium_ingot",
+  "count": 1
+ },
+ "filename": "colossal_reactors",
+ "default_quest_shape": "",
+ "default_hide_dependency_lines": false,
+ "quests": [
+  {
+   "id": "3ED0D2B3D751FE8A",
+   "x": 0.0,
+   "y": 0.0,
+   "shape": "gear",
+   "size": 2.0,
+   "tasks": [
+    {
+     "id": "3597E7CBCA73E63A",
+     "type": "item",
+     "item": {
+      "id": "colossal_reactors:graphite_ingot",
+      "count": 1
+     },
+     "count": 16
+    }
+   ],
+   "rewards": [
+    {
+     "id": "40B5AB0D985E631E",
+     "type": "item",
+     "item": {
+      "id": "minecraft:coal",
+      "count": 1
+     },
+     "count": 16
+    },
+    {
+     "id": "636BE410716B40CF",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "57AF51C953BA7832",
+   "x": 2.25,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "3ED0D2B3D751FE8A"
+   ],
+   "tags": [
+    "after_3ed0d2b3d751fe8a"
+   ],
+   "tasks": [
+    {
+     "id": "219042953AB26FA7",
+     "type": "item",
+     "item": {
+      "id": "colossal_reactors:tough_alloy_ingot",
+      "count": 1
+     },
+     "count": 16
+    }
+   ],
+   "rewards": [
+    {
+     "id": "4F426F9E8ACBD186",
+     "type": "item",
+     "item": {
+      "id": "minecraft:raw_iron",
+      "count": 1
+     },
+     "count": 4
+    },
+    {
+     "id": "1B681567270531DA",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "34721DB9A216879B",
+   "x": 4.5,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "57AF51C953BA7832"
+   ],
+   "tags": [
+    "after_57af51c953ba7832"
+   ],
+   "tasks": [
+    {
+     "id": "2D85DF6F2E09D0AB",
+     "type": "item",
+     "item": {
+      "id": "colossal_reactors:reactor_casing",
+      "count": 1
+     },
+     "count": 26
+    }
+   ],
+   "rewards": [
+    {
+     "id": "35E4DC091BCCBEE9",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "1F35E5BEE1959283",
+   "x": 6.75,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "34721DB9A216879B"
+   ],
+   "tags": [
+    "after_34721db9a216879b"
+   ],
+   "tasks": [
+    {
+     "id": "36B7D3C491804B3C",
+     "type": "item",
+     "item": {
+      "id": "colossal_reactors:reactor_rod",
+      "count": 1
+     }
+    },
+    {
+     "id": "43A69EC5A84F3A9B",
+     "type": "item",
+     "item": {
+      "id": "colossal_reactors:resource_port",
+      "count": 1
+     },
+     "count": 2
+    },
+    {
+     "id": "2CE5757039EBD471",
+     "type": "item",
+     "item": {
+      "id": "colossal_reactors:power_port",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "1C9A662EC8E97124",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "15F030DB53EDC138",
+   "x": 6.75,
+   "y": 1.75,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "34721DB9A216879B"
+   ],
+   "tags": [
+    "after_34721db9a216879b"
+   ],
+   "tasks": [
+    {
+     "id": "6B43698B8DB9FD3F",
+     "type": "item",
+     "item": {
+      "id": "overkill_materials:uranium_ingot",
+      "count": 1
+     },
+     "count": 2
+    }
+   ],
+   "rewards": [
+    {
+     "id": "4579494B71BF7963",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "197AA09C557F5B12",
+   "x": 9.0,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "1F35E5BEE1959283",
+    "15F030DB53EDC138"
+   ],
+   "tags": [
+    "after_1f35e5bee1959283",
+    "after_15f030db53edc138"
+   ],
+   "tasks": [
+    {
+     "id": "5CF31EDBF7F92E63",
+     "type": "item",
+     "item": {
+      "id": "colossal_reactors:reactor_controller",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "69A4B1235CD97B8A",
+     "type": "choice",
+     "exclude_from_claim_all": true,
+     "table_id": 115361009050126549
+    },
+    {
+     "id": "4C0720FDCCA66B1A",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "250B10DBAB8615D1",
+   "x": 9.0,
+   "y": 1.75,
+   "shape": "diamond",
+   "size": 1.0,
+   "dependencies": [
+    "197AA09C557F5B12"
+   ],
+   "optional": true,
+   "tasks": [
+    {
+     "id": "032E9E3352BEF692",
+     "type": "item",
+     "item": {
+      "id": "colossal_reactors:azurite_ingot",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "0881B54BA985AF8C",
+     "type": "item",
+     "item": {
+      "id": "minecraft:lapis_lazuli",
+      "count": 1
+     },
+     "count": 2
+    },
+    {
+     "id": "1D303F95EFA18A74",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "7491C46695884408",
+   "x": 11.25,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "197AA09C557F5B12"
+   ],
+   "tags": [
+    "after_197aa09c557f5b12"
+   ],
+   "tasks": [
+    {
+     "id": "5FF7D61504AC3E61",
+     "type": "item",
+     "item": {
+      "id": "minecraft:gold_block",
+      "count": 1
+     },
+     "count": 2
+    }
+   ],
+   "rewards": [
+    {
+     "id": "145D10784764802E",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "247B4489F0BBBB25",
+   "x": 13.5,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.75,
+   "dependencies": [
+    "7491C46695884408"
+   ],
+   "tags": [
+    "after_7491c46695884408"
+   ],
+   "tasks": [
+    {
+     "id": "257A441386B8B3B3",
+     "type": "item",
+     "item": {
+      "id": "colossal_reactors:reactor_builder",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "2EB78CE6CB74DC3B",
+     "type": "choice",
+     "exclude_from_claim_all": true,
+     "table_id": 4691830789885429266
+    },
+    {
+     "id": "3229DA52ABEA8244",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "5FD7F1C3EDC90162",
+   "x": 13.5,
+   "y": 1.75,
+   "shape": "diamond",
+   "size": 1.0,
+   "dependencies": [
+    "247B4489F0BBBB25"
+   ],
+   "optional": true,
+   "tags": [
+    "after_247b4489f0bbbb25"
+   ],
+   "tasks": [
+    {
+     "id": "454C20312ED95BE7",
+     "type": "item",
+     "item": {
+      "id": "colossal_reactors:red_cake",
+      "count": 1
+     },
+     "count": 4
+    }
+   ],
+   "rewards": [
+    {
+     "id": "554F81ACA30F146E",
+     "type": "item",
+     "item": {
+      "id": "overkill_materials:uranium_ingot",
+      "count": 1
+     },
+     "count": 4
+    },
+    {
+     "id": "6A95D9DBEBB661D6",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  }
+ ],
+ "quest_links": []
+}

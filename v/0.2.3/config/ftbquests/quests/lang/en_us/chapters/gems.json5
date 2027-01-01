@@ -1,0 +1,62 @@
+{
+ "quest.29F5B171B32A639D.title": "Apothic Gem",
+ "quest.29F5B171B32A639D.quest_desc": [
+  "Monsters you kill yourself sometimes drop an Apothic Gem. Its effect depends on the item you put it into. Point at the gem to see all effects."
+ ],
+ "quest.1E4F00E24F56014F.title": "Gem Dust",
+ "quest.1E4F00E24F56014F.quest_desc": [
+  "You need Gem Dust for most things in this chapter. Throw a gem you do not want on the ground and drop an &6anvil&r on it.",
+  "",
+  "The Salvaging Table also makes it."
+ ],
+ "quest.5DEDCAA7C01ABC1E.title": "Vitrium Gem",
+ "quest.5DEDCAA7C01ABC1E.quest_desc": [
+  "The Vitrium Gem can be crafted, so you do not depend on drops. It adds a level of Looting to a sword that already has it, and makes a tool dig faster under water.",
+  "",
+  "Craft it from a block of vitrium and four Gem Dust."
+ ],
+ "quest.060BDB0303753EB3.title": "Sigil of Socketing",
+ "quest.060BDB0303753EB3.quest_desc": [
+  "The Sigil of Socketing adds a socket for a gem to an item. You can add two.",
+  "",
+  "Use a smithing table and leave the first slot empty. Put the item into the middle and the sigil on the right. Put the gem in the same way."
+ ],
+ "quest.003D5F1110083EF5.title": "Potion Charm",
+ "quest.003D5F1110083EF5.quest_desc": [
+  "The Potion Charm gives you the effect of a potion for as long as it is turned on. Right-click to turn it on or off. It wears out while it is on.",
+  "",
+  "Craft it from six blaze powder and three equal potions with one lasting effect, such as Night Vision or Fire Resistance."
+ ],
+ "quest.0A256BA6DBA808F1.title": "Sigil of Withdrawal",
+ "quest.0A256BA6DBA808F1.quest_desc": [
+  "The Sigil of Withdrawal takes all gems out of an item, so you can use them again. Use it in a smithing table."
+ ],
+ "quest.4AF9DE9D0E42A3ED.title": "Gem Cutting Table",
+ "quest.4AF9DE9D0E42A3ED.quest_desc": [
+  "The Gem Cutting Table turns two equal gems into a better one. There are six qualities, from &6Cracked&r to &6Perfect&r.",
+  "",
+  "It also takes Gem Dust and materials from the Salvaging Table."
+ ],
+ "quest.18C2518302EDF716.title": "Gem Case",
+ "quest.18C2518302EDF716.quest_desc": [
+  "The Gem Case stores all your gems, sorted by kind and quality, so you see which ones you can cut together."
+ ],
+ "quest.78EF010AD86AB905.title": "Upgrade Template",
+ "quest.78EF010AD86AB905.quest_desc": [
+  "With this template an iron item with Apotheosis powers becomes a golden one for four gold ingots. The next template makes it diamond for four diamonds. It keeps its name, powers and gems.",
+  "",
+  "Do both steps together, because gold is weak."
+ ],
+ "quest.6D41F64E378ED760.title": "Reforging Table",
+ "quest.6D41F64E378ED760.quest_desc": [
+  "The Reforging Table makes epic and mythic gear. The simple one stops at rare. It costs many levels and Sigils of Rebirth.",
+  "",
+  "[\"\", \"It takes \", {\"text\": \"Arcane Sands\", \"color\": \"gold\"}, \", which you get by salvaging epic gear. The \", {\"text\": \"Gateway of Ascent\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"27D47334C8673212\", \"page\": 0}}}, \" gives good gear for that.\"]"
+ ],
+ "quest.75039F2D1190986C.title": "Augmenting Table",
+ "quest.75039F2D1190986C.quest_desc": [
+  "The Augmenting Table improves or replaces one power on an item and leaves the others alone.",
+  "",
+  "It takes a &6Nether Star&r and two &6Godforged Pearls&r, which you get by salvaging mythic gear. Keep a third pearl for the sigils it uses."
+ ]
+}

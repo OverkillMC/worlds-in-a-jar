@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:pomelo_logs",
+ "result": {
+  "id": "productivetrees:pomelo_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

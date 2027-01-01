@@ -1,0 +1,22 @@
+{
+ "occultism/modonomicon/books/dictionary_of_spirits/entries/occultae/sigils.json": {
+  "was": "5e66b81d340ed8f8",
+  "/icon/id": "occultae:sigil_belial"
+ },
+ "occultism/modonomicon/books/dictionary_of_spirits/entries/occultae/sigils/pages/page0.json": {
+  "was": "1f1eaa3a9c08bdec",
+  "/item": "occultae:sigil_belial"
+ },
+ "occultism/modonomicon/books/dictionary_of_spirits/entries/occultae/sigils/pages/page1.json": {
+  "was": "cff098317fea9f92",
+  "/condition": {
+   "type": "modonomicon:false"
+  }
+ },
+ "occultism/modonomicon/books/dictionary_of_spirits/entries/occultae/sigils/pages/page3.json": {
+  "was": "4899443740795959",
+  "/condition": {
+   "type": "modonomicon:false"
+  }
+ }
+}

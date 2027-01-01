@@ -1,0 +1,15 @@
+{
+ "category": "misc",
+ "result": {
+  "id": "croptopia:cherry_pie"
+ },
+ "ingredients": [
+  "#c:cherries",
+  "minecraft:sugar",
+  "minecraft:egg",
+  "#c:flour",
+  "#c:doughs",
+  "#c:frying_pans"
+ ],
+ "type": "minecraft:crafting_shapeless"
+}

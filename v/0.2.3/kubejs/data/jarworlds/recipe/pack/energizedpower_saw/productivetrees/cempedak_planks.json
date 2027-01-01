@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:cempedak_logs",
+ "result": {
+  "id": "productivetrees:cempedak_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

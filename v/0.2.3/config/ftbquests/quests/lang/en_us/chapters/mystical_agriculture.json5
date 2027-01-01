@@ -1,0 +1,126 @@
+{
+ "quest.5BB385A3BC3B9A63.title": "Inferium Essence",
+ "quest.5BB385A3BC3B9A63.quest_desc": [
+  "Inferium Essence is the basic material of Mystical Agriculture, where you grow metals, gems and mob drops as crops.",
+  "",
+  "You get it from mobs and from sieved dirt."
+ ],
+ "quest.5FCCC4B2FCF3997B.title": "Inferium Seeds",
+ "quest.5FCCC4B2FCF3997B.quest_desc": [
+  "Inferium Seeds grow Inferium Essence. Craft them from eight essence and a wheat seed.",
+  "",
+  "Right-click farmland with essence before you plant. Better farmland gives more Inferium, and other crops can drop a second seed on it."
+ ],
+ "quest.5A5E368E020604AE.title": "Prosperity Shard",
+ "quest.5A5E368E020604AE.quest_desc": [
+  "Every seed needs four Prosperity Shards. Sieve gravel with an iron mesh or better to get them."
+ ],
+ "quest.3486291E739B9844.title": "Inferium Crystal",
+ "quest.3486291E739B9844.quest_desc": [
+  "The Inferium Crystal turns four Inferium into one Prudentium Essence. It stays in the crafting grid and is not used up.",
+  "",
+  "Every tier needs its own crystal in this pack. Do not craft the normal &6Infusion Crystal&r, because it does not work here."
+ ],
+ "quest.3A007EE2A82FF288.title": "Prudentium Essence",
+ "quest.3A007EE2A82FF288.quest_desc": [
+  "Prudentium is the second tier of essence. Each tier takes four of the one before, so plant more Inferium."
+ ],
+ "quest.6B84D467D0C15CFD.title": "Prudentium Crystal",
+ "quest.6B84D467D0C15CFD.quest_desc": [
+  "The Prudentium Crystal makes Tertium, the essence for metals. It takes an Inferium Crystal, four Prudentium, two Prosperity Shards and two &6Vitrium Ingots&r."
+ ],
+ "quest.03564DCFF6F31457.title": "Infusion Pedestals",
+ "quest.03564DCFF6F31457.quest_desc": [
+  "The Infusion Altar needs eight pedestals around it. They take 16 gold and eight red wool.",
+  "",
+  "For red dye, sieve &6Dirt&r for &6Beetroot Seeds&r and grow beetroot."
+ ],
+ "quest.2B0D7798DA9A0C0A.title": "Infusion Altar",
+ "quest.2B0D7798DA9A0C0A.quest_desc": [
+  "The Infusion Altar makes seeds. Place it first: it shows where the pedestals go.",
+  "",
+  "Put the seed base into the middle and the other items on the pedestals, then give it a redstone signal with a button or lever."
+ ],
+ "quest.067FABB7112A17A7.title": "Coal Seeds",
+ "quest.067FABB7112A17A7.quest_desc": [
+  "Coal Seeds are made on the altar from a &6Prosperity Seed Base&r, four coal and four Prudentium. All other seeds work the same way: four of the item and four essence of the right tier.",
+  "",
+  "Dirt, stone and wood seeds need only Inferium."
+ ],
+ "quest.4B5BA2E05A631A6F.title": "Tertium Essence",
+ "quest.4B5BA2E05A631A6F.quest_desc": [
+  "Tertium is the third tier. You need it for iron, copper, redstone and glowstone seeds."
+ ],
+ "quest.5588694E6F6D45D1.title": "Iron Seeds",
+ "quest.5588694E6F6D45D1.quest_desc": [
+  "Iron Seeds grow iron essence. Craft eight in a ring to get six Iron Ingots.",
+  "",
+  "[\"\", \"Press \", {\"keybind\": \"key.jei.showUses\", \"color\": \"aqua\"}, \" on any essence to see everything you can make from it.\"]"
+ ],
+ "quest.053BAE80153116DB.title": "Imperium Essence",
+ "quest.053BAE80153116DB.quest_desc": [
+  "Imperium is the fourth tier, for gold and lapis lazuli. It is made with a &6Tertium Crystal&r, which takes a Prudentium Crystal. Craft a second Prudentium Crystal first, because you still need one for Tertium.",
+  "",
+  "Let an autocrafter do the crafting."
+ ],
+ "quest.16E3BEF4CD462079.title": "Imperium Crystal",
+ "quest.16E3BEF4CD462079.quest_desc": [
+  "The Imperium Crystal makes Supremium Essence. It takes two &6Stratite Ingots&r."
+ ],
+ "quest.2F5ADE0BE6210F4D.title": "Supremium Essence",
+ "quest.2F5ADE0BE6210F4D.quest_desc": [
+  "Supremium is the fifth tier, for diamonds and emeralds. One is worth 256 Inferium."
+ ],
+ "quest.1DAC47F1EA1BA113.title": "Diamond Seeds",
+ "quest.1DAC47F1EA1BA113.quest_desc": [
+  "Diamond Seeds grow diamonds. Plant them on Supremium farmland with Growth Accelerators below."
+ ],
+ "quest.166D1D8F219E80B5.title": "Growth Accelerator",
+ "quest.166D1D8F219E80B5.quest_desc": [
+  "A Growth Accelerator below the farmland makes the plant grow faster. You can stack several in one column. Better tiers reach further up."
+ ],
+ "quest.39A065CD19CED6DB.title": "Inferium Watering Can",
+ "quest.39A065CD19CED6DB.quest_desc": [
+  "This Watering Can waters a larger area and works by itself while you hold it. Fill it with water, then sneak and right-click the air to turn it on.",
+  "",
+  "Each better tier covers more ground."
+ ],
+ "quest.226F7FC801E21FFA.title": "Master Infusion Crystal",
+ "quest.226F7FC801E21FFA.quest_desc": [
+  "The Master Infusion Crystal works for all tiers and is never used up. It also crafts four blocks of essence into one block of the next tier.",
+  "",
+  "It takes a &6Supremium Crystal&r and four &6Insanium&r, the tier above Supremium."
+ ],
+ "quest.7F81A713F1C40325.title": "Soulium Dust",
+ "quest.7F81A713F1C40325.quest_desc": [
+  "[\"\", \"Soulium Dust is for the seeds of mobs. Sieve soul sand to get it, which you make with \", {\"text\": \"Witch Water\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"40CDB75E7117D7A7\", \"page\": 0}}}, \".\"]"
+ ],
+ "quest.6933839EA0A5E69C.title": "Soulium Dagger",
+ "quest.6933839EA0A5E69C.quest_desc": [
+  "Kill a mob with the Soulium Dagger to collect its soul in a &6Soul Jar&r in your inventory. Only the last hit has to be with the dagger."
+ ],
+ "quest.0D94CCA1B131C91E.title": "Soul Jar",
+ "quest.0D94CCA1B131C91E.quest_desc": [
+  "A Soul Jar holds the souls of one kind of mob: ten zombies or skeletons, or eight cows or Endermen. Each seed needs four full jars.",
+  "",
+  "The &6Soul Extractor&r gets souls from drops such as bones and Ender Pearls, without fighting."
+ ],
+ "quest.033D50F432F0953A.title": "Zombie Seeds",
+ "quest.033D50F432F0953A.quest_desc": [
+  "Zombie Seeds grow zombie drops. They need the &6Soulium Seed Base&r.",
+  "",
+  "There are seeds for every mob. Blaze and Enderman are the most useful."
+ ],
+ "quest.5FD2C07B9667AC72.title": "Harvester",
+ "quest.5FD2C07B9667AC72.quest_desc": [
+  "The Harvester cuts and replants ripe crops. It starts with 3 by 3 blocks and burns coal. Upgrades make the area bigger.",
+  "",
+  "Take the harvest out with a pipe."
+ ],
+ "quest.7D4865A690B9A48D.title": "Tinkering Table",
+ "quest.7D4865A690B9A48D.quest_desc": [
+  "The Tinkering Table puts &6Augments&r into essence tools and armour, for example speed, Night Vision, no fall damage or flight.",
+  "",
+  "You upgrade diamond gear with one essence tier after the other."
+ ]
+}

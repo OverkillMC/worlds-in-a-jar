@@ -1,0 +1,91 @@
+{
+ "quest.1006D5B46DD119B9.title": "Arcane Crystal",
+ "quest.1006D5B46DD119B9.quest_desc": [
+  "Sieve crushed deepslate to get Arcane Crystals. The Stratite Jar makes the deepslate, and a hammer crushes it.",
+  "",
+  "You need about 50 for this chapter. Forbidden \\& Arcanus is a mod with large ritual buildings, and its forge runs on souls and blood."
+ ],
+ "quest.2E21EE0C33A9105C.title": "Darkstone",
+ "quest.2E21EE0C33A9105C.quest_desc": [
+  "You need about 130 Darkstone for the buildings of this chapter. Smelt an Arcane Crystal to get &6Arcane Crystal Dust&r and craft it with eight blackstone.",
+  "",
+  "[\"\", \"A \", {\"text\": \"Block Generator\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"79C3C586710C0CB2\", \"page\": 0}}}, \" on blackstone, with lava on both sides, makes the blackstone.\"]"
+ ],
+ "quest.31529E099BEF6193.title": "Mundabitur Dust",
+ "quest.31529E099BEF6193.quest_desc": [
+  "Mundabitur Dust turns a finished structure into a working machine. You need exactly four for this chapter, so do not use it for anything else.",
+  "",
+  "[\"\", \"It needs a Phantom Membrane from the \", {\"text\": \"Phantom Gateway\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"7F7311F695CF4AA3\", \"page\": 0}}}, \".\"]"
+ ],
+ "quest.4DC77C3AA34D9E8B.title": "Clibano",
+ "quest.4DC77C3AA34D9E8B.quest_desc": [
+  "The Clibano is a large furnace of 3 by 3 by 3 blocks.",
+  "",
+  "1. Put polished darkstone on the eight corners.",
+  "2. Fill the rest with 17 polished darkstone &6bricks&r. Leave the middle empty.",
+  "3. Put the &6Clibano Core&r into the middle of the front and right-click it with Mundabitur Dust.",
+  "",
+  "The core needs four &6Asterite Chunks&r from sieved crushed end stone."
+ ],
+ "quest.37A3A5B37F5C7F87.title": "Deorum Ingot",
+ "quest.37A3A5B37F5C7F87.quest_desc": [
+  "Deorum is made in the Clibano from two raw gold and four Arcane Crystals. You need four ingots.",
+  "",
+  "Put raw gold on one side and crystals on the other. When both are melted, click &6Deorum&r in the list, or nothing comes out."
+ ],
+ "quest.7A5C0402D75883D4.title": "Blacksmith Gavel",
+ "quest.7A5C0402D75883D4.quest_desc": [
+  "You need the Blacksmith Gavel to start rituals. Each ritual uses 50 durability, so an iron one is enough for five.",
+  "",
+  "It is also a good tool for ores: some drop twice as much when you break them with it. This does not work with &6Silk Touch&r."
+ ],
+ "quest.3D74140AFB09F46E.title": "Forge Floor",
+ "quest.3D74140AFB09F46E.quest_desc": [
+  "The Forge stands on a floor of 61 blocks. The guide of the mod shows the pattern. Keep the space above it free.",
+  "",
+  "• 48 polished darkstone",
+  "• 9 &6gilded&r chiseled polished darkstone, made with a Deorum nugget",
+  "• 4 &6arcane&r chiseled polished darkstone, made from slabs of arcane polished darkstone",
+  "",
+  "The plan is on the next page.",
+  "{@pagebreak}",
+  "{image:jarworlds:textures/plan/forbidden_arcanus_floor.png width:72 height:72}",
+  "[\"\", {\"text\": \"■ \", \"color\": \"#d9a520\"}, \"gilded\"]",
+  "[\"\", {\"text\": \"■ \", \"color\": \"#8a4fbf\"}, \"arcane\"]",
+  "[\"\", {\"text\": \"■ \", \"color\": \"#3a3f4a\"}, \"polished darkstone\"]"
+ ],
+ "quest.5ADF311FDB9B5946.title": "Hephaestus Forge",
+ "quest.5ADF311FDB9B5946.quest_desc": [
+  "Place a &6Smithing Table&r on the gilded block in the middle of the floor and right-click it with Mundabitur Dust. It becomes the Hephaestus Forge.",
+  "",
+  "Put &6Darkstone Pedestals&r on the other gilded blocks and nothing else on the floor. Four are enough for now. Right-click a pedestal to put an item on it."
+ ],
+ "quest.13BD0DAE219C90E7.title": "Arcane Obelisk",
+ "quest.13BD0DAE219C90E7.quest_desc": [
+  "The Obelisk fills the Forge with &6Aureal&r, one every five seconds. You need 200.",
+  "",
+  "Build it on a &6gilded&r block of the floor without a pedestal: one arcane polished darkstone and two Arcane Crystal Blocks on top. Then right-click it with Mundabitur Dust."
+ ],
+ "quest.66802A61F298B603.title": "Blood and Souls",
+ "quest.66802A61F298B603.quest_desc": [
+  "The Forge also needs blood and souls.",
+  "",
+  "• Blood: hold a &6Test Tube&r in your other hand while you fight. You need 60 damage. The tube takes a &6Rune&r from crushed deepslate.",
+  "• Souls: put &6Soul Looting&r on your sword. Some zombies and skeletons then leave a small ghost. Kill it to get a &6Corrupt Soul&r. You need five."
+ ],
+ "quest.40488720747CEBA0.title": "Quantum Catcher",
+ "quest.40488720747CEBA0.quest_desc": [
+  "The Quantum Catcher carries any mob except bosses. Each catch costs Aureal, so drink an &6Aureal Bottle&r first.",
+  "",
+  "1. Put the &6Quantum Core&r into the Forge. It takes your last Mundabitur Dust.",
+  "2. Put four &6Spawner Scraps&r on the pedestals. You get one by breaking a &6Spawner&r you made, without &6Silk Touch&r.",
+  "3. Put the tube, the souls and eleven &6Bottles o' Enchanting&r into the slots of the Forge.",
+  "4. Right-click the Forge with the gavel and touch nothing until it is done. If it fails, you lose everything except the core."
+ ],
+ "quest.1206B5053454285F.title": "Gliding Chestplate",
+ "quest.1206B5053454285F.quest_desc": [
+  "With this template any chestplate can glide like an elytra and keeps its armour.",
+  "",
+  "Put the template, the chestplate and a &6Block of Vitrium&r into a smithing table. The template is used up."
+ ]
+}

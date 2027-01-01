@@ -1,0 +1,7 @@
+{
+ "name": "singularity.overkill_addons.stratite",
+ "overlay_color": "#F64852",
+ "underlay_color": "#501430",
+ "ingredient": "overkill_metals:stratite_ingot",
+ "ingredient_count": 3000
+}

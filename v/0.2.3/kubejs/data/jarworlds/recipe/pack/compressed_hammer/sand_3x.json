@@ -1,0 +1,8 @@
+{
+ "type": "exdeorum:compressed_hammer",
+ "ingredient": "allthecompressed:gravel_3x",
+ "result": {
+  "id": "allthecompressed:sand_3x"
+ },
+ "result_amount": 1.0
+}

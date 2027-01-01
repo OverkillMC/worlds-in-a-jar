@@ -1,0 +1,17 @@
+{
+ "category": "misc",
+ "key": {
+  "#": "minecraft:light_gray_stained_glass",
+  "N": "minecraft:iron_nugget"
+ },
+ "pattern": [
+  "##",
+  "##",
+  "N "
+ ],
+ "result": {
+  "id": "glassential:light_gray_glass_trapdoor",
+  "count": 2
+ },
+ "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:night_fuchsia_logs",
+ "result": {
+  "id": "productivetrees:night_fuchsia_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

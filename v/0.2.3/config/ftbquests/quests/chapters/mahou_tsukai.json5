@@ -1,0 +1,388 @@
+{
+ "id": "137A16C9DC73E6F4",
+ "group": "080182E36F030B1C",
+ "order_index": 41,
+ "icon": {
+  "id": "mahoutsukai:caliburn",
+  "count": 1
+ },
+ "filename": "mahou_tsukai",
+ "default_quest_shape": "",
+ "default_hide_dependency_lines": false,
+ "quests": [
+  {
+   "id": "4E53172E03CFFDF8",
+   "x": 0.0,
+   "y": 0.0,
+   "shape": "gear",
+   "size": 2.0,
+   "tasks": [
+    {
+     "id": "4DD2ED6A26458106",
+     "type": "item",
+     "item": {
+      "id": "mahoutsukai:guidebook",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7AF57AC2BC8976A5",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "133637D7ADACB3D5",
+   "x": 2.25,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "4E53172E03CFFDF8"
+   ],
+   "tags": [
+    "after_4e53172e03cffdf8"
+   ],
+   "tasks": [
+    {
+     "id": "10C5DF910A76519B",
+     "type": "item",
+     "item": {
+      "id": "mahoutsukai:hammer",
+      "count": 1
+     }
+    },
+    {
+     "id": "26BEC48E91F293FF",
+     "type": "item",
+     "item": {
+      "id": "mahoutsukai:powdered_ender",
+      "count": 1
+     },
+     "count": 6
+    }
+   ],
+   "rewards": [
+    {
+     "id": "0FF0B1116938EC76",
+     "type": "item",
+     "item": {
+      "id": "minecraft:ender_pearl",
+      "count": 1
+     },
+     "count": 2
+    },
+    {
+     "id": "72F45A589F2657AE",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "7306471363D48A16",
+   "x": 4.5,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "133637D7ADACB3D5"
+   ],
+   "icon": {
+    "id": "mahoutsukai:dagger",
+    "count": 1
+   },
+   "tags": [
+    "after_133637d7adacb3d5"
+   ],
+   "tasks": [
+    {
+     "id": "5F35A21A06B06400",
+     "type": "advancement",
+     "advancement": "mahoutsukai:root",
+     "criterion": "",
+     "icon": {
+      "id": "mahoutsukai:dagger",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "54027CF13DD006B7",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "57CA52E8FBF88C48",
+   "x": 6.75,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "7306471363D48A16"
+   ],
+   "tags": [
+    "after_7306471363d48a16"
+   ],
+   "tasks": [
+    {
+     "id": "75A6FE76190B28F1",
+     "type": "item",
+     "item": {
+      "id": "mahoutsukai:dagger",
+      "count": 1
+     }
+    },
+    {
+     "id": "5F6FE8F896C1416A",
+     "type": "item",
+     "item": {
+      "id": "mahoutsukai:powdered_ender",
+      "count": 1
+     },
+     "count": 3
+    }
+   ],
+   "rewards": [
+    {
+     "id": "045ACE4384CB1CE9",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "512B4546D94E1F7A",
+   "x": 9.0,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "57CA52E8FBF88C48"
+   ],
+   "tags": [
+    "after_57ca52e8fbf88c48"
+   ],
+   "tasks": [
+    {
+     "id": "46B5924464EA6898",
+     "type": "item",
+     "item": {
+      "id": "mahoutsukai:scroll_strengthening",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "5CA79AD167B0C9EB",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "0574B409695608A6",
+   "x": 6.75,
+   "y": -1.75,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "7306471363D48A16"
+   ],
+   "tags": [
+    "after_7306471363d48a16"
+   ],
+   "tasks": [
+    {
+     "id": "070A1730A29E6CB2",
+     "type": "item",
+     "item": {
+      "id": "mahoutsukai:powdered_emerald",
+      "count": 1
+     },
+     "count": 2
+    },
+    {
+     "id": "0408823BF7871515",
+     "type": "item",
+     "item": {
+      "id": "mahoutsukai:powdered_diamond",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "5657B358D791B97D",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "038E13B31A197A4E",
+   "x": 11.25,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "512B4546D94E1F7A"
+   ],
+   "tags": [
+    "after_512b4546d94e1f7a"
+   ],
+   "tasks": [
+    {
+     "id": "1F3EDB205F668886",
+     "type": "item",
+     "item": {
+      "id": "mahoutsukai:attuned_diamond",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "386AFD9B3B622FF7",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "48EC05283D1390E0",
+   "x": 11.25,
+   "y": 1.75,
+   "shape": "diamond",
+   "size": 1.0,
+   "dependencies": [
+    "038E13B31A197A4E"
+   ],
+   "optional": true,
+   "tags": [
+    "after_038e13b31a197a4e"
+   ],
+   "tasks": [
+    {
+     "id": "7A034CC6C577F056",
+     "type": "item",
+     "item": {
+      "id": "mahoutsukai:scroll_projection",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "62F31BACE0C71E0C",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "30E38BE1E04F4F6B",
+   "x": 11.25,
+   "y": -1.75,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "038E13B31A197A4E"
+   ],
+   "tags": [
+    "after_038e13b31a197a4e"
+   ],
+   "tasks": [
+    {
+     "id": "5B8CA45E365266C8",
+     "type": "item",
+     "item": {
+      "id": "mahoutsukai:mystic_code",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "21D41FFF4C95D2E2",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "254AD3B4EDAB76AE",
+   "x": 13.5,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.75,
+   "dependencies": [
+    "038E13B31A197A4E"
+   ],
+   "tags": [
+    "after_038e13b31a197a4e"
+   ],
+   "tasks": [
+    {
+     "id": "4830DA6DC72F749B",
+     "type": "item",
+     "item": {
+      "id": "mahoutsukai:caliburn",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "3D80FCBEB3B94D4B",
+     "type": "choice",
+     "exclude_from_claim_all": true,
+     "table_id": 1319187499834695748
+    },
+    {
+     "id": "2FCF033D368BFACC",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "6845E2ADD570D247",
+   "x": 15.75,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "254AD3B4EDAB76AE"
+   ],
+   "tags": [
+    "after_254ad3b4edab76ae"
+   ],
+   "tasks": [
+    {
+     "id": "4CE61B200CF92341",
+     "type": "item",
+     "item": {
+      "id": "mahoutsukai:scroll_reality_marble",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "1DAF14D819609A34",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  }
+ ],
+ "quest_links": []
+}

@@ -1,0 +1,264 @@
+{
+ "quest.38E590A06928BB20.title": "Get Wood",
+ "quest.38E590A06928BB20.quest_desc": [
+  "[\"\", \"Chop the tree and plant a sapling. Sneak next to it with \", {\"keybind\": \"key.sneak\", \"color\": \"aqua\"}, \" to make it grow faster.\"]",
+  "",
+  "If you have no sapling left, click the broken heart at the top right of this book, wait a minute and click &6Get Items&r."
+ ],
+ "task.2143C9871D044334.title": "Home is set",
+ "quest.06AA6877DAC3C5DE.title": "Set a Home",
+ "quest.06AA6877DAC3C5DE.quest_desc": [
+  "Type &b/sethome&r to save the place you are standing at. &b/home&r brings you back to it from anywhere."
+ ],
+ "quest.03777C4503E5A7F1.title": "Crafting Table",
+ "quest.03777C4503E5A7F1.quest_desc": [
+  "Craft a Crafting Table from four planks and place it. Right-click it to craft with nine slots instead of four."
+ ],
+ "quest.67F1A16CE26AC7E2.title": "Crook",
+ "quest.67F1A16CE26AC7E2.quest_desc": [
+  "Break leaves with a Crook to get more saplings and sometimes a &6Silkworm&r. Silkworms give you your first string."
+ ],
+ "quest.5DD1A0F7451E11B7.title": "String",
+ "quest.5DD1A0F7451E11B7.quest_desc": [
+  "Right-click leaves with a Silkworm. They turn white, and the worms spread to the leaves around them.",
+  "",
+  "When most of the tree is white, break the leaves with the Crook to get String. Break the leaves next to the trunk last. Without them the other leaves decay and give nothing."
+ ],
+ "quest.1E9256929D4B70E7.title": "Sieve",
+ "quest.1E9256929D4B70E7.quest_desc": [
+  "Put a mesh in the Sieve and sift World Soil to get Stone Pebbles and flint.",
+  "",
+  "Sieves that stand next to each other work together. Build three with a mesh in each, and one click works all of them."
+ ],
+ "quest.1E2F5C411FF1B448.title": "String Mesh",
+ "quest.1E2F5C411FF1B448.quest_desc": [
+  "Right-click the Sieve with the String Mesh to put it in. Sneak and right-click with an empty hand to take it out."
+ ],
+ "quest.2604A273F4912130.title": "Stone Pebbles",
+ "quest.2604A273F4912130.quest_desc": [
+  "Right-click the Sieve with World Soil, then keep clicking until the soil is gone. You get Stone Pebbles and flint.",
+  "",
+  "[\"\", \"Point at an item in your inventory and press \", {\"keybind\": \"key.jei.showUses\", \"color\": \"aqua\"}, \" to see what it gives in a sieve and which mesh it needs.\"]"
+ ],
+ "quest.1687B944D3BA78DD.title": "Flint Mesh",
+ "quest.1687B944D3BA78DD.quest_desc": [
+  "With a Flint Mesh, Grit also gives tin, lead, silver, nickel, zinc, aluminum and gold. Craft it from the String Mesh and some flint."
+ ],
+ "quest.5925394B2B2B75BA.title": "Dirt",
+ "quest.5925394B2B2B75BA.quest_desc": [
+  "Craft a &6Wooden Hoe&r and right-click a block of World Soil with it to turn the block into Dirt. Dig it up and sieve it for seeds, carrots, potatoes and sugar cane, or use the hoe again to make farmland.",
+  "",
+  "[\"\", \"A \", {\"text\": \"Wooden Barrel\", \"color\": \"gold\"}, \" also turns spare saplings and plants into dirt. Later the \", {\"text\": \"Wood Jar\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"6555D1E7025BDECE\", \"page\": 0}}}, \" makes it for you.\"]"
+ ],
+ "quest.29BCEBE71E7737CE.title": "Wheat",
+ "quest.29BCEBE71E7737CE.quest_desc": [
+  "Sieve dirt to get Wheat Seeds. Till some dirt with a hoe, plant the seeds and put a torch next to them, because crops need light.",
+  "",
+  "Sneaking next to crops makes them grow faster."
+ ],
+ "quest.11F312D43693BBB7.title": "Grass Seeds",
+ "quest.11F312D43693BBB7.quest_desc": [
+  "Sieve dirt to get Grass Seeds. Right-click World Soil or dirt with them to turn that block into grass.",
+  "",
+  "Grass spreads to lit dirt next to it, but not to World Soil. Make ten blocks of grass for your first cow."
+ ],
+ "quest.4165922E1C3933DB.title": "Cobblestone",
+ "quest.4165922E1C3933DB.quest_desc": [
+  "Craft four Stone Pebbles into Cobblestone. The Hammer, the furnace and the Maw Grinder are made of it."
+ ],
+ "quest.310D10E391C16E0E.title": "Hammer",
+ "quest.310D10E391C16E0E.quest_desc": [
+  "Break a block with a Hammer to crush it. Cobblestone turns into gravel, gravel into sand and sand into dust."
+ ],
+ "quest.61C1144FAB62693F.title": "Furnace",
+ "quest.61C1144FAB62693F.quest_desc": [
+  "Use the Furnace to smelt ore, sand and cobblestone. If you have no coal yet, smelt logs into &6Charcoal&r and burn that."
+ ],
+ "quest.0E3C5224893023E8.title": "3x3 Hammer",
+ "quest.0E3C5224893023E8.quest_desc": [
+  "The 3x3 Hammer digs nine blocks at once. The first one is made of &6Stone&r, so smelt some cobblestone. It does not crush blocks."
+ ],
+ "quest.7EC0D0B5CA3929F1.title": "Gravel",
+ "quest.7EC0D0B5CA3929F1.quest_desc": [
+  "Sieve Gravel to get coal and flint, and with an iron mesh also diamonds, emeralds and other gems. Crush cobblestone with a Hammer to make it.",
+  "",
+  "There is no metal in gravel. Sieve Grit for that."
+ ],
+ "quest.36D7C7A7BB365BDE.title": "Compressed Hammer",
+ "quest.36D7C7A7BB365BDE.quest_desc": [
+  "Break compressed cobblestone with a Compressed Hammer to get gravel at the same compression level. Compressed gravel turns into compressed sand, and that into compressed dust.",
+  "",
+  "It works for every level, so a double compressed block stays double compressed."
+ ],
+ "quest.30FE47DA79E4D2BC.title": "Maw Grinder",
+ "quest.30FE47DA79E4D2BC.quest_desc": [
+  "The Maw Grinder grinds World Soil into Grit. Put soil in at the top and right-click it with an empty hand to grind by hand.",
+  "",
+  "It also runs on power once you have some, and it can grind cobblestone to gravel, gravel to sand and sand to dust."
+ ],
+ "quest.065D257015D2A159.title": "Grit",
+ "quest.065D257015D2A159.quest_desc": [
+  "Sieve Grit to get metals and redstone. Grind World Soil in the Maw Grinder to make it.",
+  "",
+  "A String Mesh finds iron, copper and redstone. Better meshes find the other metals."
+ ],
+ "quest.6CE61B862B2ACA0B.title": "Iron Ore Chunk",
+ "quest.6CE61B862B2ACA0B.quest_desc": [
+  "Sieve Grit until you have four Iron Ore Chunks. Four of them make one block of iron ore.",
+  "",
+  "Keep the chunks of the other metals too. Four of a kind always make an ore block."
+ ],
+ "quest.26F5650F7E224272.title": "Iron Ingot",
+ "quest.26F5650F7E224272.quest_desc": [
+  "Smelt the iron ore in a furnace to get your first Iron Ingot.",
+  "",
+  "What to do with the next ones:",
+  "[\"\", \"• \", {\"text\": \"World Soil Generator\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"07ADC9F02294C0FF\", \"page\": 0}}}, \": 3 iron\"]",
+  "• Storage Terminal: 6 iron",
+  "• Hearth Generator: 5 iron",
+  "• Auto Sieve: 4 iron",
+  "[\"\", \"• \", {\"text\": \"Iron Jar\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"6749259910675840\", \"page\": 0}}}, \": 4 iron, and it makes iron for you from then on\"]"
+ ],
+ "quest.07ADC9F02294C0FF.title": "World Soil Generator",
+ "quest.07ADC9F02294C0FF.quest_desc": [
+  "The World Soil Generator makes World Soil for you, without power or water. Place it next to the Maw Grinder and the soil goes straight in. It also fills a chest that touches it.",
+  "",
+  "In its screen you can switch it to Compressed World Soil."
+ ],
+ "quest.2246D7F9612C439D.title": "Compressed Sieve",
+ "quest.2246D7F9612C439D.quest_desc": [
+  "The Compressed Sieve sieves blocks that are compressed once, such as Compressed Grit. That is nine blocks at a time.",
+  "",
+  "Craft nine World Soil into Compressed World Soil and grind it to get Compressed Grit. The sieve takes the same meshes as the normal one."
+ ],
+ "quest.56E4E4DADD74C7E3.title": "Copper Ingot",
+ "quest.56E4E4DADD74C7E3.quest_desc": [
+  "Sieve Grit for Copper Ore Chunks, craft four into an ore block and smelt it. Your first generator takes Copper Ingots."
+ ],
+ "quest.70F626B354DC147C.title": "Sand",
+ "quest.70F626B354DC147C.quest_desc": [
+  "Smelt Sand into glass, or sieve it to get certus quartz, cactus and kelp. Crush gravel with a Hammer to make it."
+ ],
+ "quest.64D257BBEAF7F3C6.title": "Glass",
+ "quest.64D257BBEAF7F3C6.quest_desc": [
+  "Smelt sand into Glass. You need it for the Storage Terminal, the Auto Sieve and for every jar."
+ ],
+ "quest.7F85C681956C9B85.title": "Dust",
+ "quest.7F85C681956C9B85.quest_desc": [
+  "Sieve Dust to get glowstone dust, gunpowder, bone meal and materials for magic mods. Crush sand with a Hammer to make it.",
+  "",
+  "It also gives &6Grains of Infinity&r for the machines of Ender IO."
+ ],
+ "quest.5B4537BD2D2265D0.title": "Redstone",
+ "quest.5B4537BD2D2265D0.quest_desc": [
+  "Sieve Grit to get Redstone. The Hearth Generator takes the first of it."
+ ],
+ "quest.09A997B767C4BEC6.title": "Drawers",
+ "quest.09A997B767C4BEC6.quest_desc": [
+  "A Drawer holds a large amount of one item. Use one each for World Soil, cobblestone and gravel.",
+  "",
+  "Right-click puts a stack in, a double right-click puts in all you carry, and left-click takes items out."
+ ],
+ "quest.702BE278B0A4C048.title": "Storage Terminal",
+ "quest.702BE278B0A4C048.quest_desc": [
+  "The Storage Terminal shows everything in the chests next to it in one list. You can search in it and craft from it.",
+  "",
+  "Chests and drawers that touch each other are all included. Use &6Storage Conduits&r to reach others further away."
+ ],
+ "quest.42CEE9F1075AFB1F.title": "Hearth Generator",
+ "quest.42CEE9F1075AFB1F.quest_desc": [
+  "The Hearth Generator makes power from anything that burns in a furnace.",
+  "",
+  "It starts at 20 FE per tick and rises to 80 FE after two minutes without a break. Give it a large load of fuel at once."
+ ],
+ "quest.1B7767096C05E9EC.title": "Auto Sieve",
+ "quest.1B7767096C05E9EC.quest_desc": [
+  "The Auto Sieve sieves by itself for 40 FE per tick. Put it next to the Hearth Generator to power it without a cable.",
+  "",
+  "Give it a mesh and something to sieve: Grit for metals, gravel for coal and gems.",
+  "",
+  "[\"\", \"It stops when it has no room for one of its finds. Pipe what you do not need into an \", {\"text\": \"Item Trash Can\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"6AF148FA42BD48AF\", \"page\": 0}}}, \", and ore chunks into an \", {\"text\": \"Auto Compressor\", \"color\": \"gold\"}, \", which makes ore blocks of them.\"]"
+ ],
+ "quest.5BE8DFABF9FBEEAA.title": "Hopper",
+ "quest.5BE8DFABF9FBEEAA.quest_desc": [
+  "Put a chest and a Hopper on top of the Auto Sieve to feed it. Put a Hopper and a chest below it to collect the output. Two Hoppers take ten iron."
+ ],
+ "quest.7B112EC96342119C.title": "Wooden Crucible",
+ "quest.7B112EC96342119C.quest_desc": [
+  "A Wooden Crucible turns leaves into water. Four leaves make one bucket in about two minutes. Saplings and most plants work too."
+ ],
+ "quest.4B2D54851AE47B48.title": "Water Bucket",
+ "quest.4B2D54851AE47B48.quest_desc": [
+  "Take a bucket of water from the Wooden Crucible, twice. Pour both into opposite corners of a hole that is two by two blocks wide.",
+  "",
+  "This gives you an endless water source."
+ ],
+ "quest.3D86C832B3C3DF7C.title": "Cow Bait",
+ "quest.3D86C832B3C3DF7C.quest_desc": [
+  "Place Cow Bait near water and at least ten blocks of grass, then walk away. A cow does not come while you stand next to it.",
+  "",
+  "Point at the bait to see what is still missing."
+ ],
+ "quest.63926DED767EC5C4.title": "Backpack",
+ "quest.63926DED767EC5C4.quest_desc": [
+  "[\"\", \"Wear the Backpack and press \", {\"keybind\": \"key.sophisticatedbackpacks.open_backpack\", \"color\": \"aqua\"}, \" to open it.\"]",
+  "",
+  "It takes upgrades, for example one that picks up items for you."
+ ],
+ "quest.477AB10DA09E5B9F.title": "Clay",
+ "quest.477AB10DA09E5B9F.quest_desc": [
+  "Fill a &6Wooden Barrel&r with water and right-click it with one dust to get a block of Clay.",
+  "",
+  "The next crucible is made of porcelain clay: clay balls and bone meal."
+ ],
+ "quest.3883B6FCAA602739.title": "Porcelain Crucible",
+ "quest.3883B6FCAA602739.quest_desc": [
+  "Smelt the unfired crucible in a furnace and place it above a heat source. It melts cobblestone into lava.",
+  "",
+  "A torch works but is slow. A campfire is twice as fast, and fire is faster still."
+ ],
+ "quest.166F51F7AC03FCC9.title": "Lava Bucket",
+ "quest.166F51F7AC03FCC9.quest_desc": [
+  "Put four cobblestone into the heated crucible to get one bucket of Lava. Let flowing lava meet water for endless cobblestone.",
+  "",
+  "A porcelain bucket breaks when you empty lava out of it. An iron bucket does not."
+ ],
+ "task.0AB5C798711D555F.title": "Continue",
+ "quest.129EC7729FDA0228.title": "Next: Worlds in a Jar",
+ "quest.129EC7729FDA0228.quest_desc": [
+  "[\"\", \"The next chapter is \", {\"text\": \"Worlds in a Jar\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"6749259910675840\", \"page\": 0}}}, \". Jars make iron and copper faster than sieving.\"]"
+ ],
+ "task.57D44FA6F71DA9B6.title": "Continue",
+ "quest.77CA25D3E605FBB2.title": "How This Book Works",
+ "quest.77CA25D3E605FBB2.quest_desc": [
+  "Quests show a good order and give small rewards. They never lock a recipe or a mod.",
+  "",
+  "You can do them in any order. If you make an Iron Ingot first, for example, the quests for its ore are completed for you."
+ ],
+ "task.1A91705BAD16F87F.title": "Continue",
+ "quest.6315B6A59447F508.title": "Quests and Your Storage",
+ "quest.6315B6A59447F508.quest_desc": [
+  "Quests count what is in your inventory and what is in your team's AE2 or Refined Storage network.",
+  "",
+  "Keep all items of a quest together, either in your inventory or in one storage network."
+ ],
+ "task.2EBDDC0B3EBF5751.title": "Continue",
+ "quest.245D6FD658249FE7.title": "Playing Together",
+ "quest.245D6FD658249FE7.quest_desc": [
+  "Open your inventory and click the team button to make a party. A party shares quest progress, and every player gets the rewards.",
+  "",
+  "If you leave the party, you keep your progress."
+ ],
+ "task.2F2F3A586B808D62.title": "Continue",
+ "quest.13F680722F3EC9DE.title": "If You Die",
+ "quest.13F680722F3EC9DE.quest_desc": [
+  "You keep your items when you die. Type &b/back&r to return to the place where you died."
+ ],
+ "task.2E5EBC12F6F1324D.title": "Continue",
+ "quest.15B14EA4B6D487D8.title": "Looking Up Recipes",
+ "quest.15B14EA4B6D487D8.quest_desc": [
+  "[\"\", \"Point at an item and press \", {\"keybind\": \"key.jei.showRecipe\", \"color\": \"aqua\"}, \" to see how it is made, or \", {\"keybind\": \"key.jei.showUses\", \"color\": \"aqua\"}, \" to see what it is used for. This also works on the items in a quest.\"]"
+ ],
+ "image.5491F83E1F76029C.title": "Start here",
+ "image.020CC464DEF9F6DC.title": "Good to know"
+}

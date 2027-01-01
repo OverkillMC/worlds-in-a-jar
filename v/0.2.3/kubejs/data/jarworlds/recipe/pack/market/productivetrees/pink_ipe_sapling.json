@@ -1,0 +1,15 @@
+{
+ "type": "farmingforblockheads:market",
+ "defaults": "selling.saplings",
+ "category": "farmingforblockheads:saplings",
+ "result": {
+  "item": "productivetrees:pink_ipe_sapling",
+  "count": 1
+ },
+ "payment": {
+  "ingredient": [
+   "minecraft:emerald"
+  ],
+  "count": 4
+ }
+}

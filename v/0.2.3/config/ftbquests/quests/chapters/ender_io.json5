@@ -1,0 +1,489 @@
+{
+ "id": "1A4E381F431FCF86",
+ "group": "77721DC3CF235EF6",
+ "order_index": 26,
+ "icon": {
+  "id": "enderio:alloy_smelter",
+  "count": 1
+ },
+ "filename": "ender_io",
+ "default_quest_shape": "",
+ "default_hide_dependency_lines": false,
+ "quests": [
+  {
+   "id": "2A066943D56337A1",
+   "x": 0.0,
+   "y": 0.0,
+   "shape": "gear",
+   "size": 2.0,
+   "tasks": [
+    {
+     "id": "0CA4AA7F0F15EA15",
+     "type": "item",
+     "item": {
+      "id": "enderio:grains_of_infinity",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "1BBB4DE9D598D205",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "5C0791CF81E30D49",
+   "x": 2.25,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "2A066943D56337A1"
+   ],
+   "tasks": [
+    {
+     "id": "018F7BCB81A1E683",
+     "type": "item",
+     "item": {
+      "id": "enderio:void_chassis",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "73398244FBD21E12",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "1476DB2AC3B4116A",
+   "x": 4.5,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.75,
+   "dependencies": [
+    "5C0791CF81E30D49"
+   ],
+   "tasks": [
+    {
+     "id": "6F5D3F8FFF361537",
+     "type": "item",
+     "item": {
+      "id": "enderio:alloy_smelter",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "119BEF476F0D432A",
+     "type": "item",
+     "item": {
+      "id": "minecraft:copper_ingot",
+      "count": 1
+     },
+     "count": 8
+    },
+    {
+     "id": "4A6D90A2527D8607",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "4DD367ACAAC46F6B",
+   "x": 2.25,
+   "y": -2.25,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "2A066943D56337A1"
+   ],
+   "tasks": [
+    {
+     "id": "06F0FD65BEBA6AAE",
+     "type": "item",
+     "item": {
+      "id": "enderio:basic_capacitor",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "064D39845B68DAF5",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "0B30645F456753B4",
+   "x": 6.75,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "1476DB2AC3B4116A"
+   ],
+   "tags": [
+    "after_1476db2ac3b4116a"
+   ],
+   "tasks": [
+    {
+     "id": "5C6AFD78D7CCF5F5",
+     "type": "item",
+     "item": {
+      "id": "enderio:conductive_alloy_ingot",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7593E721DCA99E23",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "6EAB197F297C8396",
+   "x": 9.0,
+   "y": 2.25,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "7EC0D0B5CA3929F1"
+   ],
+   "hide_dependency_lines": true,
+   "tasks": [
+    {
+     "id": "135F531EB8FBAE0A",
+     "type": "item",
+     "item": {
+      "id": "enderio:conduit_binder",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "6ACC4C3EF94FBC08",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "3528A13B220BB6D8",
+   "x": 9.0,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "0B30645F456753B4",
+    "6EAB197F297C8396"
+   ],
+   "tasks": [
+    {
+     "id": "13073F282779A05E",
+     "type": "item",
+     "item": {
+      "id": "enderio:conduit",
+      "count": 1,
+      "components": {
+       "enderio:conduit": "enderio:energy"
+      }
+     },
+     "match_components": "fuzzy"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "5082D22305459DAB",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "030A0B2A6C0E3A19",
+   "x": 11.25,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "3528A13B220BB6D8"
+   ],
+   "tags": [
+    "after_3528a13b220bb6d8"
+   ],
+   "tasks": [
+    {
+     "id": "583087CC76307A0A",
+     "type": "item",
+     "item": {
+      "id": "enderio:conduit",
+      "count": 1,
+      "components": {
+       "enderio:conduit": "enderio:item"
+      }
+     },
+     "match_components": "fuzzy"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "0971377A7853894D",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "15EA2E20993F51DF",
+   "x": 11.25,
+   "y": 2.25,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "3528A13B220BB6D8"
+   ],
+   "tags": [
+    "after_3528a13b220bb6d8"
+   ],
+   "tasks": [
+    {
+     "id": "12EE7D1D87F58768",
+     "type": "item",
+     "item": {
+      "id": "enderio:yeta_wrench",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "727EB98D3F856144",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "75D5FC4F69BEAF5E",
+   "x": 4.5,
+   "y": -2.25,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "4DD367ACAAC46F6B"
+   ],
+   "tags": [
+    "after_4dd367acaac46f6b"
+   ],
+   "tasks": [
+    {
+     "id": "3916C5A4F28BE73F",
+     "type": "item",
+     "item": {
+      "id": "enderio:sag_mill",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "3B73A40273B5584D",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "5FA49A60B99793DB",
+   "x": 6.75,
+   "y": 2.25,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "1476DB2AC3B4116A"
+   ],
+   "tags": [
+    "after_1476db2ac3b4116a"
+   ],
+   "tasks": [
+    {
+     "id": "685498571879E123",
+     "type": "item",
+     "item": {
+      "id": "enderio:pulsating_alloy_ingot",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "780D6A2105880B35",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "34AF08E3D1E7A3DC",
+   "x": 6.75,
+   "y": 4.5,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "5FA49A60B99793DB"
+   ],
+   "tasks": [
+    {
+     "id": "4F8E5A0DED0980F3",
+     "type": "item",
+     "item": {
+      "id": "enderio:travel_anchor",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "71D3E2D3FE7ECCD8",
+     "type": "item",
+     "item": {
+      "id": "enderio:conduit_binder",
+      "count": 1
+     },
+     "count": 8
+    },
+    {
+     "id": "087CB8587898BC2B",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "5B77CE7912780338",
+   "x": 6.75,
+   "y": -2.25,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "0B30645F456753B4"
+   ],
+   "tasks": [
+    {
+     "id": "35120DEFAEC6EB1C",
+     "type": "item",
+     "item": {
+      "id": "enderio:energetic_alloy_ingot",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "78DA4986850A3BC4",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "14746945DCFC62A8",
+   "x": 9.0,
+   "y": -2.25,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "5B77CE7912780338"
+   ],
+   "tasks": [
+    {
+     "id": "7C43B65947882DDE",
+     "type": "item",
+     "item": {
+      "id": "enderio:double_layer_capacitor",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "5751BA7846BB9E0B",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "36099AD6C69181E3",
+   "x": 11.25,
+   "y": -2.25,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "14746945DCFC62A8",
+    "040BA0DB1B5C17A9",
+    "164175E98B938AD0"
+   ],
+   "tasks": [
+    {
+     "id": "193481D528EFDB56",
+     "type": "item",
+     "item": {
+      "id": "enderio:octadic_capacitor",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "5E79758088DECDA0",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "171F67C7977D3BFE",
+   "x": 13.5,
+   "y": -2.25,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "36099AD6C69181E3"
+   ],
+   "tasks": [
+    {
+     "id": "71210C3D6833AF4D",
+     "type": "item",
+     "item": {
+      "id": "overkill_addons:vitrium_capacitor",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "66AD9D1D6F7B3900",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  }
+ ],
+ "quest_links": []
+}

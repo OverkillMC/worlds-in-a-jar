@@ -1,0 +1,77 @@
+{
+ "quest.354A3AB7D6DC6C53.title": "Runic Tablet",
+ "quest.354A3AB7D6DC6C53.quest_desc": [
+  "The Runic Tablet is the guide of Roots Classic and shows all spells. It takes an &6Old Root&r, three wheat seeds and a stone.",
+  "",
+  "Use bone meal on grass blocks and break the short grass to find Old Roots. Roots Classic is magic made from plants, without machines or power."
+ ],
+ "quest.1282023D37059C3A.title": "Mortar and Pestle",
+ "quest.1282023D37059C3A.quest_desc": [
+  "With the Mortar and Pestle you make &6Spell Powder&r. Put in the four ingredients of a spell, then an Old Root, and click with the pestle.",
+  "",
+  "[\"\", \"A good first spell takes a pink tulip, melon seeds, a raw porkchop and granite. The \", {\"text\": \"Market\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"7542BB63AEE6F91D\", \"page\": 0}}}, \" sells the tulip and the seeds. Craft granite from pebbles, and lure a pig with \", {\"text\": \"Pig Bait\", \"color\": \"gold\"}, \".\"]"
+ ],
+ "quest.3D6360958C706013.title": "Staff",
+ "quest.3D6360958C706013.quest_desc": [
+  "The Staff casts your spell. Put a stick and the Spell Powder into the &6Imbuer&r to make it, then hold right-click for a second and let go. The tulip spell hurts the target and heals you.",
+  "",
+  "A staff wears out, and each spell uses &6Terra&r, which refills by itself. The berries for other spells come from sieved &6Moss Blocks&r."
+ ],
+ "quest.31B94D6E82592742.title": "Verdant Sprig",
+ "quest.31B94D6E82592742.quest_desc": [
+  "You sometimes get a Verdant Sprig when you harvest ripe wheat, carrots, potatoes or beetroot.",
+  "",
+  "In the Mortar it replaces the Old Root and lets you add one more item: glowstone dust for a stronger spell, redstone for more uses, gunpowder for a larger area. Keep two for the altar."
+ ],
+ "quest.58EAEA9D27F7F519.title": "Bark",
+ "quest.58EAEA9D27F7F519.quest_desc": [
+  "Right-click a log with a &6Bark Knife&r to get Bark. Sometimes the log is stripped by it.",
+  "",
+  "[\"\", \"Rituals need the bark of certain trees, and every normal Minecraft tree has its own. The \", {\"text\": \"Market\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"7542BB63AEE6F91D\", \"page\": 0}}}, \" sells most of the saplings. Get two oak bark now.\"]"
+ ],
+ "quest.50D411B09B51FFC2.title": "Casting Altar",
+ "quest.50D411B09B51FFC2.quest_desc": [
+  "The Casting Altar is for rituals. Put items on it with a right-click.",
+  "",
+  "Many rituals also need incense: place &6Incense Braziers&r within four blocks on the same floor, put the incense in and light it with flint and steel."
+ ],
+ "quest.35D93195CAB524E2.title": "Living Tools",
+ "quest.35D93195CAB524E2.quest_desc": [
+  "Living Tools repair themselves while you carry them.",
+  "",
+  "1. Put a wooden pickaxe, a Verdant Sprig and a gold nugget on the altar.",
+  "2. Put oak bark into two braziers and light them.",
+  "3. Sneak and right-click the altar with an empty hand, then step back for ten seconds.",
+  "",
+  "Use an axe, shovel, hoe or sword in place of the pickaxe for the other tools."
+ ],
+ "quest.5CE4BEE8CECBA695.title": "Standing Stones",
+ "quest.5CE4BEE8CECBA695.quest_desc": [
+  "Bigger rituals need twelve Standing Stones around the altar.",
+  "",
+  "• Eight Mundane ones, three blocks away, at the height of the altar.",
+  "• Four Attuned ones, five blocks away and one block higher. Put a block under each.",
+  "",
+  "The plan is on the next page.",
+  "{@pagebreak}",
+  "{image:jarworlds:textures/plan/roots_classic_stones.png width:88 height:88}",
+  "[\"\", {\"text\": \"■ \", \"color\": \"#d9a520\"}, \"Altar\"]",
+  "[\"\", {\"text\": \"■ \", \"color\": \"#8a8f98\"}, \"Mundane Standing Stone\"]",
+  "[\"\", {\"text\": \"■ \", \"color\": \"#5dade2\"}, \"Attuned Standing Stone, one block higher\"]",
+  "[\"\", {\"text\": \"■ \", \"color\": \"#c0602b\"}, \"Brazier\"]"
+ ],
+ "quest.6CC4A99DB616DE64.title": "Accelerating Standing Stone",
+ "quest.6CC4A99DB616DE64.quest_desc": [
+  "The Accelerating Standing Stone makes everybody within ten blocks faster. The &6Healing Standing Stone&r heals. Both also work on monsters, so light the area.",
+  "",
+  "Each takes another Attuned Standing Stone and an &6Infernal Bulb&r, which you sometimes get from ripe nether wart. The Runic Tablet shows the rituals."
+ ],
+ "quest.2BEF1AD630E4FA61.title": "Crystal Staff",
+ "quest.2BEF1AD630E4FA61.quest_desc": [
+  "The Crystal Staff holds four spells and never wears out. Sneak and right-click to switch between them.",
+  "",
+  "1. Put a block of diamond, a stick and blaze powder on the altar.",
+  "2. Burn acacia bark, birch bark, a Verdant Sprig and a block of coal around it.",
+  "3. To add spells, put the staff and a Verdant Sprig on the altar and burn up to four Spell Powders."
+ ]
+}

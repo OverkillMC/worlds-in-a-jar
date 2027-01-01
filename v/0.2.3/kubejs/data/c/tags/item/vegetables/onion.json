@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "pantryforblockheads:onion",
+   "required": false
+  },
+  {
+   "id": "productivefarming:onion",
+   "required": false
+  }
+ ]
+}

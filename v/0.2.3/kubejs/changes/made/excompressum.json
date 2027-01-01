@@ -1,0 +1,170 @@
+{
+ "excompressum/recipe/auto_sieve.json": {
+  "was": "b247fa0fe8369e9c",
+  "/key/B": "minecraft:iron_ingot"
+ },
+ "excompressum/recipe/coal.json": {
+  "was": "ad3cdd38b440607d",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "excompressum/recipe/compressed_crushed_end_stone.json": {
+  "was": "a345236c986b3853",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "excompressum/recipe/compressed_crushed_netherrack.json": {
+  "was": "3310e0c975b3f5ae",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "excompressum/recipe/compressed_dust.json": {
+  "was": "5741ca335b85312e",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "excompressum/recipe/compressed_hammer/compressed_andesite.json": {
+  "was": "83984f7eed5e392f",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "excompressum/recipe/compressed_hammer/compressed_cobblestone.json": {
+  "was": "296e98f4c285b865",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "excompressum/recipe/compressed_hammer/compressed_diorite.json": {
+  "was": "b5dc13881c5ec727",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "excompressum/recipe/compressed_hammer/compressed_end_stone.json": {
+  "was": "d6531f5ccde14740",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "excompressum/recipe/compressed_hammer/compressed_granite.json": {
+  "was": "8b87f677b98746ef",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "excompressum/recipe/compressed_hammer/compressed_gravel.json": {
+  "was": "686574a6490fea5e",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "excompressum/recipe/compressed_hammer/compressed_netherrack.json": {
+  "was": "1876c40b1dcfec3f",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "excompressum/recipe/compressed_hammer/compressed_sand.json": {
+  "was": "cda81e07fb294c4c",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "excompressum/recipe/cow_bait.json": {
+  "was": "1cf103ef81648c3d",
+  "/ingredients/2": "minecraft:wheat_seeds"
+ },
+ "excompressum/recipe/heavy_sieve/cobblestone.json": {
+  "was": "2beef6c7dbf9c358",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "excompressum/recipe/heavy_sieve/dirt.json": {
+  "was": "7b8757cef809d422",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "excompressum/recipe/heavy_sieve/end_stone.json": {
+  "was": "fa782d253044c7c4",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "excompressum/recipe/heavy_sieve/gravel.json": {
+  "was": "617d62a34e87904d",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "excompressum/recipe/heavy_sieve/netherrack.json": {
+  "was": "d7d480726a17028c",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "excompressum/recipe/heavy_sieve/sand.json": {
+  "was": "28c7f85d464523a9",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "excompressum/recipe/heavy_sieve/soul_sand.json": {
+  "was": "6d3c7e34c1ccca8d",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ },
+ "excompressum/recipe/uncompressed_coal.json": {
+  "was": "2f87c9e31f4241b1",
+  "/neoforge:conditions": [
+   {
+    "type": "neoforge:never"
+   }
+  ]
+ }
+}

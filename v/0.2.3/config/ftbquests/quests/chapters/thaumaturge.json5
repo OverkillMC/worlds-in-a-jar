@@ -1,0 +1,734 @@
+{
+ "id": "097D51DCD412568C",
+ "group": "080182E36F030B1C",
+ "order_index": 40,
+ "icon": {
+  "id": "thaumaturge:thaumonomicon",
+  "count": 1
+ },
+ "filename": "thaumaturge",
+ "default_quest_shape": "",
+ "default_hide_dependency_lines": false,
+ "quests": [
+  {
+   "id": "47AD9EC90EC7E2AC",
+   "x": 0.0,
+   "y": 0.0,
+   "shape": "gear",
+   "size": 2.0,
+   "tasks": [
+    {
+     "id": "0157317E705ECB2D",
+     "type": "item",
+     "item": {
+      "id": "thaumaturge:essentia_crystal",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "763A7D8F1F6D3B8F",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "432728AC924D0AD6",
+   "x": 2.0,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "47AD9EC90EC7E2AC",
+    "5B4537BD2D2265D0"
+   ],
+   "tags": [
+    "after_47ad9ec90ec7e2ac"
+   ],
+   "tasks": [
+    {
+     "id": "6FC0C4499E7F2C39",
+     "type": "item",
+     "item": {
+      "id": "thaumaturge:salis_mundus",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "4038DD6E97807E21",
+     "type": "item",
+     "item": {
+      "id": "minecraft:redstone",
+      "count": 1
+     },
+     "count": 8
+    },
+    {
+     "id": "4D1DDE7C7299066F",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "005DC97FCF0FDEB9",
+   "x": 4.0,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "432728AC924D0AD6"
+   ],
+   "tasks": [
+    {
+     "id": "124A49E096ABF2EE",
+     "type": "item",
+     "item": {
+      "id": "thaumaturge:thaumonomicon",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "759E3450300AF7F8",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "74B37A7FD6AF4F93",
+   "x": 6.0,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "005DC97FCF0FDEB9"
+   ],
+   "tasks": [
+    {
+     "id": "587A131F298C45C5",
+     "type": "item",
+     "item": {
+      "id": "thaumaturge:arcane_workbench",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "0BE82AD997AF95B3",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "69A6D977427029FC",
+   "x": 6.0,
+   "y": -1.75,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "74B37A7FD6AF4F93"
+   ],
+   "tags": [
+    "after_74b37a7fd6af4f93"
+   ],
+   "tasks": [
+    {
+     "id": "3CC59792A09B0FAF",
+     "type": "item",
+     "item": {
+      "id": "thaumaturge:wand",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "172C24E61AE1A303",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "66E64AD86C6244EF",
+   "x": 8.0,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "74B37A7FD6AF4F93"
+   ],
+   "tasks": [
+    {
+     "id": "48796997276EC8DE",
+     "type": "item",
+     "item": {
+      "id": "thaumaturge:thaumometer",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "3365BD5F7BD665A1",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "0AC29BD9C3314B17",
+   "x": 10.0,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "66E64AD86C6244EF"
+   ],
+   "tags": [
+    "after_66e64ad86c6244ef"
+   ],
+   "tasks": [
+    {
+     "id": "333F6B93C6EA4E45",
+     "type": "item",
+     "item": {
+      "id": "thaumaturge:scribing_tools",
+      "count": 1
+     }
+    },
+    {
+     "id": "7CFA5EBF668C2254",
+     "type": "item",
+     "item": {
+      "id": "thaumaturge:table_wood",
+      "count": 1
+     },
+     "count": 2
+    }
+   ],
+   "rewards": [
+    {
+     "id": "615C0CA54BB97798",
+     "type": "item",
+     "item": {
+      "id": "minecraft:paper",
+      "count": 1
+     },
+     "count": 16
+    },
+    {
+     "id": "0CF070E8BF9E8BA3",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "080EECBCA5ABCA78",
+   "x": 12.0,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "0AC29BD9C3314B17"
+   ],
+   "tags": [
+    "after_0ac29bd9c3314b17"
+   ],
+   "tasks": [
+    {
+     "id": "6531F1AC02B703D0",
+     "type": "item",
+     "item": {
+      "id": "thaumaturge:crucible",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "0B9D237536081EBD",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "4B1F0A81998BE9BF",
+   "x": 14.0,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "080EECBCA5ABCA78"
+   ],
+   "tasks": [
+    {
+     "id": "1B25996811F9FBB3",
+     "type": "item",
+     "item": {
+      "id": "thaumaturge:nitor_yellow",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "679828EB9A810185",
+     "type": "item",
+     "item": {
+      "id": "minecraft:glowstone_dust",
+      "count": 1
+     },
+     "count": 4
+    },
+    {
+     "id": "577BFB6A94FABC47",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "437F6F94B89A1692",
+   "x": 16.0,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "4B1F0A81998BE9BF"
+   ],
+   "tags": [
+    "after_4b1f0a81998be9bf"
+   ],
+   "tasks": [
+    {
+     "id": "0DA27DF3E290FE61",
+     "type": "item",
+     "item": {
+      "id": "overkill_materials:brass_ingot",
+      "count": 1
+     }
+    },
+    {
+     "id": "22EB3BAEAE3AE801",
+     "type": "item",
+     "item": {
+      "id": "thaumaturge:ingot_thaumium",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "79012937A8E2071A",
+     "type": "item",
+     "item": {
+      "id": "thaumaturge:salis_mundus",
+      "count": 1
+     },
+     "count": 2
+    },
+    {
+     "id": "54F9DC5467BD0A58",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "203F1EDEDC89A1A2",
+   "x": 16.0,
+   "y": -1.75,
+   "shape": "diamond",
+   "size": 1.0,
+   "dependencies": [
+    "437F6F94B89A1692"
+   ],
+   "optional": true,
+   "tags": [
+    "after_437f6f94b89a1692"
+   ],
+   "tasks": [
+    {
+     "id": "08F249DA490835AE",
+     "type": "item",
+     "item": {
+      "id": "thaumaturge:goggles_revealing",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "44EB5C17D4783237",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "7DB4D061EDD7899C",
+   "x": 18.0,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "437F6F94B89A1692"
+   ],
+   "tags": [
+    "after_437f6f94b89a1692"
+   ],
+   "tasks": [
+    {
+     "id": "1EF3F7C180408395",
+     "type": "item",
+     "item": {
+      "id": "thaumaturge:research_note",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "5D5D0C9AE7D1B22F",
+     "type": "item",
+     "item": {
+      "id": "minecraft:emerald",
+      "count": 1
+     },
+     "count": 3
+    },
+    {
+     "id": "64EB63CE573719A7",
+     "type": "item",
+     "item": {
+      "id": "minecraft:snowball",
+      "count": 1
+     },
+     "count": 4
+    },
+    {
+     "id": "004CD0E6E8803AED",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "71269F295005C125",
+   "x": 18.0,
+   "y": 1.75,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "7DB4D061EDD7899C"
+   ],
+   "tags": [
+    "after_7db4d061edd7899c"
+   ],
+   "tasks": [
+    {
+     "id": "0AA00DEBDA9433DE",
+     "type": "item",
+     "item": {
+      "id": "thaumaturge:log_greatwood",
+      "count": 1
+     }
+    },
+    {
+     "id": "543F595DFC96C385",
+     "type": "item",
+     "item": {
+      "id": "thaumaturge:log_silverwood",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "02CD91AF19685E81",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "7D1163AEB7B69F50",
+   "x": 20.0,
+   "y": 1.75,
+   "shape": "diamond",
+   "size": 1.0,
+   "dependencies": [
+    "71269F295005C125"
+   ],
+   "optional": true,
+   "tags": [
+    "after_71269f295005c125"
+   ],
+   "tasks": [
+    {
+     "id": "0E6A19ECACD39A3A",
+     "type": "item",
+     "item": {
+      "id": "thaumaturge:hungry_chest",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "02382069AE8CE762",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "2D76A3C4F4A9D7C1",
+   "x": 20.0,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "7DB4D061EDD7899C"
+   ],
+   "tags": [
+    "after_7db4d061edd7899c"
+   ],
+   "tasks": [
+    {
+     "id": "5D0607DBFD3C4387",
+     "type": "item",
+     "item": {
+      "id": "thaumaturge:nugget_quartz",
+      "count": 1
+     },
+     "count": 9
+    }
+   ],
+   "rewards": [
+    {
+     "id": "0B03CB4D93916070",
+     "type": "item",
+     "item": {
+      "id": "minecraft:quartz",
+      "count": 1
+     },
+     "count": 2
+    },
+    {
+     "id": "12353019CCA9AA1D",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "5FBB16697B6B58F0",
+   "x": 22.0,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "2D76A3C4F4A9D7C1"
+   ],
+   "tags": [
+    "after_2d76a3c4f4a9d7c1"
+   ],
+   "tasks": [
+    {
+     "id": "26D5C9B37509A2E6",
+     "type": "item",
+     "item": {
+      "id": "thaumaturge:smelter_basic",
+      "count": 1
+     }
+    },
+    {
+     "id": "650B035C65655902",
+     "type": "item",
+     "item": {
+      "id": "thaumaturge:alembic",
+      "count": 1
+     },
+     "count": 2
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7FD7EBA5FAE72703",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "76CA4DB29665CE1B",
+   "x": 24.0,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "5FBB16697B6B58F0"
+   ],
+   "tags": [
+    "after_5fbb16697b6b58f0"
+   ],
+   "tasks": [
+    {
+     "id": "1E6DB9945943ABE6",
+     "type": "item",
+     "item": {
+      "id": "thaumaturge:jar_normal",
+      "count": 1
+     },
+     "count": 4
+    },
+    {
+     "id": "64CF0F88CDD8E3F8",
+     "type": "item",
+     "item": {
+      "id": "thaumaturge:phial",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "2DAB23B60171956F",
+     "type": "item",
+     "item": {
+      "id": "thaumaturge:crystal_aer",
+      "count": 1
+     },
+     "count": 2
+    },
+    {
+     "id": "272647831B1F9A2C",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "60D21DD73BB65C6E",
+   "x": 26.0,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "76CA4DB29665CE1B"
+   ],
+   "tags": [
+    "after_76ca4db29665ce1b"
+   ],
+   "tasks": [
+    {
+     "id": "570595A84809BB41",
+     "type": "item",
+     "item": {
+      "id": "thaumaturge:infusion_matrix",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7F1E106B24F00D8C",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "0DDBD64FF3CFB9E1",
+   "x": 28.0,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "60D21DD73BB65C6E"
+   ],
+   "tags": [
+    "after_60d21dd73bb65c6e"
+   ],
+   "tasks": [
+    {
+     "id": "4D285EFCC40B636A",
+     "type": "item",
+     "item": {
+      "id": "thaumaturge:pedestal_arcane",
+      "count": 1
+     },
+     "count": 3
+    },
+    {
+     "id": "4E5A0683A4F97057",
+     "type": "item",
+     "item": {
+      "id": "thaumaturge:stone_arcane",
+      "count": 1
+     },
+     "count": 8
+    }
+   ],
+   "rewards": [
+    {
+     "id": "4DF137984058B0E7",
+     "type": "item",
+     "item": {
+      "id": "thaumaturge:salis_mundus",
+      "count": 1
+     }
+    },
+    {
+     "id": "5E13C162C49B6FF2",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "1992F419127802BD",
+   "x": 30.25,
+   "y": 0.0,
+   "shape": "hexagon",
+   "size": 1.75,
+   "dependencies": [
+    "0DDBD64FF3CFB9E1"
+   ],
+   "tags": [
+    "after_0ddbd64ff3cfb9e1"
+   ],
+   "tasks": [
+    {
+     "id": "526AE36E94B1B528",
+     "type": "item",
+     "item": {
+      "id": "thaumaturge:cloud_ring",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "651DD180CC4D0ACC",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  }
+ ],
+ "quest_links": []
+}

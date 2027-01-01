@@ -1,0 +1,11 @@
+{
+ "result": {
+  "id": "powah:spirited_crystal_block"
+ },
+ "energy": 9000000,
+ "ingredients": [
+  "minecraft:emerald_block",
+  "#c:storage_blocks/stratite"
+ ],
+ "type": "powah:energizing"
+}

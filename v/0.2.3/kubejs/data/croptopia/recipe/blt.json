@@ -1,0 +1,13 @@
+{
+ "category": "misc",
+ "result": {
+  "id": "croptopia:blt"
+ },
+ "ingredients": [
+  "minecraft:bread",
+  "#c:cooked_bacon",
+  "#c:lettuce",
+  "#c:tomatoes"
+ ],
+ "type": "minecraft:crafting_shapeless"
+}

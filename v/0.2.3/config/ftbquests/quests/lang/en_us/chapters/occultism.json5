@@ -1,0 +1,95 @@
+{
+ "quest.5A53B5883F461BA8.title": "Demon's Dream Seeds",
+ "quest.5A53B5883F461BA8.quest_desc": [
+  "Use bone meal on grass blocks and break the grass to find Demon's Dream Seeds. Plant them like wheat. Eating the fruit makes you see things.",
+  "",
+  "Occultism lets you summon spirits that crush, carry and mine for you without power."
+ ],
+ "quest.2043C61C0463507F.title": "Dictionary of Spirits",
+ "quest.2043C61C0463507F.quest_desc": [
+  "The Dictionary of Spirits holds all rituals and drawings of the mod. Craft it from a book and one seed.",
+  "",
+  "Click the name of a drawing on a ritual page to show it on your floor, then draw over it with chalk."
+ ],
+ "quest.59E116BFEC941DF1.title": "Spirit Fire",
+ "quest.59E116BFEC941DF1.quest_desc": [
+  "Throw a Demon's Dream Fruit on the ground and light it with flint and steel to make Spirit Fire. It does not hurt you, and it changes items you throw in.",
+  "",
+  "Throw in andesite to get &6Otherstone&r, and a diamond to get a &6Spirit Attuned Gem&r. JEI shows the rest."
+ ],
+ "quest.6251FDA587CB26D6.title": "White Chalk",
+ "quest.6251FDA587CB26D6.quest_desc": [
+  "You draw ritual circles with White Chalk.",
+  "",
+  "1. Throw an oak sapling into Spirit Fire and plant the result. It looks like a normal oak until you eat a Demon's Dream Fruit, so cut it while the effect lasts.",
+  "2. Burn its logs in Spirit Fire to get ash.",
+  "3. Smelt Otherstone &6twice&r.",
+  "4. Craft three of each to get impure chalk and clean it in Spirit Fire.",
+  "",
+  "Keep a few impure ones, because all coloured chalks are made from them."
+ ],
+ "quest.686E4B282C4386F0.title": "Golden Ritual Bowl",
+ "quest.686E4B282C4386F0.quest_desc": [
+  "The Golden Ritual Bowl goes into the middle of the circle. Place at least four normal &6Sacrificial Bowls&r within eight blocks and put one ingredient into each.",
+  "",
+  "You also need candles. Kill a cow with the &6Butcher Knife&r to get tallow for them."
+ ],
+ "quest.399958EB8595AD4C.title": "Book of Binding: Foliot",
+ "quest.399958EB8595AD4C.quest_desc": [
+  "You need a bound book to call a Foliot, the weakest kind of spirit.",
+  "",
+  "Throw a feather, black dye and a book into Spirit Fire and craft the results with four blue dye. Then craft this book together with your dictionary to bind it. You keep the dictionary."
+ ],
+ "quest.294D41F87AE05FFB.title": "Foliot Crusher",
+ "quest.294D41F87AE05FFB.quest_desc": [
+  "The Foliot Crusher turns raw ore into two dust each. It also crushes stones for the next chalks. Drop the items near it.",
+  "",
+  "1. Draw &6Aviar's Circle&r with white chalk and four candles.",
+  "2. Put an iron, a gold, a copper and a silver ingot into the bowls.",
+  "3. Right-click the golden bowl with the bound book."
+ ],
+ "quest.77B7E66382CB7877.title": "Yellow Chalk",
+ "quest.77B7E66382CB7877.quest_desc": [
+  "Yellow Chalk is for rituals that call a possessed mob. Craft it from impure white chalk, glowstone and two gold dust, and clean it in Spirit Fire.",
+  "",
+  "Try it for &6End Stone&r: put two dirt and two stone into the bowls, start the ritual and throw an egg. The &6Endermite&r that appears usually drops some."
+ ],
+ "quest.07E6FA87C54F2A42.title": "Skeleton Skulls",
+ "quest.07E6FA87C54F2A42.quest_desc": [
+  "You need eight Skeleton Skulls for a bigger circle later. They are not used up.",
+  "",
+  "Put four bones into the bowls, start the ritual and kill a chicken beside the circle. The &6Skeleton&r that appears always drops its skull. Use &6Chicken Bait&r on grass near water if you have no chicken."
+ ],
+ "quest.58C381C47CDAE9CE.title": "Purple Chalk",
+ "quest.58C381C47CDAE9CE.quest_desc": [
+  "Purple Chalk is for rituals that bind a spirit to an item. Let your Foliot crush end stone and obsidian, craft one end stone dust and two obsidian dust with an impure white chalk, and clean it in Spirit Fire."
+ ],
+ "quest.76980A5B24D27323.title": "Iesnium",
+ "quest.76980A5B24D27323.quest_desc": [
+  "Iesnium is the metal for your miner and its mineshaft. You need twelve ingots.",
+  "",
+  "Crush netherrack with a hammer, craft nine crushed netherrack into a block and throw it into Spirit Fire. Smelt the &6Raw Iesnium&r you get."
+ ],
+ "quest.287CCB178CB743AC.title": "Lime Chalk",
+ "quest.287CCB178CB743AC.quest_desc": [
+  "Lime Chalk needs &6Research Fragment Dust&r, emerald dust and a slimeball.",
+  "",
+  "[\"\", \"Research Fragment Dust comes from a Foliot ritual with two \", {\"text\": \"Bottles o' Enchanting\", \"color\": \"gold\"}, \", an enchanted book and any dust. A possessed \", {\"text\": \"Witch\", \"color\": \"gold\"}, \" often drops the bottles. The ritual for the Witch takes two mushrooms, which you can craft from \", {\"text\": \"Nature Essence\", \"color\": \"gold\"}, \" and \", {\"text\": \"Dirt Essence\", \"color\": \"gold\"}, \" of \", {\"text\": \"Mystical Agriculture\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"5BB385A3BC3B9A63\", \"page\": 0}}}, \".\"]"
+ ],
+ "quest.6D69B0E622FB31B6.title": "Dimensional Mineshaft",
+ "quest.6D69B0E622FB31B6.quest_desc": [
+  "The Dimensional Mineshaft is the block where a spirit mines ores for you. A &6Djinni&r makes it.",
+  "",
+  "1. Craft its book with purple dye in place of blue and bind it.",
+  "2. Draw the circle from the dictionary with purple, lime and &6light gray&r chalk, eight candles and eight skulls.",
+  "3. Put four Otherstone, gold, a block of iesnium and a &6Spirit Attuned Crystal&r into the bowls.",
+  "",
+  "Put a hopper below the mineshaft, because items are lost when it is full."
+ ],
+ "quest.30570CF1EA1A015C.title": "Miner Foliot",
+ "quest.30570CF1EA1A015C.quest_desc": [
+  "The Miner Foliot brings iron, copper, coal, lapis and other ores without power. Put its &6Magic Lamp&r into the Dimensional Mineshaft.",
+  "",
+  "The lamp wears out after a while. A Miner Djinni is faster and also finds gold and diamonds."
+ ]
+}

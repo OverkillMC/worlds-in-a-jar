@@ -1,0 +1,22 @@
+{
+ "input": {
+  "ingredient": "jarworlds:grit",
+  "count": 1
+ },
+ "fluid": {
+  "ingredient": "minecraft:water",
+  "amount": 5
+ },
+ "result": {
+  "item": {
+   "id": "strainers:ore_piece",
+   "components": {
+    "strainers:ore_type": "redstone"
+   }
+  },
+  "chance": 0.075
+ },
+ "min_mesh_tier": 3,
+ "additional_chance_per_tier": 0.015,
+ "type": "strainers:strainer"
+}

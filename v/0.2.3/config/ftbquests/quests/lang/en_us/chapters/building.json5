@@ -1,0 +1,80 @@
+{
+ "task.491B6B53AE7579C1.title": "Continue",
+ "quest.206EB49E9E6414F0.title": "Building",
+ "quest.206EB49E9E6414F0.quest_desc": [
+  "This chapter has tools that build for you and mods with decorative blocks. No machine needs any of it."
+ ],
+ "quest.2F0EBAAB088C3570.title": "Construction Stick",
+ "quest.2F0EBAAB088C3570.quest_desc": [
+  "Right-click a wall with the Construction Stick to add another layer of the same blocks from your inventory. It also works on floors.",
+  "",
+  "It needs no power. Better sticks place more blocks at once."
+ ],
+ "quest.33CE79F0B24FF17B.title": "Building Gadget",
+ "quest.33CE79F0B24FF17B.quest_desc": [
+  "The Building Gadget places a whole wall or floor with one click. Sneak and right-click a block to choose it, then pick a shape.",
+  "",
+  "It runs on power. Other gadgets of the same mod copy, cut, swap and delete."
+ ],
+ "quest.1ADD482BFD7C0D8E.title": "Builder",
+ "quest.1ADD482BFD7C0D8E.quest_desc": [
+  "The Builder of RFTools builds and digs by itself. It needs power and a redstone signal, or set its redstone button to &6ignored&r.",
+  "",
+  "• To build, put blocks into a chest on top and a &6Shape Card&r inside. You can choose a dome, a ball, an arch, a roof and more.",
+  "• To dig out a room, use a &6Clearing Quarry Card&r. You do not get the blocks."
+ ],
+ "quest.333B2D760EED5854.title": "Chisel",
+ "quest.333B2D760EED5854.quest_desc": [
+  "The Chisel changes the look of a block. Put in stone, planks or a metal block and choose a pattern.",
+  "",
+  "It costs nothing and you can always change the block back."
+ ],
+ "quest.348DC42FC3AA8829.title": "Framed Blocks",
+ "quest.348DC42FC3AA8829.quest_desc": [
+  "Framed Blocks are slopes, panels, corners and curves that can look like any other block. Place one, then right-click it with the block you want.",
+  "",
+  "The &6Framing Saw&r makes all shapes."
+ ],
+ "task.2B793E276B96F16C.title": "Continue",
+ "quest.68E89D34964BB15A.title": "Macaw's Blocks",
+ "quest.68E89D34964BB15A.quest_desc": [
+  "The Macaw's mods add roofs, windows, paths, bridges, fences, lamps and furniture in all kinds of wood and stone.",
+  "",
+  "Search for &b@macaw&r to see them."
+ ],
+ "quest.24CC2BB7EE09CB7A.title": "Tape Measure",
+ "quest.24CC2BB7EE09CB7A.quest_desc": [
+  "The Tape Measure shows the size of an area. Click one corner, then the other."
+ ],
+ "quest.7A57559F5D7CAC8C.title": "Flight Block",
+ "quest.7A57559F5D7CAC8C.quest_desc": [
+  "The Flight Block lets you fly as in creative mode, up to 32 blocks away from it in every direction."
+ ],
+ "quest.7AE9517AB09F41BB.title": "Personal Shrinking Device",
+ "quest.7AE9517AB09F41BB.quest_desc": [
+  "You need the Personal Shrinking Device to enter a &6Compact Machine&r. Use it again inside to come out.",
+  "",
+  "It takes three Eyes of Ender. Make five, because the first machine needs two more."
+ ],
+ "quest.2B0EF93D6E10CDE0.title": "Compact Machine",
+ "quest.2B0EF93D6E10CDE0.quest_desc": [
+  "A Compact Machine is one block with a whole room inside. The metal in the recipe sets the size: 3 blocks wide with copper, 5 with iron, 7 with gold and 9 with a diamond.",
+  "",
+  "Use an &6Ender Chest&r on both sides to move items in and out. When you break the block, the room stays as it is."
+ ],
+ "quest.6BCAFD8DD1101EA9.title": "Furniture Workbench",
+ "quest.6BCAFD8DD1101EA9.quest_desc": [
+  "The Workbench of the furniture mod makes tables, sofas, kitchens, lamps and a television. It takes the material from your inventory or from a chest beside it.",
+  "",
+  "It needs its own kind of power:",
+  "",
+  "1. Put coal into the &6Electricity Generator&r and switch it on in its screen.",
+  "2. Right-click the generator with the &6Wrench&r, then the Workbench. Connect lamps, stoves and televisions the same way."
+ ],
+ "quest.03291B55DF677F03.title": "Post Box and Mailbox",
+ "quest.03291B55DF677F03.quest_desc": [
+  "The Post Box sends up to six items and a short letter to any Mailbox on the server, even in another dimension. It needs no power.",
+  "",
+  "Place a &6Mailbox&r at your door and give it a name. Then choose it in the &6Post Box&r."
+ ]
+}

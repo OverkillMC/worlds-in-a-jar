@@ -1,0 +1,5 @@
+{
+ "item.compactmachines.wall": "Compact Machine Wall",
+ "item.compactmachines.solid_wall": "Solid Compact Machine Wall",
+ "entity.minecraft.villager.compactmachines.tinkerer": "Spatial Tinkerer"
+}

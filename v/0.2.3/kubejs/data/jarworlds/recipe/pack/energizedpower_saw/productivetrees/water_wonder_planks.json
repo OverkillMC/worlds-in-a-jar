@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:water_wonder_logs",
+ "result": {
+  "id": "productivetrees:water_wonder_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

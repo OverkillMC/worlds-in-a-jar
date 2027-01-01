@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "TDT",
+  "DMD",
+  "TDT"
+ ],
+ "key": {
+  "T": "minecraft:ghast_tear",
+  "D": "forbidden_arcanus:deorum_ingot",
+  "M": "forbidden_arcanus:maledictus_pact"
+ },
+ "result": {
+  "id": "forbidden_arcanus:divine_pact",
+  "count": 1
+ }
+}

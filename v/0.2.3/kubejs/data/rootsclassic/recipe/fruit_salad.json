@@ -1,0 +1,18 @@
+{
+ "category": "misc",
+ "result": {
+  "id": "rootsclassic:fruit_salad"
+ },
+ "ingredients": [
+  "minecraft:melon",
+  "minecraft:melon",
+  "minecraft:melon",
+  "minecraft:apple",
+  "minecraft:bowl",
+  "#c:crops/elderberry",
+  "rootsclassic:whitecurrant",
+  "#c:crops/blackcurrant",
+  "#c:crops/redcurrant"
+ ],
+ "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:olive_logs",
+ "result": {
+  "id": "productivetrees:olive_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

@@ -1,0 +1,32 @@
+{
+ "name": "\u66f4\u591a\u51dd\u80f6",
+ "icon": "justdynathings:creative_goo",
+ "category": "justdirethings:justdynathings",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "\u6c38\u4e0d\u6b7b\u53bb\u7684\u51dd\u80f6\uff0c\u4ee5\u53ca\u65e7\u51dd\u80f6\u7684\u5145\u80fd\u5f62\u6001\u3002"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "justdynathings:creative_goo"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "justdynathings:charged_primogel_goo"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "justdynathings:charged_blazebloom_goo"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "justdynathings:charged_voidshimmer_goo"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "justdynathings:charged_shadowpulse_goo"
+  }
+ ],
+ "sortnum": 3
+}

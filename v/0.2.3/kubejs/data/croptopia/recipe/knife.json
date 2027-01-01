@@ -1,0 +1,15 @@
+{
+ "category": "misc",
+ "key": {
+  "#": "minecraft:iron_ingot",
+  "i": "minecraft:stick"
+ },
+ "pattern": [
+  "#",
+  "i"
+ ],
+ "result": {
+  "id": "croptopia:knife"
+ },
+ "type": "minecraft:crafting_shaped"
+}

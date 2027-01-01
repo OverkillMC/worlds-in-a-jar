@@ -1,0 +1,31 @@
+{
+ "id": "3863C8F57F9D8ADA",
+ "order_index": 7,
+ "loot_size": 1,
+ "rewards": [
+  {
+   "id": "1D1E818C4780BE0F",
+   "item": {
+    "id": "minecraft:quartz",
+    "count": 1
+   },
+   "count": 8
+  },
+  {
+   "id": "21E8101FB22A64A2",
+   "item": {
+    "id": "minecraft:gold_ingot",
+    "count": 1
+   },
+   "count": 4
+  },
+  {
+   "id": "2392B757C2C3C27E",
+   "item": {
+    "id": "minecraft:slime_ball",
+    "count": 1
+   },
+   "count": 6
+  }
+ ]
+}

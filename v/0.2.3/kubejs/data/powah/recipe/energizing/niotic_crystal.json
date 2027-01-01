@@ -1,0 +1,11 @@
+{
+ "result": {
+  "id": "powah:crystal_niotic"
+ },
+ "energy": 300000,
+ "ingredients": [
+  "#c:gems/diamond",
+  "#c:ingots/vitrium"
+ ],
+ "type": "powah:energizing"
+}

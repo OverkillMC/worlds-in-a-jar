@@ -1,0 +1,93 @@
+{
+ "task.46BA76FEC35F5329.title": "Continue",
+ "quest.69A56B650BE148D2.title": "Useful Small Mods",
+ "quest.69A56B650BE148D2.quest_desc": [
+  "This chapter shows small mods that have one useful item or block each. They do not depend on each other, so take what you need."
+ ],
+ "quest.255032A00469058D.title": "Planter",
+ "quest.255032A00469058D.quest_desc": [
+  "The Planter grows and harvests one plant by itself, without light or water. Put in a plant such as sugar cane and a block of dirt, and place a chest below.",
+  "",
+  "Wheat and similar crops need farmland in place of dirt. Craft it from dirt and a hoe."
+ ],
+ "quest.42A02A20BE6251F1.title": "Animal Pen",
+ "quest.42A02A20BE6251F1.quest_desc": [
+  "The Animal Pen keeps a whole herd of one kind of animal in one block. Right-click the animals with an &6Animal Cage&r, as many as you like, then right-click the pen with it.",
+  "",
+  "You can feed, shear and milk the block like the animal. A hit with a sword kills one of them."
+ ],
+ "quest.0C5A0A967ADD0BDB.title": "Harvester Pylon",
+ "quest.0C5A0A967ADD0BDB.quest_desc": [
+  "The Harvester Pylon harvests and replants the crops around it. Place it in the middle of the field where the water is, because it also waters the crops. Put a chest on top and a hoe inside, and set it to &69x9&r.",
+  "",
+  "Each plant costs one durability of the hoe, so use a good one."
+ ],
+ "quest.7A9E64018F93E3DD.title": "Training Dummy",
+ "quest.7A9E64018F93E3DD.quest_desc": [
+  "The Training Dummy shows how much damage your weapon does. Right-click it with a stick to put armour on it, and hit it with the stick to pick it up."
+ ],
+ "quest.4220782CF21F8C72.title": "Diamond Magnum Torch",
+ "quest.4220782CF21F8C72.quest_desc": [
+  "The Diamond Magnum Torch stops monsters from appearing within 64 blocks to each side and about 32 up and down, even in the dark.",
+  "",
+  "It also stops your mob farm, so keep the distance. Spawners and the &6Summoning Block&r still work."
+ ],
+ "quest.076B005EE0A2DC19.title": "Jewelcrafting Station",
+ "quest.076B005EE0A2DC19.quest_desc": [
+  "At the Jewelcrafting Station you make rings with an effect. Choose &6Gemset Ring&r and add four ingots and a gem. You can wear two.",
+  "",
+  "• Diamond: armour",
+  "• Emerald: speed",
+  "• Lapis lazuli: more experience",
+  "",
+  "Gold makes the effect twice as strong as iron."
+ ],
+ "quest.7A0C87DC1DA09A18.title": "Void Tear",
+ "quest.7A0C87DC1DA09A18.quest_desc": [
+  "The Void Tear holds up to two billion of one item and lets you place blocks straight from it. Right-click with an empty one to store the item you have most of.",
+  "",
+  "You need a Ghast Tear, a &6Nebulous Heart&r and a &6Slime Pearl&r. Endermen drop the heart and slimes the pearl when you kill them yourself. Looting helps."
+ ],
+ "quest.5C7C4A45286139C9.title": "Heart Canister",
+ "quest.5C7C4A45286139C9.quest_desc": [
+  "Each Heart Canister in a &6Heart Amulet&r gives you one more heart while you wear it. There is room for ten of every colour, and red is the first.",
+  "",
+  "Monsters drop &6Miniature Red Hearts&r. Do not eat them: craft one with an empty &6Canister&r, a &6Relic Apple&r and a &6Wither Bone&r. For Wither Bones, craft a Wither Skeleton Skull with three bones.",
+  "",
+  "Hold the amulet and right-click to put the canister in."
+ ],
+ "quest.173A3E4AD574F7C2.title": "Crafting Table on a Stick",
+ "quest.173A3E4AD574F7C2.quest_desc": [
+  "With this item you can craft anywhere: right-click to open it. Put a stick into the grid and a crafting table above and to the right of it.",
+  "",
+  "Anvils, stonecutters and smithing tables work the same way."
+ ],
+ "quest.3D57A52AC0BBC49A.title": "Strainer",
+ "quest.3D57A52AC0BBC49A.quest_desc": [
+  "The Strainer slowly gets items out of gravel, sand or Grit without power. Put in water, the block and a mesh.",
+  "",
+  "It needs its own meshes. Craft two from sticks: one goes into the Strainer, and the other becomes a flint mesh with four flint. Put the flint mesh in and keep the &6Purifying Drops&r you get.",
+  "",
+  "Four ore pieces of one kind make an ore block."
+ ],
+ "quest.2E72473F1BF273CB.title": "Purified Gravel",
+ "quest.2E72473F1BF273CB.quest_desc": [
+  "Purified Gravel gives coal and gems in a Strainer. For metals put in Grit.",
+  "",
+  "1. Right-click the ground with four &6Purifying Drops&r and pick up the water with a bucket.",
+  "2. Put this water, gravel and a flint mesh into a Strainer to get Purified Gravel.",
+  "3. Put the Purified Gravel into a Strainer with normal water."
+ ],
+ "quest.35124DEB3A48E97F.title": "Extractor",
+ "quest.35124DEB3A48E97F.quest_desc": [
+  "The Extractor makes endless stone without power, for example diorite, andesite or granite. It makes 40 blocks a minute.",
+  "",
+  "Place the stone with still water on one side and still lava on the opposite side. Put the Extractor on top of the stone and a chest on top of the Extractor. Four pebbles of a kind make the first block."
+ ],
+ "quest.4F84FA089769CDA7.title": "Time in a Bottle",
+ "quest.4F84FA089769CDA7.quest_desc": [
+  "The Time in a Bottle stores time while you carry it. Right-click a machine to make it run faster for 30 seconds. Click again to make it even faster, which costs more time.",
+  "",
+  "It does not work on jars and the generators of this pack."
+ ]
+}

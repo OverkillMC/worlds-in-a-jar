@@ -1,0 +1,13 @@
+{
+ "category": "misc",
+ "result": {
+  "id": "advanced_ae:quantum_unit"
+ },
+ "ingredients": [
+  "ae2:crafting_unit",
+  "ae2:singularity",
+  "extendedae:concurrent_processor",
+  "#c:ingots/vitrium"
+ ],
+ "type": "minecraft:crafting_shapeless"
+}

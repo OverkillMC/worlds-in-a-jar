@@ -1,0 +1,17 @@
+{
+ "category": "misc",
+ "key": {
+  "C": "enderio:double_layer_capacitor",
+  "G": "#c:ingots/vitrium",
+  "I": "#c:ingots/vibrant_alloy"
+ },
+ "pattern": [
+  " I ",
+  "CGC",
+  " I "
+ ],
+ "result": {
+  "id": "enderio:octadic_capacitor"
+ },
+ "type": "minecraft:crafting_shaped"
+}

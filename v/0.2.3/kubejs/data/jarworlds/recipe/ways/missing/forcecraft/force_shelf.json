@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "###",
+  "   ",
+  "###"
+ ],
+ "key": {
+  "#": "forcecraft:force_log"
+ },
+ "result": {
+  "id": "forcecraft:force_shelf",
+  "count": 6
+ }
+}

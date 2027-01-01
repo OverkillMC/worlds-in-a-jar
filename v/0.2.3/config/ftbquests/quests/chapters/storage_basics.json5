@@ -1,0 +1,268 @@
+{
+ "id": "05A1D754FBC1B9EF",
+ "group": "11E37E3A12345A8C",
+ "order_index": 14,
+ "icon": {
+  "id": "sophisticatedstorage:barrel",
+  "count": 1
+ },
+ "filename": "storage_basics",
+ "default_quest_shape": "",
+ "default_hide_dependency_lines": false,
+ "quests": [
+  {
+   "id": "46BDBE4289F80AEF",
+   "x": 0.0,
+   "y": 0.0,
+   "shape": "gear",
+   "size": 2.0,
+   "icon": {
+    "id": "minecraft:chest",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "id": "51496B40586DBF64",
+     "type": "checkmark"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "51A7B6EF4F8D8E31",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "673A89CB0783847C",
+   "x": 0.0,
+   "y": -2.75,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "46BDBE4289F80AEF"
+   ],
+   "icon": {
+    "id": "sophisticatedstorage:barrel",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "id": "1936513F336986C2",
+     "type": "item",
+     "item": {
+      "id": "ftbfiltersystem:smart_filter",
+      "count": 1,
+      "components": {
+       "ftbfiltersystem:filter": "or(item(sophisticatedstorage:barrel)item(sophisticatedstorage:chest)item(sophisticatedstorage:iron_barrel)item(sophisticatedstorage:iron_chest))"
+      }
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "253F576D0FBDFDA0",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "0CB0A9300A269CED",
+   "x": 2.5,
+   "y": -1.5,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "46BDBE4289F80AEF"
+   ],
+   "tasks": [
+    {
+     "id": "34A0BC0BD2841351",
+     "type": "item",
+     "item": {
+      "id": "functionalstorage:compacting_drawer",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "1C0EFB227F02B75F",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "439ABFF227B681B6",
+   "x": 4.75,
+   "y": -1.5,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "0CB0A9300A269CED"
+   ],
+   "tags": [
+    "after_0cb0a9300a269ced"
+   ],
+   "tasks": [
+    {
+     "id": "2C2DBD75853FAE31",
+     "type": "item",
+     "item": {
+      "id": "functionalstorage:storage_controller",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "5BCE43078B0751DC",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "0484E58F29E41D57",
+   "x": -2.5,
+   "y": -1.5,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "46BDBE4289F80AEF"
+   ],
+   "tasks": [
+    {
+     "id": "699156FD8112E006",
+     "type": "item",
+     "item": {
+      "id": "dankstorage:dank_1",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "0B6D91BE01233576",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "29862F4113EB9BD0",
+   "x": -2.25,
+   "y": 2.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "46BDBE4289F80AEF"
+   ],
+   "tasks": [
+    {
+     "id": "67818CE7E0E598C3",
+     "type": "item",
+     "item": {
+      "id": "packingtape:tape",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "7AD065B4F8D4C653",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "6AF148FA42BD48AF",
+   "x": 0.0,
+   "y": 2.75,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "46BDBE4289F80AEF"
+   ],
+   "tasks": [
+    {
+     "id": "3A353A1E03CB26AF",
+     "type": "item",
+     "item": {
+      "id": "trashcans:item_trash_can",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "73663063AE434153",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "6748399A6901F71C",
+   "x": 2.25,
+   "y": 2.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "46BDBE4289F80AEF"
+   ],
+   "tasks": [
+    {
+     "id": "5447DAC6E26CE0CF",
+     "type": "item",
+     "item": {
+      "id": "dimstorage:dimensional_chest",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "159D674DBFBA4305",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "6E09ACA35D4A100D",
+   "x": 3.25,
+   "y": 0.0,
+   "shape": "circle",
+   "size": 1.0,
+   "dependencies": [
+    "46BDBE4289F80AEF"
+   ],
+   "icon": {
+    "id": "refinedstorage:crafting_grid",
+    "count": 1
+   },
+   "tags": [
+    "after_46bdbe4289f80aef"
+   ],
+   "tasks": [
+    {
+     "id": "45752B77D6BAF582",
+     "type": "checkmark"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "79775C45D470572D",
+     "type": "xp",
+     "xp": 5
+    }
+   ]
+  }
+ ],
+ "quest_links": []
+}

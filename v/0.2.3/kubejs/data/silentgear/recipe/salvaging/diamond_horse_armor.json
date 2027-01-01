@@ -1,0 +1,13 @@
+{
+ "ingredient": "minecraft:diamond_horse_armor",
+ "results": [
+  {
+   "id": "minecraft:diamond",
+   "count": 4
+  },
+  {
+   "id": "minecraft:leather"
+  }
+ ],
+ "type": "silentgear:salvaging"
+}

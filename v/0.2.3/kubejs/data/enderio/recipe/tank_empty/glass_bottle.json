@@ -1,0 +1,12 @@
+{
+ "type": "enderio:tank",
+ "fluid": {
+  "amount": 160,
+  "ingredient": "#c:experience"
+ },
+ "input": "minecraft:experience_bottle",
+ "mode": "empty",
+ "output": {
+  "id": "minecraft:glass_bottle"
+ }
+}

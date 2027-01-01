@@ -1,0 +1,15 @@
+{
+ "category": "misc",
+ "result": {
+  "id": "croptopia:horchata"
+ },
+ "ingredients": [
+  "#c:rice",
+  "#c:almonds",
+  "#c:limes",
+  "#c:water_bottles",
+  "minecraft:sugar",
+  "#c:crops/cinnamon"
+ ],
+ "type": "minecraft:crafting_shapeless"
+}

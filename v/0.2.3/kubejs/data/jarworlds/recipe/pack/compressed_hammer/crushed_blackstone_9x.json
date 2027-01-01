@@ -1,0 +1,8 @@
+{
+ "type": "exdeorum:compressed_hammer",
+ "ingredient": "allthecompressed:blackstone_9x",
+ "result": {
+  "id": "jarworlds:compressed_crushed_blackstone_9x"
+ },
+ "result_amount": 1.0
+}

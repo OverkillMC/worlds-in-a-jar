@@ -1,0 +1,32 @@
+{
+ "name": "More Goo",
+ "icon": "justdynathings:creative_goo",
+ "category": "justdirethings:justdynathings",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Goo that never dies, and the charged form of the older kinds."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "justdynathings:creative_goo"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "justdynathings:charged_primogel_goo"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "justdynathings:charged_blazebloom_goo"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "justdynathings:charged_voidshimmer_goo"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "justdynathings:charged_shadowpulse_goo"
+  }
+ ],
+ "sortnum": 3
+}

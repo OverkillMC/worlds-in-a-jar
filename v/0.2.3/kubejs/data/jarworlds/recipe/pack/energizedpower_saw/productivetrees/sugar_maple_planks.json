@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:sugar_maple_logs",
+ "result": {
+  "id": "productivetrees:sugar_maple_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

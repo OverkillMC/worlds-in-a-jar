@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:sandalwood_logs",
+ "result": {
+  "id": "productivetrees:sandalwood_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

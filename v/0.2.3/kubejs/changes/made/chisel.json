@@ -1,0 +1,18 @@
+{
+ "chisel/recipe/futura_controller.json": {
+  "was": "645432edaf16644e",
+  "/pattern/1": "SSS",
+  "/pattern/2": "SRS"
+ },
+ "chisel/recipe/kitchen_checker.json": {
+  "was": "3cf05016aa12128d",
+  "/pattern/0": "WBW",
+  "/pattern/1": "BWB",
+  "/result/count": 24
+ },
+ "chisel/recipe/laboratory_checkerboard.json": {
+  "was": "7eb8f9a3a4fcf062",
+  "/pattern/1": "SSS",
+  "/pattern/2": "SRS"
+ }
+}

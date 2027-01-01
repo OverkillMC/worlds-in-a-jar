@@ -1,0 +1,3 @@
+# Our quest book is written for both: a later step proves the earlier ones, and the start room is empty.
+complete_earlier_quests = true
+first_hint = true

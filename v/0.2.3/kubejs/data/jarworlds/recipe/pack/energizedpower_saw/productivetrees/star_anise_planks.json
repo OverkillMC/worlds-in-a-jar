@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:star_anise_logs",
+ "result": {
+  "id": "productivetrees:star_anise_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

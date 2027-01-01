@@ -1,0 +1,18 @@
+{
+ "category": "misc",
+ "key": {
+  "D": "#c:dusts/ender_pearl",
+  "G": "#c:ingots/vitrium",
+  "L": "appflux:core_64k",
+  "P": "appflux:energy_processor"
+ },
+ "pattern": [
+  "DPD",
+  "LGL",
+  "DLD"
+ ],
+ "result": {
+  "id": "appflux:core_256k"
+ },
+ "type": "minecraft:crafting_shaped"
+}

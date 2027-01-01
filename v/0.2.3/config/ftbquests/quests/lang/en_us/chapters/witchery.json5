@@ -1,0 +1,141 @@
+{
+ "quest.7556088C1FB30D9A.title": "Belladonna and Mandrake Seeds",
+ "quest.7556088C1FB30D9A.quest_desc": [
+  "[\"\", \"Use bone meal on grass blocks and break the short grass to find Belladonna and Mandrake Seeds. The \", {\"text\": \"Market\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"7542BB63AEE6F91D\", \"page\": 0}}}, \" also sells them for two emeralds each.\"]",
+  "",
+  "Plant both on farmland with water and light. They are ingredients for most brews of Witchery."
+ ],
+ "quest.1ADDEEA1EECBEC71.title": "Mandrake Root",
+ "quest.1ADDEEA1EECBEC71.quest_desc": [
+  "Harvest ripe Mandrakes at night while they sleep. During the day they wake up, jump out and attack you, and you may get no root.",
+  "",
+  "Some also wake up at night, so wait a moment until they sleep again. A &6Clock&r shows the time."
+ ],
+ "quest.41A8D923349C43B3.title": "Witchery Guidebook",
+ "quest.41A8D923349C43B3.quest_desc": [
+  "The Guidebook shows all circles and brews with their order. It takes a book, a feather, coal, a belladonna flower and an &6Ink Sac&r.",
+  "",
+  "For the ink, make &6Squid Bait&r from two raw fish, for example &6Driftfin&r. Place it at the edge of a pond of at least ten water blocks, at the height of the water, and step seven blocks away."
+ ],
+ "quest.13953714066D4713.title": "Witches Oven",
+ "quest.13953714066D4713.quest_desc": [
+  "The Witches Oven burns saplings to &6Wood Ash&r and collects their fumes in empty &6Jars&r. Craft jars from clay balls and smelt them.",
+  "",
+  "A &6Fume Extension&r on each side collects much more. Take the full jars out before you burn another kind of sapling."
+ ],
+ "quest.766ED95EA0291EDE.title": "Fumes",
+ "quest.766ED95EA0291EDE.quest_desc": [
+  "Each kind of sapling gives another fume in the Witches Oven:",
+  "",
+  "• Oak: &6Exhale of the Horned One&r",
+  "• Birch: &6Breath of the Goddess&r. You get the saplings from sieved moss.",
+  "• Rowan: &6Whiff of Magic&r. The Market sells the sapling for two emeralds. Plant the first one, because you also need its wood."
+ ],
+ "quest.39740EE7F248605C.title": "Mutandis",
+ "quest.39740EE7F248605C.quest_desc": [
+  "Mutandis turns a sapling into another kind, also into rowan, alder or hawthorn. It is your first brew.",
+  "",
+  "1. Fill the &6Cauldron&r with water, right-click it with flint and steel and wait until it bubbles.",
+  "2. Throw in a Mandrake Root, an Exhale of the Horned One and an egg, in this order.",
+  "",
+  "If the order was wrong, empty the cauldron with Wood Ash. Every brew needs new water."
+ ],
+ "quest.742F6D948DD9FEC4.title": "Altar",
+ "quest.742F6D948DD9FEC4.quest_desc": [
+  "The Altar gives power to your brews, rituals and machines. Place six Altar blocks flat on the ground, two by three.",
+  "",
+  "It gets its power from plants within 16 blocks. Only a certain number of each kind counts. 80 grass blocks, 20 saplings and 20 wheat give more than 600, which is enough at first. Right-click the Altar to see its power. It refills by itself."
+ ],
+ "quest.136A6A1BBF0D0016.title": "Distillery",
+ "quest.136A6A1BBF0D0016.quest_desc": [
+  "The Distillery makes ingredients from fumes. Place it near the Altar. It takes an &6Attuned Stone&r: a Whiff of Magic, an amethyst shard and a lava bucket on top of each other.",
+  "",
+  "• &6Tear of the Goddess&r: Breath of the Goddess, lapis lazuli and three empty jars. You also get a Whiff of Magic back.",
+  "• &6Gypsum&r: Wood Ash, Foul Fume and one jar. &6Foul Fume&r comes from burning logs in the oven."
+ ],
+ "quest.24191E78497EFC60.title": "Golden Chalk",
+ "quest.24191E78497EFC60.quest_desc": [
+  "You need &6Ritual Chalk&r and one Golden Chalk to draw circles. Craft two Ritual Chalk from six Wood Ash, two Gypsum and a Tear of the Goddess.",
+  "",
+  "For the golden one, throw a Mandrake Root, a gold nugget and a Ritual Chalk into the Cauldron, in this order. It takes 500 power, so the Cauldron has to be near the Altar."
+ ],
+ "quest.6C908EAD8BBACC09.title": "Chalice and Skull",
+ "quest.6C908EAD8BBACC09.quest_desc": [
+  "A Chalice and a &6Skeleton Skull&r on top of the Altar multiply its power by two and a half. Plant two or three large trees nearby as well to reach 3,000, which is enough for everything in this chapter.",
+  "",
+  "The Chalice takes an Attuned Stone. Kill skeletons with the &6Arthana&r to get a skull."
+ ],
+ "quest.2C3476DC5CC539F1.title": "First Circle",
+ "quest.2C3476DC5CC539F1.quest_desc": [
+  "Your first ritual charges an Attuned Stone. A charged stone pays 2,000 power for a later ritual.",
+  "",
+  "1. Draw one golden mark in the middle and 16 white ones around it, exactly as JEI shows.",
+  "2. Drop an Attuned Stone, redstone, glowstone dust and Wood Ash beside the middle.",
+  "3. Right-click the golden mark. It takes 2,500 power.",
+  "",
+  "The plan is on the next page.",
+  "{@pagebreak}",
+  "{image:jarworlds:textures/plan/witchery_circle.png width:56 height:56}",
+  "[\"\", {\"text\": \"■ \", \"color\": \"#e0a92c\"}, \"golden chalk\"]",
+  "[\"\", {\"text\": \"■ \", \"color\": \"#e8e6df\"}, \"white chalk\"]"
+ ],
+ "quest.15AC0DA1C98B52DB.title": "Refined Evil",
+ "quest.15AC0DA1C98B52DB.quest_desc": [
+  "Refined Evil is an ingredient for the Drop of Luck. Make it in the Distillery from &6Phantom Vapor&r, a Ghast Tear and three empty jars.",
+  "",
+  "• Phantom Vapor: burn pale oak saplings, which come from sieved moss. Make some more for the Poppet.",
+  "• Ghast Tear: sieve soul sand."
+ ],
+ "quest.055CFBCAD38EF911.title": "Drop of Luck",
+ "quest.055CFBCAD38EF911.quest_desc": [
+  "The Drop of Luck is an ingredient of all strong brews. It takes two brews of 500 power each:",
+  "",
+  "1. &6Mutandis Extremis&r: a crimson fungus, then Mutandis.",
+  "2. Drop of Luck: Mandrake Root, nether wart, Tear of the Goddess, Refined Evil, Mutandis Extremis.",
+  "",
+  "For the fungus, sieve crushed netherrack for &6Crimson Nylium Spores&r, use them on netherrack and then use bone meal on it."
+ ],
+ "quest.0ECDE1877CD31698.title": "Death Protection Poppet",
+ "quest.0ECDE1877CD31698.quest_desc": [
+  "The Death Protection Poppet saves you from death once while you carry it.",
+  "",
+  "1. Craft a &6Poppet&r from hay, &6Spanish Moss&r from the Market, string and a bone needle.",
+  "2. Add gold nuggets, Phantom Vapor and a Drop of Luck.",
+  "3. Sleep in a bed and right-click it with a &6Taglock&r to link the Taglock to you.",
+  "4. Craft the Taglock with the Poppet."
+ ],
+ "quest.178F23154F4A75F7.title": "Redstone Soup",
+ "quest.178F23154F4A75F7.quest_desc": [
+  "Redstone Soup is the base of stronger brews. The Altar needs 1,000 power for it.",
+  "",
+  "Order: redstone, Drop of Luck, Wool of Bat, Tongue of Dog, belladonna, Mandrake Root. Take out only &6one&r glass bottle and leave the rest in the Cauldron for the next quest.",
+  "",
+  "• &6Wool of Bat&r: kill bats. They appear in a dark room with a floor of normal &6Stone&r, not cobblestone.",
+  "[\"\", \"• \", {\"text\": \"Tongue of Dog\", \"color\": \"gold\"}, \": kill a wolf. The \", {\"text\": \"Summoning Block\", \"color\": \"yellow\", \"underlined\": true, \"click_event\": {\"action\": \"custom\", \"id\": \"ftbquests:link\", \"payload\": {\"quest_id\": \"161ED6EFF3BA697A\", \"page\": 0}}}, \" calls one for a bone.\"]"
+ ],
+ "task.7109A38D2629467C.title": "Done",
+ "quest.7FBEE09968D54B61.title": "Efficiency V",
+ "quest.7FBEE09968D54B61.quest_desc": [
+  "Throw a pickaxe, axe or shovel into the bubbling Redstone Soup to give it &6Efficiency V&r. It takes 2,500 power and empties the Cauldron. The tool keeps its other enchantments.",
+  "",
+  "Other brews give other enchantments: a &6Brew of Webs&r gives Silk Touch."
+ ],
+ "quest.30C7E5A2583117D3.title": "Flying Ointment",
+ "quest.30C7E5A2583117D3.quest_desc": [
+  "You need Flying Ointment to make a Broom fly. It takes 3,000 power.",
+  "",
+  "Order: Redstone Soup, a feather, a &6Potion of Swiftness&r, Wool of Bat, belladonna. Brew the potion from a water bottle, nether wart and sugar, without redstone.",
+  "",
+  "Craft the &6Broom&r from two alder logs and a hay bale."
+ ],
+ "quest.61007B2960C25389.title": "Flying Broom",
+ "quest.61007B2960C25389.quest_desc": [
+  "This ritual makes the Broom fly. It only works at night under a full moon, which comes every eighth night.",
+  "",
+  "1. Draw two rings of Ritual Chalk around the golden mark.",
+  "2. Drop the Broom and the Flying Ointment beside the middle and right-click the golden mark. It takes 3,000 power, or 1,000 with a charged Attuned Stone.",
+  "3. Place the Broom and sit on it.",
+  "",
+  "[\"\", {\"keybind\": \"key.forward\", \"color\": \"aqua\"}, \" flies, \", {\"keybind\": \"key.jump\", \"color\": \"aqua\"}, \" goes up, \", {\"keybind\": \"key.sneak\", \"color\": \"aqua\"}, \" goes down and \", {\"keybind\": \"key.witchery.dismount\", \"color\": \"aqua\"}, \" gets you off.\"]"
+ ]
+}

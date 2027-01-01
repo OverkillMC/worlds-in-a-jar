@@ -1,0 +1,15 @@
+{
+ "category": "misc",
+ "key": {
+  "#": "overkill_materials:steel_ingot"
+ },
+ "pattern": [
+  "###",
+  "###",
+  "###"
+ ],
+ "result": {
+  "id": "overkill_materials:steel_block"
+ },
+ "type": "minecraft:crafting_shaped"
+}

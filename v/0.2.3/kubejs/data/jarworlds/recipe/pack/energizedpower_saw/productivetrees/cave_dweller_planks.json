@@ -1,0 +1,9 @@
+{
+ "type": "energizedpower:sawmill",
+ "ingredient": "#productivetrees:cave_dweller_logs",
+ "result": {
+  "id": "productivetrees:cave_dweller_planks",
+  "count": 6
+ },
+ "sawdustAmount": 1
+}

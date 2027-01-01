@@ -1,0 +1,58 @@
+{
+ "sophisticatedstorageinmotion/recipe/storage_boat_with_diamond_barrel_to_netherite_barrel.json": {
+  "was": "3e41a16e394d985f",
+  "/ingredients/2": "#c:ingots/vitrium"
+ },
+ "sophisticatedstorageinmotion/recipe/storage_boat_with_diamond_chest_to_netherite_chest.json": {
+  "was": "88ef6f0eac3f067f",
+  "/ingredients/2": "#c:ingots/vitrium"
+ },
+ "sophisticatedstorageinmotion/recipe/storage_boat_with_diamond_shulker_box_to_netherite_shulker_box.json": {
+  "was": "5e99bfd7a9302c58",
+  "/ingredients/2": "#c:ingots/vitrium"
+ },
+ "sophisticatedstorageinmotion/recipe/storage_boat_with_limited_diamond_barrel_1_to_limited_netherite_barrel_1.json": {
+  "was": "d5f9189b5808c96d",
+  "/ingredients/2": "#c:ingots/vitrium"
+ },
+ "sophisticatedstorageinmotion/recipe/storage_boat_with_limited_diamond_barrel_2_to_limited_netherite_barrel_2.json": {
+  "was": "ac25d81b8ebaad5f",
+  "/ingredients/2": "#c:ingots/vitrium"
+ },
+ "sophisticatedstorageinmotion/recipe/storage_boat_with_limited_diamond_barrel_3_to_limited_netherite_barrel_3.json": {
+  "was": "ae658375dd146d9f",
+  "/ingredients/2": "#c:ingots/vitrium"
+ },
+ "sophisticatedstorageinmotion/recipe/storage_boat_with_limited_diamond_barrel_4_to_limited_netherite_barrel_4.json": {
+  "was": "566dbfffb85599bf",
+  "/ingredients/2": "#c:ingots/vitrium"
+ },
+ "sophisticatedstorageinmotion/recipe/storage_minecart_with_diamond_barrel_to_netherite_barrel.json": {
+  "was": "2418c871d6c88482",
+  "/ingredients/2": "#c:ingots/vitrium"
+ },
+ "sophisticatedstorageinmotion/recipe/storage_minecart_with_diamond_chest_to_netherite_chest.json": {
+  "was": "d79019ffb267dbc0",
+  "/ingredients/2": "#c:ingots/vitrium"
+ },
+ "sophisticatedstorageinmotion/recipe/storage_minecart_with_diamond_shulker_box_to_netherite_shulker_box.json": {
+  "was": "aa88f767e3b99a95",
+  "/ingredients/2": "#c:ingots/vitrium"
+ },
+ "sophisticatedstorageinmotion/recipe/storage_minecart_with_limited_diamond_barrel_1_to_limited_netherite_barrel_1.json": {
+  "was": "d72d031f6f7e52b9",
+  "/ingredients/2": "#c:ingots/vitrium"
+ },
+ "sophisticatedstorageinmotion/recipe/storage_minecart_with_limited_diamond_barrel_2_to_limited_netherite_barrel_2.json": {
+  "was": "52fab1dd7122fb59",
+  "/ingredients/2": "#c:ingots/vitrium"
+ },
+ "sophisticatedstorageinmotion/recipe/storage_minecart_with_limited_diamond_barrel_3_to_limited_netherite_barrel_3.json": {
+  "was": "bfae2d84af5e62be",
+  "/ingredients/2": "#c:ingots/vitrium"
+ },
+ "sophisticatedstorageinmotion/recipe/storage_minecart_with_limited_diamond_barrel_4_to_limited_netherite_barrel_4.json": {
+  "was": "d1d044c377ac72ed",
+  "/ingredients/2": "#c:ingots/vitrium"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "type": "exdeorum:compressed_hammer",
+ "ingredient": [
+  "allthecompressed:cobblestone_9x",
+  "allthecompressed:andesite_9x",
+  "allthecompressed:diorite_9x",
+  "allthecompressed:granite_9x"
+ ],
+ "result": {
+  "id": "allthecompressed:gravel_9x"
+ },
+ "result_amount": 1.0
+}

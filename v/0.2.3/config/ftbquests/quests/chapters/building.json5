@@ -1,0 +1,429 @@
+{
+ "id": "6F2120E447AAB317",
+ "group": "79BE8D1CC3C00440",
+ "order_index": 12,
+ "icon": {
+  "id": "framedblocks:framed_cube",
+  "count": 1
+ },
+ "filename": "building",
+ "default_quest_shape": "",
+ "default_hide_dependency_lines": false,
+ "quests": [
+  {
+   "id": "206EB49E9E6414F0",
+   "x": 0.0,
+   "y": 0.0,
+   "shape": "gear",
+   "size": 2.0,
+   "icon": {
+    "id": "minecraft:painting",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "id": "491B6B53AE7579C1",
+     "type": "checkmark"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "582D6D045A9295F7",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "2F0EBAAB088C3570",
+   "x": -1.75,
+   "y": -2.25,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "206EB49E9E6414F0"
+   ],
+   "icon": {
+    "id": "constructionstick:wooden_stick",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "id": "423A377E58463427",
+     "type": "item",
+     "item": {
+      "id": "ftbfiltersystem:smart_filter",
+      "count": 1,
+      "components": {
+       "ftbfiltersystem:filter": "or(item(constructionstick:wooden_stick)item(constructionstick:copper_stick)item(constructionstick:iron_stick)item(constructionstick:diamond_stick))"
+      }
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "6765022FE5001168",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "33CE79F0B24FF17B",
+   "x": 1.75,
+   "y": -2.25,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "206EB49E9E6414F0"
+   ],
+   "tasks": [
+    {
+     "id": "720D79AA569D2BAE",
+     "type": "item",
+     "item": {
+      "id": "buildinggadgets2:gadget_building",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "2DC2284CA8DF6C37",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "1ADD482BFD7C0D8E",
+   "x": 4.25,
+   "y": -2.25,
+   "shape": "hexagon",
+   "size": 1.75,
+   "dependencies": [
+    "33CE79F0B24FF17B"
+   ],
+   "tags": [
+    "after_33ce79f0b24ff17b"
+   ],
+   "tasks": [
+    {
+     "id": "74DDD1A6DCB2B68D",
+     "type": "item",
+     "item": {
+      "id": "rftoolsbuilder:builder",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "5FCE2C0B9848AFF7",
+     "type": "item",
+     "item": {
+      "id": "rftoolsbuilder:shape_card_def",
+      "count": 1
+     }
+    },
+    {
+     "id": "4D5E5E50A7ABD32C",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "333B2D760EED5854",
+   "x": 3.0,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "206EB49E9E6414F0"
+   ],
+   "icon": {
+    "id": "chisel:chisel_iron",
+    "count": 1
+   },
+   "tasks": [
+    {
+     "id": "2E78069F56E3C4EF",
+     "type": "item",
+     "item": {
+      "id": "ftbfiltersystem:smart_filter",
+      "count": 1,
+      "components": {
+       "ftbfiltersystem:filter": "or(item(chisel:chisel_iron)item(chisel:chisel_diamond)item(chisel:chisel_obsidian))"
+      }
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "0EFCCE9BF1BD5B2F",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "348DC42FC3AA8829",
+   "x": -3.0,
+   "y": 0.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "206EB49E9E6414F0"
+   ],
+   "tasks": [
+    {
+     "id": "6288FA54178A2BF8",
+     "type": "item",
+     "item": {
+      "id": "framedblocks:framed_cube",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "6F0181A2C6337D60",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "68E89D34964BB15A",
+   "x": -1.75,
+   "y": 2.25,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "206EB49E9E6414F0"
+   ],
+   "icon": {
+    "id": "mcwroofs:oak_planks_roof",
+    "count": 1
+   },
+   "tags": [
+    "after_206eb49e9e6414f0"
+   ],
+   "tasks": [
+    {
+     "id": "2B793E276B96F16C",
+     "type": "checkmark"
+    }
+   ],
+   "rewards": [
+    {
+     "id": "5F56C597ADA66A00",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "24CC2BB7EE09CB7A",
+   "x": 0.0,
+   "y": -3.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "206EB49E9E6414F0"
+   ],
+   "tasks": [
+    {
+     "id": "7EF96F4E69DE97C4",
+     "type": "item",
+     "item": {
+      "id": "measurements:tape_measure",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "534E9E66061AFEFD",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "7A57559F5D7CAC8C",
+   "x": 1.75,
+   "y": 2.25,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "206EB49E9E6414F0"
+   ],
+   "tasks": [
+    {
+     "id": "2B37E7D8D3D5972F",
+     "type": "item",
+     "item": {
+      "id": "flightblocks:flight_block",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "718806B38CD127E1",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "7AE9517AB09F41BB",
+   "x": 0.0,
+   "y": 3.0,
+   "shape": "rsquare",
+   "size": 1.0,
+   "dependencies": [
+    "206EB49E9E6414F0"
+   ],
+   "tasks": [
+    {
+     "id": "438AE58DD5621667",
+     "type": "item",
+     "item": {
+      "id": "compactmachines:personal_shrinking_device",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "1932B68ADB3EBC86",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  },
+  {
+   "id": "2B0EF93D6E10CDE0",
+   "x": 0.0,
+   "y": 4.75,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "7AE9517AB09F41BB"
+   ],
+   "tags": [
+    "after_7ae9517ab09f41bb"
+   ],
+   "tasks": [
+    {
+     "id": "7A09CD0C5449644E",
+     "type": "item",
+     "item": {
+      "id": "compactmachines:new_machine",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "2E442B7A82A009C5",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "6BCAFD8DD1101EA9",
+   "x": -4.25,
+   "y": -2.25,
+   "shape": "hexagon",
+   "size": 1.5,
+   "dependencies": [
+    "348DC42FC3AA8829"
+   ],
+   "tags": [
+    "after_348dc42fc3aa8829"
+   ],
+   "tasks": [
+    {
+     "id": "506E4E55E6F5A598",
+     "type": "item",
+     "item": {
+      "id": "refurbished_furniture:workbench",
+      "count": 1
+     }
+    },
+    {
+     "id": "0F8AC1468E05171F",
+     "type": "item",
+     "item": {
+      "id": "refurbished_furniture:light_electricity_generator",
+      "count": 1
+     }
+    },
+    {
+     "id": "5D09627629B1D709",
+     "type": "item",
+     "item": {
+      "id": "refurbished_furniture:wrench",
+      "count": 1
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "18F18145D7019FDF",
+     "type": "xp",
+     "xp": 50
+    }
+   ]
+  },
+  {
+   "id": "03291B55DF677F03",
+   "x": -4.25,
+   "y": 2.25,
+   "shape": "diamond",
+   "size": 1.0,
+   "dependencies": [
+    "6BCAFD8DD1101EA9"
+   ],
+   "icon": {
+    "id": "refurbished_furniture:post_box",
+    "count": 1
+   },
+   "optional": true,
+   "tasks": [
+    {
+     "id": "0A9495518A3B400F",
+     "type": "item",
+     "item": {
+      "id": "refurbished_furniture:post_box",
+      "count": 1
+     }
+    },
+    {
+     "id": "1A1CA39AEADED0F0",
+     "type": "item",
+     "item": {
+      "id": "ftbfiltersystem:smart_filter",
+      "count": 1,
+      "components": {
+       "ftbfiltersystem:filter": "or(item(refurbished_furniture:oak_mail_box)item(refurbished_furniture:spruce_mail_box)item(refurbished_furniture:birch_mail_box)item(refurbished_furniture:jungle_mail_box)item(refurbished_furniture:acacia_mail_box)item(refurbished_furniture:dark_oak_mail_box)item(refurbished_furniture:mangrove_mail_box)item(refurbished_furniture:cherry_mail_box)item(refurbished_furniture:pale_oak_mail_box)item(refurbished_furniture:crimson_mail_box)item(refurbished_furniture:warped_mail_box))"
+      }
+     }
+    }
+   ],
+   "rewards": [
+    {
+     "id": "2430787DE88769C8",
+     "type": "xp",
+     "xp": 10
+    }
+   ]
+  }
+ ],
+ "quest_links": []
+}

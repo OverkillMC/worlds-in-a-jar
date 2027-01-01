@@ -1,0 +1,92 @@
+{
+ "quest.0679D3C0D185BBF0.title": "Beehive",
+ "quest.0679D3C0D185BBF0.quest_desc": [
+  "You need a Beehive to enter The Bumblezone, a dimension made of honeycomb. Place it where you have some space, because you also come back here."
+ ],
+ "quest.36B85B35DACF78D5.title": "The Bumblezone",
+ "quest.36B85B35DACF78D5.quest_desc": [
+  "Throw an &6Ender Pearl&r at the Beehive to enter The Bumblezone.",
+  "",
+  "Do not hit the bees and do not take honey yet, or they attack you. To leave, dig through the wax at the very bottom and fall out."
+ ],
+ "quest.23838FB4B9BC1076.title": "Protection of the Hive",
+ "quest.23838FB4B9BC1076.quest_desc": [
+  "With &6Protection of the Hive&r the bees fight for you for a while. Feed them honey bottles until you get the effect. A bucket of honey works more often."
+ ],
+ "quest.7AB24A1082D549F7.title": "Honeycomb Blocks",
+ "quest.7AB24A1082D549F7.quest_desc": [
+  "Right-click a full honeycomb block with an empty bottle to take honey. Do it only while you have Protection of the Hive, or all bees attack you."
+ ],
+ "quest.2101314D9F15800C.title": "Beehemoth",
+ "quest.2101314D9F15800C.quest_desc": [
+  "A Beehemoth is a large bee that you can ride. Feed one with honey until hearts appear, then put a saddle on it.",
+  "",
+  "It gets faster the more it likes you."
+ ],
+ "quest.4759AF3C690A7A11.title": "Pollen Puff",
+ "quest.4759AF3C690A7A11.quest_desc": [
+  "Dig the yellow pollen piles to get Pollen Puffs. Throw one at a flower to grow more of the same flower around it.",
+  "",
+  "Mobs do not see you while you stand deep in a pile."
+ ],
+ "quest.0A3CE0D649378B20.title": "Bee Bread",
+ "quest.0A3CE0D649378B20.quest_desc": [
+  "Bee Bread is food for you and makes a bee fly much faster, also your Beehemoth. Craft it from a Pollen Puff and a honey bottle."
+ ],
+ "quest.1FE612E04FAC19E3.title": "Honey Crystal Shards",
+ "quest.1FE612E04FAC19E3.quest_desc": [
+  "Break honey crystals in the caves and under the sugar water to get Shards. Take plenty for the shield and the compass."
+ ],
+ "quest.34B59D9110CD52B7.title": "Honey Crystal Shield",
+ "quest.34B59D9110CD52B7.quest_desc": [
+  "The Honey Crystal Shield slows monsters that hit it. It gets stronger every time you repair it with shards in an anvil.",
+  "",
+  "Fire and explosions damage it a lot."
+ ],
+ "quest.2A29DCC4B837D93D.title": "Flower Headwear",
+ "quest.2A29DCC4B837D93D.quest_desc": [
+  "Bees like you when you wear the Flower Headwear. You need it for the Cell Maze, where the bees attack visitors."
+ ],
+ "quest.2A3CF82CBCC5AB96.title": "Honey Compass",
+ "quest.2A3CF82CBCC5AB96.quest_desc": [
+  "The Honey Compass shows the way to a &6Cell Maze&r. Right-click the air with it in The Bumblezone.",
+  "",
+  "Right-click a hive with it to find the way back to that hive."
+ ],
+ "quest.5CCB427DFF8A831F.title": "Cell Maze",
+ "quest.5CCB427DFF8A831F.quest_desc": [
+  "The Cell Maze has hundreds of small rooms with &6Honey Cocoons&r, which hold loot. Mark your way with torches.",
+  "",
+  "Look for a second Honey Compass in the cocoons. You need it for the next quest."
+ ],
+ "quest.1B1C8A962B4F46F3.title": "Throne Compass",
+ "quest.1B1C8A962B4F46F3.quest_desc": [
+  "This compass shows the way to a &6Throne Pillar&r, where the Bee Queen lives. It is in one of the cocoons of the Cell Maze.",
+  "",
+  "The way is long, so ride a Beehemoth."
+ ],
+ "quest.081283A00C51FDFD.title": "Bee Queen",
+ "quest.081283A00C51FDFD.quest_desc": [
+  "The Bee Queen trades with you and does not attack. Right-click her with a &6honeycomb&r to start.",
+  "",
+  "Sometimes she asks for a special item. Bring it in time to get a much bigger reward."
+ ],
+ "quest.66038993BC206C26.title": "Bee Clothes",
+ "quest.66038993BC206C26.quest_desc": [
+  "With the bee boots you can run up walls of wood and leaves. The full set makes each piece stronger.",
+  "",
+  "The Queen sometimes gives a piece for honey blocks, beehives or diamond blocks. You also find them in the cocoons of her pillar."
+ ],
+ "quest.762F55BE5DA0DF79.title": "Queen's Desire",
+ "quest.762F55BE5DA0DF79.quest_desc": [
+  "[\"\", {\"text\": \"Queen's Desire\", \"color\": \"gold\"}, \" is a list of tasks that starts with your first trade. Press \", {\"keybind\": \"key.advancements\", \"color\": \"aqua\"}, \" and open the tab of The Bumblezone to see it. Each task gives a bottle of royal jelly.\"]",
+  "",
+  "One task is the Ender Dragon, for which you have to wear all four bee clothes. When the list is complete, go back to the Queen for a permanent reward."
+ ],
+ "quest.281B0A0A5247173C.title": "Sempiternal Sanctum",
+ "quest.281B0A0A5247173C.quest_desc": [
+  "Six Sempiternal Sanctums each give a different essence, which works while you hold it in your other hand. One makes crops grow faster, another saves you from death.",
+  "",
+  "You can enter after you have eaten the Queen's gift. They start 4,000 blocks from the center of The Bumblezone, about one every 1,000 blocks. Honey Compasses from chests there show the way. One is enough for this quest."
+ ]
+}

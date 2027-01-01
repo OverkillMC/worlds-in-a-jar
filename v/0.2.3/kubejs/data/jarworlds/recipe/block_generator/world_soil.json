@@ -1,0 +1,10 @@
+{
+ "type": "cobblegengalore:blockgen",
+ "consumeLeft": false,
+ "consumeRight": false,
+ "left": {"Name": "minecraft:water", "Properties": {"level": "0"}},
+ "right": {"Name": "minecraft:lava", "Properties": {"level": "0"}},
+ "modifier": {"Name": "jarworlds:compressed_world_soil"},
+ "result": {"id": "jarworlds:world_soil"},
+ "speed": 1.0
+}

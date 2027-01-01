@@ -1,0 +1,12 @@
+{
+ "category": "misc",
+ "result": {
+  "id": "croptopia:scrambled_eggs"
+ },
+ "ingredients": [
+  "#c:frying_pans",
+  "minecraft:egg",
+  "#c:cheeses"
+ ],
+ "type": "minecraft:crafting_shapeless"
+}
